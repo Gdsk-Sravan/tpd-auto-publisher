@@ -15,14 +15,14 @@ Official Meta reference: https://developers.facebook.com/docs/instagram-platform
 3. Configure Instagram Business Login / OAuth redirect settings as requested by Meta.
 4. Request these permissions for publishing:
    - `instagram_business_basic`
-   - `instagram_business_content_publish`
+   - `instagram_business_content_publishing`
 5. Add the Instagram account as an app tester if the app is in Development mode, then accept the tester invitation from that Instagram account.
 6. Complete any App Review / Advanced Access requirements Meta presents before using the app beyond permitted development/test accounts.
 
 ## 3. Obtain the Instagram credentials
 Complete the Instagram Login authorization for `@thepatterndeskofficial`. Obtain:
 - Instagram Professional Account ID (IG user ID)
-- Instagram User Access Token with `instagram_business_basic` and `instagram_business_content_publish`
+- Instagram User Access Token with `instagram_business_basic` and `instagram_business_content_publishing`
 
 Use the Instagram Login credentials and token only. Do not use a Facebook Page token or mix Facebook Login permissions with this flow. Never paste tokens into ChatGPT.
 
