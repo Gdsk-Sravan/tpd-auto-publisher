@@ -13,7 +13,7 @@ BRANCH = os.environ.get("GITHUB_REF_NAME", "main")
 API_VERSION = os.environ.get("META_API_VERSION", "v27.0")
 IG_USER_ID = os.environ["META_IG_USER_ID"]
 ACCESS_TOKEN = os.environ["META_ACCESS_TOKEN"]
-GRAPH_BASE = os.environ.get("META_GRAPH_BASE_URL", "https://graph.facebook.com").rstrip("/")
+GRAPH_BASE = os.environ.get("META_GRAPH_BASE_URL", "https://graph.instagram.com").rstrip("/")
 
 def api(method, url, data=None):
     payload = None if data is None else __import__("urllib.parse", fromlist=["urlencode"]).urlencode(data).encode()
