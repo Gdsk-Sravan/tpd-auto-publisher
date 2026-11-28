@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - "assets/pattern_desk_intro.png"
+      - ".github/workflows/convert-poster.yml"
   workflow_dispatch:
 
 permissions:
