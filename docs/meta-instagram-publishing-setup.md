@@ -1,37 +1,50 @@
-# Instagram publishing setup
+# Instagram publishing setup — Instagram Login (no Facebook Page required)
 
-This repository can publish queued JPEG image posts through Meta's Instagram Content Publishing API.
+Use Meta's **Instagram API with Instagram Login**. This is the correct route for THE PATTERN DESK because the Instagram account is not linked to a Facebook Page.
 
-## Required repository secrets
+Official Meta reference: https://developers.facebook.com/docs/instagram-platform/instagram-api-with-instagram-login/
 
-Add these under **GitHub → tpd-auto-publisher → Settings → Secrets and variables → Actions → New repository secret**:
+## 1. Account eligibility
+- `@thepatterndeskofficial` must be an Instagram Professional account (Business or Creator), not Personal.
+- A linked Facebook Page is **not required** for Instagram Login.
+- Sign in with Instagram directly during the Meta authorization flow.
 
-- `META_IG_USER_ID`: the Instagram professional account ID from the Meta app's authorized account.
-- `META_ACCESS_TOKEN`: a valid Meta access token with the correct Instagram content-publishing permission for the login flow used.
-  
-Never put tokens in queue JSON, source code, issues, or chat messages.
+## 2. Create and configure a Meta app
+1. Open https://developers.facebook.com/apps/ and sign in with the Meta account that controls the Instagram professional account.
+2. Create a Meta app and add the Instagram product/API setup using **Instagram Login** (not Facebook Login).
+3. Configure Instagram Business Login / OAuth redirect settings as requested by Meta.
+4. Request these permissions for publishing:
+   - `instagram_business_basic`
+   - `instagram_business_content_publish`
+5. Add the Instagram account as an app tester if the app is in Development mode, then accept the tester invitation from that Instagram account.
+6. Complete any App Review / Advanced Access requirements Meta presents before using the app beyond permitted development/test accounts.
 
-## Queue format
+## 3. Obtain the Instagram credentials
+Complete the Instagram Login authorization for `@thepatterndeskofficial`. Obtain:
+- Instagram Professional Account ID (IG user ID)
+- Instagram User Access Token with `instagram_business_basic` and `instagram_business_content_publish`
 
+Use the Instagram Login credentials and token only. Do not use a Facebook Page token or mix Facebook Login permissions with this flow. Never paste tokens into ChatGPT.
+
+## 4. Add GitHub Actions secrets
+Open https://github.com/Gdsk-Sravan/tpd-auto-publisher/settings/secrets/actions and create:
+
+- `META_IG_USER_ID`: Instagram Professional Account ID
+- `META_ACCESS_TOKEN`: Instagram User Access Token
+
+The workflow uses `https://graph.instagram.com` and Meta Graph API version `v27.0`. Keep `META_GRAPH_BASE_URL` set to `https://graph.instagram.com`.
+
+## 5. Queue format and controlled test
 Create `queue/<unique-id>.json` with:
-- `id`: unique post identifier
+- `id`: unique identifier
 - `status`: exactly `READY_TO_PUBLISH`
-- `asset_path`: path to a public JPEG committed in `assets/`
-- `caption`: final Instagram caption
-- `alt_text`: optional descriptive text (currently not passed by this initial publisher implementation)
+- `asset_path`: committed JPEG path under `assets/`
+- `caption`: final caption
 
-When a queue JSON is committed with `[queue]` in its commit message, the workflow attempts publication. It waits for Meta's media container to reach FINISHED, publishes it, then records `PUBLISHED`, the returned media ID and UTC timestamp in the JSON.
+The JPEG must be publicly fetchable over HTTPS, under 8 MB, and within Instagram's supported aspect ratio. Commit the queue JSON to `main`; GitHub Actions will attempt publication. The script creates a media container, waits for `FINISHED`, calls `media_publish`, and only then records `PUBLISHED` plus the returned media ID.
 
-## Meta login route
-
-The initial workflow is configured for the Facebook Login for Business route (`graph.facebook.com`) and therefore expects the matching Instagram professional account ID and a Page access token with publishing permission. Do not mix tokens or IDs from Instagram Login with this route. If the Meta app is configured for Instagram Login instead, update the host and permissions deliberately before use.
-
-The account must be an Instagram professional account. Meta must be able to fetch the JPEG from the public raw GitHub URL. Meta's API version is set to `v27.0` and should be checked against the current Meta changelog when maintaining this workflow.
-
-## Important safeguards and limitations
-
-- Only queue items explicitly marked `READY_TO_PUBLISH` are eligible.
-- A confirmed Meta media ID is required before status is changed to `PUBLISHED`.
-- This initial implementation handles single JPEG image feed posts only, not Reels or carousels.
-- A GitHub Actions run is triggered by a queue commit; it does not itself cause ChatGPT's scheduled task to create that queue commit. The ChatGPT-to-GitHub handoff is a separate integration step and must be proven before claiming fully autonomous scheduled publishing.
-- If a publish request times out after Meta accepted it, check the Instagram account before retrying to avoid a duplicate.
+## 6. Safety and remaining integration
+- Never store tokens in source code, queue files, issues or chat.
+- The publisher handles single JPEG image feed posts only. Reel/video support is a separate implementation and must be tested independently.
+- A working GitHub publisher does not itself make ChatGPT scheduled runs create queue entries. The ChatGPT-to-GitHub handoff remains a separate step to build and prove.
+- If the Meta app is in Development mode, only app-role/tester accounts with accepted invitations can use it. Follow the access level and review requirements shown in Meta's dashboard.
