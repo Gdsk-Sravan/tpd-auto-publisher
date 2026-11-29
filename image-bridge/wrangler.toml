@@ -1,0 +1,8 @@
+name = "beyond-merit-image-bridge"
+main = "src/index.js"
+compatibility_date = "2026-11-29"
+
+[vars]
+GITHUB_OWNER = "Gdsk-Sravan"
+GITHUB_REPO = "tpd-auto-publisher"
+GITHUB_BRANCH = "main"
