@@ -1,26 +1,35 @@
-# THE PATTERN DESK — publishing workspace
+# BEYOND MERIT — publishing workspace
 
-This repository stores approved Instagram artwork, captions and publishing queue metadata for @thepatterndeskofficial.
+Publishing workspace for **BEYOND MERIT** — *LOOK DEEPER. CHOOSE SMARTER.*
 
-## Current publishing setup
-- The intro image post was successfully published manually through Windsor.ai (Instagram media ID: 17931658962426542).
-- A Meta Instagram Content Publishing API workflow has now been added for future queued JPEG image posts.
-- GitHub Actions validates queue files and can publish queue items marked exactly `READY_TO_PUBLISH`.
+This repository stores approved Instagram artwork, captions and publishing queue metadata. Do not add credentials, private files, or unapproved creative assets.
+
+## Instagram publishing
+
+- GitHub Actions validates queue metadata and can publish image posts marked exactly `READY_TO_PUBLISH`.
 - The publisher records `PUBLISHED` only after Meta returns an Instagram media ID.
+- Each queue item must use exactly one image source:
+  - `asset_path`: a committed JPEG in this repository, publicly served from `raw.githubusercontent.com`; or
+  - `asset_url`: a publicly reachable HTTPS JPEG URL that Meta can fetch without authentication.
+- The caption and image source are taken from the same queue item.
+- Publishing is sequential and waits for Meta's media container to reach `FINISHED` before publishing.
 
 ## Repository layout
+
 - `queue/`: post metadata and publishing status
-- `assets/`: public JPEG poster assets
+- `assets/`: committed JPEG poster assets
 - `scripts/publish_instagram.py`: Meta API image publisher
 - `.github/workflows/`: validation, conversion and publishing workflows
-- `docs/meta-instagram-publishing-setup.md`: required Meta credentials and setup
-- `docs/publishing-status.md`: status definitions
+- `docs/`: publishing setup and status documentation
 
-## Remaining setup before automatic publishing works
-1. Create/configure a Meta developer app for the Instagram professional account and grant the appropriate content-publishing permission.
-2. Add the Instagram account ID and access token as GitHub Actions repository secrets. Never put credentials in source files or chat.
-3. Run a controlled test with a new queue item marked `READY_TO_PUBLISH`.
-4. Prove the ChatGPT scheduled content workflow can create/commit queue JSON in this repository. A GitHub Actions publisher does not automatically receive content created in a separate ChatGPT scheduled run unless that handoff is configured and tested.
+## Required setup
 
-## Queue contract
-A queue JSON must include a unique `id`, `status: "READY_TO_PUBLISH"`, `asset_path` pointing to a committed public JPEG under `assets/`, and a non-empty `caption`. The publishing workflow starts when queue metadata changes on `main`.
+1. Configure a Meta developer app and the Instagram professional account with the required content-publishing permission.
+2. Add `META_IG_USER_ID` and `META_ACCESS_TOKEN` as GitHub Actions repository secrets. Never put credentials in source files, queue JSON, or chat.
+3. Add an approved queue JSON with a unique `id`, `status: "READY_TO_PUBLISH"`, a non-empty `caption`, and exactly one of `asset_path` or `asset_url`.
+4. For `asset_url`, ensure the image is publicly fetchable by Meta and is a JPEG. For `asset_path`, commit the JPEG under the repository.
+5. Run a controlled test and verify the returned Instagram media ID and the published post in the target account.
+
+## Important hand-off limitation
+
+The GitHub publisher can publish an image only after its bytes have been committed under `assets/` or the queue contains a working public HTTPS image URL. A poster generated in a separate ChatGPT scheduled run is not automatically transferred into this repository by this workflow. That file hand-off must be configured and tested separately; do not mark a post as published when the transfer or Meta publication fails.
