@@ -123,13 +123,13 @@ def render(manifest_path: Path, output: Path):
             animated_panel(photo,pvid,3,i); animated_panel(stage,svid,3,i+1)
             clip=td/f"scene{i:02}.mp4"
             # Place two animated panels between transparent brand strips.
-            fc=("[0:v]scale=1080:1920,format=rgba[base];"
+            fc=("[3:v]format=rgba[base];"
                 "[1:v]scale=1080:806,format=rgba[photo];"
                 "[2:v]scale=1080:806,format=rgba[stage];"
                 "[base][photo]overlay=0:154[tmp];"
                 "[tmp][stage]overlay=0:1114[tmp2];"
-                "[tmp2][3:v]overlay=0:0,format=yuv420p[out]")
-            run(["ffmpeg","-y","-i",str(overlay),"-i",str(pvid),"-i",str(svid),
+                "[tmp2][0:v]overlay=0:0,format=yuv420p[out]")
+            run(["ffmpeg","-y","-loop","1","-framerate",str(FPS),"-i",str(overlay),"-i",str(pvid),"-i",str(svid),
                  "-f","lavfi","-i",f"color=c=black:s=1080x1920:r={FPS}:d=3",
                  "-filter_complex",fc,"-map","[out]","-t","3","-r",str(FPS),
                  "-c:v","libx264","-preset","veryfast","-crf","19",str(clip)])
