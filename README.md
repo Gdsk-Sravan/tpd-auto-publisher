@@ -33,3 +33,10 @@ This repository stores approved Instagram artwork, captions and publishing queue
 ## Important hand-off limitation
 
 The GitHub publisher can publish an image only after its bytes have been committed under `assets/` or the queue contains a working public HTTPS image URL. A poster generated in a separate ChatGPT scheduled run is not automatically transferred into this repository by this workflow. That file hand-off must be configured and tested separately; do not mark a post as published when the transfer or Meta publication fails.
+
+
+## Free Reel rendering
+
+A separate manual GitHub Actions workflow, **Render BEYOND MERIT Reel**, is available under Actions. It uses FFmpeg and Pillow only; no paid video API is required. See [docs/reel-renderer.md](docs/reel-renderer.md) for the manifest format and required assets. The workflow produces a 1080×1920, 49-second MP4 artifact after checking the output. It does not publish to Instagram.
+
+The renderer requires 15 distinct verified scene images, the exact approved BEYOND MERIT logo, and the approved final-reveal artwork. It will fail rather than invent missing visuals. Its current motion is cinematic pan/zoom, not generated 3D animation.
