@@ -27,7 +27,7 @@ jobs:
           python -m pip install --upgrade pip pillow
       - name: Render and verify MP4
         run: |
-          python scripts/render_reel.py --manifest "\${{ inputs.manifest }}" --output dist/beyond-merit-reel.mp4
+          python scripts/render_reel.py --manifest "${{ inputs.manifest }}" --output dist/beyond-merit-reel.mp4
       - name: Upload finished Reel
         uses: actions/upload-artifact@v4
         with:
