@@ -227,3 +227,5 @@ Maintain separate fields for content/QA completion and rotation consumption. las
 - Keep watermark placements readable and crop-resistant without obscuring facts, charts, source lines, or other content. Inspect the final rendered image at full size and confirm the watermark is visible in at least three distinct panels before delivery. If not, correct it before delivery; never claim completion until verified.
 
 - The user identified the exact logo asset filename as `IMG_20261203_175755.png`. Locate and use this exact file from the repository on every run; do not substitute another logo. If the file cannot be found/read, stop and report the asset access issue rather than generating a text-only or approximate watermark.
+
+- Canonical repository path for the exact logo asset: `beyond-merit/IMG_20261203_175755.png`. Keep this path as the source of truth; no rename is needed unless a future repository change explicitly moves the file. Always use this exact asset.
