@@ -8,10 +8,17 @@
   },
   "rotation": {
     "last_completed_category": null,
-    "next_category_to_select": 2,
+    "next_category_to_select": 10,
     "last_generated_category": 1,
     "last_generated_subject": "Axis Bank Neo Credit Card",
-    "last_generated_date": "2026-12-03"
+    "last_generated_date": "2026-12-03",
+    "requested_category_override": {
+      "category": 10,
+      "name": "Food, Grocery & Dining",
+      "date": "2026-12-03",
+      "one_run_only": true,
+      "reason": "User explicitly requested a food-category trigger"
+    }
   },
   "recent_subjects": [
     {
