@@ -8,17 +8,36 @@
   },
   "rotation": {
     "last_completed_category": null,
-    "next_category_to_select": null
+    "next_category_to_select": 1
   },
-  "recent_subjects": [],
-  "recent_brands": [],
+  "recent_subjects": [
+    {
+      "review_title": "SBI Basic Savings Bank Deposit Account — Account Review",
+      "subject": "SBI Basic Savings Bank Deposit Account",
+      "brand": "SBI",
+      "category": 1,
+      "date": "2026-12-03",
+      "status": "attempted_not_confirmed_complete",
+      "cooldown_until": "2027-03-03",
+      "note": "Avoid repeating this subject during the 90-day cooldown, despite the prior run not being confirmed complete."
+    }
+  ],
+  "recent_brands": [
+    {
+      "brand": "SBI",
+      "date": "2026-12-03",
+      "status": "attempted",
+      "cooldown_until": "2026-12-17"
+    }
+  ],
   "last_attempt": {
     "subject": "SBI Basic Savings Bank Deposit Account",
+    "review_title": "SBI Basic Savings Bank Deposit Account — Account Review",
     "brand": "SBI",
     "category": 1,
     "date": "2026-12-03",
     "status": "attempted_not_confirmed_complete",
-    "note": "Prior run did not complete required research/QA; do not count as completed review. Consider subject/brand cooldown to avoid repetition."
+    "note": "Prior run did not complete required research/QA; do not count as completed review."
   },
-  "state_note": "Initialized without claiming prior completed-category or historical subject/brand data; populate only from confirmed completed runs."
+  "state_note": "Initialized without claiming prior completed-category or historical subject/brand data; populate only from confirmed completed runs. Attempts are tracked separately to prevent immediate repetition."
 }
