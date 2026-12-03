@@ -8,7 +8,10 @@
   },
   "rotation": {
     "last_completed_category": null,
-    "next_category_to_select": 1
+    "next_category_to_select": 2,
+    "last_generated_category": 1,
+    "last_generated_subject": "Axis Bank Neo Credit Card",
+    "last_generated_date": "2026-12-03"
   },
   "recent_subjects": [
     {
@@ -69,9 +72,9 @@
     "category": 1,
     "date": "2026-12-03",
     "status": "attempted_not_confirmed_complete",
-    "note": "Poster generated, but required full research/QA and exact master-layout compliance were not completed. Do not advance completed rotation."
+    "note": "Poster generated; incomplete QA does not prevent rotation. Category advanced to 2 and subject permanently marked used."
   },
-  "state_note": "Initialized without claiming prior completed-category or historical subject/brand data; populate only from confirmed completed runs. Attempts are tracked separately to prevent immediate repetition.",
+  "state_note": "Poster generation consumes a subject permanently and advances next_category_to_select, even when QA is incomplete. Generated subjects must never be repeated; completion status is tracked separately.",
   "fallback_policy_version": "1.0",
   "fallback_policy": {
     "principle": "Always deliver one poster, caption, and alt text; fallback changes route/scope, never factual integrity or locked layout.",
@@ -117,6 +120,32 @@
       "selected_subject": "Axis Bank Neo Credit Card",
       "remaining_limitation": "Generated poster did not establish complete required research/QA or exact approved-reference compliance",
       "deliverable_status": "Image draft delivered; incomplete attempt only"
+    }
+  ],
+  "generated_subjects": [
+    {
+      "subject": "SBI Basic Savings Bank Deposit Account",
+      "brand": "SBI",
+      "category": 1,
+      "date": "2026-12-03",
+      "status": "poster_generated_incomplete",
+      "permanent_no_repeat": true
+    },
+    {
+      "subject": "HDFC Bank Millennia Credit Card",
+      "brand": "HDFC Bank",
+      "category": 1,
+      "date": "2026-12-03",
+      "status": "poster_generated_incomplete",
+      "permanent_no_repeat": true
+    },
+    {
+      "subject": "Axis Bank Neo Credit Card",
+      "brand": "Axis Bank",
+      "category": 1,
+      "date": "2026-12-03",
+      "status": "poster_generated_incomplete",
+      "permanent_no_repeat": true
     }
   ]
 }
