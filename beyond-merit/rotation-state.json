@@ -39,5 +39,32 @@
     "status": "attempted_not_confirmed_complete",
     "note": "Prior run did not complete required research/QA; do not count as completed review."
   },
-  "state_note": "Initialized without claiming prior completed-category or historical subject/brand data; populate only from confirmed completed runs. Attempts are tracked separately to prevent immediate repetition."
+  "state_note": "Initialized without claiming prior completed-category or historical subject/brand data; populate only from confirmed completed runs. Attempts are tracked separately to prevent immediate repetition.",
+  "fallback_policy_version": "1.0",
+  "fallback_policy": {
+    "principle": "Always deliver one poster, caption, and alt text; fallback changes route/scope, never factual integrity or locked layout.",
+    "ladder": [
+      "Retry failed tools/queries up to 3 times with materially different approaches; preserve completed work.",
+      "Try at least 3 cooldown-eligible named subjects in current category; then continue rotation/category order.",
+      "For evidence gaps, move from exact official primary source to official FAQ/regulator data, independent measurement/reputable analysis, second source, then alternate subject.",
+      "For missing sentiment, use the prescribed non-review evidence chain; never invent review samples or sentiment.",
+      "For missing measurements, use category-specific measured/outcome data fallbacks; specifications alone are not measurements.",
+      "For cost/break-even gaps, complete C3 searches and use a transparent same-basis scenario from verified inputs; if impossible, change subject.",
+      "For alternatives gaps, narrow to a defensible shared metric or change subject.",
+      "For gate/space failures, revise, shorten and re-search; preserve all evidence and nine locked panels; change subject if necessary.",
+      "For image/text rendering failures, typeset exact copy in code over image/background or build locked 4:5 nine-panel vector poster.",
+      "For logo/watermark failures, use exact supplied logo or permitted BM | @beyondmerit text mark and apply overlays in code.",
+      "Disclose limitations in QA/caption, not as a reason to omit the poster. Never falsely mark checks PASS.",
+      "Track attempts separately; advance completed rotation only after deliverables and QA are complete."
+    ],
+    "run_log_schema": [
+      "date",
+      "failed_gate_or_tool",
+      "retries_and_searches",
+      "fallback_level",
+      "selected_subject",
+      "remaining_limitation",
+      "deliverable_status"
+    ]
+  }
 }
