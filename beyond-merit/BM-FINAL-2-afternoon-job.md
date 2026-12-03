@@ -220,3 +220,8 @@ Maintain separate fields for content/QA completion and rotation consumption. las
 - These are global rules for all 22 categories and subcategories; do not interpret them as category-specific guidance.
 
 - Use charts, graphs, tables, or simple diagrams whenever they materially make verified information easier to understand at a glance. Choose the form that fits the data and audience; keep labels, units, periods, and source context clear. Do not force a chart where it adds no clarity, and never invent or imply data to fill a visual. Apply across all categories and subcategories while preserving the locked layout.
+
+## WATERMARK ENFORCEMENT — ALL POSTERS
+- Watermarks are mandatory, not optional. Every finished poster must show the BEYOND MERIT logo/mark clearly in at least THREE separate panels, integrated as a subtle but visibly identifiable overlay. Do not count the header logo or footer logo toward these three panel placements.
+- Use the exact supplied BEYOND MERIT logo image asset from the repository as the watermark source on every run. Do not redraw, approximate, replace with plain text, or ask the image generator to recreate the logo. Apply the watermark as a post-render overlay in code so it remains exact and cannot be omitted or garbled by image generation.
+- Keep watermark placements readable and crop-resistant without obscuring facts, charts, source lines, or other content. Inspect the final rendered image at full size and confirm the watermark is visible in at least three distinct panels before delivery. If not, correct it before delivery; never claim completion until verified.
