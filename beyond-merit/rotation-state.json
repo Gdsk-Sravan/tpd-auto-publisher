@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "purpose": "BEYOND MERIT review rotation and duplicate prevention",
+  "rules": {
+    "minimum_subject_cooldown_days": 90,
+    "brand_cooldown_days": 14,
+    "review_title_format": "Brand + exact product/plan/model + review type"
+  },
+  "rotation": {
+    "last_completed_category": null,
+    "next_category_to_select": null
+  },
+  "recent_subjects": [],
+  "recent_brands": [],
+  "last_attempt": {
+    "subject": "SBI Basic Savings Bank Deposit Account",
+    "brand": "SBI",
+    "category": 1,
+    "date": "2026-12-03",
+    "status": "attempted_not_confirmed_complete",
+    "note": "Prior run did not complete required research/QA; do not count as completed review. Consider subject/brand cooldown to avoid repetition."
+  },
+  "state_note": "Initialized without claiming prior completed-category or historical subject/brand data; populate only from confirmed completed runs."
+}
