@@ -30,6 +30,16 @@
       "status": "attempted_not_confirmed_complete",
       "cooldown_until": "2027-03-03",
       "note": "Poster draft delivered, but required full research/QA gates were not completed; do not count as completed review."
+    },
+    {
+      "review_title": "Axis Bank Neo Credit Card — Credit Card Review",
+      "subject": "Axis Bank Neo Credit Card",
+      "brand": "Axis Bank",
+      "category": 1,
+      "date": "2026-12-03",
+      "status": "attempted_not_confirmed_complete",
+      "cooldown_until": "2027-03-03",
+      "note": "Poster generated after trigger, but required research/QA and exact master-layout compliance were not completed; do not count as completed review."
     }
   ],
   "recent_brands": [
@@ -44,16 +54,22 @@
       "date": "2026-12-03",
       "status": "attempted",
       "cooldown_until": "2026-12-17"
+    },
+    {
+      "brand": "Axis Bank",
+      "date": "2026-12-03",
+      "status": "attempted",
+      "cooldown_until": "2026-12-17"
     }
   ],
   "last_attempt": {
-    "subject": "HDFC Bank Millennia Credit Card",
-    "review_title": "HDFC Bank Millennia Credit Card — Credit Card Review",
-    "brand": "HDFC Bank",
+    "subject": "Axis Bank Neo Credit Card",
+    "review_title": "Axis Bank Neo Credit Card — Credit Card Review",
+    "brand": "Axis Bank",
     "category": 1,
     "date": "2026-12-03",
     "status": "attempted_not_confirmed_complete",
-    "note": "Draft poster delivered; full prescribed research, gate audit, locked-layout compliance, watermark overlay verification, and required QA were not completed. Do not advance completed rotation."
+    "note": "Poster generated, but required full research/QA and exact master-layout compliance were not completed. Do not advance completed rotation."
   },
   "state_note": "Initialized without claiming prior completed-category or historical subject/brand data; populate only from confirmed completed runs. Attempts are tracked separately to prevent immediate repetition.",
   "fallback_policy_version": "1.0",
@@ -92,6 +108,15 @@
       "selected_subject": "HDFC Bank Millennia Credit Card",
       "remaining_limitation": "Full 25-fact sheet, 12-page review, all G1-G19 gates, exact template compliance, code-applied W1-W6 watermark checks, and required complete QA not completed",
       "deliverable_status": "Draft poster and caption/alt text delivered; incomplete attempt only"
+    },
+    {
+      "date": "2026-12-03",
+      "failed_gate_or_tool": "Subtype diversity and master-layout compliance",
+      "retries_and_searches": "GitHub instructions/state read; triggered job",
+      "fallback_level": "Credit-card subject selected again despite prior credit-card attempt",
+      "selected_subject": "Axis Bank Neo Credit Card",
+      "remaining_limitation": "Generated poster did not establish complete required research/QA or exact approved-reference compliance",
+      "deliverable_status": "Image draft delivered; incomplete attempt only"
     }
   ]
 }
