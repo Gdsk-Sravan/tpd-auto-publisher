@@ -20,6 +20,16 @@
       "status": "attempted_not_confirmed_complete",
       "cooldown_until": "2027-03-03",
       "note": "Avoid repeating this subject during the 90-day cooldown, despite the prior run not being confirmed complete."
+    },
+    {
+      "review_title": "HDFC Bank Millennia Credit Card — Credit Card Review",
+      "subject": "HDFC Bank Millennia Credit Card",
+      "brand": "HDFC Bank",
+      "category": 1,
+      "date": "2026-12-03",
+      "status": "attempted_not_confirmed_complete",
+      "cooldown_until": "2027-03-03",
+      "note": "Poster draft delivered, but required full research/QA gates were not completed; do not count as completed review."
     }
   ],
   "recent_brands": [
@@ -28,16 +38,22 @@
       "date": "2026-12-03",
       "status": "attempted",
       "cooldown_until": "2026-12-17"
+    },
+    {
+      "brand": "HDFC Bank",
+      "date": "2026-12-03",
+      "status": "attempted",
+      "cooldown_until": "2026-12-17"
     }
   ],
   "last_attempt": {
-    "subject": "SBI Basic Savings Bank Deposit Account",
-    "review_title": "SBI Basic Savings Bank Deposit Account — Account Review",
-    "brand": "SBI",
+    "subject": "HDFC Bank Millennia Credit Card",
+    "review_title": "HDFC Bank Millennia Credit Card — Credit Card Review",
+    "brand": "HDFC Bank",
     "category": 1,
     "date": "2026-12-03",
     "status": "attempted_not_confirmed_complete",
-    "note": "Prior run did not complete required research/QA; do not count as completed review."
+    "note": "Draft poster delivered; full prescribed research, gate audit, locked-layout compliance, watermark overlay verification, and required QA were not completed. Do not advance completed rotation."
   },
   "state_note": "Initialized without claiming prior completed-category or historical subject/brand data; populate only from confirmed completed runs. Attempts are tracked separately to prevent immediate repetition.",
   "fallback_policy_version": "1.0",
@@ -66,5 +82,16 @@
       "remaining_limitation",
       "deliverable_status"
     ]
-  }
+  },
+  "fallback_log": [
+    {
+      "date": "2026-12-03",
+      "failed_gate_or_tool": "Full research/QA and exact locked-layout rendering not completed",
+      "retries_and_searches": "Two web search batches; GitHub instruction and state read",
+      "fallback_level": "Partial draft poster from verified official terms and RBI complaint data",
+      "selected_subject": "HDFC Bank Millennia Credit Card",
+      "remaining_limitation": "Full 25-fact sheet, 12-page review, all G1-G19 gates, exact template compliance, code-applied W1-W6 watermark checks, and required complete QA not completed",
+      "deliverable_status": "Draft poster and caption/alt text delivered; incomplete attempt only"
+    }
+  ]
 }
