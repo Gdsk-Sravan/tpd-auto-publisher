@@ -8,15 +8,26 @@
   },
   "rotation": {
     "last_completed_category": 1,
-    "next_category_to_select": 7,
-    "last_generated_category": 6,
-    "last_generated_subject": "LG FHB1208Z4M 8 kg Front-Load Washing Machine — Appliance Review",
+    "next_category_to_select": 8,
+    "last_generated_category": 7,
+    "last_generated_subject": "Minimalist Multi-Vitamin SPF 50 Sunscreen — 50 g",
     "last_generated_date": "2026-12-04",
     "requested_category_override": null,
-    "category_lock_note": "Category 6 poster image generated on 2026-12-04 for LG FHB1208Z4M 8 kg Front-Load Washing Machine; next normal run must use category 7 (Fashion, Beauty & Personal Care).",
+    "category_lock_note": "Category 7 poster image generated on 2026-12-04 for Minimalist Multi-Vitamin SPF 50 Sunscreen — 50 g; next normal run must use category 8 (Home, Furniture & Real Estate).",
     "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)"
   },
   "recent_subjects": [
+    {
+      "review_title": "Minimalist Multi-Vitamin SPF 50 Sunscreen — 50 g — Sunscreen Review",
+      "subject": "Minimalist Multi-Vitamin SPF 50 Sunscreen — 50 g",
+      "brand": "Minimalist",
+      "category": 7,
+      "subtype": "skincare — sunscreen",
+      "date": "2026-12-04",
+      "status": "poster_generated_delivered_QA_incomplete",
+      "cooldown_until": "2027-03-04",
+      "note": "A 4:5 nine-panel poster was generated and visibly rendered in chat. Live research opened 12+ pages across Minimalist, The Clean Sheet, Nykaa, Tata 1mg, Re'equil, Myntra, Dr. Sheth's, La Shield, BIS and Consumer Affairs. Poster includes the product hero, evidence comparison, retailer-rating snapshots, price-per-gram bars, ingredient/filter callouts, risk panel and BM watermarks visibly repeated across the panels. The approved saved BEYOND MERIT logo appearance was used as the ImageGen reference route; exact byte-identical GitHub PNG overlay is not verified. QA remains incomplete: the poster lists ₹379 (₹7.58/g) while the live official product page opened during research showed ₹359 for 50 g (₹7.18/g); correct before publication. Full 25-fact ledger, 10 buyer-question audit and complete G1–G19 gate table were not completed. The 78.54 SPF result is reported by an independent test record but full report/method was not assessed; current commercial formula-to-2023 test-batch link remains unknown. Do not publish until price correction and remaining QA are complete."
+    },
     {
       "review_title": "LG FHB1208Z4M 8 kg Front-Load Washing Machine — Appliance Review",
       "subject": "LG FHB1208Z4M 8 kg Front-Load Washing Machine — Appliance Review",
@@ -155,6 +166,12 @@
   ],
   "recent_brands": [
     {
+      "brand": "Minimalist",
+      "date": "2026-12-04",
+      "status": "poster_generated_QA_incomplete",
+      "cooldown_until": "2026-12-18"
+    },
+    {
       "brand": "LG",
       "date": "2026-12-04",
       "status": "poster_generated_QA_incomplete",
@@ -234,20 +251,20 @@
     }
   ],
   "last_attempt": {
-    "subject": "LG FHB1208Z4M 8 kg Front-Load Washing Machine — Appliance Review",
-    "review_title": "LG FHB1208Z4M 8 kg Front-Load Washing Machine — Appliance Review",
-    "brand": "LG",
-    "category": 6,
-    "subtype": "energy-label appliance — front-load washing machine",
+    "subject": "Minimalist Multi-Vitamin SPF 50 Sunscreen — 50 g",
+    "review_title": "Minimalist Multi-Vitamin SPF 50 Sunscreen — 50 g — Sunscreen Review",
+    "brand": "Minimalist",
+    "category": 7,
+    "subtype": "skincare — sunscreen",
     "date": "2026-12-04",
     "status": "poster_generated_delivered_QA_incomplete",
-    "note": "Poster generated and visibly rendered in chat. Research included LG official model page/support, IFB 8 kg model page, Bosch WGA1320TIN page/spec sheet, BEE washing-machine label rules, Which? washer-owner survey, KPMG India CX report, and price/review aggregators. The image contains an incorrect running-cost calculation and unsupported numeric fit scores; full G1–G19 and 25-fact audit not completed. Exact repository logo PNG was read as Base64; approved saved logo reference was used as image-generation context, not byte-identical post-render overlay. Do not publish until corrected. A revised v3 poster file was rendered with the corrected arithmetic (₹932/year and ₹4,659 over five years) and an unscored fit matrix. However, residual original text remains visible at panel edges after the image overlay, so native-resolution text QA is still incomplete; do not publish.",
+    "note": "A 4:5 nine-panel poster was generated and visibly rendered in chat. Live research opened 12+ pages across Minimalist, The Clean Sheet, Nykaa, Tata 1mg, Re'equil, Myntra, Dr. Sheth's, La Shield, BIS and Consumer Affairs. Poster includes the product hero, evidence comparison, retailer-rating snapshots, price-per-gram bars, ingredient/filter callouts, risk panel and BM watermarks visibly repeated across the panels. The approved saved BEYOND MERIT logo appearance was used as the ImageGen reference route; exact byte-identical GitHub PNG overlay is not verified. QA remains incomplete: the poster lists ₹379 (₹7.58/g) while the live official product page opened during research showed ₹359 for 50 g (₹7.18/g); correct before publication. Full 25-fact ledger, 10 buyer-question audit and complete G1–G19 gate table were not completed. The 78.54 SPF result is reported by an independent test record but full report/method was not assessed; current commercial formula-to-2023 test-batch link remains unknown. Do not publish until price correction and remaining QA are complete.",
     "poster_generated": true,
     "poster_delivered": true,
     "qa_complete": false,
     "delivery_complete": false,
     "rotation_advanced": true,
-    "correction_needed": "Final clean re-render still required: remove residual original panel text around panels 06/08 and the reality-check strip; verify exact repository logo overlay and full G1–G19 gates. Correct calculation in revised v3: 0.56 kWh/full wash × 4 washes/week × 52 × ₹8/kWh ≈ ₹932/year; five-year electricity ≈ ₹4,659; five-year total ≈ ₹42,549 before installation tax."
+    "correction_needed": "Correct listed official-site price from ₹379/₹7.58 per g to ₹359/₹7.18 per g based on the official product page opened during this run; complete remaining G1–G19 and 25-fact audit before publication."
   },
   "state_note": "Latest manual trigger on 2026-12-04: category 6 (Home Appliances & Electronics) poster generated for LG FHB1208Z4M 8 kg Front-Load Washing Machine. Category turn consumed; next_category_to_select is 7. QA incomplete due to an incorrect illustrative electricity-cost calculation and unsupported numeric panel-08 scores; exact logo pixel overlay and full G1–G19 audit not verified. Do not publish until corrected.",
   "fallback_policy_version": "1.0",
@@ -431,9 +448,31 @@
       "rotation_advanced": true,
       "deliverable_status": "Poster generated and delivered with caption and alt text; incomplete QA disclosed; category 4 consumed and next_category_to_select set to 5.",
       "correction_needed": "Panel 04: change 'Major name change' to 'Any name change' to match the Passport Seva Tatkaal exclusion page."
+    },
+    {
+      "date": "2026-12-04",
+      "failed_gate_or_tool": "Poster generated but exact price snapshot is inconsistent with the live official product page; full 25-fact/G1–G19 audit incomplete.",
+      "retries_and_searches": "Opened 12+ research pages across brand, independent evidence review, marketplaces, competitors, BIS and Consumer Affairs. Checked official product page, retailer rating snapshots and alternatives.",
+      "fallback_level": "C1 retailer rating snapshots (Nykaa and Tata 1mg; not a 30-review/3-platform sentiment study); C2 brand-hosted independent in-vivo SPF certificate plus independent reported test (full report/method not assessed); C3 official price and competitor retailer/brand price snapshots; C4 current ingredient list and 24-month shelf life from official page; C5 TCS evidence-gap audit and brand handling advice; C7 Dr. Sheth's, Re'equil and Neutrogena alternatives.",
+      "selected_subject": "Minimalist Multi-Vitamin SPF 50 Sunscreen — 50 g",
+      "remaining_limitation": "Poster price shows ₹379 while the live official page opened during research showed ₹359. Saved-reference logo appearance used; byte-identical repository PNG overlay not verified. Full 25-fact ledger, 10 buyer questions and G1–G19 table incomplete. Formula-to-test batch traceability and public PA++++ UVA-PF/critical-wavelength evidence remain unverified.",
+      "poster_generated": true,
+      "poster_delivered": true,
+      "qa_complete": false,
+      "delivery_complete": false,
+      "rotation_advanced": true,
+      "deliverable_status": "Poster image visibly generated and delivered; caption and alt text prepared; category 7 consumed and next_category_to_select advanced to 8. QA incomplete; do not publish without correction."
     }
   ],
   "generated_subjects": [
+    {
+      "subject": "Minimalist Multi-Vitamin SPF 50 Sunscreen — 50 g",
+      "brand": "Minimalist",
+      "category": 7,
+      "date": "2026-12-04",
+      "status": "poster_generated_delivered_QA_incomplete",
+      "permanent_no_repeat": true
+    },
     {
       "subject": "LG FHB1208Z4M 8 kg Front-Load Washing Machine — Appliance Review",
       "brand": "LG",
@@ -552,6 +591,14 @@
     "exact_logo_required_no_substitute_if_unreadable": true
   },
   "recent_subtypes": [
+    {
+      "category": 7,
+      "subtype": "skincare — sunscreen",
+      "subject": "Minimalist Multi-Vitamin SPF 50 Sunscreen — 50 g",
+      "brand": "Minimalist",
+      "date": "2026-12-04",
+      "status": "poster_generated_incomplete"
+    },
     {
       "category": 6,
       "subtype": "energy-label appliance — front-load washing machine",
