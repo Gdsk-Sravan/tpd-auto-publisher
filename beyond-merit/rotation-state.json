@@ -8,19 +8,23 @@
   },
   "rotation": {
     "last_completed_category": null,
-    "next_category_to_select": 10,
-    "last_generated_category": 1,
-    "last_generated_subject": "Axis Bank Neo Credit Card",
-    "last_generated_date": "2026-12-03",
-    "requested_category_override": {
-      "category": 10,
-      "name": "Food, Grocery & Dining",
-      "date": "2026-12-03",
-      "one_run_only": true,
-      "reason": "User explicitly requested a food-category trigger"
-    }
+    "next_category_to_select": 1,
+    "last_generated_category": 10,
+    "last_generated_subject": "Sunfeast YiPPee! Magic Masala Instant Noodles, 280 g family pack",
+    "last_generated_date": "2026-12-04",
+    "requested_category_override": null
   },
   "recent_subjects": [
+    {
+      "review_title": "Sunfeast YiPPee! Magic Masala Instant Noodles, 280 g family pack — Packaged Food Review",
+      "subject": "Sunfeast YiPPee! Magic Masala Instant Noodles, 280 g family pack",
+      "brand": "Sunfeast YiPPee!",
+      "category": 10,
+      "date": "2026-12-04",
+      "status": "attempted_not_confirmed_complete",
+      "cooldown_until": "2027-03-04",
+      "note": "Poster and caption prepared; exact FSSAI FoSCoS licence verification and pixel-level master-template match remain unconfirmed. Subject is permanently used and must not be repeated."
+    },
     {
       "review_title": "SBI Basic Savings Bank Deposit Account — Account Review",
       "subject": "SBI Basic Savings Bank Deposit Account",
@@ -54,6 +58,12 @@
   ],
   "recent_brands": [
     {
+      "brand": "Sunfeast YiPPee!",
+      "date": "2026-12-04",
+      "status": "attempted",
+      "cooldown_until": "2026-12-18"
+    },
+    {
       "brand": "SBI",
       "date": "2026-12-03",
       "status": "attempted",
@@ -73,13 +83,13 @@
     }
   ],
   "last_attempt": {
-    "subject": "Axis Bank Neo Credit Card",
-    "review_title": "Axis Bank Neo Credit Card — Credit Card Review",
-    "brand": "Axis Bank",
-    "category": 1,
-    "date": "2026-12-03",
+    "subject": "Sunfeast YiPPee! Magic Masala Instant Noodles, 280 g family pack",
+    "review_title": "Sunfeast YiPPee! Magic Masala Instant Noodles, 280 g family pack — Packaged Food Review",
+    "brand": "Sunfeast YiPPee!",
+    "category": 10,
+    "date": "2026-12-04",
     "status": "attempted_not_confirmed_complete",
-    "note": "Poster generated; incomplete QA does not prevent rotation. Category advanced to 2 and subject permanently marked used."
+    "note": "One-run category-10 override consumed. Poster and caption delivered; C1 used independent-test fallback, C2 independent lab test, C3 retailer snapshot cross-checked. FoSCoS licence verification and pixel-level master-layout match not confirmed; completed-category rotation not advanced."
   },
   "state_note": "Poster generation consumes a subject permanently and advances next_category_to_select, even when QA is incomplete. Generated subjects must never be repeated; completion status is tracked separately.",
   "fallback_policy_version": "1.0",
@@ -127,6 +137,15 @@
       "selected_subject": "Axis Bank Neo Credit Card",
       "remaining_limitation": "Generated poster did not establish complete required research/QA or exact approved-reference compliance",
       "deliverable_status": "Image draft delivered; incomplete attempt only"
+    },
+    {
+      "date": "2026-12-04",
+      "failed_gate_or_tool": "Exact FSSAI licence verification and pixel-level master-template match not confirmed",
+      "retries_and_searches": "Six targeted price/label/competitor searches; 12+ pages opened; Unbox Health product report, Consumer Voice comparison test, ICMR-NIN 2024 guidance, FSSAI 2025 labelling regulations and retailer listings checked.",
+      "fallback_level": "C1 level 5 independent tests; C2 level 1 independent lab measurements; C3 level 4 retailer/aggregator snapshots cross-checked; C4 level 1 pack-label features; C5 level 5 independent nutrition-risk guidance.",
+      "selected_subject": "Sunfeast YiPPee! Magic Masala Instant Noodles, 280 g family pack",
+      "remaining_limitation": "FSSAI licence number 10012031000312 was read from retailer listing but not independently checked on FoSCoS; poster structure and W1-W6 marks applied, but exact pixel-for-pixel match to the master reference was not verified. No 30-review sentiment analysis was performed; only retailer aggregate ratings were shown.",
+      "deliverable_status": "One 4:5 poster and copy-paste caption/alt text prepared; attempt logged as incomplete; subject permanently marked used."
     }
   ],
   "generated_subjects": [
@@ -151,6 +170,14 @@
       "brand": "Axis Bank",
       "category": 1,
       "date": "2026-12-03",
+      "status": "poster_generated_incomplete",
+      "permanent_no_repeat": true
+    },
+    {
+      "subject": "Sunfeast YiPPee! Magic Masala Instant Noodles, 280 g family pack",
+      "brand": "Sunfeast YiPPee!",
+      "category": 10,
+      "date": "2026-12-04",
       "status": "poster_generated_incomplete",
       "permanent_no_repeat": true
     }
