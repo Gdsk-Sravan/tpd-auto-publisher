@@ -155,8 +155,8 @@
     "brand": "HDFC ERGO",
     "category": 2,
     "date": "2026-12-04",
-    "status": "poster_generated_with_disclosed_comparison_rate_card_version_limitation",
-    "note": "Generated one 4:5 nine-panel poster. Exact HDFC plan UIN and policy wording checked; 12+ pages opened; HDFC FY25 payout ratio, health ICR, claims dashboard TAT/network, and current Niva ReAssure 3.0 rate card checked. ICICI Elevate alternative rate card is an earlier UIN snapshot and is explicitly disclosed as not a current live quote. Image manually inspected at native resolution and OCR checked. Category turn consumed immediately on poster generation; next_category_to_select advanced to 3. Caption and alt text delivered in chat."
+    "status": "poster_generated_with_G4_alternative_mix_gap_and_ICICI_rate_card_version_limitation",
+    "note": "Generated one 4:5 nine-panel poster. Exact HDFC plan UIN and policy wording checked; 12+ pages opened; HDFC FY25 payout ratio, health ICR, claims dashboard TAT/network, and current Niva ReAssure 3.0 rate card checked. ICICI Elevate alternative rate card is an earlier UIN snapshot and is explicitly disclosed as not a current live quote. Image manually inspected at native resolution and OCR checked. Category turn consumed immediately on poster generation; next_category_to_select advanced to 3. Caption and alt text delivered in chat. Post-render audit: poster shows two like-for-like alternatives but does not include the required different-type alternative; G4 remains incomplete. Do not mark full QA complete. Poster generation still permanently consumes the subject and advances rotation to category 3."
   },
   "state_note": "Authoritative: rotation.next_category_to_select drives normal selection. Poster generation permanently consumes the subject and immediately advances category; no poster means no category advance. last_completed_category is separate. Current failed attempt did not generate a poster, so next_category_to_select remains 2.",
   "fallback_policy_version": "1.0",
@@ -191,6 +191,15 @@
     ]
   },
   "fallback_log": [
+    {
+      "date": "2026-12-04",
+      "failed_gate_or_tool": "G4 alternatives mix: poster includes two like-for-like indemnity plans but omits the required different-type alternative; ICICI rate card is also an earlier UIN snapshot.",
+      "retries_and_searches": "Post-render visual and OCR audit; rechecked official HDFC, Niva and ICICI rate-card evidence.",
+      "fallback_level": "Partial alternatives comparison only; no unsupported different-type price inserted into the poster.",
+      "selected_subject": "HDFC ERGO my: Optima Secure — Optima Secure plan (UIN HDFHLIP26058V082526)",
+      "remaining_limitation": "G4 incomplete. Add a verified super top-up/different-type option with same-profile dated premium and cost-per-unit before calling the review fully QA-complete. ICICI Elevate figure remains an earlier-UIN filed-rate snapshot, not a current V07 quote.",
+      "deliverable_status": "Poster generated and delivered; subject permanently used; category turn consumed; next_category_to_select remains 3. Review is not fully QA-complete."
+    },
     {
       "date": "2026-12-04",
       "failed_gate_or_tool": "Current ICICI Elevate V07 rate-card not confirmed; only earlier official filed-rate card UIN ICIHLIP26054V052526 available in research.",
