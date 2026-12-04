@@ -13,7 +13,7 @@
     "last_generated_subject": "IDFC FIRST Bank Savings Account — ₹10,000 AMB variant",
     "last_generated_date": "2026-12-04",
     "requested_category_override": null,
-    "category_lock_note": "HARD LOCK: next run must use category 2 (Insurance). Do not select category 10 or any other category unless the user explicitly names a category/subject.",
+    "category_lock_note": "Read this live state file before every run. Next normal category is the current rotation.next_category_to_select. Never use embedded prompt placeholders or stale memory. Explicit user category/subject requests are recorded as overrides.",
     "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)"
   },
   "recent_subjects": [
@@ -125,7 +125,7 @@
     "status": "completed_with_fallback",
     "note": "Category 1 completed. Three cooldown-eligible candidates screened: IDFC FIRST Savings Account ₹10K AMB, AU Digital Savings Account, Kotak811 Full KYC. Selected IDFC FIRST. C1 level 4 used sector-level RBI complaint data plus Google Play app rating; no individual reviews were read. Poster copy 226 words; full caption, alt text and QA delivered. Master layout dimensions/structure followed; repository logo bytes could not be materialized, so a pixel-preserved crop from the approved master reference was used; vector hero fallback labelled."
   },
-  "state_note": "Poster generation consumes a subject permanently and advances next_category_to_select, even when QA is incomplete. Generated subjects must never be repeated; completion status is tracked separately. HARD ROTATION GUARD: At the start of every run, read next_category_to_select and select only that category. A category change is permitted only when the user explicitly names a different category or subject. Never infer a category from the previous poster, trend, brand, or convenience. If category selection does not equal next_category_to_select, stop before research and correct it. Only advance after the selected category's deliverables and QA are complete; attempted/incomplete runs do not advance completed rotation.",
+  "state_note": "AUTHORITATIVE ROTATION RULE: rotation.next_category_to_select controls the next normal run. As soon as a poster image is generated, permanently add the subject to generated_subjects and immediately advance next_category_to_select to the next category (1–22, wrap after 22), even if QA/caption/delivery is incomplete. If no poster image is generated, do not advance. last_completed_category is a separate completion/QA field and never controls next_category_to_select. This overrides older completion-based wording.",
   "fallback_policy_version": "1.0",
   "fallback_policy": {
     "principle": "Always deliver one poster, caption, and alt text; fallback changes route/scope, never factual integrity or locked layout.",
@@ -141,7 +141,7 @@
       "For image/text rendering failures, typeset exact copy in code over image/background or build locked 4:5 nine-panel vector poster.",
       "For logo/watermark failures, use exact supplied logo or permitted BM | @beyondmerit text mark and apply overlays in code.",
       "Disclose limitations in QA/caption, not as a reason to omit the poster. Never falsely mark checks PASS.",
-      "Track attempts separately; advance completed rotation only after deliverables and QA are complete."
+      "Track attempted, poster-generated, QA-complete and delivered statuses separately. Poster generation consumes the subject permanently and immediately advances next_category_to_select; no poster means no rotation advance."
     ],
     "run_log_schema": [
       "date",
@@ -249,5 +249,25 @@
       "status": "poster_and_caption_delivered_with_documented_fallback",
       "permanent_no_repeat": true
     }
-  ]
+  ],
+  "job_execution_contract": {
+    "version": "BM-FINAL-2 GitHub execution contract",
+    "canonical_repository": "Gdsk-Sravan/tpd-auto-publisher",
+    "canonical_folder": "beyond-merit/",
+    "job_rules_file": "beyond-merit/BM-FINAL-2-afternoon-job.md",
+    "state_file": "beyond-merit/rotation-state.json",
+    "exact_logo_file": "beyond-merit/IMG_20261203_175755.png",
+    "read_all_canonical_files_before_each_run": true,
+    "live_state_is_authoritative_over_prompt_placeholders": true,
+    "next_category_field": "rotation.next_category_to_select",
+    "normal_next_category_current_value": 2,
+    "poster_generation_consumes_subject_permanently": true,
+    "advance_category_immediately_after_poster_generation_even_if_incomplete": true,
+    "do_not_advance_if_no_poster_generated": true,
+    "last_completed_category_is_not_rotation_driver": true,
+    "permanent_subject_exclusion_field": "generated_subjects",
+    "subject_cooldown_days": 90,
+    "brand_cooldown_days": 14,
+    "exact_logo_required_no_substitute_if_unreadable": true
+  }
 }
