@@ -8,10 +8,10 @@
   },
   "rotation": {
     "last_completed_category": 0,
-    "next_category_to_select": 2,
-    "last_generated_category": 1,
-    "last_generated_subject": "AU Small Finance Bank AU Value Savings Account — Urban variant",
-    "last_generated_date": "2026-12-04",
+    "next_category_to_select": 3,
+    "last_generated_category": 2,
+    "last_generated_subject": "Star Comprehensive Insurance Policy — UIN SHAHLIP26044V092526",
+    "last_generated_date": "2026-12-05",
     "requested_category_override": null,
     "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows.",
     "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)",
@@ -25,6 +25,17 @@
     }
   },
   "recent_subjects": [
+    {
+      "review_title": "Star Comprehensive Insurance Policy — UIN SHAHLIP26044V092526 — Health Insurance Review",
+      "subject": "Star Comprehensive Insurance Policy — UIN SHAHLIP26044V092526",
+      "brand": "Star Health",
+      "category": 2,
+      "subtype": "health insurance — individual/family floater indemnity plan",
+      "date": "2026-12-05",
+      "status": "poster_generated_delivered_QA_incomplete",
+      "cooldown_until": "2027-03-05",
+      "note": "One 4:5 nine-panel poster was generated and visibly delivered. Research opened 12+ pages across Star Health official product register and plan page, Star FY2025-26 integrated annual report, IRDAI Annual Report 2024-25, PIB, IRDAI health-insurance regulatory material, Ditto data lab and plan review, IndiaInsurances policy wording extracts, MoneyMentor UIN register, and Niva Bupa official ReAssure 2.0 rate card. Verified UIN SHAHLIP26044V092526, cover options ₹5 lakh–₹1 crore, private single A/C room category, 60-day pre- and 90-day post-hospitalisation cover, 24-month specified-disease wait, 36-month pre-existing-disease wait, 10% co-pay only for entry age 61+, 100% restoration once per policy year, and FY2025-26 company-reported retail claim settlement ratio 92% plus 15,400+ hospitals and about 5,000 claims/day. Industry comparator 92.02% is Ditto's three-year average, not a same-period FY2025-26 figure. Serious poster error: badge reverses pre-hospitalisation timing, showing 60 days after admission; correct meaning is 60 days before. Premium example, true break-even, three normalized alternatives, 25-fact sheet, 10 buyer questions, full G1–G19 audit, and exact watermark verification were not completed. Saved approved logo reference was supplied to ImageGen; appearance is recognisable, but byte-identical GitHub PNG overlay is not verified. Do not publish without correction and full QA."
+    },
     {
       "review_title": "AU Small Finance Bank AU Value Savings Account — Urban variant — Savings Account Review",
       "subject": "AU Small Finance Bank AU Value Savings Account — Urban variant",
@@ -185,6 +196,12 @@
   ],
   "recent_brands": [
     {
+      "brand": "Star Health",
+      "date": "2026-12-05",
+      "status": "poster_generated_QA_incomplete",
+      "cooldown_until": "2026-12-19"
+    },
+    {
       "brand": "AU Small Finance Bank",
       "date": "2026-12-04",
       "status": "poster_generated_QA_incomplete",
@@ -276,20 +293,20 @@
     }
   ],
   "last_attempt": {
-    "subject": "AU Small Finance Bank AU Value Savings Account — Urban variant",
-    "review_title": "AU Small Finance Bank AU Value Savings Account — Urban variant — Savings Account Review",
-    "brand": "AU Small Finance Bank",
-    "category": 1,
-    "subtype": "savings account — tiered-interest Value Savings Account",
-    "date": "2026-12-04",
+    "subject": "Star Comprehensive Insurance Policy — UIN SHAHLIP26044V092526",
+    "review_title": "Star Comprehensive Insurance Policy — UIN SHAHLIP26044V092526 — Health Insurance Review",
+    "brand": "Star Health",
+    "category": 2,
+    "subtype": "health insurance — individual/family floater indemnity plan",
+    "date": "2026-12-05",
     "status": "poster_generated_delivered_QA_incomplete",
-    "note": "Poster image visibly generated and delivered in chat. Research opened 14 pages across AU Small Finance Bank official rate/fee/product pages, investor presentation, FY26 annual report and Q2 FY27 results; RBI Ombudsman and banking-sector publications; DICGC; Google Play; Jana Small Finance Bank; and CRISIL. Verified headline slab rates, Urban/Core AMB, shortfall charge, debit-card fee, digital adoption, sector complaint counts and deposit insurance. ₹10 lakh constant day-end balance illustration: ₹1L×2.50% + ₹2L×2.50% + ₹2L×2.75% + ₹5L×3.50% = ₹30,500 gross annual interest (3.05%), before tax; this is not a quoted return. Poster says 6.5% headline versus 3.05% blended at ₹10L, a ₹34,500 difference versus applying 6.5% to the entire balance. Limitations: full 25-fact ledger, 10 buyer-question audit, full G1–G19 gate table and panel-fit audit not completed; a true cost break-even and two fully normalized like-for-like alternative comparisons were not completed; no code-applied W1–W6 watermark verification or native-resolution OCR audit; exact repository PNG was fetched as Base64 but not composited byte-identically, so logo fidelity is not verified. Google Play rating is app-wide, not account-specific; RBI complaints are sector-level, not AU-specific. Do not treat QA as complete or publish without a further audit.",
+    "note": "One 4:5 nine-panel poster was generated and visibly delivered. Research opened 12+ pages across Star Health official product register and plan page, Star FY2025-26 integrated annual report, IRDAI Annual Report 2024-25, PIB, IRDAI health-insurance regulatory material, Ditto data lab and plan review, IndiaInsurances policy wording extracts, MoneyMentor UIN register, and Niva Bupa official ReAssure 2.0 rate card. Verified UIN SHAHLIP26044V092526, cover options ₹5 lakh–₹1 crore, private single A/C room category, 60-day pre- and 90-day post-hospitalisation cover, 24-month specified-disease wait, 36-month pre-existing-disease wait, 10% co-pay only for entry age 61+, 100% restoration once per policy year, and FY2025-26 company-reported retail claim settlement ratio 92% plus 15,400+ hospitals and about 5,000 claims/day. Industry comparator 92.02% is Ditto's three-year average, not a same-period FY2025-26 figure. Serious poster error: badge reverses pre-hospitalisation timing, showing 60 days after admission; correct meaning is 60 days before. Premium example, true break-even, three normalized alternatives, 25-fact sheet, 10 buyer questions, full G1–G19 audit, and exact watermark verification were not completed. Saved approved logo reference was supplied to ImageGen; appearance is recognisable, but byte-identical GitHub PNG overlay is not verified. Do not publish without correction and full QA.",
     "poster_generated": true,
     "poster_delivered": true,
     "qa_complete": false,
     "delivery_complete": false,
     "rotation_advanced": true,
-    "correction_needed": "Complete the full 25-fact and G1–G19 audit; normalize two like-for-like alternatives and a different-type alternative; verify break-even; apply and verify W1–W6 code overlays and exact logo handling before publication."
+    "correction_needed": "Correct 60-day pre-hospitalisation label to BEFORE admission; complete premium/break-even and normalized alternatives; perform 25-fact/G1–G19 audit; verify logo and W1–W6."
   },
   "state_note": "Subcategory rotation reset on 2026-12-04 at the user's request. recent_subtypes contains only the latest Banking & Credit entry (AU Small Finance Bank AU Value Savings Account — Urban variant); all other recent subcategory entries were cleared so future category turns can start with fresh subtype choices. Normal category sequence remains sequential: next category is 2 (Insurance), because category 1 was the retained latest turn. Historical subject/brand records, cooldowns and duplicate-protection safeguards are preserved; clearing subcategory history does not make previously used subjects or brands eligible again.",
   "fallback_policy_version": "1.0",
@@ -500,9 +517,31 @@
       "delivery_complete": false,
       "rotation_advanced": true,
       "deliverable_status": "Poster image delivered; caption and alt text prepared; category 1 consumed immediately and next_category_to_select advanced to 2."
+    },
+    {
+      "date": "2026-12-05",
+      "failed_gate_or_tool": "G3 cost/break-even and G4 normalized alternatives incomplete; image text contains incorrect 60-day pre-hospitalisation direction; full G1–G19 and exact watermark verification incomplete.",
+      "retries_and_searches": "Read complete current instructions, live rotation state and approved logo PNG; opened 12+ research pages across official insurer, regulator, government, annual-report, policy-wording, independent data-lab and comparison sources; checked UIN and current policy conditions.",
+      "fallback_level": "C1 independent insurer data lab and plan review; C2 Star FY2025-26 annual report plus IRDAI FY2024-25 annual report and PIB claim-timeline data; C3 cost fallback not exhausted; C4 current UIN and wording summary; C7 Niva Bupa official rate card identified but no fully normalized three-option comparison.",
+      "selected_subject": "Star Comprehensive Insurance Policy — UIN SHAHLIP26044V092526",
+      "remaining_limitation": "Poster visibly generated with saved-reference logo. The 60-day pre-hospitalisation badge is reversed and must be corrected before publication. Premium worked example, break-even, three alternatives, complete fact sheet/gates and exact watermark QA remain incomplete.",
+      "poster_generated": true,
+      "poster_delivered": true,
+      "qa_complete": false,
+      "delivery_complete": false,
+      "rotation_advanced": true,
+      "deliverable_status": "One poster delivered with caption and alt text; QA incomplete; category 2 consumed and next category advanced to 3."
     }
   ],
   "generated_subjects": [
+    {
+      "subject": "Star Comprehensive Insurance Policy — UIN SHAHLIP26044V092526",
+      "brand": "Star Health",
+      "category": 2,
+      "date": "2026-12-05",
+      "status": "poster_generated_delivered_QA_incomplete",
+      "permanent_no_repeat": true
+    },
     {
       "subject": "AU Small Finance Bank AU Value Savings Account — Urban variant",
       "brand": "AU Small Finance Bank",
@@ -626,7 +665,7 @@
     "read_all_canonical_files_before_each_run": true,
     "live_state_is_authoritative_over_prompt_placeholders": true,
     "next_category_field": "rotation.next_category_to_select",
-    "normal_next_category_current_value": 1,
+    "normal_next_category_current_value": 3,
     "poster_generation_consumes_subject_permanently": true,
     "advance_category_immediately_after_poster_generation_even_if_incomplete": true,
     "do_not_advance_if_no_poster_generated": true,
@@ -643,6 +682,14 @@
       "subject": "AU Small Finance Bank AU Value Savings Account — Urban variant",
       "brand": "AU Small Finance Bank",
       "date": "2026-12-04",
+      "status": "poster_generated_incomplete_QA"
+    },
+    {
+      "category": 2,
+      "subtype": "health insurance — individual/family floater indemnity plan",
+      "subject": "Star Comprehensive Insurance Policy — UIN SHAHLIP26044V092526",
+      "brand": "Star Health",
+      "date": "2026-12-05",
       "status": "poster_generated_incomplete_QA"
     }
   ]
