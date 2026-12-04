@@ -1,54 +1,81 @@
 # Trial 01 — DICGC joint-account name-order visual blueprint
 
-Status: **Blueprint prepared — asset and full-poster QA still pending**  
-Benchmark: User-approved IKEA India mattress-policy infographic (uploaded 2026-12-04)  
-Master target: 1080 × 6480 px starting canvas; adjust height only if readability requires it  
-Primary output: one continuous tall poster source image; do not create a Reel until the user approves the poster.
+Status: **Revised after user rejected the first poster's visual execution**  
+Benchmark: User-approved IKEA India mattress-policy infographic. The DICGC poster draft is explicitly rejected as a visual reference.  
+Master target: 1080 × 6480 px starting canvas.  
+Current gate: Rebuild poster visuals only. No Reel until explicit approval.
 
-## Creative direction
+## Creative direction — exact benchmark interpretation
 
-Match the IKEA reference's rich editorial infographic language: a substantial subject-specific hero, premium navy/white/yellow palette, high-contrast navy section bars, light information panels, photographic scenes integrated at useful scale, varied layouts, comparison diagrams, process arrows, concise copy, visible BM branding and repeated subtle watermark. It must not look like eight generic slide cards or a document with text boxes.
+The IKEA reference is not merely a navy/yellow palette. It is the standard for visual richness, photographic integration, information density and editorial craft. The previous DICGC draft failed because it looked like a sequence of simple panels with small photos, repetitive headers, basic diagrams and too much unused white space.
 
-## Eight-section storyboard
+Recreate the IKEA reference's visual language for the DICGC subject:
+- A substantial, cinematic subject-specific hero photograph integrated with title and hook.
+- Large realistic photographs integrated into the body panels, not thumbnail decorations.
+- Rich infographic panels with strong rounded white borders, light content surfaces and bold navy section bars.
+- Bright yellow/gold brushstroke highlights, labels and large numeric callouts.
+- Detailed, polished icons and custom illustrations; use dimensional/realistic visual treatments where appropriate.
+- Dense but readable editorial information design. Use the available width; no narrow central column or large dead zones.
+- Distinct composition for every section: photo + text, visual flow, magnified comparison, worked example, photo-led checklist, main reveal, branded close.
+- The viewer should see a finished visual explainer/research poster, not a document, dashboard or stack of slide cards.
+- Use exact saved BEYOND MERIT logo artwork and the repeated watermark treatment.
+- Do not use generic minimal vector boxes as a substitute for the reference's richness.
 
-| # | Story beat | Approved on-poster copy | Composition / visual device | Approx. vertical band |
-|---|---|---|---|---:|
-| 1 | Hook + subject | “JOINT ACCOUNT NAME ORDER” / “Can the order of names change deposit insurance cover?” | Large bank/vault hero photograph; strong BM identity; category marker “BANKING & CREDIT”; short yellow brushstroke hook. | 0–1050 |
-| 2 | Familiar baseline | “UP TO ₹5 LAKH” / “Per depositor, per insured bank” / “Includes principal + interest” | Large visual number, coin/deposit visual and shield; asymmetric photo + fact treatment. | 1050–1800 |
-| 3 | Normal rule | “SAME HOLDERS. SAME ORDER. AGGREGATED.” / “A+B accounts across branches are combined.” | Branch-to-branch flow: Branch 1 A+B + Branch 2 A+B → one capacity; custom bank/flow illustration. | 1800–2700 |
-| 4 | Overlooked detail | “THE ORDER CAN MATTER” / “A+B and B+A may be treated as different capacities.” | Large side-by-side passbook-style illustrative visual; A+B vs B+A; magnifier/annotation. Label the artwork illustrative. | 2700–3600 |
-| 5 | Worked comparison | “SAME ORDER: ONE AGGREGATED LIMIT” / “DIFFERENT ORDER: SEPARATE CAPACITY MAY APPLY” | Two large comparison zones; same-order accounts grouped; different-order patterns separated. Show “up to ₹5 lakh” for each qualifying pattern, not guaranteed payout. | 3600–4500 |
-| 6 | Conditions | “CHECK THE FULL PATTERN” | Photo-led checklist: insured bank; all holders; exact order; same-bank deposits; principal + interest; applicable DICGC conditions. | 4500–5250 |
-| 7 | Main reveal | “A+B ≠ B+A FOR CAPACITY CLASSIFICATION” / “Different order can mean a different capacity under DICGC rules.” | Strong visual reveal: mirrored name-order panels with distinct colour cues and a central “different capacity” callout. Qualify the rule. | 5250–5850 |
-| 8 | Practical takeaway + close | “CHECK BEFORE YOU COUNT YOUR COVER” / “Ask your bank to confirm how your complete account-holder pattern is classified.” | Relevant family reviewing finances photo; short checklist; exact BM logo, subtle watermarks, readable source footer. | 5850–6480 |
+## Locked content and claim controls
 
-## Unique visual asset inventory
+Central discovery: DICGC classifies joint deposits with the same holders in a different order as different capacities, subject to the complete ownership pattern and DICGC rules. Same holders in the same order are aggregated.
 
-| Asset ID | Depiction | Section | Purpose | Evidence status |
-|---|---|---:|---|---|
-| IMG-01 | Cinematic modern bank exterior with open vault, shield and coins | 1 | Hero/security context | AI illustration only |
-| IMG-02 | Deposit jar / coins / bank counter close-up | 2 | Support the ₹5 lakh baseline | AI illustration only |
-| IMG-03 | Two branch buildings connected by a clear aggregation flow | 3 | Explain same-order aggregation across branches | Custom diagram; not documentary evidence |
-| IMG-04 | Two separate blank joint-account passbooks, one A+B and one B+A, with pen and magnifier | 4 | Make name order visually obvious | Clearly labelled illustrative; no fake bank marks or account data |
-| IMG-05 | Indian couple/family reviewing banking paperwork together | 5 or 8 | Real-world context for the worked example / takeaway | AI illustrative people, not actual customers |
-| IMG-06 | Close-up checklist clipboard with green checks and bank setting | 6 | Conditions and verification steps | AI illustration only |
-| IMG-07 | Distinctive mirrored A+B / B+A reveal graphic | 7 | Main discovery moment | Custom vector diagram derived from DICGC wording |
+Approved wording:
+- “Up to ₹5 lakh per depositor, per insured bank”
+- “Includes principal + interest”
+- “Same holders + same order: balances are aggregated”
+- “Different order may be treated as a different capacity under DICGC rules”
+- “Separate cover up to ₹5 lakh may apply to each qualifying joint-account pattern”
+- “Check the complete account-holder pattern with your bank”
 
-Minimum six distinct assets; no generic photo reuse across sections. Use authentic official source text only as readable citations in the footer; do not fabricate an official DICGC document or screenshot.
+Never say or imply:
+- Rearranging names guarantees more insurance.
+- Every joint account gets a separate ₹5 lakh.
+- Guaranteed ₹10 lakh or guaranteed payout.
+- A fabricated DICGC document, account statement, bank logo or customer evidence.
 
-## Brand and composition requirements
+## Eight-section art direction
 
-- Use the exact approved BEYOND MERIT logo asset and approved watermark treatment. Do not redraw the mark or substitute plain text.
-- Place at least three subtle, visible watermarks across separate poster regions without obscuring information.
-- Core palette: deep navy, bright white, vivid yellow/gold; green only for meaningful positive/verified status.
-- Use varied editorial layouts: large hero, large number with contextual image, illustrated branch flow, close-up comparison, side-by-side worked example, photo-led checklist, strong reveal, practical close.
-- Do not force a verdict score or “best for / not for” rating; the subject does not support a defensible score.
-- Keep copy short; all factual text must be typeset separately from generated photos and proofread.
+| # | Story beat | Approved on-poster copy | Required visual treatment |
+|---|---|---|---|
+| 1 | Hero + hook | “JOINT ACCOUNT NAME ORDER” / “Can the order of names change deposit insurance cover?” | Large cinematic bank/vault image occupying a substantial area; title layered into a rich hero composition; exact BM logo; category marker; yellow brushstroke hook. Must feel like the IKEA hero, not a small photo beside text. |
+| 2 | Familiar baseline | “UP TO ₹5 LAKH” / “Per depositor, per insured bank” / “Includes principal + interest” | Large bright yellow number panel integrated with a large, realistic deposit/coins/bank visual. Add dimensional shield/coins only if they support the message. |
+| 3 | Normal rule | “SAME HOLDERS. SAME ORDER. AGGREGATED.” / “A+B accounts across branches are combined.” | Rich branch-to-branch visual: two distinct bank branch scenes or detailed illustrated buildings, connected by a clear aggregation flow. Avoid tiny generic building icons in empty white space. |
+| 4 | Overlooked detail | “THE ORDER CAN MATTER” / “A+B and B+A may be treated as different capacities.” | Large close-up passbook/account-holder visual with magnifier, realistic paper/pen detail and strong A+B versus B+A contrast. Mark as illustrative. |
+| 5 | Worked comparison | “SAME ORDER: ONE AGGREGATED LIMIT” / “DIFFERENT ORDER: SEPARATE CAPACITY MAY APPLY” | Large, balanced comparison with meaningful contextual photographs, bold numeric panels and distinct visual grouping. Explain “up to ₹5 lakh” per qualifying pattern without guaranteeing payout. |
+| 6 | Conditions | “CHECK THE FULL PATTERN” | Large photo integrated into a polished checklist panel; prominent check icons; concise conditions. Not a plain checklist floating in a large empty card. |
+| 7 | Main reveal | “A+B ≠ B+A FOR CAPACITY CLASSIFICATION” / “Different order can mean a different capacity under DICGC rules.” | Strongest visual reveal: large mirrored A+B/B+A account visuals, dimensional central reveal treatment and concise qualification. |
+| 8 | Practical takeaway + close | “CHECK BEFORE YOU COUNT YOUR COVER” / “Ask your bank to confirm how your complete account-holder pattern is classified.” | Relevant, large family/banking context photo integrated into a bold buyer/depositor checklist and premium BM close. Include source footer and exact brand artwork. |
 
-## Composition and QA
+## Asset plan
 
-- Compose at 1080 px width and 6480 px starting height. Do not stretch a small poster, crop a collage, or pad empty space.
-- Every section must be visually distinct and readable in the 1080 × 1920 scrolling viewport.
-- Compare the finished master against the IKEA benchmark on hero impact, photo quality/variety, composition variety, infographic sophistication, information density/readability, logo/watermark fidelity, and editorial finish.
-- Minimum 4/5 on every criterion; no critical factual or brand failure.
-- Poster only at this stage. No MP4, no scrolling preview and no change to the locked production `reels/` workflow before explicit poster approval.
+Create/select every asset separately and art-direct its crop for its assigned section. No one-image collage and no repeated generic photo.
+1. Cinematic Indian bank/vault hero, wide composition.
+2. Close-up savings/deposit scene with coins and passbook.
+3. Two recognisably distinct bank branch settings connected visually.
+4. Close-up joint-account passbook/paperwork scene with space for accurate typeset A+B / B+A labels; do not generate readable fake banking text.
+5. Two different real-life family/customer-context photographs for the worked comparison, clearly illustrative.
+6. Large close-up of a person reviewing bank documents/checklist.
+7. Custom, high-impact A+B versus B+A mirrored comparison graphic.
+8. Family/depositor reviewing paperwork for practical close.
+
+AI imagery is illustration only, never documentary evidence. All factual copy is typeset separately and proofread.
+
+## Layout and QA
+
+- Compose at 1080 × 6480 px from the start. Do not upscale a narrow generated poster.
+- Keep all panels full-width and actively composed.
+- Use photographic areas large enough to be meaningful.
+- Use rich white/light panels, navy bars and yellow/gold highlights in the IKEA style; do not make the entire poster a dark dashboard.
+- No repetitive header + two-column card pattern for every section.
+- No large empty white zones, tiny captions, thin outline-only boxes, primitive placeholder icons or generic vector-only sections.
+- At least six distinct, high-quality visual assets.
+- Exact saved BM logo and visible repeated watermarks.
+- Compare side-by-side against the IKEA reference. Every QA criterion must score at least 4/5, but do not self-award scores without visual evidence.
+- The prior DICGC poster is rejected. Do not recycle its design, panel composition or claim that it passed visual QA.
+- Poster only. Do not generate MP4 or touch the production `reels/` workflow until explicit user approval.
