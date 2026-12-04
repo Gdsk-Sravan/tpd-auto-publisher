@@ -401,3 +401,56 @@ H. LEARN FROM THE 2026-12-04 REFERENCES
 The first supplied poster is the negative example for text overload, weak visual storytelling and missing visible in-panel brand watermark. The second supplied poster is a partial positive reference for stronger contrast, product imagery, pictograms and visual energy, but is not an acceptable final benchmark because it still has repetitive boxed sections, dense copy and limited evidence visualization. Future work must retain the second's visual energy while adding stronger editorial composition, meaningful charts/diagrams, relevant imagery, readable hierarchy and visible brand watermarking. Do not simply copy either image.
 
 END VISUAL QUALITY RESET.
+
+=== 21. HYBRID COMPOSITION AND HARD VISUAL ENFORCEMENT — 2026-12-04 ===
+This section is the final visual execution override. It resolves the conflict between section 16's content-only lock and section 20's requirement for richer visuals. Keep the approved 4:5 canvas, nine-panel geometry, panel order and brand sections exactly; enrich the existing slots rather than adding or moving sections.
+
+A. DO NOT GENERATE THE WHOLE DENSE POSTER AS ONE FLAT AI IMAGE
+- Preferred production route is HYBRID COMPOSITION: (1) create or source the hero/product/context imagery; (2) compose the poster with a deterministic image compositor (PIL/SVG or equivalent); (3) typeset every headline, fact, chart label, source and footer from the approved copy sheet; (4) overlay the exact approved logo/watermark asset; (5) export and inspect the final PNG.
+- Use ImageGen for the hero photograph, supporting contextual images or a clearly labelled illustration only. Do not rely on ImageGen to typeset dense factual copy, tiny tables, precise numbers, brand logos, watermarks or chart labels.
+- Never use emoji glyphs as a substitute for a designed icon set. Use clear vector pictograms or verified image assets. Icons must be semantically different where the panel meaning differs.
+- If a deterministic compositor is genuinely unavailable, use ImageGen for the poster but keep copy short, avoid tables and dense microtext, and inspect the actual raster carefully. Disclose any failed visual requirement; never claim it passed.
+
+B. VISUAL SLOT PLAN — REQUIRED
+- Header: prominent, clean, correctly matched hero image occupying a substantial right-side header area; keep the approved logo at upper left and the REVIEW/title/hook hierarchy.
+- Spec strip: exactly five concise metric badges; use a designed icon plus a legible numeric fact in each badge.
+- Nine panels: preserve the exact 3×3 panel positions and numbering. Each panel has one visual focal point, not a wall of bullets.
+- Panels 02–08: at least four panels must contain a meaningful visual beyond an icon. Default planning: panel 02 evidence graphic or measured comparison; panel 05 data visualization or labelled feature illustration; panel 06 cost breakdown/comparison bars; panel 07 risk scale/process/coverage visual; panel 08 compact weighted scorecard. Select the four or more that genuinely fit the subject.
+- Across the complete poster include at least three meaningful evidence visuals (charts, comparison bars, timelines, process diagrams, risk matrices, feature callouts, ingredient/nutrition visuals, cost breakdowns or labelled illustrations). At least one must be a data-driven chart/comparison when the verified data supports it. Do not invent chart data.
+- Include at least five purposeful pictograms. Each icon must communicate the panel's specific meaning; do not reuse one generic icon in every panel.
+- Use at least two clearly distinct visual treatments beyond plain text/boxes, such as photo crop, annotated image, bar comparison, process flow, range scale, mini timeline or risk matrix.
+- Panel 08 must be a designed scorecard/matrix with legible labels, not a squeezed spreadsheet screenshot. Maximum five rows remains in force.
+
+C. EXACT BRAND WATERMARK — VISIBLE OR FAIL
+- Keep the approved full BEYOND MERIT logo in the header.
+- In addition, place a subtle but unmistakably visible mark derived from the exact approved logo asset in at least THREE separate numbered panels. These are three in-panel marks, not the header/footer logos.
+- Preferred method: extract/crop a clean monogram/logo element from the exact repository PNG using code and apply it as a transparent overlay. Preserve its proportions; no redraw, AI recreation, text-only substitute or unrelated logo.
+- Place each mark in an open corner or negative-space area, behind content, at a restrained opacity. It must remain visibly identifiable at normal phone-screen zoom and must not obscure text, charts, values or source labels.
+- QA must list the exact panel numbers containing visible watermarks. An attempted overlay is not proof. If fewer than three marks are visible, fix and re-render before delivery.
+
+D. COPY AND COMPOSITION DISCIPLINE
+- One dominant discovery should lead the eye from the hero/title into the most important evidence panel, then to the verdict and action.
+- Replace long bullet stacks with short evidence labels plus a chart, diagram, comparison, photo detail or icon-led callout. Keep the full factual nuance in the caption when permitted by the research rules.
+- Never shrink text to fit. Shorten copy, simplify the visual or move nonessential explanation to the caption. Avoid tiny tables, crowded footers and repeated identical card layouts.
+- Use green/red/amber only for meaningful status, positive/negative evidence or caution; retain navy/gold/white as the core identity.
+
+E. PRE-DELIVERY VISUAL CHECKLIST — RECORD ACTUAL RESULTS
+Before delivery inspect the exported PNG at native size and at phone-screen scale. Record:
+1. Hero image present and accurate.
+2. Three or more meaningful evidence visuals present; name them.
+3. Five or more purposeful pictograms present.
+4. Four or more of panels 02–08 contain a meaningful visual beyond a generic icon; name the panels.
+5. At least two distinct visual treatments present; name them.
+6. Exact approved header logo visible.
+7. Exact-asset watermarks visible in at least three numbered panels; list panel numbers.
+8. Nine-panel geometry, BM REALITY CHECK, BEFORE YOU DECIDE and footer preserved.
+9. No fake chart data, fake logos, distorted product imagery, pseudo-text, unreadable microtext or clipped copy.
+10. The overall result reads as a premium editorial infographic, not a text report or slide deck.
+A failed item must be corrected and re-rendered where technically possible. If it cannot be corrected, report the exact failure and do not mark the visual gate PASS. Never claim a watermark, chart, icon, image or logo is visible unless it is visible in the final raster.
+
+F. CONFLICT RESOLUTION
+- This section supersedes section 16's prohibition on charts/tables only to the extent needed to place evidence visuals inside the already-existing panel slots; it does not authorize changing panel geometry or adding sections.
+- This section supersedes the older G16 requirement for a mark in every panel: the current minimum is three visibly watermarked numbered panels, consistent with section 20. Do not claim all-nine watermark coverage.
+- Section 20 and this section define the visual acceptance standard. The user's two 2026-12-04 sample posters are diagnostic references, not templates to copy.
+
+END SECTION 21.
