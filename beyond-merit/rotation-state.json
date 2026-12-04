@@ -8,9 +8,9 @@
   },
   "rotation": {
     "last_completed_category": 0,
-    "next_category_to_select": 1,
-    "last_generated_category": null,
-    "last_generated_subject": "Minimalist Multi-Vitamin SPF 50 Sunscreen — 50 g",
+    "next_category_to_select": 2,
+    "last_generated_category": 1,
+    "last_generated_subject": "AU Small Finance Bank AU Value Savings Account — Urban variant",
     "last_generated_date": "2026-12-04",
     "requested_category_override": null,
     "category_lock_note": "One-time rotation reset requested by the user on 2026-12-04. Restart normal category sequence at category 1. Historical generated/attempted subjects, brands, cooldowns and duplicate-protection records are intentionally preserved because prior images were not published; do not erase history or repeat blocked subjects.",
@@ -25,6 +25,17 @@
     }
   },
   "recent_subjects": [
+    {
+      "review_title": "AU Small Finance Bank AU Value Savings Account — Urban variant — Savings Account Review",
+      "subject": "AU Small Finance Bank AU Value Savings Account — Urban variant",
+      "brand": "AU Small Finance Bank",
+      "category": 1,
+      "subtype": "savings account — tiered-interest Value Savings Account",
+      "date": "2026-12-04",
+      "status": "poster_generated_delivered_QA_incomplete",
+      "cooldown_until": "2027-03-04",
+      "note": "Poster image visibly generated and delivered in chat. Research opened 14 pages across AU Small Finance Bank official rate/fee/product pages, investor presentation, FY26 annual report and Q2 FY27 results; RBI Ombudsman and banking-sector publications; DICGC; Google Play; Jana Small Finance Bank; and CRISIL. Verified headline slab rates, Urban/Core AMB, shortfall charge, debit-card fee, digital adoption, sector complaint counts and deposit insurance. ₹10 lakh constant day-end balance illustration: ₹1L×2.50% + ₹2L×2.50% + ₹2L×2.75% + ₹5L×3.50% = ₹30,500 gross annual interest (3.05%), before tax; this is not a quoted return. Poster says 6.5% headline versus 3.05% blended at ₹10L, a ₹34,500 difference versus applying 6.5% to the entire balance. Limitations: full 25-fact ledger, 10 buyer-question audit, full G1–G19 gate table and panel-fit audit not completed; a true cost break-even and two fully normalized like-for-like alternative comparisons were not completed; no code-applied W1–W6 watermark verification or native-resolution OCR audit; exact repository PNG was fetched as Base64 but not composited byte-identically, so logo fidelity is not verified. Google Play rating is app-wide, not account-specific; RBI complaints are sector-level, not AU-specific. Do not treat QA as complete or publish without a further audit."
+    },
     {
       "review_title": "Minimalist Multi-Vitamin SPF 50 Sunscreen — 50 g — Sunscreen Review",
       "subject": "Minimalist Multi-Vitamin SPF 50 Sunscreen — 50 g",
@@ -174,6 +185,12 @@
   ],
   "recent_brands": [
     {
+      "brand": "AU Small Finance Bank",
+      "date": "2026-12-04",
+      "status": "poster_generated_QA_incomplete",
+      "cooldown_until": "2026-12-18"
+    },
+    {
       "brand": "Minimalist",
       "date": "2026-12-04",
       "status": "poster_generated_QA_incomplete",
@@ -259,20 +276,20 @@
     }
   ],
   "last_attempt": {
-    "subject": "Minimalist Multi-Vitamin SPF 50 Sunscreen — 50 g",
-    "review_title": "Minimalist Multi-Vitamin SPF 50 Sunscreen — 50 g — Sunscreen Review",
-    "brand": "Minimalist",
-    "category": 7,
-    "subtype": "skincare — sunscreen",
+    "subject": "AU Small Finance Bank AU Value Savings Account — Urban variant",
+    "review_title": "AU Small Finance Bank AU Value Savings Account — Urban variant — Savings Account Review",
+    "brand": "AU Small Finance Bank",
+    "category": 1,
+    "subtype": "savings account — tiered-interest Value Savings Account",
     "date": "2026-12-04",
     "status": "poster_generated_delivered_QA_incomplete",
-    "note": "A 4:5 nine-panel poster was generated and visibly rendered in chat. Live research opened 12+ pages across Minimalist, The Clean Sheet, Nykaa, Tata 1mg, Re'equil, Myntra, Dr. Sheth's, La Shield, BIS and Consumer Affairs. Poster includes the product hero, evidence comparison, retailer-rating snapshots, price-per-gram bars, ingredient/filter callouts, risk panel and BM watermarks visibly repeated across the panels. The approved saved BEYOND MERIT logo appearance was used as the ImageGen reference route; exact byte-identical GitHub PNG overlay is not verified. QA remains incomplete: the poster lists ₹379 (₹7.58/g) while the live official product page opened during research showed ₹359 for 50 g (₹7.18/g); correct before publication. Full 25-fact ledger, 10 buyer-question audit and complete G1–G19 gate table were not completed. The 78.54 SPF result is reported by an independent test record but full report/method was not assessed; current commercial formula-to-2023 test-batch link remains unknown. Do not publish until price correction and remaining QA are complete.",
+    "note": "Poster image visibly generated and delivered in chat. Research opened 14 pages across AU Small Finance Bank official rate/fee/product pages, investor presentation, FY26 annual report and Q2 FY27 results; RBI Ombudsman and banking-sector publications; DICGC; Google Play; Jana Small Finance Bank; and CRISIL. Verified headline slab rates, Urban/Core AMB, shortfall charge, debit-card fee, digital adoption, sector complaint counts and deposit insurance. ₹10 lakh constant day-end balance illustration: ₹1L×2.50% + ₹2L×2.50% + ₹2L×2.75% + ₹5L×3.50% = ₹30,500 gross annual interest (3.05%), before tax; this is not a quoted return. Poster says 6.5% headline versus 3.05% blended at ₹10L, a ₹34,500 difference versus applying 6.5% to the entire balance. Limitations: full 25-fact ledger, 10 buyer-question audit, full G1–G19 gate table and panel-fit audit not completed; a true cost break-even and two fully normalized like-for-like alternative comparisons were not completed; no code-applied W1–W6 watermark verification or native-resolution OCR audit; exact repository PNG was fetched as Base64 but not composited byte-identically, so logo fidelity is not verified. Google Play rating is app-wide, not account-specific; RBI complaints are sector-level, not AU-specific. Do not treat QA as complete or publish without a further audit.",
     "poster_generated": true,
     "poster_delivered": true,
     "qa_complete": false,
     "delivery_complete": false,
     "rotation_advanced": true,
-    "correction_needed": "Correct listed official-site price from ₹379/₹7.58 per g to ₹359/₹7.18 per g based on the official product page opened during this run; complete remaining G1–G19 and 25-fact audit before publication."
+    "correction_needed": "Complete the full 25-fact and G1–G19 audit; normalize two like-for-like alternatives and a different-type alternative; verify break-even; apply and verify W1–W6 code overlays and exact logo handling before publication."
   },
   "state_note": "One-time rotation reset on 2026-12-04 at the user's request. Start the next normal run from category 1 (Banking & Credit). Preserve all prior generated/attempted subject and brand history and cooldowns; previous images were not published, but do not repeat blocked subjects. Continue sequentially from category 1 after each successfully generated poster.",
   "fallback_policy_version": "1.0",
@@ -470,9 +487,30 @@
       "delivery_complete": false,
       "rotation_advanced": true,
       "deliverable_status": "Poster image visibly generated and delivered; caption and alt text prepared; category 7 consumed and next_category_to_select advanced to 8. QA incomplete; do not publish without correction."
+    },
+    {
+      "date": "2026-12-04",
+      "failed_gate_or_tool": "Full 25-fact/G1–G19 audit, cost break-even, normalized alternatives and code-applied watermark/logo verification not completed.",
+      "retries_and_searches": "Read complete current job instructions, rotation state and approved PNG asset from GitHub. Opened 14 research pages across AU Small Finance Bank, RBI, DICGC, Google Play, Jana Small Finance Bank and CRISIL; searched current rates, charges, AMB, digital adoption, complaints, deposit insurance and alternatives.",
+      "fallback_level": "C1 level 4 sector-level RBI complaint data plus app-store aggregate rating; C2 level 2 bank-published digital adoption and liquidity metrics; C3 level 1 official AU rate card/service-fee schedule; C7 partial official Jana comparator and AU BSBDA alternative identified, not fully normalized.",
+      "selected_subject": "AU Small Finance Bank AU Value Savings Account — Urban variant",
+      "remaining_limitation": "The image was generated and visibly delivered, but the approved repository PNG was not byte-identically composited; watermark overlay and native-resolution OCR not verified. Full gate table, full fact sheet, worked break-even and full alternatives comparison incomplete. App rating is app-wide; RBI complaint counts are sector-level.",
+      "poster_generated": true,
+      "qa_complete": false,
+      "delivery_complete": false,
+      "rotation_advanced": true,
+      "deliverable_status": "Poster image delivered; caption and alt text prepared; category 1 consumed immediately and next_category_to_select advanced to 2."
     }
   ],
   "generated_subjects": [
+    {
+      "subject": "AU Small Finance Bank AU Value Savings Account — Urban variant",
+      "brand": "AU Small Finance Bank",
+      "category": 1,
+      "date": "2026-12-04",
+      "status": "poster_generated_delivered_QA_incomplete",
+      "permanent_no_repeat": true
+    },
     {
       "subject": "Minimalist Multi-Vitamin SPF 50 Sunscreen — 50 g",
       "brand": "Minimalist",
@@ -599,6 +637,14 @@
     "exact_logo_required_no_substitute_if_unreadable": true
   },
   "recent_subtypes": [
+    {
+      "category": 1,
+      "subtype": "savings account — tiered-interest Value Savings Account",
+      "subject": "AU Small Finance Bank AU Value Savings Account — Urban variant",
+      "brand": "AU Small Finance Bank",
+      "date": "2026-12-04",
+      "status": "poster_generated_incomplete_QA"
+    },
     {
       "category": 7,
       "subtype": "skincare — sunscreen",
