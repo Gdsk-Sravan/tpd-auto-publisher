@@ -122,3 +122,35 @@ If these checks fail, redesign the visuals before delivery. Do not call a text-a
 
 ### Trial 01 research correction / verification note
 The DICGC FAQ explicitly states that joint deposit accounts with the same holders in a different name order, or with a different group of holders, are treated as different capacities and can receive separate cover up to ₹5 lakh for each such joint account. Accounts with the same names in the same order are aggregated, including across branches. The ₹5 lakh limit is per depositor per bank and includes principal and interest. Do not simplify this to imply that merely rearranging names guarantees extra cover; the complete ownership pattern and official DICGC rules govern. Primary sources: DICGC FAQ (https://www.dicgc.org.in/FAQs), DICGC Guide to Deposit Insurance (https://www.dicgc.org.in/guide-to-deposit-insurance), RBI FAQ (https://www.rbi.org.in/commonman/english/Scripts/FAQs.aspx?Id=272).
+
+
+## Mandatory visual benchmark — IKEA mattress-policy reference (user-locked)
+The user's first uploaded reference image (BEYOND MERIT IKEA mattress exchange policy infographic, 512×1536) is the mandatory visual benchmark for all Reel Try master posters. The second uploaded DICGC prototype (316×1536) is explicitly rejected as a visual standard. Preserve the eight-section Hidden Discoveries storytelling structure, but the visual treatment must match the richness, clarity and editorial finish of the IKEA reference.
+
+### Benchmark characteristics to reproduce
+- A premium, information-rich vertical infographic with a strong branded header and prominent subject-specific hero photograph.
+- Navy, white and bright yellow/gold as the core palette, with restrained green/red for meaningful positive/negative distinctions.
+- Clearly differentiated, substantial section panels, often with light backgrounds, rounded corners, bold navy title bars and strong contrast. Do not default to an all-dark minimalist page.
+- Multiple distinct, high-quality, subject-relevant photographs integrated into sections. Use actual product, document, process, context and close-up visuals wherever available. Do not repeat one stock photo across sections.
+- Large, bold, readable section headings and concise supporting copy. Maintain enough information density to feel like a useful research report, while avoiding tiny text.
+- Strong infographic components: numbered process steps, arrows, icons, comparison columns, checklists, visual labels, highlighted numbers, verdict/takeaway panels and charts when they genuinely clarify the information.
+- Use varied layouts across sections: hero image with headline, two-column comparison, photo plus explanatory text, step-by-step process, image-led eligibility panel, side-by-side exchange/alternative comparison, highlighted cost/fee panel, checklist, final verdict. Adapt these patterns to the subject; do not mechanically copy irrelevant IKEA sections.
+- The opening should feel like a finished editorial cover, not a sparse title card.
+- The ending should have a visually strong takeaway/conclusion panel.
+- Exact approved BEYOND MERIT logo and visible repeated watermark treatment are mandatory. Do not approximate the logo with plain text.
+- Keep visual density and hierarchy similar to the IKEA reference. Do not shrink the content into a narrow central column, use excessive empty space, thin outline-only cards, tiny captions, or repetitive dark boxes.
+
+### Rejected visual treatment
+The first DICGC prototype and its dark, sparse, repeated-card visual approach are not acceptable as a benchmark. A redesign that merely changes colours or adds more text boxes is insufficient. Redesign the composition, photography, infographic elements, section treatments and visual rhythm.
+
+### Mandatory pre-delivery comparison
+Before delivering any Reel Try poster/video, compare the full-height poster side-by-side with the IKEA reference and confirm:
+1. Hero image and title have comparable visual impact.
+2. Section panels have clear visual differentiation and strong contrast.
+3. Each section has a relevant visual asset or infographic element—not just text.
+4. Photographs are varied, subject-specific and meaningfully integrated.
+5. The infographic uses readable typography and meaningful information density.
+6. Comparisons, process steps, checklists and verdicts are visualised where appropriate.
+7. Brand logo and watermarks are present and correctly used.
+8. The poster looks like a polished BEYOND MERIT research report, not a generic dark dashboard or a stack of text cards.
+If any item fails, revise before rendering the scrolling Reel. The first IKEA reference remains the benchmark unless the user explicitly replaces it.
