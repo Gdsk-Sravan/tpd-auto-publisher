@@ -190,7 +190,8 @@
     "subtype": "government document",
     "date": "2026-12-04",
     "status": "poster_generated_incomplete_logo_and_full_gate_audit_not_verified",
-    "note": "Poster generated for category 4. Exact repository logo PNG was fetched/read but not applied as a byte-identical code overlay. G4 different-type alternative, panel-08 weight/rating compliance, complete G1–G19 audit and pixel comparison to master were not verified. Category consumed; next_category_to_select advanced to 5."
+    "note": "Poster generated for category 4. Exact repository logo PNG was fetched/read but not applied as a byte-identical code overlay. G4 different-type alternative, panel-08 weight/rating compliance, complete G1–G19 audit and pixel comparison to master were not verified. Category consumed; next_category_to_select advanced to 5. Poster text correction needed: panel 04 says 'Major name change'; the official Tatkaal exclusion page says 'Any change in name'. Replace with 'Any name change' before treating the poster as final QA-complete. Exact repository logo overlay, G4 different-type alternative, panel-08 weighted ratings, and full G1–G19/pixel QA also remain unverified.",
+    "correction_needed": "Poster text correction needed: panel 04 says 'Major name change'; the official Tatkaal exclusion page says 'Any change in name'. Replace with 'Any name change' before treating the poster as final QA-complete. Exact repository logo overlay, G4 different-type alternative, panel-08 weighted ratings, and full G1–G19/pixel QA also remain unverified."
   },
   "state_note": "Latest manual trigger on 2026-12-04: category 4 (Tax, Documents & Legal) poster generated for Indian Passport Re-issue — Adult, 36-page ordinary booklet (Normal/Tatkaal; Passports (Amendment) Rules, 2026). Category turn consumed; next_category_to_select is 5. Poster QA remains incomplete because exact repository-logo overlay, G4 different-type alternative, panel-08 weight/rating compliance and full G1–G19/pixel QA were not verified.",
   "fallback_policy_version": "1.0",
@@ -325,12 +326,13 @@
       "retries_and_searches": "Read the complete current job instructions and rotation state, retrieved the exact GitHub PNG payload, opened 12+ source pages and reviewed MEA, Gazette, Lok Sabha, Passport Seva, PIB and independent publisher sources.",
       "fallback_level": "Generated a 4:5 nine-panel poster from verified 2026 passport fee and service data. Used documented Normal/Tatkaal and 36/60-page fee alternatives; no different-type alternative was verified.",
       "selected_subject": "Indian Passport Re-issue — Adult, 36-page ordinary booklet (Normal/Tatkaal; Passports (Amendment) Rules, 2026)",
-      "remaining_limitation": "The generated logo rendering is not verified as the exact repository PNG overlay. G4, panel-08 weighted ratings, complete G1–G19 table, and side-by-side master-reference pixel QA remain incomplete.",
+      "remaining_limitation": "The generated logo rendering is not verified as the exact repository PNG overlay. G4, panel-08 weighted ratings, complete G1–G19 table, and side-by-side master-reference pixel QA remain incomplete. Panel 04 wording correction required: replace 'Major name change' with the official wording 'Any change in name'.",
       "poster_generated": true,
       "qa_complete": false,
       "delivery_complete": true,
       "rotation_advanced": true,
-      "deliverable_status": "Poster generated and delivered with caption and alt text; incomplete QA disclosed; category 4 consumed and next_category_to_select set to 5."
+      "deliverable_status": "Poster generated and delivered with caption and alt text; incomplete QA disclosed; category 4 consumed and next_category_to_select set to 5.",
+      "correction_needed": "Panel 04: change 'Major name change' to 'Any name change' to match the Passport Seva Tatkaal exclusion page."
     }
   ],
   "generated_subjects": [
