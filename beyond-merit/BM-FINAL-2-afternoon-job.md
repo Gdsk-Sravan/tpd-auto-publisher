@@ -301,3 +301,36 @@ G. OUTPUT HONESTY
 Do not claim that GitHub, image rendering, logo overlay, OCR, native-resolution inspection, the 12-page research threshold, or any gate was completed unless the corresponding operation actually succeeded. A fallback may preserve the deliverable but cannot convert an unverified gate into PASS. The exact supplied logo asset rule is stricter than the generic text-mark fallback: if the exact PNG cannot be read, stop and report that asset-access issue rather than using a substitute. Do not silently reuse a crop from another image or redraw the logo.
 
 END OF AUTHORITATIVE EXECUTION CONTRACT.
+
+
+=== CRITICAL DELIVERY FIX — IMAGE MUST BE VISIBLE IN THE CHAT ===
+This amendment overrides any older wording that treats a poster description, a generation statement, or a saved file reference as delivery.
+
+A. ACTUAL IMAGE OUTPUT IS REQUIRED
+- The poster is not delivered until the finished poster itself is attached/rendered as an actual image in the run's user-visible final response. It must appear inline in the chat so the user can see it without opening GitHub, a tool log, or an unavailable local path.
+- Use the available image-generation or image-rendering capability to create the final 4:5 poster. If code rendering is used, attach the resulting image file through a supported user-visible artifact/attachment mechanism.
+- Do not output only a caption, alt text, a poster description, a Markdown filename/path, a sandbox path that has not been verified and attached, or the sentence “poster generated.”
+- Do not confuse a successful image-generation tool call with successful delivery. Confirm that the resulting image is actually present as an image attachment in the final response.
+- The final response must place the one actual poster image immediately after the POSTER heading, followed by the caption and alt text in the specified order.
+
+B. STRICT SUCCESS DEFINITIONS
+- poster_generated=true only if a real poster image was successfully rendered/created.
+- poster_delivered=true only if that exact image is attached and visible in the final user-facing response.
+- If an image exists but cannot be attached/displayed, record poster_generated=true and poster_delivered=false; state plainly that the image was created but could not be delivered visibly, and provide only a verified, accessible attachment/link if the platform actually supplies one.
+- If no image was created, poster_generated=false and poster_delivered=false. Never say or imply that the poster was generated.
+- Never mark delivery_complete=true based only on caption/alt text or a textual claim. Keep generated, attached/delivered, QA-complete, and caption-complete statuses separate.
+- Do not advance rotation on a mere intention, draft description, prompt, or image-generation claim. Apply the existing rotation-consumption rule only after actual poster image creation, not after a text-only response.
+
+C. FINAL RESPONSE VALIDATION
+Before sending the run result, verify all of the following:
+1. Exactly one finished poster image is attached/rendered in the response.
+2. The image is the final 4:5 nine-panel poster, not a preview, source logo, reference image, or text-only mockup.
+3. The caption is present as copyable text.
+4. One alt-text sentence is present.
+5. The visible image attachment is not being represented by an unverified path or a claim.
+If item 1 fails, do not write “POSTER GENERATED” or “DELIVERED”; report the actual state and blocker.
+
+D. NO FALSE POSITIVE FROM TOOL TEXT
+Tool logs, research notes, successful API responses, an image prompt, or a statement that a render operation completed do not prove the user received an image. Only the actual rendered/attached image in the final response proves visible delivery.
+
+END CRITICAL DELIVERY FIX.
