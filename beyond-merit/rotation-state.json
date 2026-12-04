@@ -7,14 +7,22 @@
     "review_title_format": "Brand + exact product/plan/model + review type"
   },
   "rotation": {
-    "last_completed_category": 1,
-    "next_category_to_select": 8,
-    "last_generated_category": 7,
+    "last_completed_category": 0,
+    "next_category_to_select": 1,
+    "last_generated_category": null,
     "last_generated_subject": "Minimalist Multi-Vitamin SPF 50 Sunscreen — 50 g",
     "last_generated_date": "2026-12-04",
     "requested_category_override": null,
-    "category_lock_note": "Category 7 poster image generated on 2026-12-04 for Minimalist Multi-Vitamin SPF 50 Sunscreen — 50 g; next normal run must use category 8 (Home, Furniture & Real Estate).",
-    "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)"
+    "category_lock_note": "One-time rotation reset requested by the user on 2026-12-04. Restart normal category sequence at category 1. Historical generated/attempted subjects, brands, cooldowns and duplicate-protection records are intentionally preserved because prior images were not published; do not erase history or repeat blocked subjects.",
+    "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)",
+    "rotation_reset": {
+      "date": "2026-12-04",
+      "type": "one_time_restart",
+      "next_category": 1,
+      "reason": "User reports many posters were generated but none were published because of image-delivery issues.",
+      "history_preserved": true,
+      "duplicate_protection_preserved": true
+    }
   },
   "recent_subjects": [
     {
@@ -266,7 +274,7 @@
     "rotation_advanced": true,
     "correction_needed": "Correct listed official-site price from ₹379/₹7.58 per g to ₹359/₹7.18 per g based on the official product page opened during this run; complete remaining G1–G19 and 25-fact audit before publication."
   },
-  "state_note": "Latest manual trigger on 2026-12-04: category 6 (Home Appliances & Electronics) poster generated for LG FHB1208Z4M 8 kg Front-Load Washing Machine. Category turn consumed; next_category_to_select is 7. QA incomplete due to an incorrect illustrative electricity-cost calculation and unsupported numeric panel-08 scores; exact logo pixel overlay and full G1–G19 audit not verified. Do not publish until corrected.",
+  "state_note": "One-time rotation reset on 2026-12-04 at the user's request. Start the next normal run from category 1 (Banking & Credit). Preserve all prior generated/attempted subject and brand history and cooldowns; previous images were not published, but do not repeat blocked subjects. Continue sequentially from category 1 after each successfully generated poster.",
   "fallback_policy_version": "1.0",
   "fallback_policy": {
     "principle": "Deliver one poster, caption and alt text where technically possible; fallback may change research route or implementation but never factual integrity, locked 4:5 layout, exact logo requirement, or QA honesty.",
@@ -580,7 +588,7 @@
     "read_all_canonical_files_before_each_run": true,
     "live_state_is_authoritative_over_prompt_placeholders": true,
     "next_category_field": "rotation.next_category_to_select",
-    "normal_next_category_current_value": 7,
+    "normal_next_category_current_value": 1,
     "poster_generation_consumes_subject_permanently": true,
     "advance_category_immediately_after_poster_generation_even_if_incomplete": true,
     "do_not_advance_if_no_poster_generated": true,
