@@ -8,12 +8,12 @@
   },
   "rotation": {
     "last_completed_category": 1,
-    "next_category_to_select": 4,
-    "last_generated_category": 3,
-    "last_generated_subject": "Parag Parikh Flexi Cap Fund — Direct Plan, Growth Option",
+    "next_category_to_select": 5,
+    "last_generated_category": 4,
+    "last_generated_subject": "Indian Passport Re-issue — Adult, 36-page ordinary booklet (Normal/Tatkaal; Passports (Amendment) Rules, 2026)",
     "last_generated_date": "2026-12-04",
     "requested_category_override": null,
-    "category_lock_note": "Category 3 poster image generated on 2026-12-04; next normal run must use category 4 (Tax, Documents & Legal).",
+    "category_lock_note": "Category 4 poster image generated on 2026-12-04; next normal run must use category 5 (Mobiles & Gadgets).",
     "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)"
   },
   "recent_subjects": [
@@ -107,6 +107,17 @@
       "status": "attempted_not_confirmed_complete",
       "cooldown_until": "2027-03-03",
       "note": "Poster generated after trigger, but required research/QA and exact master-layout compliance were not completed; do not count as completed review."
+    },
+    {
+      "review_title": "Indian Passport Re-issue — Adult, 36-page ordinary booklet (Normal/Tatkaal; Passports (Amendment) Rules, 2026) — Government Document Review",
+      "subject": "Indian Passport Re-issue — Adult, 36-page ordinary booklet (Normal/Tatkaal; Passports (Amendment) Rules, 2026)",
+      "brand": "Passport Seva / Ministry of External Affairs",
+      "category": 4,
+      "subtype": "government document",
+      "date": "2026-12-04",
+      "status": "poster_generated_incomplete_logo_and_full_gate_audit_not_verified",
+      "cooldown_until": "2027-03-04",
+      "note": "One 4:5 poster generated and caption/alt text prepared. Research used the July 2026 MEA Citizen's Charter, G.S.R. 516(E), Lok Sabha Committee on External Affairs 2025-26 report, RPO Hyderabad 2025 data, Lok Sabha issuance-time tables, PIB and independent reporting. Exact repository PNG was fetched/read from GitHub but was not applied as a byte-identical post-render overlay; G4 different-type alternative and complete G1–G19/pixel QA remain incomplete. Category turn consumed immediately."
     }
   ],
   "recent_brands": [
@@ -163,18 +174,25 @@
       "date": "2026-12-03",
       "status": "attempted",
       "cooldown_until": "2026-12-17"
+    },
+    {
+      "brand": "Passport Seva / Ministry of External Affairs",
+      "date": "2026-12-04",
+      "status": "poster_generated_incomplete",
+      "cooldown_until": "2026-12-18"
     }
   ],
   "last_attempt": {
-    "subject": "Parag Parikh Flexi Cap Fund — Direct Plan, Growth Option",
-    "review_title": "Parag Parikh Flexi Cap Fund — Direct Plan, Growth Option — Mutual Fund Review",
-    "brand": "PPFAS Mutual Fund",
-    "category": 3,
+    "subject": "Indian Passport Re-issue — Adult, 36-page ordinary booklet (Normal/Tatkaal; Passports (Amendment) Rules, 2026)",
+    "review_title": "Indian Passport Re-issue — Adult, 36-page ordinary booklet (Normal/Tatkaal; Passports (Amendment) Rules, 2026) — Government Document Review",
+    "brand": "Passport Seva / Ministry of External Affairs",
+    "category": 4,
+    "subtype": "government document",
     "date": "2026-12-04",
-    "status": "poster_generated_incomplete_logo_overlay_and_full_gate_audit_not_verified",
-    "note": "Poster image generated; category turn consumed and next_category_to_select advanced to 4. Exact logo overlay was not verified as byte-identical, and full QA gate completion is not claimed."
+    "status": "poster_generated_incomplete_logo_and_full_gate_audit_not_verified",
+    "note": "Poster generated for category 4. Exact repository logo PNG was fetched/read but not applied as a byte-identical code overlay. G4 different-type alternative, panel-08 weight/rating compliance, complete G1–G19 audit and pixel comparison to master were not verified. Category consumed; next_category_to_select advanced to 5."
   },
-  "state_note": "Latest manual trigger on 2026-12-04: category 3 (Investing & Wealth) poster generated for Parag Parikh Flexi Cap Fund — Direct Plan, Growth Option. Category turn consumed; next_category_to_select is 4. Poster QA remains incomplete because byte-identical logo overlay and full G1–G19 audit were not verified.",
+  "state_note": "Latest manual trigger on 2026-12-04: category 4 (Tax, Documents & Legal) poster generated for Indian Passport Re-issue — Adult, 36-page ordinary booklet (Normal/Tatkaal; Passports (Amendment) Rules, 2026). Category turn consumed; next_category_to_select is 5. Poster QA remains incomplete because exact repository-logo overlay, G4 different-type alternative, panel-08 weight/rating compliance and full G1–G19/pixel QA were not verified.",
   "fallback_policy_version": "1.0",
   "fallback_policy": {
     "principle": "Deliver one poster, caption and alt text where technically possible; fallback may change research route or implementation but never factual integrity, locked 4:5 layout, exact logo requirement, or QA honesty.",
@@ -300,6 +318,19 @@
       "selected_subject": "IDFC FIRST Bank Savings Account — ₹10,000 AMB variant",
       "remaining_limitation": "Logo crop is visually preserved from the approved master reference but is not byte-identical to the repository PNG. Hero is a labelled illustrative vector, not a live bank-app screenshot. App rating is app-wide; IDFC-specific RBI complaint rate was not measured.",
       "deliverable_status": "Category 1 completed with documented fallbacks; poster, caption, alt text and QA delivered; rotation advanced to category 2."
+    },
+    {
+      "date": "2026-12-04",
+      "failed_gate_or_tool": "Exact repository logo was retrieved/read but not applied byte-identically as a post-render overlay; G4 different-type alternative and complete panel QA not completed.",
+      "retries_and_searches": "Read the complete current job instructions and rotation state, retrieved the exact GitHub PNG payload, opened 12+ source pages and reviewed MEA, Gazette, Lok Sabha, Passport Seva, PIB and independent publisher sources.",
+      "fallback_level": "Generated a 4:5 nine-panel poster from verified 2026 passport fee and service data. Used documented Normal/Tatkaal and 36/60-page fee alternatives; no different-type alternative was verified.",
+      "selected_subject": "Indian Passport Re-issue — Adult, 36-page ordinary booklet (Normal/Tatkaal; Passports (Amendment) Rules, 2026)",
+      "remaining_limitation": "The generated logo rendering is not verified as the exact repository PNG overlay. G4, panel-08 weighted ratings, complete G1–G19 table, and side-by-side master-reference pixel QA remain incomplete.",
+      "poster_generated": true,
+      "qa_complete": false,
+      "delivery_complete": true,
+      "rotation_advanced": true,
+      "deliverable_status": "Poster generated and delivered with caption and alt text; incomplete QA disclosed; category 4 consumed and next_category_to_select set to 5."
     }
   ],
   "generated_subjects": [
@@ -366,6 +397,14 @@
       "date": "2026-12-04",
       "status": "poster_generated_incomplete_logo_overlay_and_full_gate_audit_not_verified",
       "permanent_no_repeat": true
+    },
+    {
+      "subject": "Indian Passport Re-issue — Adult, 36-page ordinary booklet (Normal/Tatkaal; Passports (Amendment) Rules, 2026)",
+      "brand": "Passport Seva / Ministry of External Affairs",
+      "category": 4,
+      "date": "2026-12-04",
+      "status": "poster_generated_incomplete_logo_and_full_gate_audit_not_verified",
+      "permanent_no_repeat": true
     }
   ],
   "job_execution_contract": {
@@ -396,6 +435,14 @@
       "brand": "Care Health Insurance",
       "date": "2026-12-04",
       "status": "attempted_incomplete_no_poster"
+    },
+    {
+      "category": 4,
+      "subtype": "government document",
+      "subject": "Indian Passport Re-issue — Adult, 36-page ordinary booklet (Normal/Tatkaal; Passports (Amendment) Rules, 2026)",
+      "brand": "Passport Seva / Ministry of External Affairs",
+      "date": "2026-12-04",
+      "status": "poster_generated_incomplete"
     }
   ]
 }
