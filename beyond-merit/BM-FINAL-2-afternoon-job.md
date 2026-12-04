@@ -498,3 +498,18 @@ Record all of the following against the actual final raster:
 Any FAIL must be corrected before delivery. Never mark PASS without inspecting the final raster. Do not advance rotation unless an actual poster image was generated, following the existing rotation contract.
 
 END EXECUTION-LEVEL VISUAL ENFORCEMENT.
+
+
+=== FINAL VISUAL BASELINE LOCK — 2026-12-04 (USER APPROVED; HIGHEST PRIORITY) ===
+The user has explicitly approved the current afternoon poster output and instructed that it must remain exactly the standard for every future run. Treat that currently approved output as the frozen visual baseline.
+
+1. NO MORE DESIGN CHANGES. Do not redesign, reinterpret, experiment with, optimize, simplify, embellish, or otherwise change the approved visual look. Do not add new design concepts or revise the layout merely because an older section, checklist, model preference, or automation prompt suggests doing so.
+2. REPRODUCE THE APPROVED LOOK. Every future afternoon poster must follow the same approved overall visual language, composition, hierarchy, density, balance, color treatment, image/icon/chart treatment, brand placement, and finish as the currently approved output. Subject-specific content and evidence may change; the visual system must not.
+3. CONTENT MAY ADAPT, DESIGN MAY NOT. Change only the subject-specific facts, images, charts, comparisons, icons and labels needed to represent the selected subject accurately. Keep their visual treatment consistent with the approved baseline. Do not force a chart, icon, watermark treatment or visual element that makes the poster depart from the approved look.
+4. EXISTING QUALITY RULES REMAIN. Continue factual research, source verification, copy checks, legibility, and honest QA. This lock changes the design scope only; it does not waive factual accuracy or delivery requirements.
+5. ROTATION IS THE ONLY ROUTINE GITHUB MUTATION. After this lock is committed, do not edit this instruction file, the automation prompt, logo asset, or any other design/configuration file during ordinary runs. The only routine GitHub file allowed to change is beyond-merit/rotation-state.json, and only for genuine rotation/history/cooldown/status updates caused by a run. Preserve its schema and history. Do not change rotation when merely inspecting or configuring the job.
+6. NO SILENT BASELINE DRIFT. If the approved reference output is unavailable in a future execution context, do not invent a new look or claim an exact match. Use the closest already-established baseline available in the same job context and disclose the limitation; do not modify GitHub design instructions to compensate.
+
+This final lock supersedes all earlier conflicting visual redesign requests, visual reset proposals, hybrid-composition experiments, and visual enforcement amendments only where they would change the user-approved current appearance. The latest user-approved appearance is the authority.
+
+END FINAL VISUAL BASELINE LOCK.
