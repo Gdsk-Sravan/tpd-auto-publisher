@@ -12,9 +12,21 @@
     "last_generated_category": 1,
     "last_generated_subject": "IDFC FIRST Bank Savings Account — ₹10,000 AMB variant",
     "last_generated_date": "2026-12-04",
-    "requested_category_override": null
+    "requested_category_override": null,
+    "category_lock_note": "HARD LOCK: next run must use category 2 (Insurance). Do not select category 10 or any other category unless the user explicitly names a category/subject.",
+    "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)"
   },
   "recent_subjects": [
+    {
+      "review_title": "MAGGI product — exact variant not captured (user-reported prior run)",
+      "subject": "MAGGI product (exact variant not captured)",
+      "brand": "MAGGI / Nestlé India",
+      "category": 10,
+      "date": "2026-12-03",
+      "status": "user_reported_attempt_not_independently_verified",
+      "cooldown_until": "2027-03-03",
+      "note": "User reports a Maggi subject was generated in the prior evening run. Exact product variant and deliverable status were not present in the retrieved GitHub state; conservatively block the Maggi subject/brand from reuse."
+    },
     {
       "review_title": "IDFC FIRST Bank Savings Account (₹10,000 AMB variant) — Savings Account Review",
       "subject": "IDFC FIRST Bank Savings Account — ₹10,000 AMB variant",
@@ -68,6 +80,12 @@
   ],
   "recent_brands": [
     {
+      "brand": "MAGGI / Nestlé India",
+      "date": "2026-12-03",
+      "status": "user_reported_attempt",
+      "cooldown_until": "2026-12-17"
+    },
+    {
       "brand": "IDFC FIRST Bank",
       "date": "2026-12-04",
       "status": "completed_with_fallback",
@@ -107,7 +125,7 @@
     "status": "completed_with_fallback",
     "note": "Category 1 completed. Three cooldown-eligible candidates screened: IDFC FIRST Savings Account ₹10K AMB, AU Digital Savings Account, Kotak811 Full KYC. Selected IDFC FIRST. C1 level 4 used sector-level RBI complaint data plus Google Play app rating; no individual reviews were read. Poster copy 226 words; full caption, alt text and QA delivered. Master layout dimensions/structure followed; repository logo bytes could not be materialized, so a pixel-preserved crop from the approved master reference was used; vector hero fallback labelled."
   },
-  "state_note": "Poster generation consumes a subject permanently and advances next_category_to_select, even when QA is incomplete. Generated subjects must never be repeated; completion status is tracked separately.",
+  "state_note": "Poster generation consumes a subject permanently and advances next_category_to_select, even when QA is incomplete. Generated subjects must never be repeated; completion status is tracked separately. HARD ROTATION GUARD: At the start of every run, read next_category_to_select and select only that category. A category change is permitted only when the user explicitly names a different category or subject. Never infer a category from the previous poster, trend, brand, or convenience. If category selection does not equal next_category_to_select, stop before research and correct it. Only advance after the selected category's deliverables and QA are complete; attempted/incomplete runs do not advance completed rotation.",
   "fallback_policy_version": "1.0",
   "fallback_policy": {
     "principle": "Always deliver one poster, caption, and alt text; fallback changes route/scope, never factual integrity or locked layout.",
@@ -136,6 +154,15 @@
     ]
   },
   "fallback_log": [
+    {
+      "date": "2026-12-04",
+      "failed_gate_or_tool": "Category rotation guard was not enforced; YiPPee! was selected from category 10 despite category 2 being next.",
+      "retries_and_searches": "Read current rotation-state.json and BM-FINAL-2-afternoon-job.md from GitHub; compared next_category_to_select with recorded generated subjects.",
+      "fallback_level": "State correction and hard category-lock instruction.",
+      "selected_subject": "Sunfeast YiPPee! Magic Masala Instant Noodles, 280 g family pack",
+      "remaining_limitation": "Prior Maggi product variant is not captured in GitHub; user-reported run is conservatively logged with variant unknown.",
+      "deliverable_status": "Rotation defect confirmed. Next category remains 2 (Insurance); out-of-sequence consumer-category subjects remain blocked."
+    },
     {
       "date": "2026-12-03",
       "failed_gate_or_tool": "Full research/QA and exact locked-layout rendering not completed",
@@ -174,6 +201,14 @@
     }
   ],
   "generated_subjects": [
+    {
+      "subject": "MAGGI product (exact variant not captured)",
+      "brand": "MAGGI / Nestlé India",
+      "category": 10,
+      "date": "2026-12-03",
+      "status": "user_reported_prior_generation_variant_unverified",
+      "permanent_no_repeat": true
+    },
     {
       "subject": "SBI Basic Savings Bank Deposit Account",
       "brand": "SBI",
