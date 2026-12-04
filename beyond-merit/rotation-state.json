@@ -7,14 +7,24 @@
     "review_title_format": "Brand + exact product/plan/model + review type"
   },
   "rotation": {
-    "last_completed_category": null,
-    "next_category_to_select": 1,
-    "last_generated_category": 10,
-    "last_generated_subject": "Sunfeast YiPPee! Magic Masala Instant Noodles, 280 g family pack",
+    "last_completed_category": 1,
+    "next_category_to_select": 2,
+    "last_generated_category": 1,
+    "last_generated_subject": "IDFC FIRST Bank Savings Account — ₹10,000 AMB variant",
     "last_generated_date": "2026-12-04",
     "requested_category_override": null
   },
   "recent_subjects": [
+    {
+      "review_title": "IDFC FIRST Bank Savings Account (₹10,000 AMB variant) — Savings Account Review",
+      "subject": "IDFC FIRST Bank Savings Account — ₹10,000 AMB variant",
+      "brand": "IDFC FIRST Bank",
+      "category": 1,
+      "date": "2026-12-04",
+      "status": "completed_with_fallback",
+      "cooldown_until": "2027-03-04",
+      "note": "Poster, caption, alt text and QA delivered. Pixel-preserved logo crop from approved master reference used because repository logo bytes could not be materialized; vector account illustration fallback is labelled."
+    },
     {
       "review_title": "Sunfeast YiPPee! Magic Masala Instant Noodles, 280 g family pack — Packaged Food Review",
       "subject": "Sunfeast YiPPee! Magic Masala Instant Noodles, 280 g family pack",
@@ -58,6 +68,12 @@
   ],
   "recent_brands": [
     {
+      "brand": "IDFC FIRST Bank",
+      "date": "2026-12-04",
+      "status": "completed_with_fallback",
+      "cooldown_until": "2026-12-18"
+    },
+    {
       "brand": "Sunfeast YiPPee!",
       "date": "2026-12-04",
       "status": "attempted",
@@ -83,13 +99,13 @@
     }
   ],
   "last_attempt": {
-    "subject": "Sunfeast YiPPee! Magic Masala Instant Noodles, 280 g family pack",
-    "review_title": "Sunfeast YiPPee! Magic Masala Instant Noodles, 280 g family pack — Packaged Food Review",
-    "brand": "Sunfeast YiPPee!",
-    "category": 10,
+    "subject": "IDFC FIRST Bank Savings Account — ₹10,000 AMB variant",
+    "review_title": "IDFC FIRST Bank Savings Account (₹10,000 AMB variant) — Savings Account Review",
+    "brand": "IDFC FIRST Bank",
+    "category": 1,
     "date": "2026-12-04",
-    "status": "attempted_not_confirmed_complete",
-    "note": "One-run category-10 override consumed. Poster and caption delivered; C1 used independent-test fallback, C2 independent lab test, C3 retailer snapshot cross-checked. FoSCoS licence verification and pixel-level master-layout match not confirmed; completed-category rotation not advanced."
+    "status": "completed_with_fallback",
+    "note": "Category 1 completed. Three cooldown-eligible candidates screened: IDFC FIRST Savings Account ₹10K AMB, AU Digital Savings Account, Kotak811 Full KYC. Selected IDFC FIRST. C1 level 4 used sector-level RBI complaint data plus Google Play app rating; no individual reviews were read. Poster copy 226 words; full caption, alt text and QA delivered. Master layout dimensions/structure followed; repository logo bytes could not be materialized, so a pixel-preserved crop from the approved master reference was used; vector hero fallback labelled."
   },
   "state_note": "Poster generation consumes a subject permanently and advances next_category_to_select, even when QA is incomplete. Generated subjects must never be repeated; completion status is tracked separately.",
   "fallback_policy_version": "1.0",
@@ -146,6 +162,15 @@
       "selected_subject": "Sunfeast YiPPee! Magic Masala Instant Noodles, 280 g family pack",
       "remaining_limitation": "FSSAI licence number 10012031000312 was read from retailer listing but not independently checked on FoSCoS; poster structure and W1-W6 marks applied, but exact pixel-for-pixel match to the master reference was not verified. No 30-review sentiment analysis was performed; only retailer aggregate ratings were shown.",
       "deliverable_status": "One 4:5 poster and copy-paste caption/alt text prepared; attempt logged as incomplete; subject permanently marked used."
+    },
+    {
+      "date": "2026-12-04",
+      "failed_gate_or_tool": "Repository logo PNG could not be materialized into the compositor; ImageGen failed after three attempts.",
+      "retries_and_searches": "Three cooldown-eligible category-1 subjects screened; 12+ relevant pages opened; official IDFC FIRST, AU, Kotak, RBI, DICGC and Google Play sources checked.",
+      "fallback_level": "C1 level 4 sector-level RBI complaint data plus app-store rating; pixel-preserved master-reference logo crop; vector account illustration; 226-word panel copy.",
+      "selected_subject": "IDFC FIRST Bank Savings Account — ₹10,000 AMB variant",
+      "remaining_limitation": "Logo crop is visually preserved from the approved master reference but is not byte-identical to the repository PNG. Hero is a labelled illustrative vector, not a live bank-app screenshot. App rating is app-wide; IDFC-specific RBI complaint rate was not measured.",
+      "deliverable_status": "Category 1 completed with documented fallbacks; poster, caption, alt text and QA delivered; rotation advanced to category 2."
     }
   ],
   "generated_subjects": [
@@ -179,6 +204,14 @@
       "category": 10,
       "date": "2026-12-04",
       "status": "poster_generated_incomplete",
+      "permanent_no_repeat": true
+    },
+    {
+      "subject": "IDFC FIRST Bank Savings Account — ₹10,000 AMB variant",
+      "brand": "IDFC FIRST Bank",
+      "category": 1,
+      "date": "2026-12-04",
+      "status": "poster_and_caption_delivered_with_documented_fallback",
       "permanent_no_repeat": true
     }
   ]
