@@ -231,3 +231,56 @@ Maintain separate fields for content/QA completion and rotation consumption. las
 - The user identified the exact logo asset filename as `IMG_20261203_175755.png`. Locate and use this exact file from the repository on every run; do not substitute another logo. If the file cannot be found/read, stop and report the asset access issue rather than generating a text-only or approximate watermark.
 
 - Canonical repository path for the exact logo asset: `beyond-merit/IMG_20261203_175755.png`. Keep this path as the source of truth; no rename is needed unless a future repository change explicitly moves the file. Always use this exact asset.
+
+
+=== 19. AUTHORITATIVE GITHUB EXECUTION CONTRACT — FINAL OVERRIDE ===
+This section is the final operational authority for every manual trigger and scheduled afternoon run. If any earlier paragraph in this document conflicts with this section or with the live state file, follow this section. Do not delete or ignore the detailed research, QA, content, fallback, visual-lock, category-guide, or watermark requirements above; this section tells the runner how to load and apply them correctly.
+
+A. CANONICAL FILES — REQUIRED READ BEFORE EVERY RUN
+Repository: Gdsk-Sravan/tpd-auto-publisher
+Canonical folder: beyond-merit/
+1. Job rules: beyond-merit/BM-FINAL-2-afternoon-job.md (this file).
+2. Persistent state: beyond-merit/rotation-state.json.
+3. Exact logo asset: beyond-merit/IMG_20261203_175755.png.
+Read the current versions from the connected GitHub repository at the start of every run. Do not search for a similarly named repository, use a stale conversation copy, rely on memory, or infer file contents. The job rules define the workflow; rotation-state.json defines live rotation, used subjects, cooldowns, and run history; the PNG is the only approved logo source. If a required read fails, retry using the GitHub repository/path, disclose the access failure, and do not claim the file was read.
+
+B. LIVE STATE OVERRIDES EMBEDDED PLACEHOLDERS
+The STATE block in section 3 is a legacy template only. Square-bracket placeholders there are NOT permission to reset rotation or start at category 1. Never use that template as live state. The live values in rotation-state.json are authoritative. Parse and validate:
+- rotation.next_category_to_select;
+- rotation.last_completed_category;
+- rotation.last_generated_category / last_generated_subject / last_generated_date;
+- recent_subjects and recent_brands;
+- generated_subjects (permanent no-repeat ledger);
+- last_attempt, fallback_log, and any subtype history.
+Before research, print the expected next category from the JSON, selected category, and ROTATION CHECK. For a normal run, selected category MUST equal next_category_to_select. An explicit user-requested category/subject is the only override; record it in requested_category_override and explain that it is an override. Never silently override the rotation.
+
+C. RESOLVE THE ROTATION RULE CONFLICT
+The generated-poster consumption rule in section 18 is authoritative over older completion-based wording in sections 3, 14, and 15 and over the legacy state_note/fallback_policy wording. A subject enters generated_subjects permanently as soon as its poster image is generated; it must never be generated again. Immediately on poster generation, advance next_category_to_select to the next category (1–22, wrapping after 22), even if caption, research, QA, or other delivery components remain incomplete. Track poster generation, content completion, QA completion, and delivery completion separately. If no poster image was generated, do not advance the category; record the attempt and continue/fallback within the current category. last_completed_category remains a separate QA/completion field and must not control next_category_to_select. Never reverse or delay an already-consumed rotation turn because an output was incomplete.
+
+D. SUBJECT AND BRAND EXCLUSION
+Before selecting a subject, exclude:
+- every exact subject in generated_subjects, permanently, regardless of status;
+- subjects in recent_subjects within the 90-day cooldown, including attempts for which no poster was generated;
+- brands in recent_brands within the 14-day cooldown;
+- any additional subject/subtype restrictions in the category guide and state.
+A user-reported generation with unknown exact variant must be conservatively blocked at the known brand/product-family level until clarified or expired under the relevant brand cooldown; do not invent its variant. Do not choose a blocked candidate merely because it is easy to research. Follow the candidate ladder and fallback contract.
+
+E. EXECUTION SEQUENCE — DO NOT SKIP OR REORDER
+1. Read all three canonical files and validate the JSON.
+2. Resolve the category from next_category_to_select and print the rotation check.
+3. Build the eligible-subject list after permanent generated-subject, 90-day subject, 14-day brand, and subtype exclusions.
+4. Select one exact named subject and subtype; verify the exact identifier/variant and category guide.
+5. Perform the full live research requirements (12+ pages opened, 5+ independent publishers, 3+ independent measurement/primary datasets, at least 1 official source, fact sheet, calculations, alternatives, source dates, and all category evidence chains).
+6. Complete the exact copy sheet, panel-fit table, G1–G19 gate table, score, footer, and final text scan. If a gate fails, perform its prescribed fresh searches and fallback. Never print PASS for an unchecked item.
+7. Create exactly one 4:5 poster matching the approved master reference. Do not confuse this afternoon-job format with a separate tall-poster/Reel workflow. Use the exact repository PNG logo as post-render overlay; apply required watermarks; verify the final visual and text against the copy sheet.
+8. Deliver in the exact order in section 1: one poster, one copy-paste caption, one alt-text sentence, sources/date checked, log entry, any correction note, and one-line QA score. Do not publish or schedule externally.
+9. Update rotation-state.json with the actual outcome. If a poster was generated, immediately consume the category turn and add the subject to generated_subjects even when incomplete. Update recent_subjects/recent_brands and fallback_log; keep attempted, generated, QA-complete, and delivered statuses distinct. Update last_completed_category only when the completion criteria are truly met.
+10. Verify the GitHub write succeeded before saying the state was updated. If write fails, say so plainly and provide the exact state change that remains pending; do not claim persistence.
+
+F. FIXED CURRENT STATE AT THE TIME THIS CONTRACT WAS ADDED
+The state file currently says next_category_to_select = 2. Therefore the next normal afternoon run is category 2 — Insurance. Category 1 is not the next normal run. The known generated/blocked subjects and brands in rotation-state.json must be excluded. This is a snapshot only; always reread the live JSON on future runs rather than hardcoding category 2.
+
+G. OUTPUT HONESTY
+Do not claim that GitHub, image rendering, logo overlay, OCR, native-resolution inspection, the 12-page research threshold, or any gate was completed unless the corresponding operation actually succeeded. A fallback may preserve the deliverable but cannot convert an unverified gate into PASS. The exact supplied logo asset rule is stricter than the generic text-mark fallback: if the exact PNG cannot be read, stop and report that asset-access issue rather than using a substitute. Do not silently reuse a crop from another image or redraw the logo.
+
+END OF AUTHORITATIVE EXECUTION CONTRACT.
