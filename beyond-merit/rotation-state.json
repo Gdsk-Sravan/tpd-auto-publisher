@@ -8,15 +8,26 @@
   },
   "rotation": {
     "last_completed_category": 1,
-    "next_category_to_select": 5,
-    "last_generated_category": 4,
-    "last_generated_subject": "Indian Passport Re-issue — Adult, 36-page ordinary booklet (Normal/Tatkaal; Passports (Amendment) Rules, 2026)",
+    "next_category_to_select": 6,
+    "last_generated_category": 5,
+    "last_generated_subject": "Samsung Galaxy S25 FE 5G — 8GB RAM / 128GB storage",
     "last_generated_date": "2026-12-04",
     "requested_category_override": null,
-    "category_lock_note": "Category 4 poster image generated on 2026-12-04; next normal run must use category 5 (Mobiles & Gadgets).",
+    "category_lock_note": "Category 5 poster image generated on 2026-12-04 for Samsung Galaxy S25 FE 5G — 8GB RAM / 128GB storage; next normal run must use category 6 (Home Appliances & Electronics).",
     "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)"
   },
   "recent_subjects": [
+    {
+      "review_title": "Samsung Galaxy S25 FE 5G — 8GB RAM / 128GB storage — Smartphone Review",
+      "subject": "Samsung Galaxy S25 FE 5G — 8GB RAM / 128GB storage",
+      "brand": "Samsung",
+      "category": 5,
+      "subtype": "smartphone",
+      "date": "2026-12-04",
+      "status": "poster_generated_caption_alt_text_delivered_QA_incomplete",
+      "cooldown_until": "2027-03-04",
+      "note": "One 4:5 nine-panel poster image generated and visibly delivered in chat. Research sources opened: Samsung official, OnePlus official, Google official, 91mobiles, Android Authority, TechRadar, PhoneArena, Gadgets360, Flipkart, TechCraze and others. Street price ₹46,339 Amazon snapshot (3 Dec 2026); 45W Samsung adapter ₹2,999 retailer snapshot. QA limitations: full 25-fact sheet and G1–G19 audit not completed; generated logo rendering not verified as byte-identical GitHub PNG; exact master-reference pixel comparison not completed. Do not mark QA-complete."
+    },
     {
       "review_title": "Parag Parikh Flexi Cap Fund — Direct Plan, Growth Option — Mutual Fund Review",
       "subject": "Parag Parikh Flexi Cap Fund — Direct Plan, Growth Option",
@@ -122,6 +133,12 @@
   ],
   "recent_brands": [
     {
+      "brand": "Samsung",
+      "date": "2026-12-04",
+      "status": "poster_generated_incomplete_QA",
+      "cooldown_until": "2026-12-18"
+    },
+    {
       "brand": "PPFAS Mutual Fund",
       "date": "2026-12-04",
       "status": "poster_generated_incomplete",
@@ -183,15 +200,20 @@
     }
   ],
   "last_attempt": {
-    "subject": "Indian Passport Re-issue — Adult, 36-page ordinary booklet (Normal/Tatkaal; Passports (Amendment) Rules, 2026)",
-    "review_title": "Indian Passport Re-issue — Adult, 36-page ordinary booklet (Normal/Tatkaal; Passports (Amendment) Rules, 2026) — Government Document Review",
-    "brand": "Passport Seva / Ministry of External Affairs",
-    "category": 4,
-    "subtype": "government document",
+    "subject": "Samsung Galaxy S25 FE 5G — 8GB RAM / 128GB storage",
+    "review_title": "Samsung Galaxy S25 FE 5G — 8GB RAM / 128GB storage — Smartphone Review",
+    "brand": "Samsung",
+    "category": 5,
+    "subtype": "smartphone",
     "date": "2026-12-04",
-    "status": "poster_generated_incomplete_logo_and_full_gate_audit_not_verified",
-    "note": "Poster generated for category 4. Exact repository logo PNG was fetched/read but not applied as a byte-identical code overlay. G4 different-type alternative, panel-08 weight/rating compliance, complete G1–G19 audit and pixel comparison to master were not verified. Category consumed; next_category_to_select advanced to 5. Poster text correction needed: panel 04 says 'Major name change'; the official Tatkaal exclusion page says 'Any change in name'. Replace with 'Any name change' before treating the poster as final QA-complete. Exact repository logo overlay, G4 different-type alternative, panel-08 weighted ratings, and full G1–G19/pixel QA also remain unverified.",
-    "correction_needed": "Poster text correction needed: panel 04 says 'Major name change'; the official Tatkaal exclusion page says 'Any change in name'. Replace with 'Any name change' before treating the poster as final QA-complete. Exact repository logo overlay, G4 different-type alternative, panel-08 weighted ratings, and full G1–G19/pixel QA also remain unverified."
+    "status": "poster_generated_delivered_QA_incomplete",
+    "note": "Poster image generated and visibly attached in chat; caption and alt text delivered. Research and evidence used independent testing from 91mobiles, PhoneArena, Android Authority, TechRadar and Gadgets360 plus Samsung, OnePlus and Google primary specifications/pricing. QA not complete: 25-fact ledger and full G1–G19 gate table not completed; exact GitHub logo PNG post-render overlay and side-by-side master-reference visual QA not verified. Category consumed immediately; next category is 6.",
+    "poster_generated": true,
+    "poster_delivered": true,
+    "qa_complete": false,
+    "delivery_complete": true,
+    "rotation_advanced": true,
+    "correction_needed": null
   },
   "state_note": "Latest manual trigger on 2026-12-04: category 4 (Tax, Documents & Legal) poster generated for Indian Passport Re-issue — Adult, 36-page ordinary booklet (Normal/Tatkaal; Passports (Amendment) Rules, 2026). Category turn consumed; next_category_to_select is 5. Poster QA remains incomplete because exact repository-logo overlay, G4 different-type alternative, panel-08 weight/rating compliance and full G1–G19/pixel QA were not verified.",
   "fallback_policy_version": "1.0",
@@ -226,6 +248,20 @@
     ]
   },
   "fallback_log": [
+    {
+      "date": "2026-12-04",
+      "failed_gate_or_tool": "Full G1–G19/25-fact QA and byte-identical repository logo overlay not verified.",
+      "retries_and_searches": "Read complete canonical job instructions, rotation state and exact logo PNG. Opened 12+ sources/pages: Samsung Newsroom and Samsung India product/pricing/support pages; OnePlus official specs; Google Pixel specs; 91mobiles, Android Authority, TechRadar, PhoneArena, Gadgets360, Flipkart and price trackers.",
+      "fallback_level": "C1 level 5 independent tests; C2 independent lab/reviewer tests; C3 official price page plus current retailer/price-tracker snapshots; C4 official variant specifications; C5 Samsung warranty/repair terms and reviewer-reported thermal/battery limits; C7 OnePlus 13R and Pixel 9a comparison alternatives.",
+      "selected_subject": "Samsung Galaxy S25 FE 5G — 8GB RAM / 128GB storage",
+      "remaining_limitation": "Generated image is visible in chat, but exact GitHub PNG byte-identical overlay and master-reference pixel comparison were not verified; full G1–G19 and complete 25-fact sheet not completed. No claim of QA-complete.",
+      "poster_generated": true,
+      "poster_delivered": true,
+      "qa_complete": false,
+      "delivery_complete": true,
+      "rotation_advanced": true,
+      "deliverable_status": "One 4:5 poster image, caption and alt text delivered in chat with QA limitations disclosed; category 5 consumed and next_category_to_select set to 6."
+    },
     {
       "date": "2026-12-04",
       "failed_gate_or_tool": "Exact logo overlay/pixel QA not verified after poster image generation; full gate table not completed in chat.",
@@ -406,6 +442,14 @@
       "category": 4,
       "date": "2026-12-04",
       "status": "poster_generated_incomplete_logo_and_full_gate_audit_not_verified",
+      "permanent_no_repeat": true
+    },
+    {
+      "subject": "Samsung Galaxy S25 FE 5G — 8GB RAM / 128GB storage",
+      "brand": "Samsung",
+      "category": 5,
+      "date": "2026-12-04",
+      "status": "poster_generated_delivered_with_disclosed_QA_and_logo_limitation",
       "permanent_no_repeat": true
     }
   ],
