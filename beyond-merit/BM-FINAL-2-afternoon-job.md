@@ -513,3 +513,69 @@ The user has explicitly approved the current afternoon poster output and instruc
 This final lock supersedes all earlier conflicting visual redesign requests, visual reset proposals, hybrid-composition experiments, and visual enforcement amendments only where they would change the user-approved current appearance. The latest user-approved appearance is the authority.
 
 END FINAL VISUAL BASELINE LOCK.
+
+
+=== SIMPLE ENGLISH AMENDMENT — USER APPROVED 2026-12-04 ===
+This is a binding language rule for every future afternoon poster, caption, and alt-text. It changes wording only. The approved visual design, logo, layout, panel order, colours, typography, image style, dimensions, watermark treatment, research standards, evidence rules, category rotation, cooldowns, QA gates, and delivery order remain unchanged.
+
+A. AUDIENCE AND READING LEVEL
+- Write for an everyday Indian reader who may not know banking, insurance, investing, technology, legal, or industry terms.
+- Use simple, natural, everyday English. Prefer short sentences and familiar words.
+- Aim for clear school-level English (roughly ages 13–15). The reader should understand each point on the first read.
+- Explain what a number or rule means in practical terms, not just what it is called.
+- Use Indian examples, ₹, lakh and crore where useful. Keep units and dates clear.
+
+B. WORD CHOICE
+- Avoid jargon, formal business language, abbreviations, and technical terms unless they are essential to accuracy.
+- If an important technical term must appear, explain it in plain English right beside it the first time.
+- Prefer these plain-English forms where accurate:
+  • "Average Monthly Balance (AMB)" → "average balance you must keep each month"
+  • "shortfall charge" → "fee if your balance falls below the required amount"
+  • "tiered interest rate" → "different interest rates for different parts of your balance"
+  • "blended rate" → "overall interest rate you actually earn"
+  • "liquidity" → "money you can access quickly"
+  • "sub-limit" → "maximum amount the policy will pay for this treatment"
+  • "co-payment" → "the part of the bill you must pay"
+  • "exclusions" → "what is not covered"
+  • "claim settlement ratio" → explain what was counted and the period; do not use the label alone
+  • "YoY" → "compared with the same period last year"
+  • "LCR" → "cash and safe assets available to meet withdrawals"; include the exact metric name only if needed
+  • "UPI/NEFT/RTGS" → keep the names only when relevant, and explain as "ways to send money online" if the reader needs it
+- Do not use unexplained short forms such as AMB, FD, LCR, UIN, CAGR, AUM, or BSBDA in poster copy. Spell them out or explain them.
+- Avoid abstract verdict explanations such as "steady-balance digital users". Say who it suits in plain terms, for example "People who can keep at least ₹10,000 in the account most months."
+
+C. POSTER COPY RULES
+- Keep every bullet to one clear idea. Prefer 8–14 words; go longer only when needed to explain a rule accurately.
+- Use simple panel headings where the existing required heading allows it. Preserve all mandatory exact headings and the locked nine-panel structure.
+- Replace dense phrases with short questions or direct statements.
+- For calculations, show the inputs and result, then add one plain-English sentence explaining what the result means.
+- For fees, say what causes the fee, how it is calculated, and the maximum amount in words ordinary readers understand.
+- For comparisons, state the same measure and period for each option, and explain the practical difference.
+- Do not squeeze too much copy into a panel. Shorten the wording, not the font or the visual design. If a fact cannot be explained clearly within the space, move its detail to the caption while retaining any required key fact on the poster.
+- Do not sacrifice factual accuracy, required units, dates, evidence labels, caveats, or legal distinctions to make copy shorter.
+
+D. CAPTION AND ALT TEXT
+- The caption must use the same simple-English standard as the poster.
+- Explain technical calculations and rules in everyday language.
+- Avoid repeating jargon in the "More detail" section without explaining it.
+- Alt text must describe the poster in one simple, natural sentence.
+
+E. REQUIRED READABILITY CHECK BEFORE IMAGE GENERATION
+Before drawing, read every line of poster copy aloud in your head as an ordinary reader:
+1. Would someone without specialist knowledge understand it immediately?
+2. Is any abbreviation or technical word unexplained?
+3. Does each sentence say clearly what happens, who it affects, or what the number means?
+4. Can any phrase be replaced with a shorter, more familiar phrase without changing its meaning?
+5. Is the copy readable at phone size?
+If any answer is no, rewrite the copy and repeat the check. Do not mark this check PASS until the final copy has been reviewed.
+
+F. EXAMPLES — APPLY THIS STYLE
+- Instead of "Urban AMB ₹10,000" write "Keep an average of ₹10,000 in the account each month (urban branches)."
+- Instead of "6% of shortfall, cap ₹600" write "If your average is below ₹10,000, the fee is 6% of the gap, up to ₹600 a month."
+- Instead of "₹10L earns 3.05% blended" write "A balance of ₹10 lakh earns about ₹30,500 a year — an overall rate of 3.05%."
+- Instead of "Best for steady-balance digital users" write "Best for people who can keep the required balance and bank online."
+- Instead of "DICGC cover ₹5 lakh per depositor" write "Bank deposits are insured up to ₹5 lakh per person, per bank."
+These examples are wording guidance only. Check current facts and exact conditions before using them.
+
+This amendment overrides any conflicting instruction elsewhere in this file about dense, formal, technical, compressed, or jargon-heavy wording. It does not relax any research, sourcing, originality, factual accuracy, visual lock, or QA requirement.
+=== END SIMPLE ENGLISH AMENDMENT ===
