@@ -1,27 +1,34 @@
 # Trial 01 — poster build log
 
-Status: **First poster draft rejected; corrected visual direction tested with a new art-direction mock. Full master rebuild still required.**  
-Workspace: `reel try/` only
+Status: **1080 × 6480 master rebuild created — draft for user review, not approved**  
+Workspace: `reel try/` only  
+Build date: 2026-12-04
 
-## Current state
-- Research claim ledger remains the content source of truth.
-- Eight-section story structure remains valid.
-- First 1080 × 6480 DICGC master was shown to the user and explicitly rejected for visual mismatch.
-- Previous self-awarded QA scores are withdrawn.
-- The corrected visual blueprint now treats the IKEA reference as the complete visual benchmark, not just a palette.
-- A new 1024 × 1536 image-generation art-direction mock was created on 2026-12-04. It is substantially closer to the IKEA reference: cinematic vault hero, large bright rounded panels, integrated photography, strong navy title bars, yellow callouts, process visuals and comparison sections.
-- The generated mock is **not a publishable poster**: it contains AI-rendered text and logo approximations, is not 1080 × 6480, and has not passed factual or brand QA. Use it only as a composition/style reference.
-- No Reel has been generated. The locked production `reels/` workflow and scheduled jobs remain untouched.
+## Current outputs
+- Master PNG: `trial01_dicgc_joint_account_master_rebuild_1080x6480.png`
+- Preview JPG: `trial01_dicgc_joint_account_master_rebuild_preview.jpg`
+- Verified master dimensions: **1080 × 6480 px**
+- The master is a continuous tall poster composition. No Reel/MP4 has been generated.
 
-## Specific failures in the first draft
-- Small, isolated photographs rather than large integrated photographic scenes.
-- Repetitive horizontal section headers and generic cards.
-- Too much unused white space and weak information density.
-- Basic diagrams rather than rich, detailed infographic illustrations.
-- The result read as a stack of slides, not a premium editorial infographic.
+## Visual benchmark and changes
+- The IKEA mattress-policy infographic remains the mandatory visual benchmark.
+- The first DICGC draft was explicitly rejected by the user and is not reused as a design standard.
+- Rebuilt the composition with a substantial cinematic vault hero, rich navy/yellow brushstroke accents, rounded light panels, bold navy section bars, large photo areas, visual comparison panels, process/aggregation diagram, checklist and final takeaway.
+- Uses the exact saved BEYOND MERIT circular logo asset for header/footer and subtle repeated watermarks.
+- The output is now a more photo-led editorial infographic, not the previous minimal stack of boxes.
 
-## Rebuild direction
-Follow `trial-01-visual-blueprint.md`. Match the IKEA reference and the new art-direction mock's visual density, while replacing all generated text and approximate logos with accurate typesetting and the exact saved BM logo artwork. Use distinct large photographs and meaningful visual devices throughout. Keep factual copy tied to the claim ledger.
+## Content and evidence controls
+- Claim wording follows `research/trial-01-claim-ledger.md`.
+- ₹5 lakh is presented as the maximum per depositor per insured bank, including principal and accrued interest.
+- Same holders in the same order are shown as aggregated.
+- A+B versus B+A is qualified as potentially a different capacity under DICGC rules.
+- No guaranteed additional cover or guaranteed payout is claimed.
+- Source footer names the DICGC FAQ, DICGC Guide to Deposit Insurance and RBI FAQ.
+- AI-generated scenes are illustrative artwork only, not authentic bank records, official DICGC/RBI logos, customer evidence or screenshots.
 
-## Approval gate
-The next full-height 1080px-wide master is a new draft. Do not call it final or approved. Show it for user inspection. Only create the scrolling Reel after the user explicitly approves that exact poster.
+## Remaining QA / user gate
+- This is a **draft**, not final or user-approved.
+- Preview inspection shows the main composition is coherent, but the user must inspect the full master and request any visual corrections.
+- No self-awarded visual benchmark score is recorded until the user reviews the output.
+- Do not generate the Reel until the user explicitly approves this exact master.
+- Keep all trial work in `reel try/`; do not edit the locked production `reels/` workflow or scheduled jobs.
