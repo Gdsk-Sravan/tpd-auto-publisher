@@ -91,3 +91,34 @@ Timings are a target storyboard. Adjust individual scene lengths slightly when r
 
 ## Promotion gate
 This is an experimental template only. Run three trial Reels, review the outputs and performance where available, then request explicit user approval before copying/adapting this standard into the locked production workflow.
+
+
+## Reference-video visual direction — user-approved (2026-12-04)
+The user supplied a 24-second BEYOND MERIT Reel (1080×1920, 30fps) as the visual-quality reference. Its visual language is now the mandatory creative benchmark for Reel Try. Do not interpret the approved eight-section storyboard as permission to make a plain stack of text boxes.
+
+### What to reproduce from the reference
+- A richly art-directed, premium vertical infographic with a continuous full-height composition and clear visual rhythm.
+- A strong top hero: subject-specific photo/illustration, prominent subject title, BEYOND MERIT logo, category/format marker and a striking hook.
+- Multiple distinct, relevant visual scenes throughout the Reel. Use subject/product photographs, realistic close-ups, contextual scenes, detailed illustrations and evidence visuals—not one reused hero image.
+- Section headers with strong iconography, gold accents, dark navy bars, crisp typography, rounded cards and varied light/dark content surfaces.
+- Visual explanations: step-by-step process illustrations, magnified details, labelled diagrams, comparison panels, visual checklists, badges, arrows and meaningful data graphics.
+- Use side-by-side comparison cards and large visual numbers when they clarify the discovery.
+- Give each section a distinct visual purpose while maintaining a coherent brand system. The viewer should feel they are moving through a designed editorial infographic, not reading a document.
+- Use the exact approved BEYOND MERIT logo asset and visible, repeated watermark treatment. The logo must not be approximated or redrawn.
+- Keep text concise and readable. Avoid large paragraphs, repetitive generic rounded boxes, empty blocks, plain bullet-only scenes and text dominating the composition.
+- Use authentic photos/screenshots/documents as evidence where available. Never fabricate evidence or present generated illustrative imagery as a real product, document, screenshot or customer.
+- Charts remain optional and evidence-led; visual storytelling can instead use photos, diagrams, annotated close-ups and comparisons.
+
+### Quality gate
+Before approving a Reel, compare its visual presentation with the supplied reference video:
+1. Does the opening look like a premium editorial cover rather than a text slide?
+2. Are there multiple distinct and relevant visual assets across the full Reel?
+3. Do the visuals explain the subject and discovery without requiring the viewer to read long text?
+4. Are process, comparison and evidence sections visually differentiated?
+5. Is the composition polished, dense enough to be interesting, but not cluttered?
+6. Is the exact logo and watermark treatment present?
+7. Does the final reveal have a strong visual moment?
+If these checks fail, redesign the visuals before delivery. Do not call a text-and-box prototype visually approved.
+
+### Trial 01 research correction / verification note
+The DICGC FAQ explicitly states that joint deposit accounts with the same holders in a different name order, or with a different group of holders, are treated as different capacities and can receive separate cover up to ₹5 lakh for each such joint account. Accounts with the same names in the same order are aggregated, including across branches. The ₹5 lakh limit is per depositor per bank and includes principal and interest. Do not simplify this to imply that merely rearranging names guarantees extra cover; the complete ownership pattern and official DICGC rules govern. Primary sources: DICGC FAQ (https://www.dicgc.org.in/FAQs), DICGC Guide to Deposit Insurance (https://www.dicgc.org.in/guide-to-deposit-insurance), RBI FAQ (https://www.rbi.org.in/commonman/english/Scripts/FAQs.aspx?Id=272).
