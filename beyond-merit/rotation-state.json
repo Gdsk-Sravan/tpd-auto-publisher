@@ -125,23 +125,23 @@
     "status": "completed_with_fallback",
     "note": "Category 1 completed. Three cooldown-eligible candidates screened: IDFC FIRST Savings Account ₹10K AMB, AU Digital Savings Account, Kotak811 Full KYC. Selected IDFC FIRST. C1 level 4 used sector-level RBI complaint data plus Google Play app rating; no individual reviews were read. Poster copy 226 words; full caption, alt text and QA delivered. Master layout dimensions/structure followed; repository logo bytes could not be materialized, so a pixel-preserved crop from the approved master reference was used; vector hero fallback labelled."
   },
-  "state_note": "AUTHORITATIVE ROTATION RULE: rotation.next_category_to_select controls the next normal run. As soon as a poster image is generated, permanently add the subject to generated_subjects and immediately advance next_category_to_select to the next category (1–22, wrap after 22), even if QA/caption/delivery is incomplete. If no poster image is generated, do not advance. last_completed_category is a separate completion/QA field and never controls next_category_to_select. This overrides older completion-based wording.",
+  "state_note": "AUTHORITATIVE: rotation.next_category_to_select alone controls the next normal category. Consume a category immediately after successful poster-image generation, even if caption/QA/delivery is incomplete; add generated subject permanently. If no poster image is generated, do not advance. last_completed_category is completion tracking only and never controls category selection. Explicit user-requested category/subject may override the normal category and must be recorded. Apply permanent generated_subjects exclusion, 90-day subject cooldown and 14-day brand cooldown. Never claim a GitHub update unless verified.",
   "fallback_policy_version": "1.0",
   "fallback_policy": {
-    "principle": "Always deliver one poster, caption, and alt text; fallback changes route/scope, never factual integrity or locked layout.",
+    "principle": "Deliver one poster, caption and alt text where technically possible; fallback may change research route or implementation but never factual integrity, locked 4:5 layout, exact logo requirement, or QA honesty.",
     "ladder": [
       "Retry failed tools/queries up to 3 times with materially different approaches; preserve completed work.",
-      "Try at least 3 cooldown-eligible named subjects in current category; then continue rotation/category order.",
+      "Try at least 3 cooldown-eligible named subjects in the current category before moving to a different subject or applying a documented user override.",
       "For evidence gaps, move from exact official primary source to official FAQ/regulator data, independent measurement/reputable analysis, second source, then alternate subject.",
       "For missing sentiment, use the prescribed non-review evidence chain; never invent review samples or sentiment.",
       "For missing measurements, use category-specific measured/outcome data fallbacks; specifications alone are not measurements.",
       "For cost/break-even gaps, complete C3 searches and use a transparent same-basis scenario from verified inputs; if impossible, change subject.",
       "For alternatives gaps, narrow to a defensible shared metric or change subject.",
       "For gate/space failures, revise, shorten and re-search; preserve all evidence and nine locked panels; change subject if necessary.",
-      "For image/text rendering failures, typeset exact copy in code over image/background or build locked 4:5 nine-panel vector poster.",
-      "For logo/watermark failures, use exact supplied logo or permitted BM | @beyondmerit text mark and apply overlays in code.",
-      "Disclose limitations in QA/caption, not as a reason to omit the poster. Never falsely mark checks PASS.",
-      "Track attempted, poster-generated, QA-complete and delivered statuses separately. Poster generation consumes the subject permanently and immediately advances next_category_to_select; no poster means no rotation advance."
+      "For image/text rendering failures, retry image generation; if needed, typeset exact copy in code or build the locked 4:5 nine-panel poster without changing geometry.",
+      "The exact repository PNG logo is mandatory. If it cannot be retrieved/read, stop and report the asset-access blocker; never use a crop, redraw, AI approximation or text-only substitute.",
+      "Disclose limitations in QA/caption; never falsely mark checks PASS or claim research, rendering, OCR, inspection or logo overlay that did not occur.",
+      "Immediately after successful poster-image generation, permanently add the subject to generated_subjects and advance next_category_to_select. If no poster image was generated, do not advance. Track attempt, poster generation, QA completion and delivery completion separately."
     ],
     "run_log_schema": [
       "date",
@@ -150,6 +150,10 @@
       "fallback_level",
       "selected_subject",
       "remaining_limitation",
+      "poster_generated",
+      "qa_complete",
+      "delivery_complete",
+      "rotation_advanced",
       "deliverable_status"
     ]
   },
