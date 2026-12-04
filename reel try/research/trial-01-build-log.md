@@ -1,26 +1,27 @@
 # Trial 01 — poster build log
 
-Status: **First poster draft rejected by user for visual mismatch; rebuild required**  
+Status: **First poster draft rejected; corrected visual direction tested with a new art-direction mock. Full master rebuild still required.**  
 Workspace: `reel try/` only
 
 ## Current state
-- Research claim ledger exists and remains the content source of truth.
+- Research claim ledger remains the content source of truth.
 - Eight-section story structure remains valid.
-- First 1080 × 6480 DICGC master was shown to the user.
-- User explicitly rejected its visual execution: it did not match the IKEA mattress-policy reference.
-- The previous build-log QA scores are withdrawn. They were not a valid representation of the user's visual benchmark.
+- First 1080 × 6480 DICGC master was shown to the user and explicitly rejected for visual mismatch.
+- Previous self-awarded QA scores are withdrawn.
+- The corrected visual blueprint now treats the IKEA reference as the complete visual benchmark, not just a palette.
+- A new 1024 × 1536 image-generation art-direction mock was created on 2026-12-04. It is substantially closer to the IKEA reference: cinematic vault hero, large bright rounded panels, integrated photography, strong navy title bars, yellow callouts, process visuals and comparison sections.
+- The generated mock is **not a publishable poster**: it contains AI-rendered text and logo approximations, is not 1080 × 6480, and has not passed factual or brand QA. Use it only as a composition/style reference.
 - No Reel has been generated. The locked production `reels/` workflow and scheduled jobs remain untouched.
 
-## Specific visual failures identified
+## Specific failures in the first draft
 - Small, isolated photographs rather than large integrated photographic scenes.
 - Repetitive horizontal section headers and generic cards.
 - Too much unused white space and weak information density.
 - Basic diagrams rather than rich, detailed infographic illustrations.
 - The result read as a stack of slides, not a premium editorial infographic.
-- The IKEA reference had been interpreted as a colour palette rather than the full visual-quality benchmark.
 
-## Rebuild requirements
-Use `trial-01-visual-blueprint.md` as the corrected art direction. Match the IKEA reference's cinematic hero, large integrated photographs, rounded white/light panels, bold navy bars, yellow brushstroke highlights, detailed illustrations, varied editorial layouts, strong information density, exact BM logo and repeated watermark artwork.
+## Rebuild direction
+Follow `trial-01-visual-blueprint.md`. Match the IKEA reference and the new art-direction mock's visual density, while replacing all generated text and approximate logos with accurate typesetting and the exact saved BM logo artwork. Use distinct large photographs and meaningful visual devices throughout. Keep factual copy tied to the claim ledger.
 
 ## Approval gate
-The next poster is a new draft. Do not call it final or approved. Show the full-resolution 1080px-wide master for user inspection. Only create the scrolling Reel after the user explicitly approves that exact poster.
+The next full-height 1080px-wide master is a new draft. Do not call it final or approved. Show it for user inspection. Only create the scrolling Reel after the user explicitly approves that exact poster.
