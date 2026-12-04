@@ -13,10 +13,21 @@
     "last_generated_subject": "IDFC FIRST Bank Savings Account — ₹10,000 AMB variant",
     "last_generated_date": "2026-12-04",
     "requested_category_override": null,
-    "category_lock_note": "Read this live state file before every run. Next normal category is the current rotation.next_category_to_select. Never use embedded prompt placeholders or stale memory. Explicit user category/subject requests are recorded as overrides.",
+    "category_lock_note": "Normal next category remains 2 (Insurance). Care Supreme was attempted without generating a poster, so category 2 was not consumed. Reread this live state before next run.",
     "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)"
   },
   "recent_subjects": [
+    {
+      "review_title": "Care Supreme Health Insurance (UIN CHIHLIP27061V032627) — Health Insurance Review",
+      "subject": "Care Supreme Health Insurance — UIN CHIHLIP27061V032627",
+      "brand": "Care Health Insurance",
+      "category": 2,
+      "subtype": "health",
+      "date": "2026-12-04",
+      "status": "attempted_incomplete_no_poster",
+      "cooldown_until": "2027-03-04",
+      "note": "Manual trigger. Live research started and current policy wording, rate chart, insurer disclosures and comparison sources reviewed. Exact repository logo PNG was fetched and visually rendered, but could not be passed into the poster compositor for exact overlay; no poster image was generated. No rotation consumption."
+    },
     {
       "review_title": "MAGGI product — exact variant not captured (user-reported prior run)",
       "subject": "MAGGI product (exact variant not captured)",
@@ -80,6 +91,12 @@
   ],
   "recent_brands": [
     {
+      "brand": "Care Health Insurance",
+      "date": "2026-12-04",
+      "status": "attempted_no_poster",
+      "cooldown_until": "2026-12-18"
+    },
+    {
       "brand": "MAGGI / Nestlé India",
       "date": "2026-12-03",
       "status": "user_reported_attempt",
@@ -117,15 +134,20 @@
     }
   ],
   "last_attempt": {
-    "subject": "IDFC FIRST Bank Savings Account — ₹10,000 AMB variant",
-    "review_title": "IDFC FIRST Bank Savings Account (₹10,000 AMB variant) — Savings Account Review",
-    "brand": "IDFC FIRST Bank",
-    "category": 1,
+    "subject": "Care Supreme Health Insurance — UIN CHIHLIP27061V032627",
+    "review_title": "Care Supreme Health Insurance (UIN CHIHLIP27061V032627) — Health Insurance Review",
+    "brand": "Care Health Insurance",
+    "category": 2,
+    "subtype": "health",
     "date": "2026-12-04",
-    "status": "completed_with_fallback",
-    "note": "Category 1 completed. Three cooldown-eligible candidates screened: IDFC FIRST Savings Account ₹10K AMB, AU Digital Savings Account, Kotak811 Full KYC. Selected IDFC FIRST. C1 level 4 used sector-level RBI complaint data plus Google Play app rating; no individual reviews were read. Poster copy 226 words; full caption, alt text and QA delivered. Master layout dimensions/structure followed; repository logo bytes could not be materialized, so a pixel-preserved crop from the approved master reference was used; vector hero fallback labelled."
+    "status": "attempted_incomplete_no_poster",
+    "poster_generated": false,
+    "research_status": "partial_research_completed",
+    "qa_status": "not_completed",
+    "deliverable_status": "no_poster_no_caption_no_alt_text",
+    "note": "Research reviewed Care Supreme policy wording effective 29-Apr-2026, official rate chart, Care FY2025-26 public disclosures, IRDAI Annual Report 2024-25, PIB cashless-claim timelines, RBI report, and independent premium/insurer-data comparisons. A 15L Delhi 2A1C (35,34,5) indicative comparison was identified. Exact logo PNG was read from GitHub and displayed, but the current compositor workflow could not consume the fetched image payload for exact logo overlay. Per section 19.G, no substitute, redraw, or text-only logo was used. No poster image was generated; next_category_to_select remains 2."
   },
-  "state_note": "AUTHORITATIVE: rotation.next_category_to_select alone controls the next normal category. Consume a category immediately after successful poster-image generation, even if caption/QA/delivery is incomplete; add generated subject permanently. If no poster image is generated, do not advance. last_completed_category is completion tracking only and never controls category selection. Explicit user-requested category/subject may override the normal category and must be recorded. Apply permanent generated_subjects exclusion, 90-day subject cooldown and 14-day brand cooldown. Never claim a GitHub update unless verified.",
+  "state_note": "Authoritative: rotation.next_category_to_select drives normal selection. Poster generation permanently consumes the subject and immediately advances category; no poster means no category advance. last_completed_category is separate. Current failed attempt did not generate a poster, so next_category_to_select remains 2.",
   "fallback_policy_version": "1.0",
   "fallback_policy": {
     "principle": "Deliver one poster, caption and alt text where technically possible; fallback may change research route or implementation but never factual integrity, locked 4:5 layout, exact logo requirement, or QA honesty.",
@@ -158,6 +180,15 @@
     ]
   },
   "fallback_log": [
+    {
+      "date": "2026-12-04",
+      "failed_gate_or_tool": "Exact repository logo image payload could not be passed into the poster compositor for code-based exact overlay.",
+      "retries_and_searches": "Read all three canonical GitHub files; fetched exact PNG from GitHub and rendered it as an image payload; opened 12+ research pages and ran targeted searches for policy terms, premiums, insurer performance, complaints, network size, cashless timelines, and alternatives.",
+      "fallback_level": "Exact-logo enforcement prevents a substitute, redraw, or text-only mark. No poster was generated.",
+      "selected_subject": "Care Supreme Health Insurance — UIN CHIHLIP27061V032627",
+      "remaining_limitation": "The image payload was readable but not available as a local compositor input. Approved SBI master reference image was not available in this execution context for pixel-level comparison.",
+      "deliverable_status": "Incomplete attempt; no poster/caption/alt text delivered; category not consumed; next_category_to_select remains 2."
+    },
     {
       "date": "2026-12-04",
       "failed_gate_or_tool": "Category rotation guard was not enforced; YiPPee! was selected from category 10 despite category 2 being next.",
@@ -273,5 +304,15 @@
     "subject_cooldown_days": 90,
     "brand_cooldown_days": 14,
     "exact_logo_required_no_substitute_if_unreadable": true
-  }
+  },
+  "recent_subtypes": [
+    {
+      "category": 2,
+      "subtype": "health",
+      "subject": "Care Supreme Health Insurance — UIN CHIHLIP27061V032627",
+      "brand": "Care Health Insurance",
+      "date": "2026-12-04",
+      "status": "attempted_incomplete_no_poster"
+    }
+  ]
 }
