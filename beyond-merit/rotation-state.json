@@ -10,13 +10,24 @@
     "last_completed_category": 1,
     "next_category_to_select": 7,
     "last_generated_category": 6,
-    "last_generated_subject": "Panasonic CS/CU-NU18BKY5WX 1.5 Ton 5-Star Premium WiFi Inverter Split AC (2026 Model)",
+    "last_generated_subject": "LG FHB1208Z4M 8 kg Front-Load Washing Machine — Appliance Review",
     "last_generated_date": "2026-12-04",
     "requested_category_override": null,
-    "category_lock_note": "Category 6 poster image generated on 2026-12-04 for Panasonic CS/CU-NU18BKY5WX 1.5 Ton 5-Star Premium WiFi Inverter Split AC (2026 Model); next normal run must use category 7 (Fashion, Beauty & Personal Care).",
+    "category_lock_note": "Category 6 poster image generated on 2026-12-04 for LG FHB1208Z4M 8 kg Front-Load Washing Machine; next normal run must use category 7 (Fashion, Beauty & Personal Care).",
     "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)"
   },
   "recent_subjects": [
+    {
+      "review_title": "LG FHB1208Z4M 8 kg Front-Load Washing Machine — Appliance Review",
+      "subject": "LG FHB1208Z4M 8 kg Front-Load Washing Machine — Appliance Review",
+      "brand": "LG",
+      "category": 6,
+      "subtype": "energy-label appliance — front-load washing machine",
+      "date": "2026-12-04",
+      "status": "poster_generated_delivered_QA_incomplete",
+      "cooldown_until": "2027-03-04",
+      "note": "A 4:5 nine-panel poster image was generated and visibly rendered in chat. Research opened 12+ pages across LG, IFB, Bosch, BEE Gazette, Which?, KPMG, HerePrice, Smartprix and retailer sources. QA incomplete: image contains an arithmetic error in the illustrative annual electricity-cost calculation (should be about ₹932/year for 4 washes/week at ₹8/kWh, not ₹1,862); panel 08 uses unsupported numeric scores; 30-review/3-platform sentiment test not completed; exact GitHub logo pixel overlay and master-reference comparison not verified. Do not publish without correction."
+    },
     {
       "review_title": "Panasonic CS/CU-NU18BKY5WX 1.5 Ton 5-Star Premium WiFi Inverter Split AC (2026 Model) — Air Conditioner Review",
       "subject": "Panasonic CS/CU-NU18BKY5WX 1.5 Ton 5-Star Premium WiFi Inverter Split AC (2026 Model)",
@@ -144,6 +155,12 @@
   ],
   "recent_brands": [
     {
+      "brand": "LG",
+      "date": "2026-12-04",
+      "status": "poster_generated_QA_incomplete",
+      "cooldown_until": "2026-12-18"
+    },
+    {
       "brand": "Panasonic",
       "date": "2026-12-04",
       "status": "poster_generated_QA_incomplete",
@@ -217,22 +234,22 @@
     }
   ],
   "last_attempt": {
-    "subject": "Panasonic CS/CU-NU18BKY5WX 1.5 Ton 5-Star Premium WiFi Inverter Split AC (2026 Model)",
-    "review_title": "Panasonic CS/CU-NU18BKY5WX 1.5 Ton 5-Star Premium WiFi Inverter Split AC (2026 Model) — Air Conditioner Review",
-    "brand": "Panasonic",
+    "subject": "LG FHB1208Z4M 8 kg Front-Load Washing Machine — Appliance Review",
+    "review_title": "LG FHB1208Z4M 8 kg Front-Load Washing Machine — Appliance Review",
+    "brand": "LG",
     "category": 6,
-    "subtype": "energy-label appliance / split AC",
+    "subtype": "energy-label appliance — front-load washing machine",
     "date": "2026-12-04",
     "status": "poster_generated_delivered_QA_incomplete",
-    "note": "A 4:5 nine-panel poster image was generated and visibly attached in chat. Research covered official Panasonic 2026 model specs and store price, BEE Gazette 2026–28 split-AC star bands, an independent five-week test report and dated competitor price/spec snapshots. QA not complete: full 25-fact sheet and G1–G19 gate audit not completed; saved logo reference was not passed to the generation call, so exact logo fidelity is unverified; code-applied W1–W6 watermark verification and master-reference side-by-side comparison not performed. One unrelated second image render was accidentally generated and is not the selected deliverable.",
+    "note": "Poster generated and visibly rendered in chat. Research included LG official model page/support, IFB 8 kg model page, Bosch WGA1320TIN page/spec sheet, BEE washing-machine label rules, Which? washer-owner survey, KPMG India CX report, and price/review aggregators. The image contains an incorrect running-cost calculation and unsupported numeric fit scores; full G1–G19 and 25-fact audit not completed. Exact repository logo PNG was read as Base64; approved saved logo reference was used as image-generation context, not byte-identical post-render overlay. Do not publish until corrected.",
     "poster_generated": true,
     "poster_delivered": true,
     "qa_complete": false,
     "delivery_complete": false,
     "rotation_advanced": true,
-    "correction_needed": "The second image render was unrelated and must be disregarded; the intended deliverable is the first Panasonic AC review poster."
+    "correction_needed": "Correct annual electricity cost: 0.07 kWh/kg/cycle × 8 kg = 0.56 kWh/cycle; at 4 cycles/week × 52 weeks × ₹8/kWh, ≈₹932/year and ≈₹4,659 over five years. Remove unsupported panel-08 numeric scores and replace with a criteria fit matrix."
   },
-  "state_note": "Latest manual trigger on 2026-12-04: category 6 poster generated for Panasonic CS/CU-NU18BKY5WX 1.5 Ton 5-Star Premium WiFi Inverter Split AC (2026 Model). Category turn consumed; next_category_to_select is 7. QA remains incomplete because the full 25-fact sheet/G1–G19 audit, exact saved-logo reference use, code-applied W1–W6 watermark verification and side-by-side master-reference comparison were not completed.",
+  "state_note": "Latest manual trigger on 2026-12-04: category 6 (Home Appliances & Electronics) poster generated for LG FHB1208Z4M 8 kg Front-Load Washing Machine. Category turn consumed; next_category_to_select is 7. QA incomplete due to an incorrect illustrative electricity-cost calculation and unsupported numeric panel-08 scores; exact logo pixel overlay and full G1–G19 audit not verified. Do not publish until corrected.",
   "fallback_policy_version": "1.0",
   "fallback_policy": {
     "principle": "Deliver one poster, caption and alt text where technically possible; fallback may change research route or implementation but never factual integrity, locked 4:5 layout, exact logo requirement, or QA honesty.",
@@ -265,6 +282,20 @@
     ]
   },
   "fallback_log": [
+    {
+      "date": "2026-12-04",
+      "failed_gate_or_tool": "Poster generated, but image arithmetic and panel-08 scoring failed QA; exact byte-identical logo overlay and master-reference comparison not verified.",
+      "retries_and_searches": "Read complete current job instructions, rotation state and exact logo PNG. Opened 12+ pages including LG official product/support, IFB official product details, Bosch official product/spec sheet, BEE Gazette label regulations, Which? 5,588-machine owner survey, KPMG India CX Report 2025, HerePrice, Smartprix, Flipkart and LG tariff/support pages.",
+      "fallback_level": "C1 sector/brand-level survey and independent CX data; C2 BEE label rules and manufacturer specifications; C3 dated retailer price snapshot plus LG official installation charge; C4 exact model specifications; C7 two same-tier 8 kg front-load alternatives and one 8 kg top-load alternative. Full G1–G19 and 25-fact audit not completed.",
+      "selected_subject": "LG FHB1208Z4M 8 kg Front-Load Washing Machine — Appliance Review",
+      "remaining_limitation": "Visible poster image contains a cost arithmetic error and unsupported numeric fit scores. Correct calculation is approximately ₹932/year for 4 washes/week at ₹8/kWh; five-year electricity is approximately ₹4,659. Exact GitHub PNG was fetched as Base64 but not applied as a pixel-exact code overlay. Do not mark QA-complete or publish before correction.",
+      "poster_generated": true,
+      "poster_delivered": true,
+      "qa_complete": false,
+      "delivery_complete": false,
+      "rotation_advanced": true,
+      "deliverable_status": "Poster image visibly rendered; caption and alt text not yet delivered in the required final package; QA incomplete; category 6 consumed and next_category_to_select advanced to 7."
+    },
     {
       "date": "2026-12-04",
       "failed_gate_or_tool": "Full research/QA and approved saved-logo reference routing were not completed; exact logo fidelity and watermark overlay unverified.",
@@ -404,6 +435,14 @@
   ],
   "generated_subjects": [
     {
+      "subject": "LG FHB1208Z4M 8 kg Front-Load Washing Machine — Appliance Review",
+      "brand": "LG",
+      "category": 6,
+      "date": "2026-12-04",
+      "status": "poster_generated_incomplete",
+      "permanent_no_repeat": true
+    },
+    {
       "subject": "Panasonic CS/CU-NU18BKY5WX 1.5 Ton 5-Star Premium WiFi Inverter Split AC (2026 Model)",
       "brand": "Panasonic",
       "category": 6,
@@ -502,7 +541,7 @@
     "read_all_canonical_files_before_each_run": true,
     "live_state_is_authoritative_over_prompt_placeholders": true,
     "next_category_field": "rotation.next_category_to_select",
-    "normal_next_category_current_value": 3,
+    "normal_next_category_current_value": 7,
     "poster_generation_consumes_subject_permanently": true,
     "advance_category_immediately_after_poster_generation_even_if_incomplete": true,
     "do_not_advance_if_no_poster_generated": true,
@@ -513,6 +552,14 @@
     "exact_logo_required_no_substitute_if_unreadable": true
   },
   "recent_subtypes": [
+    {
+      "category": 6,
+      "subtype": "energy-label appliance — front-load washing machine",
+      "subject": "LG FHB1208Z4M 8 kg Front-Load Washing Machine — Appliance Review",
+      "brand": "LG",
+      "date": "2026-12-04",
+      "status": "poster_generated_incomplete"
+    },
     {
       "category": 2,
       "subtype": "health",
