@@ -1,34 +1,32 @@
 # Trial 01 — poster build log
 
-Status: **1080 × 6480 master rebuild created — draft for user review, not approved**  
+Status: **Manual composition experiment created — draft for user review, not approved**  
 Workspace: `reel try/` only  
 Build date: 2026-12-04
 
 ## Current outputs
-- Master PNG: `trial01_dicgc_joint_account_master_rebuild_1080x6480.png`
-- Preview JPG: `trial01_dicgc_joint_account_master_rebuild_preview.jpg`
-- Verified master dimensions: **1080 × 6480 px**
-- The master is a continuous tall poster composition. No Reel/MP4 has been generated.
+- Manual master PNG: `trial01_dicgc_manual_composition_1080x6480.png`
+- Manual preview JPG: `trial01_dicgc_manual_composition_preview.jpg`
+- Verified canvas: **1080 × 6480 px**
+- No Reel/MP4 has been generated.
 
-## Visual benchmark and changes
-- The IKEA mattress-policy infographic remains the mandatory visual benchmark.
-- The first DICGC draft was explicitly rejected by the user and is not reused as a design standard.
-- Rebuilt the composition with a substantial cinematic vault hero, rich navy/yellow brushstroke accents, rounded light panels, bold navy section bars, large photo areas, visual comparison panels, process/aggregation diagram, checklist and final takeaway.
-- Uses the exact saved BEYOND MERIT circular logo asset for header/footer and subtle repeated watermarks.
-- The output is now a more photo-led editorial infographic, not the previous minimal stack of boxes.
+## Method D — manual drawing / programmatic composition
+- The poster was composed with custom typography, gradients, shapes, section hierarchy, comparison diagrams, callouts and hand-drawn visual elements.
+- Existing photographic assets were placed as individual editorial scenes, with custom panels and diagrams drawn around them.
+- This experiment demonstrates precise dimensions and control over typeset copy, spacing and visual hierarchy.
+- The BM monogram in this experiment is a temporary hand-drawn placeholder, **not the exact saved logo asset**. Replace it with the exact approved brand artwork before any production approval.
+- A few source photographs are generated illustrative assets; they are not documentary evidence, actual bank records, or official DICGC/RBI artwork.
 
-## Content and evidence controls
-- Claim wording follows `research/trial-01-claim-ledger.md`.
-- ₹5 lakh is presented as the maximum per depositor per insured bank, including principal and accrued interest.
+## Content controls
+- Content follows `research/trial-01-claim-ledger.md`.
+- ₹5 lakh is stated as the maximum per depositor per insured bank, including principal and accrued interest.
 - Same holders in the same order are shown as aggregated.
 - A+B versus B+A is qualified as potentially a different capacity under DICGC rules.
 - No guaranteed additional cover or guaranteed payout is claimed.
-- Source footer names the DICGC FAQ, DICGC Guide to Deposit Insurance and RBI FAQ.
-- AI-generated scenes are illustrative artwork only, not authentic bank records, official DICGC/RBI logos, customer evidence or screenshots.
+- Footer names DICGC and RBI source material.
 
-## Remaining QA / user gate
-- This is a **draft**, not final or user-approved.
-- Preview inspection shows the main composition is coherent, but the user must inspect the full master and request any visual corrections.
-- No self-awarded visual benchmark score is recorded until the user reviews the output.
-- Do not generate the Reel until the user explicitly approves this exact master.
-- Keep all trial work in `reel try/`; do not edit the locked production `reels/` workflow or scheduled jobs.
+## User review gate
+- This is a first manual-design experiment, not a final or approved poster.
+- Ask the user to compare the visual result with the IKEA reference and identify what to refine.
+- Do not generate the Reel until the user explicitly approves the exact poster.
+- Keep work in `reel try/`; do not modify the locked production `reels/` workflow or scheduled jobs.
