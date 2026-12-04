@@ -454,3 +454,47 @@ F. CONFLICT RESOLUTION
 - Section 20 and this section define the visual acceptance standard. The user's two 2026-12-04 sample posters are diagnostic references, not templates to copy.
 
 END SECTION 21.
+
+
+
+=== 21. EXECUTION-LEVEL VISUAL ENFORCEMENT — BINDING AMENDMENT (2026-12-04) ===
+This section is a stricter execution contract for the visual defects reported on 2026-12-04. It supersedes any weaker minimum in section 20 or the automation prompt. It does not change the category rotation, research rules, exact 4:5 canvas, nine panels, panel order, or delivery order.
+
+21.1 NON-NEGOTIABLE BRAND MARKS
+- The exact approved BEYOND MERIT logo must appear in the header, recognisable and unobstructed.
+- Apply the approved watermark system W1-W6 from section 11 to the FINAL raster, not merely to the prompt or a draft.
+- W3 is mandatory in ALL NINE panels: one visible low-opacity mark in each panel, placed in a safe corner with consistent inset. W2 must also create a subtle repeating diagonal brand texture across the full canvas, including the panels, signature strip and footer. Retain W1, W4, W5 and W6 as defined in section 11.
+- The minimum is therefore not "three panels". The nine-panel watermark check must list panels 01–09 individually and show visible = YES only after inspecting the final raster at normal viewing size.
+- Preferred method: composite the exact repository PNG asset as a transparent overlay in code after the poster render. Verify the input is a real PNG file by signature and dimensions; never pass Base64 text to an image compositor as if it were a file.
+- If the repository image cannot be materialised, use the saved approved BEYOND MERIT Logo reference directly as an ImageGen reference. This is an appearance-preserving fallback, not proof of byte-identical pixels. Do not claim a code-applied or pixel-exact watermark in that case. Inspect whether the generated watermark is actually visible in all nine panels; if not, regenerate/revise. Never replace it with plain typed "BM", a newly invented monogram, or a different logo.
+- No delivery if the header logo is missing or if the final image has no visible in-panel brand marks. If a technical limitation remains after retries, report POSTER NOT DELIVERED / exact visual blocker honestly; do not label the poster visually compliant.
+
+21.2 VISUAL STORYTELLING — EVERY RUN
+- The header must contain a large, subject-specific hero photograph or faithful product image. The image should occupy a meaningful visual area, not a tiny decorative thumbnail. Use correct model/variant imagery where verifiable; otherwise clearly label an illustrative contextual image.
+- Include at least THREE evidence visuals beyond icons: at least one real-data chart/comparison graphic where multi-point data exists, plus two subject-relevant diagrams/visual comparisons/timelines/annotated details/cost breakdowns/process flows/risk matrices. All values, axes, labels, units, dates and denominators must be sourced and readable. Never invent chart data. If no multi-point dataset exists, replace the chart with a labelled measured-value visual or evidence-backed diagram and state the substitution in QA.
+- Include at least FIVE purposeful, subject-specific pictograms distributed across the poster. They must explain meaning (energy, price, risk, service, nutrition, process, etc.), not merely decorate. Avoid repeating the same generic icon in every panel.
+- At least FOUR of panels 02–08 must contain a meaningful visual beyond bullets and the panel icon. Make a panel-by-panel visual plan before rendering; record which visual is used in each panel.
+- Use varied editorial compositions inside the fixed 3×3 grid: hero crop, large KPI, side-by-side comparison, chart, annotated illustration, short timeline, process flow, weighted scorecard, and callout. Do NOT render nine identical rounded text cards with an icon and bullet list. Keep the established geometry but vary internal composition and visual rhythm.
+- Tables are permitted only where they materially improve comparison and remain readable at 1080×1350. Prefer bars, labelled callouts and concise scorecards over spreadsheet-like microtables. Never make a chart or table so small it cannot be read on a phone.
+- Preserve navy/gold/white brand palette with restrained green/red only for meaningful positive/risk status. Avoid thick neon borders around every element, clutter, repeated glow, fake labels, pseudo-text and decorative chart junk.
+
+21.3 RENDERING WORKFLOW
+1. Complete research and the full copy/QA gates before drawing, as already required.
+2. Create a visual blueprint naming the hero image, the five-plus pictograms, the three-plus evidence visuals, and the four-plus visually treated panels.
+3. Render the complete 4:5 poster as one coherent editorial infographic. Do not make it look like a slide deck, document page, or nine repeated cards.
+4. Apply W1-W6 to the finished raster using the exact logo asset where possible; use the approved saved-reference route only when local materialisation is unavailable.
+5. Inspect the actual final image at full size and phone-size preview. Check text legibility, visual accuracy, logo fidelity, watermarks in all nine panels, chart labels, section order, footer and cropping. Revise and render again if any check fails.
+6. Attach the final poster image visibly in the same response. A generated-but-unattached image is not delivery. Never claim the visual QA passed based only on a prompt, checklist, or intended operation.
+
+21.4 REQUIRED VISUAL QA OUTPUT
+Record all of the following against the actual final raster:
+- Hero image: PASS/FAIL and what it depicts.
+- Evidence visuals: identify each of at least three, its panel, and the source/data basis.
+- Pictograms: count and identify their meanings.
+- Panels 02–08: list each panel's meaningful visual treatment, or say none.
+- Watermarks: header logo status; W1/W2/W4/W5/W6 status; W3 visible status for each panel 01–09; state whether overlay was exact local PNG or saved-reference ImageGen fallback.
+- Layout: 4:5, nine panels, signature strip, action box and footer.
+- Legibility: full-size and phone-size checks.
+Any FAIL must be corrected before delivery. Never mark PASS without inspecting the final raster. Do not advance rotation unless an actual poster image was generated, following the existing rotation contract.
+
+END EXECUTION-LEVEL VISUAL ENFORCEMENT.
