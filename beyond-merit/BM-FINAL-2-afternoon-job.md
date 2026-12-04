@@ -339,3 +339,65 @@ D. NO FALSE POSITIVE FROM TOOL TEXT
 Tool logs, research notes, successful API responses, an image prompt, or a statement that a render operation completed do not prove the user received an image. Only the actual rendered/attached image in the final response proves visible delivery.
 
 END CRITICAL DELIVERY FIX.
+
+
+=== 20. VISUAL QUALITY RESET — PREMIUM EDITORIAL INFOGRAPHIC (2026-12-04) ===
+This section is a binding visual-quality amendment for every future afternoon poster. It does not change category rotation, research standards, factual requirements, 4:5 canvas, nine-panel count, panel order, or approved brand identity. It clarifies how the locked layout must be visually executed. If any older instruction is interpreted as permitting a text-only, report-like, icon-only or watermark-free result, this section overrides that interpretation.
+
+A. THE TARGET
+Create a premium, professionally art-directed editorial infographic: visually rich, image-led, evidence-led, polished and immediately scannable. It must feel like a high-end consumer research magazine cover/story page, not a Word/PDF report, spreadsheet, slide deck, dashboard screenshot or nine empty text cards. The reference images supplied on 2026-12-04 are visual guidance for information density and 3×3 structure only; they are not permission to reproduce their weaknesses. The first reference is too text-heavy and visually flat. The second has stronger energy but still relies on repeated boxes and oversized text. Improve both.
+
+B. VISUAL CONTENT IS REQUIRED — NOT OPTIONAL
+1. Every poster must contain a deliberate mix of:
+   - A strong, relevant hero photograph/product/service image in the header area (or the largest suitable visual slot), accurately depicting the named subject. Use genuine visual assets where available; do not rely on text-only AI-rendered product packaging or fake logos.
+   - At least 3 meaningful visual evidence elements across the nine panels: a data chart, comparison bars, timeline, process diagram, risk matrix, feature illustration, annotated product detail, geographic/coverage visual, nutrition/ingredient visual, cost breakdown, or another subject-specific visual. Select only visuals supported by verified evidence.
+   - At least 5 purposeful pictograms/icons across the poster, each tied to the panel's subject and meaning. Avoid repeating the same generic icon set in every panel.
+   - At least 2 distinct visual treatments beyond plain bullets and boxes (for example photo crop, annotated callout, bar comparison, mini timeline, process flow, range scale, or illustrated mechanism).
+2. The exact visual count may be exceeded when useful, but never force decorative charts or invent values to satisfy a count. If data do not support a chart, use a factual diagram, labelled illustration or source-backed visual comparison instead.
+3. Each of panels 02–08 must be assessed for a suitable visual. Do not allow all panels to become bullet lists. At least four of these seven panels must contain a meaningful visual element (chart, diagram, image, comparison, timeline, annotated illustration or pictorial evidence), in addition to icons.
+4. The visual must explain a fact, comparison, mechanism, risk or decision. Decoration alone does not count.
+
+C. CHART AND DIAGRAM RULES
+1. Use readable mini charts with explicit labels, units, period and basis. Choose the form that fits the evidence: bars for comparisons, line for trends, stacked bars for composition, timeline for changes, flow for processes, matrix for trade-offs, range scale for thresholds, or annotated diagram for product features.
+2. Use real, verified values only. Do not invent axes, scales, sample sizes, rankings, benchmark values or proportions. If only one valid data point exists, do not fabricate a multi-point chart; use a labelled KPI/measurement visual or diagram.
+3. Make charts large enough to read at the final 4:5 output size. Never squeeze a tiny spreadsheet/table into a panel. Replace dense tables with 2–4 clear visual comparisons and short annotations. Panel 08 retains its existing maximum-row and weighted-fit requirements, but should be visually designed as a compact scorecard/matrix rather than a raw spreadsheet.
+4. Avoid repeating the same gauge, trophy, bar chart, icon, or visual template across consecutive posts. Panel 05 must use the category-appropriate visual already required by the global cross-check rule.
+
+D. PHOTOGRAPHY AND ILLUSTRATION
+1. Use subject-specific, high-quality imagery: actual product photography, contextual lifestyle photograph, close-up detail, ingredient/material/feature image, or a clearly labelled explanatory illustration, depending on category.
+2. Product imagery must depict the correct model/variant/pack where verifiable. If exact imagery is unavailable, use a neutral, clearly illustrative contextual visual and label it illustrative; never create fake product labels, fake certification marks or false brand marks.
+3. Use image crops and visual callouts with purpose. Do not use one generic stock image merely to fill space. Images must not cover factual text or reduce legibility.
+4. For non-physical subjects (policies, financial products, services, education, safety topics), use relevant diagrams, process illustrations, maps, interface-like explanatory mockups clearly labelled illustrative, or contextual photography. Never fabricate official interfaces or documents.
+
+E. BRAND WATERMARK / LOGO VISIBILITY
+1. The exact approved BEYOND MERIT logo remains mandatory in the header. In addition, include a subtle but clearly visible BEYOND MERIT brand watermark/monogram in at least THREE separate panels, not counting the header or footer logo. The watermark must be visibly present on the final image, not merely listed in QA.
+2. Use the exact approved logo asset for any full-logo watermark overlay. If using a simplified BM monogram derived from the supplied approved asset, do not redraw or approximate it; use a crop/transparent extraction from the exact asset in code. Never generate a substitute logo or type the brand name as a claimed watermark.
+3. Place watermark overlays behind content at low opacity with adequate contrast, typically in an open corner or negative-space region. It must be visible when inspected at normal zoom but must not obscure copy, charts, figures or sources.
+4. Verify the final raster visually at full size and record the panel numbers where the watermarks are actually visible. If they are absent, fix the overlay and re-render. Do not claim watermark compliance based on an attempted operation.
+
+F. LAYOUT, DENSITY AND TYPOGRAPHY
+1. Preserve the 4:5 canvas, exact 3×3 nine-panel geometry, panel order, approved header/spec strip, BM REALITY CHECK, BEFORE YOU DECIDE and footer. Do not turn the poster into a different template or tall Reel.
+2. Preserve the established dark navy / gold / white BEYOND MERIT palette, with selective green/red only for meaningful verdict or risk status. Use restrained glow and gradients; avoid excessive neon, thick outlines around every object, and visual clutter.
+3. Establish a strong hierarchy: brand + subject title; one dominant discovery; compact evidence labels; concise supporting copy; source/footer. Use varied scale and spacing, not uniform blocks of same-sized text.
+4. Reduce copy before shrinking type. Each panel should have one clear takeaway, 1–3 concise evidence points, and a visual where appropriate. Remove repeated facts and filler. Never sacrifice factual detail required by the category guide, but move explanatory nuance into the caption where the existing rules permit.
+5. Use negative space intentionally. Do not fill every gap with a bullet, border, badge or icon. Keep margins, alignment, baseline and spacing consistent. Ensure text and chart labels remain readable at phone-screen size.
+6. Avoid the common AI-poster failure modes: misspelled text, pseudo-letters, distorted product imagery, inconsistent icons, duplicate panels, fake logos, random decorative symbols, unreadable microtext, warped tables, and repeated generic card layouts.
+
+G. FINAL VISUAL ACCEPTANCE GATE — MUST PASS BEFORE DELIVERY
+Inspect the actual rendered poster, not only the prompt or source layout. Score each item PASS/FAIL:
+- Hero subject image is present, relevant and visually clean.
+- At least 3 meaningful evidence visuals are present and factually grounded.
+- At least 5 purposeful icons/pictograms are present and not merely repeated decoration.
+- At least 4 of panels 02–08 contain a meaningful visual element beyond bullets.
+- At least 2 distinct visual treatments beyond plain text and boxes are used.
+- Exact approved logo is present in header.
+- Visible brand watermark is present in at least 3 separate panels and the panel numbers are recorded.
+- Nine-panel layout and all fixed brand sections are preserved.
+- No tiny unreadable chart/table, fake data, fake marks, distorted text or imagery.
+- Overall appearance is an editorial infographic, not a text-heavy report or slide deck.
+If any item fails, revise and re-render before delivery. If a technical limitation prevents a required visual, disclose the exact failed item; never silently omit it or mark PASS. Do not consume a category turn until the poster image is actually generated, consistent with the rotation rules.
+
+H. LEARN FROM THE 2026-12-04 REFERENCES
+The first supplied poster is the negative example for text overload, weak visual storytelling and missing visible in-panel brand watermark. The second supplied poster is a partial positive reference for stronger contrast, product imagery, pictograms and visual energy, but is not an acceptable final benchmark because it still has repetitive boxed sections, dense copy and limited evidence visualization. Future work must retain the second's visual energy while adding stronger editorial composition, meaningful charts/diagrams, relevant imagery, readable hierarchy and visible brand watermarking. Do not simply copy either image.
+
+END VISUAL QUALITY RESET.
