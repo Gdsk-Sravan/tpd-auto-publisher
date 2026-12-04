@@ -8,15 +8,25 @@
   },
   "rotation": {
     "last_completed_category": 1,
-    "next_category_to_select": 3,
-    "last_generated_category": 2,
-    "last_generated_subject": "HDFC ERGO my: Optima Secure — Optima Secure plan (UIN HDFHLIP26058V082526)",
+    "next_category_to_select": 4,
+    "last_generated_category": 3,
+    "last_generated_subject": "Parag Parikh Flexi Cap Fund — Direct Plan, Growth Option",
     "last_generated_date": "2026-12-04",
     "requested_category_override": null,
-    "category_lock_note": "Poster generation consumed category 2. Next normal run must use category 3 (Investing & Wealth). Read this live state before every run; explicit user category/subject requests are recorded as overrides.",
+    "category_lock_note": "Category 3 poster image generated on 2026-12-04; next normal run must use category 4 (Tax, Documents & Legal).",
     "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)"
   },
   "recent_subjects": [
+    {
+      "review_title": "Parag Parikh Flexi Cap Fund — Direct Plan, Growth Option — Mutual Fund Review",
+      "subject": "Parag Parikh Flexi Cap Fund — Direct Plan, Growth Option",
+      "brand": "PPFAS Mutual Fund",
+      "category": 3,
+      "date": "2026-12-04",
+      "status": "poster_generated_incomplete",
+      "cooldown_until": "2027-03-04",
+      "note": "Poster generated for category 3. Research basis: PPFAS October 2026 factsheet, SEBI annual report 2025-26, AMFI October 2026 data, HDFC and Kotak peer factsheets. Exact byte-identical repository-logo overlay and full G1–G19/pixel QA were not verified; do not count as QA-complete."
+    },
     {
       "review_title": "HDFC ERGO my: Optima Secure — Optima Secure plan (UIN HDFHLIP26058V082526) — Health Insurance Review",
       "subject": "HDFC ERGO my: Optima Secure — Optima Secure plan (UIN HDFHLIP26058V082526)",
@@ -101,6 +111,12 @@
   ],
   "recent_brands": [
     {
+      "brand": "PPFAS Mutual Fund",
+      "date": "2026-12-04",
+      "status": "poster_generated_incomplete",
+      "cooldown_until": "2026-12-18"
+    },
+    {
       "brand": "HDFC ERGO",
       "date": "2026-12-04",
       "status": "poster_generated",
@@ -150,15 +166,15 @@
     }
   ],
   "last_attempt": {
-    "subject": "No subject selected",
-    "review_title": "BM-FINAL-2 category 3 run — blocked before subject selection",
-    "brand": null,
+    "subject": "Parag Parikh Flexi Cap Fund — Direct Plan, Growth Option",
+    "review_title": "Parag Parikh Flexi Cap Fund — Direct Plan, Growth Option — Mutual Fund Review",
+    "brand": "PPFAS Mutual Fund",
     "category": 3,
     "date": "2026-12-04",
-    "status": "attempted_no_poster_exact_logo_materialization_blocker",
-    "note": "Manual trigger accepted. Live rotation verified as category 3 — Investing & Wealth. Exact PNG fetched/read from GitHub as base64 but could not be materialized as a local image input for compositor. Stopped before subject research or poster generation; no category turn consumed."
+    "status": "poster_generated_incomplete_logo_overlay_and_full_gate_audit_not_verified",
+    "note": "Poster image generated; category turn consumed and next_category_to_select advanced to 4. Exact logo overlay was not verified as byte-identical, and full QA gate completion is not claimed."
   },
-  "state_note": "Latest manual trigger on 2026-12-04: category 3 was selected from live rotation, but execution stopped before subject selection because the exact GitHub PNG could not be materialized into the poster compositor. No poster was generated, so next_category_to_select remains 3.",
+  "state_note": "Latest manual trigger on 2026-12-04: category 3 (Investing & Wealth) poster generated for Parag Parikh Flexi Cap Fund — Direct Plan, Growth Option. Category turn consumed; next_category_to_select is 4. Poster QA remains incomplete because byte-identical logo overlay and full G1–G19 audit were not verified.",
   "fallback_policy_version": "1.0",
   "fallback_policy": {
     "principle": "Deliver one poster, caption and alt text where technically possible; fallback may change research route or implementation but never factual integrity, locked 4:5 layout, exact logo requirement, or QA honesty.",
@@ -191,6 +207,19 @@
     ]
   },
   "fallback_log": [
+    {
+      "date": "2026-12-04",
+      "failed_gate_or_tool": "Exact logo overlay/pixel QA not verified after poster image generation; full gate table not completed in chat.",
+      "retries_and_searches": "Read complete canonical job instructions, live rotation state and exact GitHub PNG; retrieved and visually inspected exact PNG bytes. Opened 12+ research pages across PPFAS, SEBI, AMFI, HDFC, Kotak and tax/regulatory sources.",
+      "fallback_level": "Used verified PPFAS factsheet, SEBI annual report, AMFI October 2026 data, and HDFC/Kotak peer factsheets. No claim of byte-identical logo overlay or complete G1–G19 pass.",
+      "selected_subject": "Parag Parikh Flexi Cap Fund — Direct Plan, Growth Option",
+      "remaining_limitation": "Poster image generated, but exact repository PNG was not proven to be composited byte-for-byte; full panel-fit, watermark and final OCR audit not completed.",
+      "poster_generated": true,
+      "qa_complete": false,
+      "delivery_complete": true,
+      "rotation_advanced": true,
+      "deliverable_status": "Poster image and caption/alt text delivered with explicit QA limitation; category 3 consumed and next category set to 4."
+    },
     {
       "date": "2026-12-04",
       "failed_gate_or_tool": "Manual run started for category 3, but exact repository PNG was retrieved as base64 through GitHub and could not be materialized as an image input for the poster compositor in this execution environment. No poster was generated.",
@@ -328,6 +357,14 @@
       "category": 2,
       "date": "2026-12-04",
       "status": "poster_generated_caption_alt_text_delivered_with_disclosed_rate_card_version_limitation",
+      "permanent_no_repeat": true
+    },
+    {
+      "subject": "Parag Parikh Flexi Cap Fund — Direct Plan, Growth Option",
+      "brand": "PPFAS Mutual Fund",
+      "category": 3,
+      "date": "2026-12-04",
+      "status": "poster_generated_incomplete_logo_overlay_and_full_gate_audit_not_verified",
       "permanent_no_repeat": true
     }
   ],
