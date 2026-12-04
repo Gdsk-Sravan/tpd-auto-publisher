@@ -150,15 +150,15 @@
     }
   ],
   "last_attempt": {
-    "subject": "HDFC ERGO my: Optima Secure — Optima Secure plan (UIN HDFHLIP26058V082526)",
-    "review_title": "HDFC ERGO my: Optima Secure — Optima Secure plan (UIN HDFHLIP26058V082526) — Health Insurance Review",
-    "brand": "HDFC ERGO",
-    "category": 2,
+    "subject": "No subject selected",
+    "review_title": "BM-FINAL-2 category 3 run — blocked before subject selection",
+    "brand": null,
+    "category": 3,
     "date": "2026-12-04",
-    "status": "poster_generated_with_G4_logo_overlay_and_master_reference_limitations",
-    "note": "Generated one 4:5 nine-panel poster. Exact HDFC plan UIN and policy wording checked; 12+ pages opened; HDFC FY25 payout ratio, health ICR, claims dashboard TAT/network, and current Niva ReAssure 3.0 rate card checked. ICICI Elevate alternative rate card is an earlier UIN snapshot and is explicitly disclosed as not a current live quote. Image manually inspected at native resolution and OCR checked. Category turn consumed immediately on poster generation; next_category_to_select advanced to 3. Caption and alt text delivered in chat. Post-render audit: poster shows two like-for-like alternatives but does not include the required different-type alternative; G4 remains incomplete. Do not mark full QA complete. Poster generation still permanently consumes the subject and advances rotation to category 3. Additional visual limitations: repository logo PNG was successfully read and inspected, but was not composited pixel-exactly in code; the rendered mark may be an AI approximation. The SBI master poster image was not available for a side-by-side pixel comparison. These are disclosed; do not mark G16 or master-reference comparison fully passed."
+    "status": "attempted_no_poster_exact_logo_materialization_blocker",
+    "note": "Manual trigger accepted. Live rotation verified as category 3 — Investing & Wealth. Exact PNG fetched/read from GitHub as base64 but could not be materialized as a local image input for compositor. Stopped before subject research or poster generation; no category turn consumed."
   },
-  "state_note": "AUTHORITATIVE: rotation.next_category_to_select drives normal selection. Poster generation permanently consumes the subject and immediately advances category; no poster means no category advance. last_completed_category is separate. The 2026-12-04 HDFC ERGO my: Optima Secure poster was generated in category 2, so next_category_to_select is now 3 (Investing & Wealth).",
+  "state_note": "Latest manual trigger on 2026-12-04: category 3 was selected from live rotation, but execution stopped before subject selection because the exact GitHub PNG could not be materialized into the poster compositor. No poster was generated, so next_category_to_select remains 3.",
   "fallback_policy_version": "1.0",
   "fallback_policy": {
     "principle": "Deliver one poster, caption and alt text where technically possible; fallback may change research route or implementation but never factual integrity, locked 4:5 layout, exact logo requirement, or QA honesty.",
@@ -191,6 +191,15 @@
     ]
   },
   "fallback_log": [
+    {
+      "date": "2026-12-04",
+      "failed_gate_or_tool": "Manual run started for category 3, but exact repository PNG was retrieved as base64 through GitHub and could not be materialized as an image input for the poster compositor in this execution environment. No poster was generated.",
+      "retries_and_searches": "Re-read the complete BM-FINAL-2 instructions and live rotation-state.json; fetched the exact PNG path from GitHub using the base64 file endpoint and confirmed a valid PNG payload (2,548,263 base64 characters). Attempted the raw GitHub asset download for local compositing; the container download route rejected the URL because it was not accessible through its required page-open flow.",
+      "fallback_level": "Stopped before poster generation in accordance with the exact-logo requirement. No substitute logo, crop, redraw, or text-only mark used.",
+      "selected_subject": "No subject selected; stopped before research and poster composition",
+      "remaining_limitation": "The exact logo bytes were retrieved/read from GitHub but could not be supplied to the local poster compositor as an image file. Need a supported way to materialize the exact repository PNG before generating the poster.",
+      "deliverable_status": "Automation trigger accepted; execution blocked before poster generation. No poster, caption, or alt text delivered. No subject consumed; next_category_to_select remains 3. No rotation advance."
+    },
     {
       "date": "2026-12-04",
       "failed_gate_or_tool": "G4 alternatives mix: poster includes two like-for-like indemnity plans but omits the required different-type alternative; ICICI rate card is also an earlier UIN snapshot. Exact-logo code overlay and side-by-side SBI master comparison were also not completed.",
