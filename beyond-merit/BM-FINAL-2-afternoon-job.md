@@ -579,3 +579,19 @@ These examples are wording guidance only. Check current facts and exact conditio
 
 This amendment overrides any conflicting instruction elsewhere in this file about dense, formal, technical, compressed, or jargon-heavy wording. It does not relax any research, sourcing, originality, factual accuracy, visual lock, or QA requirement.
 === END SIMPLE ENGLISH AMENDMENT ===
+
+
+=== BACKGROUND COLOUR ROTATION AMENDMENT — USER APPROVED 2026-12-04 ===
+This amendment changes ONLY the poster's main background colour. It is a specific user-approved exception to the earlier visual lock. Keep the approved design, layout, nine-panel grid, panel order, logo, watermark placement, typography, gold brand accents, image style, visual hierarchy, and overall finish unchanged.
+
+1. Do not use the same grey-looking background on every poster. Give each new poster a fresh, attractive background colour.
+2. Rotate the dominant background colour from one run to the next. Do not use the same dominant background on two consecutive posters. Keep a simple record in the run's QA/history so the next run can choose a different one; do not change category rotation because of this.
+3. Choose a rich, premium background that suits the subject and keeps every word easy to read. Suitable options include deep navy, midnight blue, deep teal, forest green, burgundy, plum, indigo, warm cream, or another tasteful subject-appropriate colour. Avoid dull flat grey as the default.
+4. Keep the BEYOND MERIT gold identity visible. Adjust supporting panel shades and text contrast only as needed for readability; do not change the established design or introduce a new layout.
+5. Do not make every panel a different colour. Use one clear main background with coordinated darker/lighter panel shades, as in the approved design.
+6. Before finalising, check the background against white and gold text, charts, icons, logo and watermark. The poster must remain premium, clear and readable on a phone.
+7. If the chosen subject needs a lighter background, use a tasteful light palette with dark text while preserving the same visual system. Do not force dark navy when it harms the subject's visual clarity.
+8. Record the selected background colour in QA and avoid repeating it on the next run where practical.
+
+This is a controlled colour variation only, not permission to redesign or experiment with the poster. All other visual-lock and simple-English rules remain in force.
+=== END BACKGROUND COLOUR ROTATION AMENDMENT ===
