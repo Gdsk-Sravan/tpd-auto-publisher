@@ -1,53 +1,26 @@
 # Trial 01 — poster build log
 
-Date: 2026-12-04  
-Status: **Full-resolution poster draft built; awaiting user review**  
+Status: **First poster draft rejected by user for visual mismatch; rebuild required**  
 Workspace: `reel try/` only
 
-## Output
+## Current state
+- Research claim ledger exists and remains the content source of truth.
+- Eight-section story structure remains valid.
+- First 1080 × 6480 DICGC master was shown to the user.
+- User explicitly rejected its visual execution: it did not match the IKEA mattress-policy reference.
+- The previous build-log QA scores are withdrawn. They were not a valid representation of the user's visual benchmark.
+- No Reel has been generated. The locked production `reels/` workflow and scheduled jobs remain untouched.
 
-- Master: `trial01_dicgc_joint_account_master_draft_1080x6480.png`
-- Actual dimensions verified: **1080 × 6480 px**
-- Colour mode: RGB
-- Preview: `trial01_dicgc_joint_account_preview_v2.jpg`
-- The master is a continuous tall composition; no Reel/video has been rendered.
+## Specific visual failures identified
+- Small, isolated photographs rather than large integrated photographic scenes.
+- Repetitive horizontal section headers and generic cards.
+- Too much unused white space and weak information density.
+- Basic diagrams rather than rich, detailed infographic illustrations.
+- The result read as a stack of slides, not a premium editorial infographic.
+- The IKEA reference had been interpreted as a colour palette rather than the full visual-quality benchmark.
 
-## Brand fidelity
+## Rebuild requirements
+Use `trial-01-visual-blueprint.md` as the corrected art direction. Match the IKEA reference's cinematic hero, large integrated photographs, rounded white/light panels, bold navy bars, yellow brushstroke highlights, detailed illustrations, varied editorial layouts, strong information density, exact BM logo and repeated watermark artwork.
 
-- Retrieved the saved **BEYOND MERIT Logo** reference asset and used its exact circular artwork in the poster header.
-- Applied the same exact artwork as subtle repeated watermark marks in separate poster regions.
-- No text-only BM substitute is used in the current master.
-
-## Visual assets
-
-- Hero bank/vault scene: AI-generated illustration, not documentary evidence.
-- Deposit savings jar: AI-generated illustrative visual.
-- Family/couple scenes: AI-generated illustrative visuals, not real customers.
-- Checklist scene: AI-generated illustrative visual.
-- Branch and passbook comparisons: custom typeset/vector diagrams.
-- All factual labels, numbers and explanatory copy are typeset separately from generated images.
-- AI images are illustrative only; they are not authentic bank records, customer photographs, DICGC documents or screenshots.
-
-## Claim controls
-
-- ₹5 lakh is stated as the maximum per depositor, per insured bank, for deposits in the same right and same capacity, including principal and interest.
-- Same holders in the same order are shown as aggregated, including across branches.
-- Different name order or a different group of joint holders is shown as potentially qualifying as a different capacity, subject to DICGC rules and the complete account-holder pattern.
-- No guarantee of extra cover or guaranteed payout is stated.
-- No unsupported verdict score is used.
-
-## Visual QA against the IKEA benchmark
-
-| Criterion | Score / 5 | Note |
-|---|---:|---|
-| Hero impact | 4 | Large bank/vault hero and strong headline. |
-| Photo quality and variety | 4 | Six distinct illustrative scenes; no AI image is presented as evidence. |
-| Section composition variety | 4 | Hero, large-number baseline, branch flow, passbook comparison, worked example, checklist, reveal and close. |
-| Infographic sophistication | 4 | Custom branch flow, account-order diagrams, comparison panels and checklist. |
-| Information density and readability | 4 | Concise typeset copy and large labels at 1080px width. |
-| Logo and watermark fidelity | 4 | Exact saved logo artwork used in header and repeated watermarks. |
-| Overall editorial finish | 4 | Consistent navy/white/yellow/gold system and continuous tall layout. |
-
-## Remaining gate
-
-This is a **draft for user review**, not a production-approved asset. Apply user feedback and re-run QA after any revision. Do not create a Reel until the user explicitly approves this exact master. Do not modify the locked production `reels/` workflow or scheduled jobs.
+## Approval gate
+The next poster is a new draft. Do not call it final or approved. Show the full-resolution 1080px-wide master for user inspection. Only create the scrolling Reel after the user explicitly approves that exact poster.
