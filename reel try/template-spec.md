@@ -154,3 +154,116 @@ Before delivering any Reel Try poster/video, compare the full-height poster side
 7. Brand logo and watermarks are present and correctly used.
 8. The poster looks like a polished BEYOND MERIT research report, not a generic dark dashboard or a stack of text cards.
 If any item fails, revise before rendering the scrolling Reel. The first IKEA reference remains the benchmark unless the user explicitly replaces it.
+
+
+# EXECUTION INSTRUCTIONS — POSTER-FIRST VISUAL PRODUCTION (USER-LOCKED)
+
+Status: **Mandatory. Supersedes any weaker visual-production wording above.**  
+Current stage: **Poster design and approval only. Do not generate a Reel until the user explicitly approves the finished poster.**
+
+## A. Understand the actual benchmark
+The supplied IKEA mattress-policy reference is the visual benchmark. It is a compact, rich, editorial infographic with a strong product hero, integrated photography, bright information panels, detailed icons and process graphics, comparison panels, checklists, and a clear verdict. The task is to reproduce this level of art direction and information design for a different subject—not to copy its exact content or mechanically reuse its panel layout.
+
+The supplied DICGC draft is rejected. Its main failures were small/repeated generic photos, repetitive two-column cards, large unused areas, tiny text, basic diagrams, weak hero composition and an overall template-like appearance.
+
+Image inspection also showed a major source-size mismatch: the IKEA reference supplied in the comparison was 512×1536, while the DICGC comparison image was 256×1536. Do not deliver low-resolution or narrow outputs. Build the master at the full 1080px width from the start.
+
+## B. Canvas and composition
+- Master poster target: **1080 × 6480 px** (1:6) as the starting canvas. Increase height only if genuinely needed for legibility and content; never squeeze text to fit.
+- The poster is one continuous tall editorial infographic, not eight independent slide cards stacked with large gaps.
+- Keep the full width actively composed. Do not create a narrow central column or leave large dead zones.
+- Use strong outer margins, aligned grids, consistent typography and intentional visual rhythm.
+- Every section must have a distinct composition suited to its content. Repeated section-header-plus-two-column-card layouts are prohibited.
+- The visual weight, image scale, panel contrast and information density should be comparable to the IKEA benchmark.
+- At 1080px width, all text must remain comfortably readable when viewed at full resolution. Do not use tiny body copy or long paragraphs.
+
+## C. Mandatory eight-section art direction
+The eight storytelling beats remain, but their layouts must be individually art-directed:
+1. **Hero / hook:** Large, subject-specific hero photograph occupying a substantial part of the opening. Strong title, short curiosity hook, exact BM logo, format marker and visible brand identity. Do not use a small stock photo beside a block of text.
+2. **Familiar baseline:** Large visual number or familiar rule, supported by a relevant photograph, iconography and a highlighted fact panel.
+3. **How the normal rule works:** A clear visual process, flow, layered illustration, labelled photo or infographic. Explain the baseline before the surprise.
+4. **Overlooked detail:** Subject-specific close-up or evidence visual with magnification, annotation or callout. Show the actual detail being discussed.
+5. **Comparison / worked example:** A large, legible side-by-side or step-by-step comparison with meaningful visual differences. Use icons/illustrations and numbers only when supported.
+6. **Conditions / caveats:** Visually rich checklist or eligibility panel, with a relevant photograph or custom illustration and clear positive/negative markers.
+7. **Main discovery reveal:** Strongest visual moment after the hook. Large, memorable visual comparison or diagram, concise claim, and clear qualification.
+8. **Practical takeaway / close:** A relevant photograph or strong visual, useful checklist or conclusion, brand verdict/takeaway treatment, exact logo, visible watermarks and source footer.
+
+Do not force a chart, process or verdict score where the subject does not support it. Adapt each section's infographic element to the actual discovery.
+
+## D. Photo and illustration asset production
+- Create a visual asset plan before designing: list each image, what it depicts, which section uses it, and what information it communicates.
+- Produce/select assets individually for the relevant section. **Do not generate one collage and crop/reuse it across the poster.**
+- Target at least 6 distinct, high-quality, subject-relevant photographic assets across the poster, preferably one meaningful image in each section where suitable.
+- Photos must be compositionally strong and large enough to matter. They should be integrated into the panel design, not reduced to small decorative thumbnails.
+- Use authentic photographs, product images, official diagrams, screenshots and documents for evidence. For a subject where genuine imagery is scarce, use a clearly illustrative, custom diagram rather than fake evidence.
+- AI-generated images may be used as illustrative scenes only. Never depict them as real people/customers, authentic documents, official screenshots, genuine products, or proof of a claim.
+- Never reuse the same photo in multiple sections unless it is an intentional before/after or close-up of the same evidence, and the reason is clear.
+- Create custom vector-style icons, step diagrams, comparison illustrations, arrows, callouts and visual labels that fit the content. Avoid generic emoji or primitive placeholder icons.
+- Do not place text inside generated photos. All headings, labels, figures and factual copy must be typeset separately for accuracy.
+
+## E. Brand fidelity
+- Use the exact approved BEYOND MERIT logo artwork from the user's saved reference asset or authoritative repository asset. Do not recreate it with text, redraw it, crop a low-resolution logo out of a screenshot, or substitute a similar mark.
+- Use the approved watermark artwork/treatment. Place at least three clearly visible but unobtrusive watermarks across separate poster regions; do not obstruct important information or photos.
+- Core palette: deep navy, bright white and vivid yellow/gold. Use green/red only for meaningful positive/negative distinctions.
+- Reproduce the benchmark's bold editorial section bars, bright/light content panels, contrast and premium visual finish. Do not default to an all-dark dashboard.
+- Keep brand placement, typography, logo proportions and watermarks consistent.
+
+## F. Content and text density
+- One central discovery only. Supporting facts must establish, prove and explain it.
+- Use short, useful statements, not paragraphs. Prefer visual explanation and concise labels.
+- Include enough substance to feel like a research-backed report. Do not make it sparse merely to reduce text.
+- Every number, comparison, condition and conclusion must be verified and accurately qualified.
+- Sources must be recorded and a readable source footer included. Do not fabricate official-document visuals or citations.
+- No unsupported scores, rankings, ratings or verdict percentages.
+
+## G. Mandatory staged workflow — do not skip gates
+**Stage 1 — Research and claim lock**
+1. Select the named subject and one central discovery.
+2. Verify the discovery from primary sources and independently cross-check material claims.
+3. Prepare a claim ledger: exact statement, source, evidence location, caveat and approved on-poster wording.
+4. Do not start visual generation until the claim ledger is complete.
+
+**Stage 2 — Visual blueprint**
+1. Prepare the eight-section storyboard.
+2. For each section specify: purpose, exact short copy, layout type, photograph/illustration, diagram/icon needs, source evidence and approximate vertical space.
+3. Prepare an asset inventory with unique asset IDs. Ensure no repeated generic photo.
+4. Check that the plan offers varied compositions and the same visual richness as the IKEA benchmark.
+5. Do not render the full poster until the blueprint is internally coherent.
+
+**Stage 3 — Asset creation**
+1. Generate/source the individual photos and illustrations separately.
+2. Inspect every asset for quality, relevance, visual plausibility, artefacts and factual integrity.
+3. Reject weak, repetitive, generic or mismatched assets before layout.
+4. Retrieve the exact approved logo and watermark assets from the authoritative saved/repository source.
+
+**Stage 4 — Full poster composition**
+1. Compose directly at 1080px wide and 6480px starting height.
+2. Integrate photos, custom illustrations, evidence visuals, infographic elements and typography into the designed panels.
+3. Use varied layouts across the eight sections.
+4. Check the whole poster and every section at 100% zoom.
+5. Do not enlarge a narrow AI-generated poster to 1080px, stretch imagery, or pad a short poster with empty space.
+
+**Stage 5 — QA and user approval**
+Compare the actual full-resolution poster side-by-side with the IKEA benchmark. Score each criterion from 1–5:
+- Hero impact
+- Photo quality, relevance and variety
+- Section composition variety
+- Infographic sophistication
+- Information density and readability
+- Brand/logo/watermark fidelity
+- Overall editorial finish
+
+Minimum required: **4/5 in every criterion**, with no critical factual or brand failure. If any criterion falls short, revise internally before showing the poster. Do not call a failed draft approved or present it as matching the benchmark.
+
+Show the user the full-resolution poster and ask for feedback. Revise until the user explicitly approves.
+
+**Stage 6 — Reel production**
+Only after explicit poster approval, convert that exact approved poster into the 30-second silent 9:16 scrolling Reel. Do not create a Reel, preview MP4, or video export before poster approval.
+
+## H. Delivery restrictions for the current task
+- Current task is **poster design only**.
+- Deliver the full-resolution tall poster and, if helpful, a legible preview.
+- Do not create a Reel yet.
+- Do not alter the existing production `reels/` folder or existing scheduled jobs.
+- All experiments remain in `reel try/`.
+- Never describe a draft as final, approved, or benchmark-matched unless it passes the QA gate and the user explicitly approves it.
