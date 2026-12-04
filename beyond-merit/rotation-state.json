@@ -8,15 +8,25 @@
   },
   "rotation": {
     "last_completed_category": 1,
-    "next_category_to_select": 2,
-    "last_generated_category": 1,
-    "last_generated_subject": "IDFC FIRST Bank Savings Account — ₹10,000 AMB variant",
+    "next_category_to_select": 3,
+    "last_generated_category": 2,
+    "last_generated_subject": "HDFC ERGO my: Optima Secure — Optima Secure plan (UIN HDFHLIP26058V082526)",
     "last_generated_date": "2026-12-04",
     "requested_category_override": null,
-    "category_lock_note": "Normal next category remains 2 (Insurance). Care Supreme was attempted without generating a poster, so category 2 was not consumed. Reread this live state before next run.",
+    "category_lock_note": "Poster generation consumed category 2. Next normal run must use category 3 (Investing & Wealth). Read this live state before every run; explicit user category/subject requests are recorded as overrides.",
     "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)"
   },
   "recent_subjects": [
+    {
+      "review_title": "HDFC ERGO my: Optima Secure — Optima Secure plan (UIN HDFHLIP26058V082526) — Health Insurance Review",
+      "subject": "HDFC ERGO my: Optima Secure — Optima Secure plan (UIN HDFHLIP26058V082526)",
+      "brand": "HDFC ERGO",
+      "category": 2,
+      "date": "2026-12-04",
+      "status": "poster_generated_with_disclosed_comparison_rate_card_limitation",
+      "cooldown_until": "2027-03-04",
+      "note": "One 4:5 poster generated and visually inspected. Research/QA and caption/alt text delivered with a disclosed older ICICI Elevate rate-card UIN limitation; exact plan data sourced from current HDFC UIN."
+    },
     {
       "review_title": "Care Supreme Health Insurance (UIN CHIHLIP27061V032627) — Health Insurance Review",
       "subject": "Care Supreme Health Insurance — UIN CHIHLIP27061V032627",
@@ -91,6 +101,12 @@
   ],
   "recent_brands": [
     {
+      "brand": "HDFC ERGO",
+      "date": "2026-12-04",
+      "status": "poster_generated",
+      "cooldown_until": "2026-12-18"
+    },
+    {
       "brand": "Care Health Insurance",
       "date": "2026-12-04",
       "status": "attempted_no_poster",
@@ -134,18 +150,13 @@
     }
   ],
   "last_attempt": {
-    "subject": "Care Supreme Health Insurance — UIN CHIHLIP27061V032627",
-    "review_title": "Care Supreme Health Insurance (UIN CHIHLIP27061V032627) — Health Insurance Review",
-    "brand": "Care Health Insurance",
+    "subject": "HDFC ERGO my: Optima Secure — Optima Secure plan (UIN HDFHLIP26058V082526)",
+    "review_title": "HDFC ERGO my: Optima Secure — Optima Secure plan (UIN HDFHLIP26058V082526) — Health Insurance Review",
+    "brand": "HDFC ERGO",
     "category": 2,
-    "subtype": "health",
     "date": "2026-12-04",
-    "status": "attempted_incomplete_no_poster",
-    "poster_generated": false,
-    "research_status": "partial_research_completed",
-    "qa_status": "not_completed",
-    "deliverable_status": "no_poster_no_caption_no_alt_text",
-    "note": "Research reviewed Care Supreme policy wording effective 29-Apr-2026, official rate chart, Care FY2025-26 public disclosures, IRDAI Annual Report 2024-25, PIB cashless-claim timelines, RBI report, and independent premium/insurer-data comparisons. A 15L Delhi 2A1C (35,34,5) indicative comparison was identified. Exact logo PNG was read from GitHub and displayed, but the current compositor workflow could not consume the fetched image payload for exact logo overlay. Per section 19.G, no substitute, redraw, or text-only logo was used. No poster image was generated; next_category_to_select remains 2."
+    "status": "poster_generated_with_disclosed_comparison_rate_card_version_limitation",
+    "note": "Generated one 4:5 nine-panel poster. Exact HDFC plan UIN and policy wording checked; 12+ pages opened; HDFC FY25 payout ratio, health ICR, claims dashboard TAT/network, and current Niva ReAssure 3.0 rate card checked. ICICI Elevate alternative rate card is an earlier UIN snapshot and is explicitly disclosed as not a current live quote. Image manually inspected at native resolution and OCR checked. Category turn consumed immediately on poster generation; next_category_to_select advanced to 3. Caption and alt text delivered in chat."
   },
   "state_note": "Authoritative: rotation.next_category_to_select drives normal selection. Poster generation permanently consumes the subject and immediately advances category; no poster means no category advance. last_completed_category is separate. Current failed attempt did not generate a poster, so next_category_to_select remains 2.",
   "fallback_policy_version": "1.0",
@@ -180,6 +191,15 @@
     ]
   },
   "fallback_log": [
+    {
+      "date": "2026-12-04",
+      "failed_gate_or_tool": "Current ICICI Elevate V07 rate-card not confirmed; only earlier official filed-rate card UIN ICIHLIP26054V052526 available in research.",
+      "retries_and_searches": "Searched current V07 UIN, official rate-card, prospectus and alternative quote sources; checked HDFC and Niva official rate cards. Used the older ICICI rate card only as a clearly labelled historical filed-rate snapshot.",
+      "fallback_level": "C3 level 1 official rate cards for HDFC and Niva; earlier filed-rate snapshot for ICICI, explicitly caveated in caption.",
+      "selected_subject": "HDFC ERGO my: Optima Secure — Optima Secure plan (UIN HDFHLIP26058V082526)",
+      "remaining_limitation": "ICICI Elevate ₹7,708 is an earlier UIN rate-card figure, not a confirmed V07 quote. Do not treat as a live December 2026 premium.",
+      "deliverable_status": "Poster generated and inspected; caption and alt text delivered; category 2 consumed; next category 3."
+    },
     {
       "date": "2026-12-04",
       "failed_gate_or_tool": "Exact repository logo image payload could not be passed into the poster compositor for code-based exact overlay.",
@@ -282,6 +302,14 @@
       "category": 1,
       "date": "2026-12-04",
       "status": "poster_and_caption_delivered_with_documented_fallback",
+      "permanent_no_repeat": true
+    },
+    {
+      "subject": "HDFC ERGO my: Optima Secure — Optima Secure plan (UIN HDFHLIP26058V082526)",
+      "brand": "HDFC ERGO",
+      "category": 2,
+      "date": "2026-12-04",
+      "status": "poster_generated_caption_alt_text_delivered_with_disclosed_rate_card_version_limitation",
       "permanent_no_repeat": true
     }
   ],
