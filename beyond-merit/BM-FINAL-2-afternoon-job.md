@@ -764,3 +764,50 @@ This amendment consolidates the approved corrections. It preserves the V3 design
 - Do not change V3 4:5 canvas, fixed 3×3 geometry, panel positions/order/headings, logo, watermark identity, category colour map, typography hierarchy, gold accents, footer structure, educational footer, caption format, research standards, category guides, C1–C11, rotation logic or rotation-state.json.
 - Do not change the separate 9:16 Reel workflow, automation prompt or any other file. This is configuration-only: do not generate a poster or consume a category turn.
 === END CONSOLIDATED CONTENT QUALITY & WATERMARK ENFORCEMENT AMENDMENT ===
+
+
+=== IMAGE ARTIFACT HANDOFF & DELIVERY-STATE AMENDMENT — 2026-12-05 ===
+This amendment fixes execution and reporting only. It does not change the locked V3 poster design, research standards, logo/watermark requirements, category rotation rules, or any other approved creative requirement.
+
+1. FOUR DISTINCT STATES — NEVER COLLAPSE THEM
+Track these states independently for every run:
+- poster_generated: YES only when a real, completed poster raster/image artifact has been returned or exported and is available to the run.
+- poster_qa_passed: YES only when the actual final raster has passed the applicable content, layout, logo and W1–W6 checks. A prompt, draft, source description or QA table is not the raster.
+- poster_attached: YES only when the actual poster image is included as an image attachment/rendered image in the final assistant response. A filename, sandbox path, markdown claim, badge, alt text, caption, or statement that it is "visible above" is not attachment evidence.
+- poster_delivered: YES only when poster_generated=YES, poster_attached=YES, and the response contains the actual image output. If the client-visible rendering cannot be independently observed, say "image attached in this response" only when the image attachment is actually present; do not claim to have verified the user's device viewport.
+
+2. REQUIRED ARTIFACT HANDOFF
+- Preserve the actual generated raster/image artifact through final response composition. Do not discard it after QA or retain only its filename, path, prompt, base64 text, or textual description.
+- If ImageGen returns an image, include that returned image itself inline in the final response. Do not replace it with a sentence, link, placeholder, or claim.
+- If a local compositor creates the raster, use a supported image-attachment/output mechanism to include that exact raster in the final response. A successful file export alone does not prove attachment.
+- Never invent or guess a sandbox path. Use only the exact artifact path returned by the current run and only if the host supports attaching it.
+- Do not put the poster inside a caption-writing block or substitute a markdown image URL that has not been verified as an actual supported attachment.
+
+3. DELIVERY RETRY — REUSE BEFORE REGENERATING
+- If a valid raster exists but the final response does not contain its image attachment, first retry the handoff/attachment using the same existing raster. Do not repeat research, change subject, rerun ImageGen, or create a second poster merely to solve an attachment failure.
+- If the current execution environment has no supported way to attach that existing raster, stop and report POSTER GENERATED — NOT ATTACHED / DELIVERY FAILED, with the precise handoff limitation.
+- Regenerate only if the raster itself is corrupt, unreadable, missing, or fails required QA and the relevant design rules permit correction/regeneration. Keep the same selected subject/category during a render retry.
+- Never imply that a text-only response, alt text, caption, source list, QA report, or GitHub commit is a substitute for the poster.
+
+4. FINAL RESPONSE GATE — IMAGE FIRST
+Before composing the final response, inspect the actual outgoing response content:
+- Confirm an actual image attachment/output is present, not merely a poster-generation status label.
+- If present, place the poster first, then the copyable Instagram caption, then one-sentence alt text, followed by the concise QA/research report and rotation log as required.
+- If absent, do not write "The poster is visible above", do not show a green "Poster generated/delivered" badge, and do not label the run delivered.
+- Use explicit status wording:
+  a) Raster exists, QA passes, image attached: "POSTER GENERATED, QA PASSED, AND ATTACHED".
+  b) Raster exists, QA incomplete/fails, image attached: "POSTER GENERATED AND ATTACHED — QA INCOMPLETE/FAILED; DO NOT PUBLISH".
+  c) Raster exists, attachment absent: "POSTER GENERATED — NOT ATTACHED; DELIVERY FAILED".
+  d) No raster exists: "POSTER NOT GENERATED — DELIVERY FAILED".
+- Do not state that the user can see the image on their device; report only what the response actually contains.
+
+5. ROTATION AND HISTORY — KEEP EXISTING SOURCE OF TRUTH
+- Continue to consume the category immediately after a real poster raster is generated, even if QA or attachment later fails, exactly as required by the existing rotation contract.
+- Do not consume a category when no raster exists.
+- Record poster_generated, poster_qa_passed, poster_attached, poster_delivered separately in the run log where the existing schema permits. Preserve all existing state fields and history; do not rewrite prior outcomes to make them appear successful.
+- Before reporting the selected/next category, read the current rotation-state.json after any write. The final response must use the latest verified state, never stale pre-run text or prompt placeholders.
+- A contradiction between an earlier progress message and the final GitHub state must be resolved using the latest verified state and disclosed plainly.
+
+6. SCOPE LOCK
+This amendment is an execution reliability repair only. Do not alter poster dimensions, V3 nine-panel geometry, panel order, layout, typography, gold accents, category colour map, imagery style, logo identity, W1–W6 definitions/placements, footer, caption format, research gates, subject cooldowns, duplicate protection, or rotation logic.
+=== END IMAGE ARTIFACT HANDOFF & DELIVERY-STATE AMENDMENT ===
