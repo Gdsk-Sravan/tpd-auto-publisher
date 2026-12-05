@@ -130,3 +130,19 @@ Deliver exactly these three primary outputs in this order:
 3. **ENGLISH INSTAGRAM CAPTION** — copy-ready caption.
 
 Then provide a concise research/source note and QA summary. Do not substitute a poster image for the Reel. The tall poster is a source asset, not a fourth required user-facing output.
+
+
+## 10. Dedicated Reel cover / thumbnail
+
+- Create one separate cover image for every Reel; do not rely only on Instagram's automatic video-frame selection.
+- Recommended portrait aspect ratio: 3:4, with a 1080 × 1440 working canvas. Keep essential headline and logo within a central safe area so the image remains legible in different Instagram previews/crops.
+- Use English text and the established BEYOND MERIT brand identity. Cover should communicate the Reel's exact topic and strongest useful question/discovery in a few words.
+- Use one clear subject-specific visual, strong hierarchy, high contrast and large mobile-readable typography. Keep secondary information minimal; do not reproduce the entire poster on the cover.
+- Use the exact approved logo asset where available; never redraw or approximate it. No fabricated app UI, official seals, endorsements or unsupported claims.
+- Any number, timeline, fee, compensation or rights claim shown on the cover must match the verified research and include material qualifications where needed (for example, “eligible transactions”).
+- Inspect at thumbnail scale and check spelling, cropping, contrast and safe margins.
+- Save to `reels/covers/YYYY-MM-DD-category-subject-cover.jpg`. Include a verified downloadable cover in the delivery. Do not claim GitHub storage unless the binary upload is confirmed.
+
+## 11. Updated delivery contract
+
+Deliver four items: (1) silent scrolling Reel MP4, (2) dedicated Reel cover image, (3) Telugu voiceover script, and (4) English Instagram caption. The tall poster remains an internal source asset unless requested separately.
