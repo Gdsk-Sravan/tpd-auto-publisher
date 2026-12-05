@@ -102,3 +102,18 @@ Never deliver a poster in place of a Reel. Never claim success without verifying
 - Ensure the cover's numbers, timelines, amounts and qualifications match the researched fact sheet and final Reel exactly. Do not turn a conditional rule into a universal promise.
 - Save it as `reels/covers/YYYY-MM-DD-category-subject-cover.jpg` and provide a verified download link. Upload it to GitHub when the binary upload path is available; verify the repository file before claiming it is stored.
 - Updated delivery now includes four assets: (1) Reel MP4, (2) dedicated cover image, (3) Telugu voiceover script, and (4) English Instagram caption. The three written/video core outputs remain mandatory; the cover is an additional required visual deliverable.
+
+
+## Exact Instagram cover export — mandatory
+- Render the final Reel cover at **1080 × 1920 pixels (9:16)**, matching the Reel's full-screen frame. Export as high-quality JPEG or PNG.
+- Do not use arbitrary generated-image dimensions as the final deliverable. If the image generator returns a near-9:16 canvas, fit/crop/resample it deliberately to exactly 1080 × 1920 and inspect the result.
+- Keep all essential content inside the central **1080 × 1440 px grid-safe region** (vertical coordinates y=240–1680). Keep top/bottom 240 px free of essential text because the profile grid crops the cover to a central 3:4 tile.
+- Check the cover at full-screen 9:16 and in a central 3:4 crop; verify headline, subject and key claim remain legible. Avoid placing important copy under the right-side action controls or lower caption interface.
+- Instagram Help guidance is also reported as 420 × 654 px for cover photo recommendations. The Reel Job's locked master export remains 1080 × 1920 to match the video and preserve quality. If the live Instagram posting UI shows a crop or format requirement, use its preview as final confirmation and do not distort the artwork.
+- Before delivery, programmatically verify exact pixel dimensions, 9:16 ratio and file format. State these properties in the delivery.
+
+## Four mandatory user-facing deliverables
+1. Exact-size Instagram Reel cover (1080 × 1920 JPEG/PNG).
+2. Silent scrolling Reel MP4.
+3. Natural, record-ready Telugu voiceover script.
+4. Copy-ready English Instagram caption.
