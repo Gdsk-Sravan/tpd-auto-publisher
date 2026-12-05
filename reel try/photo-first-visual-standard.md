@@ -75,3 +75,10 @@ Inspect:
 7. The final takeaway and ending.
 
 A poster fails if it looks like slides, repeats the same visual pattern without reason, uses filler, hides text in photography, or includes decorative/invented evidence.
+
+## 7. No separator-led slides; every beat earns a visual
+
+- Do not use decorative horizontal rules or repeated divider lines across the middle of the poster to mark sections. They create a slide-deck rhythm. A line is allowed only when it encodes information (chart axis, timeline, scale, pointer) or belongs to a real object in the scene.
+- Never publish a story beat that is only a heading and paragraph. Each beat needs a purposeful subject-specific photo, evidence visual, chart, diagram, map, meaningful iconography or original editorial illustration. Merge/rethink any beat that cannot be given a relevant visual; never add irrelevant stock filler.
+- The final BEYOND MERIT ANALYSIS endcap must also contain a purposeful visual and feel like the natural final scene of the same continuous artwork.
+- V3 reference is the quality benchmark for cinematic photography, visual variety, asymmetric image placement, big-number moments and meaningful charts. It is a benchmark for craft, not a fixed layout to copy.
