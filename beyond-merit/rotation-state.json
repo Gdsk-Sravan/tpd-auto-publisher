@@ -8,12 +8,12 @@
   },
   "rotation": {
     "last_completed_category": 0,
-    "next_category_to_select": 7,
-    "last_generated_category": 6,
-    "last_generated_subject": "Coway AirMega 150 (AP-1019C) — Air Purifier Review",
+    "next_category_to_select": 8,
+    "last_generated_category": 7,
+    "last_generated_subject": "ASICS GEL-CONTEND 9 Men’s Running Shoes — SKU 1011C123.003 (Black/Graphite Grey)",
     "last_generated_date": "2026-12-05",
     "requested_category_override": null,
-    "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5. Category 5 iQOO 15 Apex poster raster generated on 2026-12-05; category consumed despite incomplete watermark QA; next normal category is 6. Category 6 Coway AirMega 150 poster raster generated on 2026-12-05; QA incomplete and image attached with non-compliant/incomplete watermark checks; category consumed; next normal category is 7.",
+    "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5. Category 5 iQOO 15 Apex poster raster generated on 2026-12-05; category consumed despite incomplete watermark QA; next normal category is 6. Category 6 Coway AirMega 150 poster raster generated on 2026-12-05; QA incomplete and image attached with non-compliant/incomplete watermark checks; category consumed; next normal category is 7. Category 7 ASICS GEL-CONTEND 9 raster generated and attached on 2026-12-05; QA incomplete; category consumed; next normal category is 8.",
     "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)",
     "rotation_reset": {
       "date": "2026-12-04",
@@ -25,6 +25,17 @@
     }
   },
   "recent_subjects": [
+    {
+      "review_title": "ASICS GEL-CONTEND 9 Men’s Running Shoes — SKU 1011C123.003 (Black/Graphite Grey) — Running Shoe Review",
+      "subject": "ASICS GEL-CONTEND 9 Men’s Running Shoes — SKU 1011C123.003 (Black/Graphite Grey)",
+      "brand": "ASICS",
+      "category": 7,
+      "subtype": "footwear — neutral daily running shoe",
+      "date": "2026-12-05",
+      "status": "poster_generated_attached_QA_incomplete",
+      "cooldown_until": "2027-03-05",
+      "note": "Actual 4:5 nine-panel poster raster generated and attached inline in the run response using the approved saved BEYOND MERIT logo reference as an ImageGen reference, not an exact repository-PNG overlay. Research opened official ASICS product, return, warranty and shipping pages; RunRepeat independent lab review (updated 18 Feb 2026); Running Shoes Guru expert review (19 Jan 2025); Myntra product/review page; KitnaPrice running-shoe comparison snapshot; adidas India official competitor product pages. Poster shows ASICS SKU 1011C123.003, Myntra ₹5,999 listing snapshot and 4.3/5 from 131 verified buyers with 30 written reviews visible; RunRepeat lab findings include 31.2 mm heel stack, 23.4 mm forefoot stack, 7.8 mm drop, 275 g men’s weight, 0.41 wet forefoot traction vs 0.53 test-set average, 48.3% heel energy return, 1/5 toebox durability and 4/5 breathability; Running Shoes Guru expert score 8/10 with average durability caveat. ASICS official India page showed product out of stock when checked; return policy permits 7-day returns for eligible unused items with tags/original packaging; warranty and discomfort exclusions disclosed. Price comparison uses dated KitnaPrice snapshots for ASICS ₹3,554, adidas Duramo SL 2 ₹2,933 and Nike Revolution 7 ₹2,904; 100-wear cost is an illustrative assumption only. QA incomplete: full 25-fact sheet, 10 buyer questions and G1–G19 gate audit not completed; exact repository PNG not composited; W1/W4/W6 not all verified in final raster. W2 repeating texture and W3 panel marks are visible; W5 handle visible. Do not publish as watermark-compliant."
+    },
     {
       "review_title": "Coway AirMega 150 (AP-1019C) — Air Purifier Review",
       "subject": "Coway AirMega 150 (AP-1019C) — Air Purifier Review",
@@ -605,6 +616,14 @@
   ],
   "generated_subjects": [
     {
+      "subject": "ASICS GEL-CONTEND 9 Men’s Running Shoes — SKU 1011C123.003 (Black/Graphite Grey)",
+      "brand": "ASICS",
+      "category": 7,
+      "date": "2026-12-05",
+      "status": "poster_generated_attached_QA_incomplete",
+      "permanent_no_repeat": true
+    },
+    {
       "subject": "Coway AirMega 150 (AP-1019C) — Air Purifier Review",
       "brand": "Coway",
       "category": 6,
@@ -767,7 +786,7 @@
     "read_all_canonical_files_before_each_run": true,
     "live_state_is_authoritative_over_prompt_placeholders": true,
     "next_category_field": "rotation.next_category_to_select",
-    "normal_next_category_current_value": 6,
+    "normal_next_category_current_value": 8,
     "poster_generation_consumes_subject_permanently": true,
     "advance_category_immediately_after_poster_generation_even_if_incomplete": true,
     "do_not_advance_if_no_poster_generated": true,
@@ -778,6 +797,14 @@
     "exact_logo_required_no_substitute_if_unreadable": true
   },
   "recent_subtypes": [
+    {
+      "category": 7,
+      "subtype": "footwear — neutral daily running shoe",
+      "subject": "ASICS GEL-CONTEND 9 Men’s Running Shoes — SKU 1011C123.003 (Black/Graphite Grey)",
+      "brand": "ASICS",
+      "date": "2026-12-05",
+      "status": "poster_generated_incomplete_QA"
+    },
     {
       "category": 6,
       "subtype": "air appliance — room air purifier",
@@ -828,6 +855,20 @@
     }
   ],
   "recent_logs": [
+    {
+      "date": "2026-12-05",
+      "failed_gate_or_tool": "Full 25-fact sheet, 10 buyer questions and G1–G19 audit incomplete; exact repository PNG overlay not applied; final-raster W1/W4/W6 compliance not confirmed.",
+      "retries_and_searches": "Read complete current BM-FINAL-2 instructions, rotation-state.json and exact logo asset metadata. Opened 12+ pages across ASICS India official product/returns/warranty/shipping, RunRepeat, Running Shoes Guru, Myntra, KitnaPrice and adidas India official product pages.",
+      "fallback_level": "Approved saved BEYOND MERIT logo reference used directly with ImageGen; 4:5 nine-panel poster raster generated and attached inline. Used RunRepeat independent lab measurements and Running Shoes Guru expert review; official ASICS terms; Myntra buyer-rating snapshot; KitnaPrice and adidas price/product snapshots.",
+      "selected_subject": "ASICS GEL-CONTEND 9 Men’s Running Shoes — SKU 1011C123.003 (Black/Graphite Grey)",
+      "remaining_limitation": "Poster image is attached inline. W2 diagonal texture and W3 panel marks are visible; W5 handle visible. Exact repository PNG was not composited; W1, W4 and both W6 footer seals are not all verified. Full fact/question/gate audits incomplete. Poster is not publication-ready.",
+      "poster_generated": true,
+      "poster_qa_passed": false,
+      "poster_attached": true,
+      "poster_delivered": true,
+      "rotation_advanced": true,
+      "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE; DO NOT PUBLISH. Category 7 consumed; next category 8."
+    },
     {
       "date": "2026-12-05",
       "failed_gate_or_tool": "Watermark compliance incomplete; evidence-specific heading needed in panel 02; one source has inconsistent publication/test chronology; full G1–G19 QA incomplete.",
