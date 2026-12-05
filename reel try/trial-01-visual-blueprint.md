@@ -79,3 +79,19 @@ AI imagery is illustration only, never documentary evidence. All factual copy is
 - Compare side-by-side against the IKEA reference. Every QA criterion must score at least 4/5, but do not self-award scores without visual evidence.
 - The prior DICGC poster is rejected. Do not recycle its design, panel composition or claim that it passed visual QA.
 - Poster only. Do not generate MP4 or touch the production `reels/` workflow until explicit user approval.
+
+
+## Approval update — 2026-12-05
+
+The user explicitly approved the **DICGC Editorial Aligned V2** as the working visual base. The key qualities to preserve are:
+- warm cream/editorial paper background;
+- navy, gold and white brand palette;
+- asymmetric left-text/right-photo compositions with clear gutters;
+- occasional full-width dark feature/reveal bands;
+- varied section layouts rather than repeated slide cards;
+- measured text wrapping and strict text/photo non-overlap;
+- consistent margins, section-number alignment and photo/caption alignment.
+
+The earlier rejection of the DICGC draft as a visual reference is superseded by this approval of the later **aligned V2**. Do not treat the first DICGC prototype or earlier dark card-based versions as the base.
+
+For exact reusable production steps and QA, follow `poster-base-standard.md`. The aligned V2 poster itself was generated as a conversation artifact; this record documents its design baseline and known caveat: its logo was temporarily cropped from the IKEA reference image. Future production must use the exact official BM logo and watermark assets.
