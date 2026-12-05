@@ -8,12 +8,12 @@
   },
   "rotation": {
     "last_completed_category": 0,
-    "next_category_to_select": 5,
-    "last_generated_category": 4,
-    "last_generated_subject": "UIDAI Aadhaar Document Update — Proof of Identity (PoI) and Proof of Address (PoA) submission through myAadhaar portal",
+    "next_category_to_select": 6,
+    "last_generated_category": 5,
+    "last_generated_subject": "iQOO 15 Apex — 12GB RAM / 256GB storage",
     "last_generated_date": "2026-12-05",
     "requested_category_override": null,
-    "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5.",
+    "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5. Category 5 iQOO 15 Apex poster raster generated on 2026-12-05; category consumed despite incomplete watermark QA; next normal category is 6.",
     "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)",
     "rotation_reset": {
       "date": "2026-12-04",
@@ -25,6 +25,17 @@
     }
   },
   "recent_subjects": [
+    {
+      "review_title": "iQOO 15 Apex — 12GB RAM / 256GB storage — Smartphone Review",
+      "subject": "iQOO 15 Apex — 12GB RAM / 256GB storage",
+      "brand": "iQOO",
+      "category": 5,
+      "subtype": "smartphone — flagship performance/gaming model",
+      "date": "2026-12-05",
+      "status": "poster_generated_QA_incomplete_delivery_not_compliant",
+      "cooldown_until": "2027-03-05",
+      "note": "One 4:5 nine-panel poster raster generated and visibly attached in chat using the approved saved BEYOND MERIT logo reference through ImageGen; this is an appearance-reference fallback, not a byte-identical repository-PNG overlay. Live research opened 15+ pages across iQOO official product/store/support and launch-community pages, 91mobiles, Notebookcheck, MySmartPrice, Gadgets360, Digit, Android Central, Business Standard, OnePlus official, OPPO official and Xiaomi official. Verified official iQOO Store price ₹85,999 for Apex 12GB+256GB on 5 Dec 2026; Snapdragon 8 Elite Gen 5; 6.85-inch 3168×1440 AMOLED; 7,000mAh; 100W wired/40W wireless; triple 50MP rear cameras; 221g Apex weight. Independent measurements: 91mobiles expert rating 8.0/10; 91mobiles 30-minute BGMI/COD temperature rise +0.9°C/+4.5°C and Burnout sustained performance 51.7%; Notebookcheck 23h42m Wi-Fi runtime, 55°C maximum upper-surface temperature under max load, 65.9% 3DMark Wild Life stability; MySmartPrice CPU throttling result 51%, with its own test method. Test methods differ; values not directly comparable. Device-only 3-year total assumes no paid repairs/accessories: iQOO ₹85,999; OnePlus 15 12/256 ₹84,999; OPPO Find X9 12/256 ₹84,999. Cost per nominal GB: iQOO ₹335.93/GB; rivals ₹332.03/GB. Launch starting price ₹72,999 for 12/256; Apex current SKU is ₹13,000 above that launch starting price, but colour-SKU prices differ and this is not a like-for-like same-colour price history. Poster visibly shows W3 marks in panels 01–09 and W2 diagonal canvas texture. W1 centre mark, W4 hero/banner overlays, W5 @beyondmerit placements and W6 footer seals are not visibly confirmed; exact PNG was not composited. Therefore final-raster watermark QA fails/incomplete; do not call the poster compliant or publication-ready. Full 25-fact sheet, 10 buyer-question audit, complete G1–G19 gate table, and all W1/W4/W5/W6 checks were not completed. Poster raster exists, so Category 5 is consumed and rotation advances to 6 despite QA/delivery non-compliance."
+    },
     {
       "review_title": "UIDAI Aadhaar Document Update — Proof of Identity (PoI) and Proof of Address (PoA) submission through myAadhaar portal — Government Document Service Review",
       "subject": "UIDAI Aadhaar Document Update — Proof of Identity (PoI) and Proof of Address (PoA) submission through myAadhaar portal",
@@ -583,6 +594,14 @@
   ],
   "generated_subjects": [
     {
+      "subject": "iQOO 15 Apex — 12GB RAM / 256GB storage",
+      "brand": "iQOO",
+      "category": 5,
+      "date": "2026-12-05",
+      "status": "poster_generated_QA_incomplete_delivery_not_compliant",
+      "permanent_no_repeat": true
+    },
+    {
       "subject": "UIDAI Aadhaar Document Update — Proof of Identity (PoI) and Proof of Address (PoA) submission through myAadhaar portal",
       "brand": "UIDAI",
       "category": 4,
@@ -729,7 +748,7 @@
     "read_all_canonical_files_before_each_run": true,
     "live_state_is_authoritative_over_prompt_placeholders": true,
     "next_category_field": "rotation.next_category_to_select",
-    "normal_next_category_current_value": 5,
+    "normal_next_category_current_value": 6,
     "poster_generation_consumes_subject_permanently": true,
     "advance_category_immediately_after_poster_generation_even_if_incomplete": true,
     "do_not_advance_if_no_poster_generated": true,
@@ -740,6 +759,14 @@
     "exact_logo_required_no_substitute_if_unreadable": true
   },
   "recent_subtypes": [
+    {
+      "category": 5,
+      "subtype": "smartphone — flagship performance/gaming model",
+      "subject": "iQOO 15 Apex — 12GB RAM / 256GB storage",
+      "brand": "iQOO",
+      "date": "2026-12-05",
+      "status": "poster_generated_incomplete_QA"
+    },
     {
       "category": 4,
       "subtype": "government identity document — PoI/PoA document update through online self-service",
@@ -771,6 +798,21 @@
       "brand": "Star Health",
       "date": "2026-12-05",
       "status": "poster_generated_incomplete_QA"
+    }
+  ],
+  "recent_logs": [
+    {
+      "date": "2026-12-05",
+      "failed_gate_or_tool": "Final-raster watermark requirements W1/W4/W5/W6 not verified/present; exact repository PNG not pixel-composited; full G1–G19 QA incomplete.",
+      "retries_and_searches": "Read full current job instructions, rotation-state.json and exact logo PNG metadata; opened 15+ live research pages across official iQOO, OnePlus, OPPO and Xiaomi sources plus 91mobiles, Notebookcheck, MySmartPrice, Gadgets360, Digit, Android Central and Business Standard.",
+      "fallback_level": "Approved saved BEYOND MERIT logo reference supplied directly to ImageGen; 4:5 nine-panel image generated. W3 visually present in all nine panels and W2 diagonal texture visible; W1/W4/W5/W6 not verified. Research includes independent battery, thermal, benchmark and review measurements.",
+      "selected_subject": "iQOO 15 Apex — 12GB RAM / 256GB storage",
+      "remaining_limitation": "Full fact sheet, 10 buyer questions, complete gate table, exact PNG overlay and full W1–W6 final-raster inspection not completed. Actual poster raster attached, but it is not compliant/publication-ready until missing watermark requirements are fixed.",
+      "poster_generated": true,
+      "qa_complete": false,
+      "delivery_complete": false,
+      "rotation_advanced": true,
+      "deliverable_status": "Poster generated and attached; do not label watermark-compliant or ready to publish. Category 5 consumed and next_category_to_select advanced to 6."
     }
   ]
 }
