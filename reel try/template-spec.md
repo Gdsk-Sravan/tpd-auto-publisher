@@ -272,3 +272,14 @@ Only after explicit poster approval, convert that exact approved poster into the
 ## Current poster layout base — 2026-12-05
 
 For poster creation, read `poster-base-standard.md`. The current user-approved working base is the DICGC Editorial Aligned V2: warm editorial paper background, navy/gold brand palette, asymmetrical text/photo layouts, varied full-width and dark reveal sections, and strict measured non-overlap alignment. This replaces earlier poster-layout directions where they conflict. The eight-beat Hidden Discoveries story structure remains adaptable to the subject; do not force the poster into eight identical cards. Poster approval is required before Reel generation.
+
+
+## Photo-First Editorial Visual Standard 2.0 — update (2026-12-05)
+
+Read `photo-first-visual-standard.md` for the complete visual production standard. This is the current user-approved direction for poster and Reel Try visual development.
+
+The earlier 4–6 photo-scene target is superseded by a planning target of **6–8 distinct meaningful photographic scenes** across a full-length poster where the subject genuinely supports them. Plan 2–4 diagrams/charts/comparisons only when they clarify real rules, processes, data or differences. These are not quotas: never add irrelevant photos or decorative charts.
+
+Visuals should lead the story; text should clarify. Reduce explanatory copy where facts allow, while preserving material caveats and source accuracy. Use varied full-bleed scenes, asymmetrical photo/copy layouts, annotated evidence close-ups, visual process diagrams, comparisons and occasional dark reveal moments. Avoid repeated cards, text-heavy panels and predictable title/photo repetition.
+
+The DICGC Aligned V2 remains the alignment and geometry reference only. Do not mechanically reproduce its exact layout or its previous low-photo-density execution. Use the new photo-first visual QA gate before poster approval. The poster must be explicitly approved before conversion into a Reel.
