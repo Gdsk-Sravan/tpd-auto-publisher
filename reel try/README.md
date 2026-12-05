@@ -107,3 +107,17 @@ Run three test topics across materially different subject types (finance, consum
 - No image-less story beat: every beat needs a purposeful subject-specific visual, otherwise merge or redesign it.
 - Every poster ends with a distinct, visually rich BEYOND MERIT ANALYSIS feature. It adds fresh interpretation and a BM verdict, not a repeated summary. The reusable format is in `v3.1-beyond-merit-analysis-endcap.md`.
 - Use a genuine question to create curiosity and resolve it at the end. Never fake suspense or withhold safety-critical information.
+
+
+## Locked approved visual benchmark — 2026-12-05
+
+**The V3.1 poster visual baseline is LOCKED by explicit user approval.** The controlling specification is `V3.1-LOCKED-POSTER-BENCHMARK.md`.
+
+- This is the mandatory visual standard for all future Reel Try posters and their scrolling Reels.
+- Preserve its cinematic photo-led storytelling, organic full-height continuity, varied asymmetry, alignment discipline, consistent type scale, meaningful evidence visuals and strong BEYOND MERIT ANALYSIS ending.
+- No decorative middle separators, image-less beats, repetitive slide/card rhythm, cramped ending or reduced final-section typography.
+- Do not change/unlock this standard unless the user explicitly asks.
+- Read the locked benchmark before every run. It does not replace the other V3.1 research, brand, asset, typography or QA standards.
+
+Add to Files:
+- `V3.1-LOCKED-POSTER-BENCHMARK.md` — user-approved locked visual, typography, endcap and pre-delivery standard.
