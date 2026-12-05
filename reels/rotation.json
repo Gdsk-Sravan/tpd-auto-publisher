@@ -3,11 +3,11 @@
   "purpose": "BEYOND MERIT dedicated Reel Job 22-category round-robin and duplicate prevention",
   "timezone": "Asia/Kolkata",
   "rules": {
-    "categories": "Use the exact 22-category sequence below, one category per Reel, then restart at 1.",
+    "categories": "BM-REEL canonical category order; if supplied state is placeholder/unknown, start at category 1.",
     "subject_cooldown_days": 90,
     "brand_cooldown_days": 14,
-    "advance_policy": "Advance exactly once for every actual category/subject research or rendering attempt, including incomplete attempts. Do not advance if no category/subject was genuinely selected.",
-    "override_policy": "A user-specified category/subject is recorded as an override and does not reset or reorder the normal cursor."
+    "advance_policy": "Advance according to BM-REEL fallback and attempt rules; record every selected subject and actual outcome.",
+    "override_policy": "Log user-specified overrides without corrupting the normal cursor."
   },
   "categories": [
     {
@@ -122,13 +122,13 @@
     }
   ],
   "rotation": {
-    "initial_anchor_category": 8,
-    "initial_anchor_note": "The latest generated subject in the Evening Review state was in category 8 (Wakefit mattress) on 2026-12-05. This is only the starting anchor; no Reel is claimed to have been completed in category 8.",
+    "initial_anchor_category": null,
+    "initial_anchor_note": "BM-REEL state supplied by user remained placeholder/unknown; restart at category 1 under the canonical BM-REEL instructions. No earlier Reel is counted as completed.",
     "last_reel_category": null,
-    "next_category_to_select": 9,
+    "next_category_to_select": 1,
     "last_reel_subject": null,
     "last_reel_date": null,
-    "last_run_status": null
+    "last_run_status": "state_reset_unknown_by_BM-REEL"
   },
   "recent_subjects": [],
   "recent_brands": [],
