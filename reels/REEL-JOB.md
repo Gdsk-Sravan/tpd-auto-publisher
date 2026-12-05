@@ -125,3 +125,13 @@ Never deliver a poster in place of a Reel. Never claim success without verifying
 - During Reel QA, independently inspect sampled frames from the beginning, middle, end and section transitions. The watermark must remain visible in every frame, not scroll out with the poster.
 - Add a fixed-position overlay watermark to the rendered MP4 using the exact approved logo asset, with restrained opacity/size and safe margins. If the poster already has section watermarks, the fixed overlay is still required for continuity. Do not redraw, approximate or substitute the logo with plain text.
 - If the exact approved logo asset cannot be loaded, stop before final delivery and report the blocker. Never claim the Reel is complete without the watermark gate passing.
+
+
+## Mandatory BEYOND MERIT watermark — hard QA gate
+
+- Every source tall poster MUST contain the official BEYOND MERIT watermark/brand mark. A header wordmark alone does not count as the watermark.
+- Use the approved BEYOND MERIT logo/brand asset; do not redraw, approximate, misspell or substitute a generic watermark. If the approved asset is unavailable, stop and report the blocker rather than silently omitting it.
+- Place the watermark consistently in a safe lower corner or another visually clear safe area, with enough contrast against the background. It must be clearly visible at normal phone-screen size, yet secondary to the content. Keep it inside the canvas safe margins and away from UI overlays.
+- Apply the watermark to the actual poster master before creating the scrolling Reel. It must remain visible throughout the complete scroll, not just on the opening/closing frame. Do not add it only to a preview or final still.
+- Before delivery, inspect the full poster and representative video frames from the beginning, middle and end. Confirm the official watermark is present, legible, not clipped, not obscured by panels, and consistent. If any check fails, fix and re-render both poster and Reel; do not deliver as successful.
+- Include explicit QA status: WATERMARK PASS only after visual verification of the poster and sampled MP4 frames. Otherwise report WATERMARK FAIL and withhold the claimed-complete delivery.
