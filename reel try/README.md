@@ -54,3 +54,20 @@ Create three trial Reels in this workspace and evaluate hook strength, research 
 
 ## Separation and protection
 The existing `reels/` production workflow is locked. Do not edit its files, existing production assets, or existing scheduled jobs as part of Reel Try. Promotion to production requires explicit user approval.
+
+
+## Current approved poster-generation base (2026-12-05)
+
+The user has approved the **DICGC Editorial Aligned V2** as the current reusable visual base for new topic posters. This supersedes earlier experimental poster-layout directions in this folder where they conflict with the current base. Read `poster-base-standard.md` before creating any new poster.
+
+Key requirements:
+- 1080px-wide continuous tall editorial infographic.
+- Warm cream paper background with navy/gold/white visual identity.
+- Asymmetric text/photo compositions, dark feature/reveal bands, varied editorial layouts.
+- Strict measured alignment: text must never run behind or overlap photographs.
+- Individual subject-specific photo assets; factual text and diagrams typeset separately.
+- Use the exact official BM logo and watermark assets. The DICGC V2 draft used a temporary logo crop; future work must use the official asset.
+- Research, claim ledger, visual storyboard, asset plan, full poster, geometry checks and section-by-section QA.
+- Deliver poster and preview first. **Do not generate a Reel until the user explicitly approves the poster.**
+
+The DICGC V2 image is a working visual reference, not a fixed content template. New topics must adapt the composition to their story while retaining the approved editorial style.
