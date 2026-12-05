@@ -8,12 +8,12 @@
   },
   "rotation": {
     "last_completed_category": 0,
-    "next_category_to_select": 9,
-    "last_generated_category": 8,
-    "last_generated_subject": "Wakefit ShapeSense Orthopedic Classic Memory Foam Mattress — Queen 78×60×6 inches",
-    "last_generated_date": "2026-12-05",
+    "next_category_to_select": 10,
+    "last_generated_category": 9,
+    "last_generated_subject": "Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT — Compact SUV Review",
+    "last_generated_date": "2026-12-06",
     "requested_category_override": null,
-    "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5. Category 5 iQOO 15 Apex poster raster generated on 2026-12-05; category consumed despite incomplete watermark QA; next normal category is 6. Category 6 Coway AirMega 150 poster raster generated on 2026-12-05; QA incomplete and image attached with non-compliant/incomplete watermark checks; category consumed; next normal category is 7. Category 7 ASICS GEL-CONTEND 9 raster generated and attached on 2026-12-05; QA incomplete; category consumed; next normal category is 8. Category 8 Wakefit ShapeSense Queen 78×60×6 poster raster generated and attached on 2026-12-05; W1–W6 visually present, but approved logo provenance unverified, so QA remains incomplete; category consumed and next normal category is 9.",
+    "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5. Category 5 iQOO 15 Apex poster raster generated on 2026-12-05; category consumed despite incomplete watermark QA; next normal category is 6. Category 6 Coway AirMega 150 poster raster generated on 2026-12-05; QA incomplete and image attached with non-compliant/incomplete watermark checks; category consumed; next normal category is 7. Category 7 ASICS GEL-CONTEND 9 raster generated and attached on 2026-12-05; QA incomplete; category consumed; next normal category is 8. Category 8 Wakefit ShapeSense Queen 78×60×6 poster raster generated and attached on 2026-12-05; W1–W6 visually present, but approved logo provenance unverified, so QA remains incomplete; category consumed and next normal category is 9. Category 9 Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT poster raster generated on 2026-12-06; image delivery attempted inline, QA incomplete because W1/W4 and exact approved repository-PNG compositing are unverified; category consumed; next normal category is 10.",
     "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)",
     "rotation_reset": {
       "date": "2026-12-04",
@@ -25,6 +25,16 @@
     }
   },
   "recent_subjects": [
+    {
+      "review_title": "Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT — Compact SUV Review",
+      "subject": "Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT",
+      "brand": "Mahindra",
+      "category": 9,
+      "subtype": "petrol SUV — compact SUV / 1.2 turbo petrol manual",
+      "date": "2026-12-06",
+      "cooldown_until": "2027-03-06",
+      "status": "poster_generated_QA_incomplete_logo_and_W1_W4"
+    },
     {
       "review_title": "Wakefit ShapeSense Orthopedic Classic Memory Foam Mattress — Queen 78×60×6 inches — Mattress Review",
       "subject": "Wakefit ShapeSense Orthopedic Classic Memory Foam Mattress — Queen 78×60×6 inches",
@@ -262,6 +272,12 @@
   ],
   "recent_brands": [
     {
+      "brand": "Mahindra",
+      "date": "2026-12-06",
+      "status": "poster_generated_QA_incomplete_logo_and_W1_W4",
+      "cooldown_until": "2026-12-20"
+    },
+    {
       "brand": "Wakefit",
       "date": "2026-12-05",
       "status": "poster_generated_QA_incomplete_logo_provenance",
@@ -427,6 +443,20 @@
     ]
   },
   "fallback_log": [
+    {
+      "date": "2026-12-06",
+      "failed_gate_or_tool": "Exact repository logo PNG was read but could not be composited; saved logo reference not supplied to ImageGen. W1 centre mark and W4 hero/signature placements not confirmed on final raster.",
+      "retries_and_searches": "Read complete 814-line BM-FINAL-2 job file, live rotation-state.json and approved PNG metadata. Opened 18+ research pages across Mahindra, Bharat NCAP, Autocar India, V3Cars, CarDhoondo, Tata Motors, Hyundai India, CarDekho and other independent comparison sources. Screened three eligible category-9 subjects: Mahindra XUV 3XO, Tata Nexon and Hyundai Venue; selected Mahindra XUV 3XO MX2 Pro after cooldown and evidence checks.",
+      "fallback_level": "C1 owner/road-test signals: Autocar 118 reviews/121 ratings plus CarDhoondo 13 remarks from 11 owners; samples kept separate and not presented as a combined sentiment score. C2 Bharat NCAP variant-specific scores and Autocar/V3Cars measurements. C3 five-year 50,000km ARAI-based fuel-cost scenario and V3Cars service-cost estimate. C7 same-segment petrol-manual alternatives Tata Nexon Smart+ and Hyundai Venue HX2.",
+      "selected_subject": "Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT — Compact SUV Review",
+      "remaining_limitation": "Poster raster generated. W2/W3/W5/W6 visible; W1/W4 not verified. Exact approved repository PNG not pixel-composited. Logo visual appearance generated without exact saved-reference handoff. Content data has limitations: no independent real-world test for this exact petrol-manual variant; ARAI fuel costs are estimates, not guarantees. QA incomplete; do not publish.",
+      "poster_generated": true,
+      "poster_qa_passed": false,
+      "poster_attached": true,
+      "poster_delivered": true,
+      "rotation_advanced": true,
+      "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE; DO NOT PUBLISH. Category 9 consumed; next category 10."
+    },
     {
       "date": "2026-12-05",
       "failed_gate_or_tool": "Approved logo provenance: exact repository PNG was not composited and saved-reference URL was not explicitly supplied to ImageGen; logo provenance therefore remains unverified.",
@@ -649,6 +679,14 @@
   ],
   "generated_subjects": [
     {
+      "subject": "Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT",
+      "brand": "Mahindra",
+      "category": 9,
+      "date": "2026-12-06",
+      "status": "poster_generated_QA_incomplete_logo_and_W1_W4",
+      "permanent_no_repeat": true
+    },
+    {
       "subject": "Wakefit ShapeSense Orthopedic Classic Memory Foam Mattress — Queen 78×60×6 inches",
       "brand": "Wakefit",
       "category": 8,
@@ -827,7 +865,7 @@
     "read_all_canonical_files_before_each_run": true,
     "live_state_is_authoritative_over_prompt_placeholders": true,
     "next_category_field": "rotation.next_category_to_select",
-    "normal_next_category_current_value": 9,
+    "normal_next_category_current_value": 10,
     "poster_generation_consumes_subject_permanently": true,
     "advance_category_immediately_after_poster_generation_even_if_incomplete": true,
     "do_not_advance_if_no_poster_generated": true,
@@ -838,6 +876,14 @@
     "exact_logo_required_no_substitute_if_unreadable": true
   },
   "recent_subtypes": [
+    {
+      "category": 9,
+      "subtype": "petrol SUV — compact SUV / 1.2 turbo petrol manual",
+      "subject": "Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT",
+      "brand": "Mahindra",
+      "date": "2026-12-06",
+      "status": "poster_generated_incomplete_QA"
+    },
     {
       "category": 8,
       "subtype": "furniture — mattress / memory foam",
@@ -904,6 +950,20 @@
     }
   ],
   "recent_logs": [
+    {
+      "date": "2026-12-06",
+      "failed_gate_or_tool": "Approved logo provenance and W1/W4 final-raster verification incomplete.",
+      "retries_and_searches": "Read full canonical instructions, rotation state and approved logo asset; opened 18+ pages across official manufacturer/regulator and independent measurement, road-test, ownership and comparison sources. Screened three category-9 candidates.",
+      "fallback_level": "C1 separate owner/road-test signals; C2 Bharat NCAP and independent mileage/service measurements; C3 same-segment fuel-cost scenario; C7 two petrol-manual alternatives.",
+      "selected_subject": "Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT — Compact SUV Review",
+      "remaining_limitation": "Poster raster generated. W2 diagonal texture, W3 all nine panel marks, W5 handle and W6 footer seals visible. W1 centre mark and W4 hero/signature marks not confirmed; exact repository PNG was not composited and saved reference not passed to ImageGen. No independent real-world mileage test for this exact petrol-manual trim; ARAI-based fuel estimate labelled as such. Do not publish until logo and W1/W4 checks are corrected.",
+      "poster_generated": true,
+      "poster_qa_passed": false,
+      "poster_attached": true,
+      "poster_delivered": true,
+      "rotation_advanced": true,
+      "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE; DO NOT PUBLISH. Category 9 consumed; next category 10."
+    },
     {
       "date": "2026-12-05",
       "failed_gate_or_tool": "Approved logo provenance: exact repository PNG was not composited and saved-reference URL was not explicitly supplied to ImageGen; logo provenance therefore remains unverified.",
