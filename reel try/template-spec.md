@@ -1,3 +1,25 @@
+# POSTER STYLE LOCK — V3 DARK CONTINUOUS EDITORIAL (2026-12-05)
+
+The current canonical BEYOND MERIT poster style is **V3 Dark Continuous Editorial**, selected explicitly by the user. This is the controlling poster style for all future Reel Try topics and supersedes older poster benchmark and palette instructions below wherever they conflict.
+
+Mandatory poster treatment:
+- 1080 × 6480 px master by default.
+- Uniform deep navy background from top to bottom.
+- White typography and gold highlights; green/red only for meaningful positive/negative distinctions.
+- One continuous tall editorial artwork, not stacked slides, repeated cards, or alternating background panels.
+- Premium cinematic photography, meaningful visual diagrams and asymmetrical left/right compositions.
+- Organic photo transitions are permitted, but all text must remain in dedicated safe zones.
+- Strict measured alignment: consistent margins/gutters, measured wrapping, aligned headings/captions, and zero text/photo overlap.
+- A strong curiosity-led hero, progressive discoveries and a memorable closing takeaway.
+- Exact official BM logo/watermark assets where available; never redraw or approximate.
+- Deliver full-resolution master and preview. Do not create the Reel until explicit poster approval.
+
+For detailed execution, follow `poster-base-standard.md` and `photo-first-visual-standard.md`. They are authoritative for V3 poster production. Older DICGC V2, cream-background and IKEA-benchmark instructions below are retained as history only and must not override V3.
+
+The eight-beat Hidden Discoveries story arc, research/evidence gate, silent Reel export requirements and poster-approval-before-Reel gate remain in force.
+
+---
+
 # BEYOND MERIT — Hidden Discoveries: Reel Try Template
 
 Status: **Approved experimental template**  
