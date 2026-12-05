@@ -642,3 +642,32 @@ COLOUR APPLICATION
 - This colour map does not authorize any other visual redesign. All research, sourcing, simple-English, QA, cooldown, duplicate-protection, rotation and delivery rules remain unchanged.
 
 === END FIXED CATEGORY COLOUR MAP ===
+
+
+=== EDUCATIONAL FOOTER & COPYABLE CAPTION AMENDMENT — USER APPROVED 2026-12-05 ===
+This amendment adds a restrained educational-safety footer and improves caption presentation. It changes wording and delivery formatting only. It does NOT authorize any visual redesign.
+
+1. UNIVERSAL EDUCATIONAL FOOTER — EVERY CATEGORY
+Add this exact line to every poster:
+"FOR EDUCATIONAL PURPOSES ONLY. VERIFY IMPORTANT DETAILS BEFORE MAKING A DECISION."
+Keep the existing required research-date, independent-review, brand-affiliation, category-disclaimer, terms/prices and save-footer requirements from the existing footer contract. This new line supplements those requirements; it does not remove or replace them.
+
+2. CATEGORY-SPECIFIC SAFETY — ONLY WHEN MATERIAL
+- Add at most ONE short, plain-English category/subject-specific safety warning when it gives the reader an important practical caution.
+- Examples: investing — "Market investments carry risk. Returns are not guaranteed."; health — "Speak to a qualified health professional before changing treatment."; insurance — "Read the policy exclusions and waiting periods before buying."
+- Select wording from the actual subject and verified facts; do not blindly apply examples.
+- Use the existing footer area only. Do not add a panel, badge row, callout, banner, icon, or other new visual element.
+- The category-specific line is optional, not mandatory. Include it on the poster only if it fits within the existing footer area without changing the approved V3 composition, panel geometry, spacing, typography hierarchy, font size, logo/watermark placement, or legibility.
+- If it does not fit comfortably, omit it from the poster and put the warning in the Instagram caption instead. Never squeeze text, shrink type, remove existing required footer content, or make the poster cluttered to accommodate it.
+- The universal educational line remains on every poster even when the category-specific warning moves to the caption.
+
+3. VISUAL BASELINE PROTECTION — HIGHEST PRIORITY
+The existing user-approved V3 4:5 portrait poster and fixed 3×3 nine-panel design remain frozen. This amendment does not change dimensions, panel count/order/positions/sizes, composition, background colour map, logo, watermark system, imagery, chart treatment, typography, gold accents, footer layout or overall visual appearance. Do not use a new layout or the rejected square draft as a reference. Make only a minimal text-fit adjustment inside the existing footer if it preserves the approved appearance; otherwise move optional category-specific wording to the caption.
+
+4. COPYABLE CAPTION DELIVERY
+For every run, deliver the complete Instagram caption in a dedicated copyable WritingBlock/social-post format, preserving the exact caption text. Do not present the caption only as ordinary prose or require the user to manually select it. Keep the delivery order unchanged: poster image first, caption second, one-sentence alt text third. The WritingBlock is a presentation/delivery-format change only; it does not change poster design or caption research standards.
+
+5. NO OTHER CONFIGURATION CHANGES
+Do not modify the automation prompt, logo asset, rotation-state.json, colour map, visual reference or any other design/configuration file because of this amendment. This is not a poster run and must not consume or alter category rotation.
+
+=== END EDUCATIONAL FOOTER & COPYABLE CAPTION AMENDMENT ===
