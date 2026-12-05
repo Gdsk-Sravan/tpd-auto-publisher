@@ -17,7 +17,8 @@ Before every poster/Reel Try run, ChatGPT must follow the complete execution pro
 4. `v3.1-adaptive-art-direction.md`, `v3.1-content-intelligence.md`, `v3.1-asset-and-photography.md`, `v3.1-typography-and-layout.md`, `v3.1-research-evidence.md`, `v3.1-quality-assurance.md`, and `v3.1-beyond-merit-analysis-endcap.md` define their respective production disciplines and mandatory closing feature.
 5. `scroll-reel-production.md` controls conversion of an approved master poster into a scrolling Reel.
 6. `template-spec.md` is the end-to-end workflow and delivery specification.
-7. Topic blueprints and research files are subject-specific evidence, not global design authority.
+7. `V3.1-PRODUCTION-PLAYBOOK.md` records the repeatable hybrid photo-generation/programmatic-typesetting workflow, asset handling, rebuild discipline and V17 lessons. It supplements but never weakens the locked benchmark or QA gates.
+8. Topic blueprints and research files are subject-specific evidence, not global design authority.
 
 If any older text in this folder conflicts with these current V3.1 rules, follow the rules above. Older DICGC V2, warm-cream and IKEA benchmark directions are historical only. They must not override V3.1.
 
