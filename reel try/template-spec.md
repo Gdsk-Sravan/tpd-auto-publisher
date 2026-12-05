@@ -146,3 +146,13 @@ After approval and Reel conversion:
 ## 12. Protection
 
 All work stays in `reel try/`. Do not change production `reels/`, its assets, its scheduled jobs, the BM-FINAL-2 Afternoon Poster job or its rotation state. Configuration edits are not production runs and do not consume a category.
+
+## 13. V3 continuity and permanent BEYOND MERIT ANALYSIS endcap
+
+Apply `v3.1-beyond-merit-analysis-endcap.md` to every poster.
+
+- Do not insert decorative horizontal lines across the middle of the poster or between story beats. No repeated gold rules or divider strokes. Use lines only when they carry data or are part of a real object.
+- No story beat may be heading + paragraph alone. Each beat needs a purposeful, topic-specific image or visual explanation. Merge or redesign beats that cannot support a relevant visual; never add generic filler images.
+- Finish every poster with a visually rich **BEYOND MERIT ANALYSIS** moment. It must add fresh interpretation, practical implications and a memorable BM verdict, not simply repeat the poster. Use the reusable framework file.
+- Seed a real question in the opening/middle and resolve it in the final analysis to reward readers who scroll to the end. Never manufacture suspense or hide safety-critical information.
+- Preserve the V3 benchmark's cinematic photography, varied image placement, large meaningful numbers and useful charts/diagrams while keeping one continuous composition.
