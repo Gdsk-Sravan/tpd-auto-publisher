@@ -64,3 +64,13 @@ Apply the Anti-Slide-Deck Composition Gate in `v3.1-quality-assurance.md`. Inspe
 ## 4. Scope protection
 
 All Reel Try files and outputs stay under `reel try/`. Do not modify production `reels/`, the BM-FINAL-2 Afternoon Poster automation/job, its logo, its instructions or its rotation state. Do not publish or schedule Instagram content. Do not claim a file, asset, watermark, render, upload, test or QA succeeded unless it was actually performed and inspected.
+
+## 2A. Additional mandatory visual and editorial rules — user-approved 2026-12-05
+
+Read and apply `v3.1-beyond-merit-analysis-endcap.md` for every poster. It is mandatory and defines the permanent BEYOND MERIT ANALYSIS closing feature.
+
+- Never insert decorative horizontal separator lines across the middle of the poster or between story beats. No repeated gold rules, divider strokes or section separators. Lines are permitted only when they are meaningful parts of a chart, timeline, scale, pointer or real photographed object.
+- Never leave a story beat as heading + paragraph only. Every beat needs a purposeful image, evidence image, chart, diagram, map, meaningful iconography or other subject-specific visual. If no visual can explain that beat, merge it into a neighbouring beat or rethink the story; do not add irrelevant filler photography.
+- Every poster must end with a visually rich **BEYOND MERIT ANALYSIS** feature. It must contain fresh, subject-specific interpretation and a memorable BM verdict, not a generic recap. The endcap must include a purposeful visual and must not look like a boxed summary slide.
+- Build reader retention honestly: introduce a real unresolved question early, develop the evidence through the poster, and answer it in the final analysis. Never withhold safety-critical information or manufacture a cliffhanger.
+- Preserve V3's visual language: cinematic subject-specific photography, varied left/right composition, large meaningful numbers, useful charts/diagrams and organic visual transitions. No text-only bands or slide-like section dividers.
