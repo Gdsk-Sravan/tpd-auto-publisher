@@ -267,3 +267,8 @@ Only after explicit poster approval, convert that exact approved poster into the
 - Do not alter the existing production `reels/` folder or existing scheduled jobs.
 - All experiments remain in `reel try/`.
 - Never describe a draft as final, approved, or benchmark-matched unless it passes the QA gate and the user explicitly approves it.
+
+
+## Current poster layout base — 2026-12-05
+
+For poster creation, read `poster-base-standard.md`. The current user-approved working base is the DICGC Editorial Aligned V2: warm editorial paper background, navy/gold brand palette, asymmetrical text/photo layouts, varied full-width and dark reveal sections, and strict measured non-overlap alignment. This replaces earlier poster-layout directions where they conflict. The eight-beat Hidden Discoveries story structure remains adaptable to the subject; do not force the poster into eight identical cards. Poster approval is required before Reel generation.
