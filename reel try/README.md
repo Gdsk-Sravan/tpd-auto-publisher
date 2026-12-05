@@ -5,6 +5,10 @@
 
 This folder is the only workspace for V3.1 experimental tall posters and scrolling Reels. It is separate from the locked production `reels/` folder and the separate BM-FINAL-2 Afternoon Poster job.
 
+## ChatGPT execution prompt and mandatory read manifest
+
+Before every poster/Reel Try run, ChatGPT must follow the complete execution prompt in `CHATGPT-RUN-PROMPT.md`. That prompt contains the mandatory full-file read manifest, fail-closed retrieval protocol, separate poster/Reel read requirements and workspace protections. It is part of the current operating instructions, not optional background documentation. If any mandatory file cannot be read completely, stop and report the exact path rather than proceeding from memory.
+
 ## Authority order
 
 1. This README defines workspace scope and file authority.
@@ -72,6 +76,7 @@ Use the established 22 main BEYOND MERIT categories and their subcategories. Kee
 
 ## Files
 
+- `CHATGPT-RUN-PROMPT.md` — mandatory ChatGPT execution prompt and complete read manifest.
 - `poster-base-standard.md` — V3/V3.1 identity and poster canvas.
 - `category-colour-registry.md` — approved fixed 22-category colour map.
 - `template-spec.md` — end-to-end production workflow.
