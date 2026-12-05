@@ -125,3 +125,13 @@ Every Reel delivery must also include one dedicated English-language cover/thumb
 - Every poster master must include a visible, subtle BEYOND MERIT watermark using the exact approved logo asset. A one-time logo/header at the top does NOT satisfy this requirement.
 - Place a small, consistent watermark in a safe corner of every poster section/panel so it remains present throughout the full scroll. Maintain contrast and legibility without competing with content; do not cover evidence, labels, charts, faces or key text.
 - Inspect the full-height poster at section boundaries and verify that no long stretch is left without the watermark.
+
+
+## Mandatory BEYOND MERIT watermark — hard QA gate
+
+- Every source tall poster MUST contain the official BEYOND MERIT watermark/brand mark. A header wordmark alone does not count as the watermark.
+- Use the approved BEYOND MERIT logo/brand asset; do not redraw, approximate, misspell or substitute a generic watermark. If the approved asset is unavailable, stop and report the blocker rather than silently omitting it.
+- Place the watermark consistently in a safe lower corner or another visually clear safe area, with enough contrast against the background. It must be clearly visible at normal phone-screen size, yet secondary to the content. Keep it inside the canvas safe margins and away from UI overlays.
+- Apply the watermark to the actual poster master before creating the scrolling Reel. It must remain visible throughout the complete scroll, not just on the opening/closing frame. Do not add it only to a preview or final still.
+- Before delivery, inspect the full poster and representative video frames from the beginning, middle and end. Confirm the official watermark is present, legible, not clipped, not obscured by panels, and consistent. If any check fails, fix and re-render both poster and Reel; do not deliver as successful.
+- Include explicit QA status: WATERMARK PASS only after visual verification of the poster and sampled MP4 frames. Otherwise report WATERMARK FAIL and withhold the claimed-complete delivery.
