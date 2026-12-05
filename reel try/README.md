@@ -71,3 +71,14 @@ Key requirements:
 - Deliver poster and preview first. **Do not generate a Reel until the user explicitly approves the poster.**
 
 The DICGC V2 image is a working visual reference, not a fixed content template. New topics must adapt the composition to their story while retaining the approved editorial style.
+
+
+## Photo-First Editorial Visual Standard 2.0 — current direction (2026-12-05)
+
+The user has asked for stronger audience engagement: more meaningful photographs, visual comparisons, charts/diagrams where useful, less reading, and a scroll-stopping continuous visual story. The user approved proceeding with this direction.
+
+Read `photo-first-visual-standard.md` as the authoritative visual-density and storytelling supplement. It supersedes earlier low-photo-density or text/card-heavy directions where they conflict.
+
+Keep DICGC Editorial Aligned V2 as the alignment and composition-discipline reference, **not as a limit on visual richness**. Aim for 6–8 distinct meaningful photographic scenes where the topic supports them, plus 2–4 useful diagrams/comparisons where appropriate. These are targets, not quotas. Never invent evidence or decorative charts. Shorten copy where facts allow, preserve caveats, and make each major beat introduce a new visual reason to continue.
+
+The user has approved the direction, not yet a new production poster or Reel. Future poster drafts must pass the new visual QA gate and be approved before any Reel is generated.
