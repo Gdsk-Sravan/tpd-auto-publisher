@@ -156,3 +156,10 @@ Apply `v3.1-beyond-merit-analysis-endcap.md` to every poster.
 - Finish every poster with a visually rich **BEYOND MERIT ANALYSIS** moment. It must add fresh interpretation, practical implications and a memorable BM verdict, not simply repeat the poster. Use the reusable framework file.
 - Seed a real question in the opening/middle and resolve it in the final analysis to reward readers who scroll to the end. Never manufacture suspense or hide safety-critical information.
 - Preserve the V3 benchmark's cinematic photography, varied image placement, large meaningful numbers and useful charts/diagrams while keeping one continuous composition.
+
+
+## 14. Reel-first typography and reading pace — mandatory
+
+The poster master must be legible when viewed through the 1080 × 1920 Reel viewport and on an ordinary phone screen. Apply the minimum sizes in `v3.1-typography-and-layout.md`: body 40 px minimum (42–48 px target), story headlines 54–72 px, chart/callout labels 34 px minimum, and source/essential caveats 28 px minimum. Main hook and key numbers should generally be 84–120 px.
+
+Do not compress copy or shrink type to preserve a fixed poster height. Expand the poster or simplify the writing while preserving the evidence and qualifications. A 30-second minimum Reel runtime is not a target to rush through dense content. Set scroll speed and timing so a viewer can read each viewport comfortably; add pauses/holds at dense charts, critical comparisons and the final BEYOND MERIT ANALYSIS. Extend the runtime whenever needed. Inspect each 1080 × 1920 viewport crop at phone scale before delivery.
