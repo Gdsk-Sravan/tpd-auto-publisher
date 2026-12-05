@@ -1,3 +1,83 @@
+# LOCKED VISUAL STANDARD — BEYOND MERIT V3 (2026-12-05)
+
+**Status: USER-APPROVED CANONICAL POSTER STYLE. Do not replace or reinterpret without explicit user approval.**
+
+This V3 standard supersedes all earlier poster-base directions in this file and conflicting visual directions in older trial notes. The user explicitly selected the **V3 Dark Continuous Editorial** Bank Nomination poster as the current master style. Future requests such as “use the GitHub instructions and create a poster” must use this style as the starting point.
+
+## Canonical V3 identity
+
+- Master canvas: **1080 × 6480 px** (portrait 1:6) unless the user explicitly changes it or the content genuinely requires more height.
+- One continuous, consistent **deep navy** visual environment from top to bottom. Do not alternate light/dark backgrounds or introduce pale horizontal bands that make the artwork look like stacked slides.
+- Core palette: deep navy, white and gold. Use green/red only for meaningful positive/negative distinctions.
+- Premium, cinematic, photo-led editorial infographic. Strong hero opening, bold typography, meaningful diagrams and a memorable close.
+- Organic photographic blending/fades may connect visual areas, but must not make images muddy or cause text/photo collisions.
+- Varied asymmetric compositions: left-led, right-led, wide visual moments, diagrams and comparison layouts. Do not mechanically repeat one layout.
+- It must read as **one continuous editorial artwork**, not a PowerPoint deck, a stack of cards, or a sequence of horizontal slides.
+
+## Non-negotiable composition rules
+
+1. Keep one exact navy background colour throughout the canvas. Do not use alternating background shades, section-colour blocks, visible horizontal separators or card-like bands as default structure.
+2. Establish explicit text-safe zones and photo-safe zones before rendering. Text must never run behind, overlap, touch, or become obscured by a photograph.
+3. Use consistent outer margins, measured font metrics, deliberate gutters and clear alignment anchors. Align headings, body copy, labels, captions and numbers to a coherent grid.
+4. Use short, strong headlines and concise supporting copy. Keep the text readable at phone viewing size; do not shrink type to force content into a fixed region.
+5. Give every photograph a clear storytelling job. Use distinct subject-specific scenes where they add value; do not reuse one generic image to fill space.
+6. Use charts, diagrams, timelines, comparisons, arrows and icons only when they explain verified facts or improve comprehension. Never add decorative or invented data graphics.
+7. Vary the visual rhythm organically. A section can begin from the left or right, but neighbouring compositions must feel connected. Avoid repeated “heading + photo + paragraph” patterns.
+8. Maintain strong contrast and a clear hierarchy: hook first, visual evidence/discovery next, explanation after it, and a strong takeaway at the end.
+9. Use the exact official BEYOND MERIT logo and watermark artwork when the approved assets are available. Never redraw, approximate, crop from an unrelated poster, or invent the brand mark. Never allow brand marks to obstruct content.
+10. Keep source notes readable and inside a deliberately reserved footer zone.
+
+## Alignment and geometry QA — mandatory
+
+For every poster:
+- Define the canvas, margins, text regions, image regions and gutters before placing elements.
+- Measure text using the actual font metrics and wrap to the available width.
+- Verify every text bounding box is fully inside its assigned safe zone.
+- Verify text boxes do not intersect image boxes, image fades, labels, captions or neighbouring content.
+- Align all left/right edges deliberately; avoid visually drifting headings and paragraph starts.
+- Keep captions next to and aligned with the image they describe, never over busy image content.
+- Check line spacing, paragraph spacing, baseline rhythm, image crops and the transition between neighbouring visual beats.
+- Run programmatic geometry/overlap checks, then inspect the full poster and each region at full resolution. Geometry checks do not replace visual inspection.
+- Inspect at phone-preview scale: the first screen must attract attention and each major visual beat must remain easy to scan.
+
+## V3 production sequence
+
+1. Read this standard, `README.md`, `template-spec.md`, `photo-first-visual-standard.md`, and the relevant topic/research records in `reel try/`.
+2. Research the new subject and establish one central discovery or useful decision insight.
+3. Verify material claims with primary sources; prepare a claim ledger with wording, evidence, caveats and URLs.
+4. Prepare a full-height visual storyboard and a distinct asset plan before image generation.
+5. Generate/source photographs and illustrations individually. Keep generated scenes illustrative, never documentary evidence.
+6. Typeset all text, numbers, diagrams and labels separately; never rely on text embedded in generated imagery.
+7. Compose the complete poster directly at 1080 px wide using the locked V3 navy/white/gold continuous editorial style.
+8. Enforce the text-safe/photo-safe zones and measured alignment rules above.
+9. Inspect full height and every crop; correct all overlap, clipping, alignment, readability, transition and factual issues.
+10. Deliver the full-resolution master and preview for user review.
+11. **Do not generate or convert to a Reel until the user explicitly approves the poster.** After approval, use that exact approved master as the source for the scrolling Reel.
+
+## What may evolve without changing the locked identity
+
+- Topic-specific photographs and illustrations.
+- Section order, content count and asymmetric composition.
+- Headline wording, chart/diagram type and image crop.
+- Fine alignment, spacing, legibility and photographic transition quality.
+
+Do not independently change the navy background, core palette, continuous editorial composition, canvas target or overall V3 visual identity. Treat any larger redesign as a proposal and ask for approval first.
+
+## Canonical reference artifact
+
+- Reference name: **BEYOND MERIT V3 — Dark Continuous Editorial**
+- Topic of reference poster: **Bank Nomination — Up to Four Nominees**
+- Dimensions: **1080 × 6480 px**
+- Conversation master filename: `bm_bank_nomination_seamless_continuous_1080x6480.png`
+- Conversation preview filename: `bm_bank_nomination_seamless_continuous_preview.jpg`
+- The image files are the canonical visual reference when available. If the binary is not present in the repository or current working context, do not pretend to have inspected it; follow this written V3 standard and ask the user to re-supply the reference only if exact visual matching cannot otherwise be done.
+
+---
+
+# Historical poster-base notes (not current authority)
+
+The DICGC Editorial Aligned V2, warm-cream poster base and earlier IKEA benchmark notes below are retained as project history only. They are **not** the current poster standard and must not override the locked V3 direction above.
+
 # BEYOND MERIT — Reel Try Poster Base Standard
 
 Status: **User-approved working base (2026-12-05)**
