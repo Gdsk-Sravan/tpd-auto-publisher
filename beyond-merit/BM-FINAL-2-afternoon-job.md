@@ -1,3 +1,45 @@
+=== FINAL RENDER-FAILURE AND LOGO PRIORITY OVERRIDE — 2026-12-05 ===
+This block is the highest-priority execution rule for every manual and scheduled afternoon run. It resolves the conflicting legacy fallback and watermark instructions below. It changes execution/failure handling only; it does not change the approved poster design.
+
+A. SINGLE RENDER DECISION TREE — FOLLOW IN THIS ORDER
+1. Complete research, copy, and QA before rendering as already required. Do not start rendering with unresolved mandatory research gates.
+2. Preferred route: use a real local copy of the exact repository PNG at beyond-merit/IMG_20261203_175755.png and the deterministic compositor. Verify the file is a real PNG before use. Apply the exact approved logo asset to the final raster.
+3. If the exact PNG cannot be materialized locally, use the approved saved BEYOND MERIT Logo reference (sediment://file_00000000236482118310236854c4fcfa) directly as the ImageGen reference. Do not paste Base64 into a prompt or code. This is an appearance-reference fallback, not a byte-identical logo overlay. Record this honestly in QA.
+4. If ImageGen returns an error or no image, do not stop after that first failure. Retry the ImageGen route up to three total attempts, using the same approved saved reference and locked 4:5 V3 composition. Keep the same selected subject and category during these retries; do not silently change the topic.
+5. If ImageGen still fails after three total attempts, switch to the deterministic local compositor/code-rendering fallback described in section 15 F9, provided that a real render-capable toolchain is available. Build the same approved 4:5, fixed 3×3 nine-panel poster; use concise verified copy, charts/icons/illustrative visuals only where useful, and do not invent product photography. Apply the exact repository PNG if locally available. If it is not locally available, use the approved saved logo reference only through a supported image-generation route; never pretend that a reference image was pixel-overlaid by code.
+6. If the compositor cannot produce and export a real raster, or the available toolchain cannot satisfy and inspect the mandatory watermark rules, stop and report POSTER NOT DELIVERED with the precise failed step. Do not substitute a caption, QA report, text description, Base64, GitHub link, or unverified file path for the poster.
+7. A render failure is not permission to omit research, reduce the required panel count, change the canvas, redesign the visual system, or silently skip the watermark inspection.
+
+B. ONE LOGO POLICY — NO TEXT-ONLY SUBSTITUTE
+1. Logo priority is: (a) exact repository PNG as a real local image; otherwise (b) the approved saved logo reference image as an explicitly disclosed visual fallback.
+2. The text-only mark “BM | @beyondmerit” is NOT an acceptable substitute for the approved logo and must not be used to claim the logo/watermark requirement has passed.
+3. If neither approved asset route can actually be supplied to the rendering path, report the logo asset blocker and do not claim a compliant poster.
+4. The saved-reference route does not prove pixel-identical placement. State the actual method used in QA. Never claim an exact PNG overlay unless the exact PNG bytes were composited onto the final raster.
+
+C. WATERMARK ACCEPTANCE — LATEST NINE-PANEL STANDARD
+1. The controlling watermark requirement is G16 and the 2026-12-05 Consolidated Content Quality & Watermark Enforcement Amendment: W3 must be visibly present inside EACH of panels 01–09; W2 must cover the full canvas; W1, W4, W5 and W6 remain required under their definitions in section 11.
+2. The older three-panel minimum in section 21 is superseded and is not an acceptable completion standard. The old text-only fallback in section 15 F10 is also superseded.
+3. Inspect the final exported raster at normal viewing size and inspect enlarged crops where useful. Record nine separate YES/NO results for panels 01–09 and the status of W1/W2/W4/W5/W6, plus the exact-PNG or saved-reference method. YES only when actually visible in the final raster.
+4. If any required mark is missing, correct and reinspect. Do not deliver or describe the poster as watermark-compliant until every required mark passes. If a real poster raster exists but watermark QA fails, record the image as generated for rotation accounting, but report that compliant delivery is blocked; do not misrepresent it as delivered.
+
+D. ROTATION AND DELIVERY ARE SEPARATE STATES
+1. Rotation is consumed only when an actual poster raster has been generated, as specified in the 2026-12-04 alignment amendment item 3. An ImageGen error, failed compositor, prompt, draft, or text-only description does not consume the category.
+2. Once a real poster raster exists, record the generated subject and advance next_category_to_select immediately, even if later watermark QA, caption, or attachment delivery fails. Never roll back a genuinely generated poster merely because QA or delivery is incomplete.
+3. “POSTER DELIVERED” may be stated only after the actual image is visibly attached/rendered in chat and the required final-raster checks pass. If the raster exists but cannot be attached or fails a required check, report the exact status separately: generated but not delivered/compliant.
+4. Preserve rotation-state.json structure and history. Do not alter it during a configuration-only repair or merely because an attempted run failed before generating a raster.
+
+E. LEGACY CONFLICT RESOLUTION
+This override takes precedence over any conflicting older instruction in sections 1, 11, 15, 20, 21, or any earlier amendment:
+- F9 code-render fallback is the post-retry fallback when a render-capable compositor is available; it is not skipped after one ImageGen error.
+- F10 text-only logo fallback is prohibited.
+- The older three-panel watermark minimum is superseded by the nine-panel G16 standard.
+- The approved saved logo reference remains an allowed visual fallback, but it must never be described as an exact pixel overlay.
+- The 4:5 V3 nine-panel design, fixed category colour map, copy standards, research standards, footer, caption format, and all other approved visual rules remain unchanged.
+
+This is a configuration-only repair. Do not generate a poster, consume a category, or modify rotation-state.json while applying this amendment.
+=== END FINAL RENDER-FAILURE AND LOGO PRIORITY OVERRIDE ===
+
+
 BM-FINAL-2: BEYOND MERIT AFTERNOON POSTER JOB. COMPLETE, SELF-CONTAINED INSTRUCTIONS.
 
 
