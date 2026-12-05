@@ -146,3 +146,16 @@ Then provide a concise research/source note and QA summary. Do not substitute a 
 ## 11. Updated delivery contract
 
 Deliver four items: (1) silent scrolling Reel MP4, (2) dedicated Reel cover image, (3) Telugu voiceover script, and (4) English Instagram caption. The tall poster remains an internal source asset unless requested separately.
+
+
+## Exact Instagram Reel cover canvas and safe areas
+
+- Final cover export must be exactly **1080 × 1920 px (9:16)**, portrait, matching the full-screen Reel frame. Preferred file: high-quality JPEG; PNG is acceptable when needed.
+- Instagram Help guidance is also reported as recommending 420 × 654 px for cover photos. For this workflow, retain 1080 × 1920 as the high-resolution master matching the Reel; check the current Instagram posting UI if it applies a different crop or validation.
+- Profile grid uses a central 3:4 crop in current layouts. Design the cover so every essential element fits inside the central **1080 × 1440 px** region, from y=240 through y=1680. Top and bottom 240 px may contain only nonessential background/decoration.
+- Check full 9:16, central 3:4 profile crop and feed preview. Keep headline/brand away from the right action rail and lower interface overlays.
+- The exact final file dimensions must be checked after export. Do not pass through arbitrary image-generator dimensions as the deliverable; crop/fit/resample to the exact canvas without stretching or compromising legibility.
+- The cover must be subject-specific, English-language, branded with approved assets and fact-checked against the same claim ledger as the Reel.
+
+## Four-output contract
+Deliver all four user-facing items on every successful run: (1) dedicated Instagram Reel cover, exact 1080 × 1920 px; (2) silent scrolling Reel MP4; (3) Telugu voiceover script; (4) English Instagram caption. The tall poster remains the internal source asset.
