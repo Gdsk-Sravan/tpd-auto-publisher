@@ -75,3 +75,20 @@ Read and apply `v3.1-beyond-merit-analysis-endcap.md` for every poster. It is ma
 - Every poster must end with a visually rich **BEYOND MERIT ANALYSIS** feature. It must contain fresh, subject-specific interpretation and a memorable BM verdict, not a generic recap. The endcap must include a purposeful visual and must not look like a boxed summary slide.
 - Build reader retention honestly: introduce a real unresolved question early, develop the evidence through the poster, and answer it in the final analysis. Never withhold safety-critical information or manufacture a cliffhanger.
 - Preserve V3's visual language: cinematic subject-specific photography, varied left/right composition, large meaningful numbers, useful charts/diagrams and organic visual transitions. No text-only bands or slide-like section dividers.
+
+
+## 2B. Mandatory typography and Reel readability rule — user-approved
+
+The user explicitly requires all poster text to remain clearly readable when converted into the scrolling Reel. Apply the minimum type sizes and phone-preview procedure in `v3.1-typography-and-layout.md` on every poster run.
+
+- Body copy: 40 px minimum; 42–48 px preferred on the 1080 px-wide master.
+- Story headlines: 54–72 px.
+- Important chart labels/callouts: 34 px minimum.
+- Source notes and essential qualifications: 28 px minimum.
+- Main hook/key discovery: generally 84–120 px.
+- Never shrink type to fit a fixed height. Shorten copy, expand the canvas or recompose.
+- Inspect every 1080 × 1920 viewport crop and simulate 360–430 px phone-width viewing.
+- Record the smallest font size and readability result in QA.
+- During Reel rendering, use a comfortable reading pace, add holds for dense information and extend runtime when necessary. The 30-second requirement is a minimum, not a reason to scroll too quickly.
+- The final BEYOND MERIT ANALYSIS and BM verdict must receive a readable closing hold.
+- If any key copy is difficult to read without zooming, fail and rebuild before asking for poster approval.
