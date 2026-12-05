@@ -109,3 +109,13 @@ All Reel-job configuration, state and generated files belong under `reels/` only
 ## Reel cover — additional required asset
 
 Every Reel delivery must also include one dedicated English-language cover/thumbnail image. This is an additional visual asset alongside the three core deliverables (MP4, Telugu voiceover script and English caption). Save it under `reels/covers/` as `YYYY-MM-DD-category-subject-cover.jpg`. The cover must be designed specifically for the Reel, readable at small thumbnail size, use the English BEYOND MERIT identity, and accurately reflect the Reel's central discovery. Do not simply use a random frame from the scroll video. Verify all claims and text on the cover against the researched fact sheet. Include the cover download link in every delivery and upload it to GitHub when binary upload is available; never claim it is stored in GitHub without verifying the uploaded file.
+
+
+## Instagram Reel cover export standard (locked)
+
+- Exact production canvas: **1080 × 1920 px, portrait 9:16**, JPEG (high quality) or PNG. This matches the full-screen Reel frame and is the standard master export for this workflow.
+- Instagram's published Help guidance has also been reported as a 420 × 654 px cover recommendation; platform UI/API behavior can vary. Our production master remains 1080 × 1920 so it matches the Reel and retains sharpness. If Instagram's upload screen enforces a different crop/format, inspect the in-app preview rather than silently resizing the master.
+- Profile-grid crop safety: keep all essential headline, logo/brand identifier and key information within the **central 1080 × 1440 px** area (y=240 to y=1680). The top and bottom 240 px are expendable background/decorative space only.
+- Also check the feed preview and Reel interface overlays; keep critical text away from the far-right action rail and lower caption/control area.
+- Never deliver arbitrary dimensions such as 1024 × 1536 or a 3:4/2:3 image as the final Reel cover. Validate exact dimensions and aspect ratio after export; report width, height, format and file size.
+- Cover is a mandatory deliverable for every Reel, alongside the scrolling MP4, Telugu voiceover script and English caption.
