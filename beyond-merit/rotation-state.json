@@ -8,12 +8,12 @@
   },
   "rotation": {
     "last_completed_category": 0,
-    "next_category_to_select": 6,
-    "last_generated_category": 5,
-    "last_generated_subject": "iQOO 15 Apex — 12GB RAM / 256GB storage",
+    "next_category_to_select": 7,
+    "last_generated_category": 6,
+    "last_generated_subject": "Coway AirMega 150 (AP-1019C) — Air Purifier Review",
     "last_generated_date": "2026-12-05",
     "requested_category_override": null,
-    "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5. Category 5 iQOO 15 Apex poster raster generated on 2026-12-05; category consumed despite incomplete watermark QA; next normal category is 6.",
+    "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5. Category 5 iQOO 15 Apex poster raster generated on 2026-12-05; category consumed despite incomplete watermark QA; next normal category is 6. Category 6 Coway AirMega 150 poster raster generated on 2026-12-05; QA incomplete and image attached with non-compliant/incomplete watermark checks; category consumed; next normal category is 7.",
     "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)",
     "rotation_reset": {
       "date": "2026-12-04",
@@ -25,6 +25,17 @@
     }
   },
   "recent_subjects": [
+    {
+      "review_title": "Coway AirMega 150 (AP-1019C) — Air Purifier Review",
+      "subject": "Coway AirMega 150 (AP-1019C) — Air Purifier Review",
+      "brand": "Coway",
+      "category": 6,
+      "subtype": "air appliance — room air purifier",
+      "date": "2026-12-05",
+      "status": "poster_generated_attached_QA_incomplete",
+      "cooldown_until": "2027-03-05",
+      "note": "One 4:5 nine-panel poster raster generated with approved saved BEYOND MERIT logo reference as an ImageGen appearance reference; this is not a byte-identical repository PNG overlay. Research opened 12+ pages across Coway India official product/customer-policy pages, Philips and Xiaomi official specifications, The Consumer Review, HouseFresh, AirPurifierFirst, AirPurifierGeek, ShopFino, Cashify and other retail/technical sources. Verified Coway India listing ₹14,999 but out of stock; Reliance Digital listing ₹17,999 (3 Dec 2026); official Coway specifications: 303 CADR (unit omitted on product page), 355 sq ft claimed room size, 38W, 8,500-hour filter-life claim, 22–49 dB, pre-filter/carbon/True HEPA, auto mode and four-colour indicator. Coway India policy: 1-year standard and 5-year motor warranty; filters excluded as consumables. Independent tests: AirPurifierFirst US-model test reported 94% air-quality improvement after 60 minutes in 194 sq ft room, 40.1–59.2 dBA and 35W; HouseFresh references AHAM CADR smoke 152.8 CFM, dust 161.1 CFM and pollen 219.8 CFM; The Consumer Review India review reports 22-minute PM2.5 cleanup in 180 sq ft, 29 dB low / 53 dB high and 35W, but its publication/test-date chronology is inconsistent and should be rechecked before publication. AirPurifierGeek estimates about 268 sq ft at 5 ACH from its methodology; not a universal room guarantee. Cost illustration uses 38W max × 24h/day × ₹8/kWh: about ₹219/month, ₹2,628/year, ₹7,884 over 3 years; excludes filters and assumes continuous maximum draw. Poster QA incomplete: panel 02 heading should be evidence-specific rather than customer sentiment; W3 marks appear in panels 01–09; W1/W2/W4/W5-footer/W6 not confirmed; saved logo reference used, not exact PNG overlay; all G1–G19 and full 25-fact/10-question audits not completed. Do not publish without correction and watermark completion."
+    },
     {
       "review_title": "iQOO 15 Apex — 12GB RAM / 256GB storage — Smartphone Review",
       "subject": "iQOO 15 Apex — 12GB RAM / 256GB storage",
@@ -594,6 +605,14 @@
   ],
   "generated_subjects": [
     {
+      "subject": "Coway AirMega 150 (AP-1019C) — Air Purifier Review",
+      "brand": "Coway",
+      "category": 6,
+      "date": "2026-12-05",
+      "status": "poster_generated_attached_QA_incomplete",
+      "permanent_no_repeat": true
+    },
+    {
       "subject": "iQOO 15 Apex — 12GB RAM / 256GB storage",
       "brand": "iQOO",
       "category": 5,
@@ -760,6 +779,14 @@
   },
   "recent_subtypes": [
     {
+      "category": 6,
+      "subtype": "air appliance — room air purifier",
+      "subject": "Coway AirMega 150 (AP-1019C) — Air Purifier Review",
+      "brand": "Coway",
+      "date": "2026-12-05",
+      "status": "poster_generated_incomplete_QA"
+    },
+    {
       "category": 5,
       "subtype": "smartphone — flagship performance/gaming model",
       "subject": "iQOO 15 Apex — 12GB RAM / 256GB storage",
@@ -801,6 +828,20 @@
     }
   ],
   "recent_logs": [
+    {
+      "date": "2026-12-05",
+      "failed_gate_or_tool": "Watermark compliance incomplete; evidence-specific heading needed in panel 02; one source has inconsistent publication/test chronology; full G1–G19 QA incomplete.",
+      "retries_and_searches": "Read complete current BM-FINAL-2 instructions, live rotation state and exact logo PNG metadata; opened 12+ research pages across Coway India, Philips, Xiaomi, HouseFresh, AirPurifierFirst, AirPurifierGeek, The Consumer Review, ShopFino and Cashify.",
+      "fallback_level": "Approved saved logo reference supplied directly to ImageGen; one 4:5 nine-panel poster raster generated. Official Coway India price/out-of-stock status, warranty and specs checked; independent measurement results disclosed with regional/model and method limitations.",
+      "selected_subject": "Coway AirMega 150 (AP-1019C) — Air Purifier Review",
+      "remaining_limitation": "Image attached. Poster is not publication-ready: panel 02 evidence heading, full W1–W6 compliance, exact repository PNG overlay, source chronology audit, and full gate/fact/question audits remain incomplete.",
+      "poster_generated": true,
+      "poster_qa_passed": false,
+      "poster_attached": true,
+      "poster_delivered": false,
+      "rotation_advanced": true,
+      "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE; DO NOT PUBLISH. Category 6 consumed; next category 7."
+    },
     {
       "date": "2026-12-05",
       "failed_gate_or_tool": "Final-raster watermark requirements W1/W4/W5/W6 not verified/present; exact repository PNG not pixel-composited; full G1–G19 QA incomplete.",
