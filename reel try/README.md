@@ -1,3 +1,31 @@
+# CURRENT LOCKED POSTER STANDARD — V3 (2026-12-05)
+
+**User decision:** BEYOND MERIT V3 — Dark Continuous Editorial is now the canonical poster style. When the user says “use the GitHub instructions and create a poster,” use V3 as the visual standard. Read `poster-base-standard.md` first; it is the authority for the poster's visual identity, alignment and production process.
+
+V3 lock:
+- 1080 × 6480 px master by default.
+- One continuous, uniform deep navy background; no alternating light/dark bands or slide-like section panels.
+- White typography with gold emphasis; green/red only for meaningful positive/negative distinctions.
+- Premium cinematic, photo-led editorial infographic.
+- Varied asymmetric left/right compositions and natural photographic transitions.
+- Strict measured alignment: text must stay entirely in text-safe zones and never overlap, run behind or touch photographs.
+- Consistent margins, gutters, heading baselines, paragraph starts and caption alignment.
+- Distinct, relevant photographs and useful diagrams; no generic filler or decorative charts.
+- Strong opening hook, progressive visual storytelling and memorable close.
+- Use exact official BM logo/watermark assets when available; never approximate them.
+- Deliver master PNG and preview JPG. No Reel until the user explicitly approves the poster.
+
+This V3 lock supersedes older DICGC V2, warm-cream and IKEA-benchmark poster directions in historical notes wherever they conflict. Those notes remain for project history only. The Reel Try workspace remains separate from production `reels/`; do not alter production files or scheduled jobs.
+
+## Canonical V3 reference
+- Topic: Bank Nomination — Up to Four Nominees.
+- Style: V3 Dark Continuous Editorial.
+- Master: `bm_bank_nomination_seamless_continuous_1080x6480.png` (1080 × 6480).
+- Preview: `bm_bank_nomination_seamless_continuous_preview.jpg`.
+- The image binaries were generated in the ChatGPT conversation. The current GitHub connector supports text-file updates but does not provide a direct local-binary upload action; therefore do not claim the PNG/preview binary is stored in this repository unless a later upload is verified. The written V3 specification is the reproducible instruction source when the image file is unavailable.
+
+---
+
 # BEYOND MERIT — Reel Try
 
 ## Purpose
