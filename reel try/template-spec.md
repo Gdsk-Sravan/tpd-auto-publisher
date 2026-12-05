@@ -2,7 +2,7 @@
 
 **Status: Current end-to-end production specification for Reel Try.**  
 **Format:** Hidden Discoveries — adaptive editorial storytelling.  
-**Updated:** 2026-12-05.
+**Updated:** 2026-12-05 (anti-slide-deck gate strengthened).
 
 This specification is subordinate to the workspace authority order in README and the identity rules in `poster-base-standard.md`. Legacy IKEA/DICGC benchmark instructions retained in prior versions are historical only.
 
@@ -42,7 +42,7 @@ Use approximately eight story beats as a planning target, not a mandatory fixed 
 7. Who is affected / what to check.
 8. Central discovery and memorable close.
 
-Change, combine, reorder or omit beats when the subject demands it. No beat may exist only to fill time or height.
+Change, combine, reorder or omit beats when the subject demands it. No beat may exist only to fill time or height. A beat is an editorial moment, not a separate slide, card or boxed module.
 
 ## 4. Category and discovery selection
 
@@ -81,7 +81,7 @@ Remove repeated information. Each important fact should have one primary locatio
 
 ## 7. Adaptive art direction and asset plan
 
-Read `v3.1-adaptive-art-direction.md` and `v3.1-asset-and-photography.md`. Choose visual language only after research. Plan each photo, diagram, chart and icon by purpose. Use topic-specific asymmetric composition and organic transitions while preserving the continuous V3 editorial identity.
+Read `v3.1-adaptive-art-direction.md` and `v3.1-asset-and-photography.md`. Choose visual language only after research. Plan each photo, diagram, chart and icon by purpose. Use topic-specific asymmetric composition and organic transitions while preserving the continuous V3 editorial identity. Do not turn the story beats or composition-library devices into repeated rectangular modules.
 
 ## 8. Poster production
 
@@ -89,12 +89,14 @@ Read `v3.1-adaptive-art-direction.md` and `v3.1-asset-and-photography.md`. Choos
 2. Set canvas to 1080 × 6480 px by default; never below 6000 px.
 3. Extend height if the research and visual story require it.
 4. Define measured margins, text/photo-safe regions and composition anchors.
-5. Generate/source individual visuals.
-6. Typeset factual copy, charts and labels separately.
-7. Compose the complete poster as one continuous artwork.
-8. Run geometry, factual, contrast, branding and phone-readability checks.
-9. Export master PNG and preview JPG.
-10. Deliver the poster for explicit user approval.
+5. Create a rough full-height composition of the entire poster before polishing local elements.
+6. Inspect the rough composition for repeated panels, title bars, card stacks, equal horizontal bands and “title → box” rhythm. Recompose if present; changing colours, radii or shadows is not a fix.
+7. Generate/source individual visuals.
+8. Typeset factual copy, charts and labels separately.
+9. Compose the complete poster as one continuous artwork.
+10. Run geometry, factual, contrast, branding, phone-readability and Anti-Slide-Deck Composition Gate checks.
+11. Export master PNG and preview JPG only after every mandatory gate passes.
+12. Deliver the poster for explicit user approval.
 
 ## 9. Reel conversion and timeline QA
 
@@ -122,6 +124,7 @@ Apply `v3.1-quality-assurance.md`. Mandatory failures include:
 - text/photo overlap or clipped content;
 - unreadable phone-scale copy;
 - duplicate or filler content;
+- slide-deck-like composition or failure of the Anti-Slide-Deck Composition Gate;
 - Reel shorter than 30 seconds;
 - incomplete scroll coverage or missing closing hold;
 - Reel generated before poster approval.
@@ -131,7 +134,7 @@ Apply `v3.1-quality-assurance.md`. Mandatory failures include:
 Poster approval stage:
 - Full-resolution poster PNG.
 - Preview JPG.
-- Short QA summary and research record.
+- Short QA summary and research record, including a recorded PASS/FAIL for the Anti-Slide-Deck Composition Gate.
 
 After approval and Reel conversion:
 - Scrolling Reel MP4.
