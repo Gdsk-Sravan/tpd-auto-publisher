@@ -117,3 +117,11 @@ Never deliver a poster in place of a Reel. Never claim success without verifying
 2. Silent scrolling Reel MP4.
 3. Natural, record-ready Telugu voiceover script.
 4. Copy-ready English Instagram caption.
+
+
+## Watermark gate — mandatory, no exceptions
+- The poster master must contain the exact approved BEYOND MERIT logo as a subtle, consistent watermark in a safe corner of every section/panel. The opening logo/header alone is not a watermark.
+- During poster QA, inspect every section and transitions; verify watermark visibility, consistent scale/placement, sufficient contrast and no obstruction of content.
+- During Reel QA, independently inspect sampled frames from the beginning, middle, end and section transitions. The watermark must remain visible in every frame, not scroll out with the poster.
+- Add a fixed-position overlay watermark to the rendered MP4 using the exact approved logo asset, with restrained opacity/size and safe margins. If the poster already has section watermarks, the fixed overlay is still required for continuity. Do not redraw, approximate or substitute the logo with plain text.
+- If the exact approved logo asset cannot be loaded, stop before final delivery and report the blocker. Never claim the Reel is complete without the watermark gate passing.
