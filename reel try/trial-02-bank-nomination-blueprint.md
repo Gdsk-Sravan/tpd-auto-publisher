@@ -1,3 +1,5 @@
+> **Historical topic blueprint.** The research notes below concern Bank Nomination and remain useful only for that subject. Its old DICGC V2 / warm-cream / fixed-layout visual instructions are superseded by the current V3.1 standards in README.md and poster-base-standard.md. Do not use this file as global design authority.
+
 # CURRENT POSTER DECISION — V3 APPROVED (2026-12-05)
 
 The user selected the **V3 Dark Continuous Editorial** Bank Nomination poster as the canonical visual style and locked it for future poster generation. This replaces the earlier warm-cream/DICGC V2 and other experimental poster treatments.
