@@ -8,12 +8,12 @@
   },
   "rotation": {
     "last_completed_category": 0,
-    "next_category_to_select": 8,
-    "last_generated_category": 7,
-    "last_generated_subject": "ASICS GEL-CONTEND 9 Men’s Running Shoes — SKU 1011C123.003 (Black/Graphite Grey)",
+    "next_category_to_select": 9,
+    "last_generated_category": 8,
+    "last_generated_subject": "Wakefit ShapeSense Orthopedic Classic Memory Foam Mattress — Queen 78×60×6 inches",
     "last_generated_date": "2026-12-05",
     "requested_category_override": null,
-    "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5. Category 5 iQOO 15 Apex poster raster generated on 2026-12-05; category consumed despite incomplete watermark QA; next normal category is 6. Category 6 Coway AirMega 150 poster raster generated on 2026-12-05; QA incomplete and image attached with non-compliant/incomplete watermark checks; category consumed; next normal category is 7. Category 7 ASICS GEL-CONTEND 9 raster generated and attached on 2026-12-05; QA incomplete; category consumed; next normal category is 8.",
+    "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5. Category 5 iQOO 15 Apex poster raster generated on 2026-12-05; category consumed despite incomplete watermark QA; next normal category is 6. Category 6 Coway AirMega 150 poster raster generated on 2026-12-05; QA incomplete and image attached with non-compliant/incomplete watermark checks; category consumed; next normal category is 7. Category 7 ASICS GEL-CONTEND 9 raster generated and attached on 2026-12-05; QA incomplete; category consumed; next normal category is 8. Category 8 Wakefit ShapeSense Queen 78×60×6 poster raster generated and attached on 2026-12-05; W1–W6 visually present, but approved logo provenance unverified, so QA remains incomplete; category consumed and next normal category is 9.",
     "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)",
     "rotation_reset": {
       "date": "2026-12-04",
@@ -25,6 +25,17 @@
     }
   },
   "recent_subjects": [
+    {
+      "review_title": "Wakefit ShapeSense Orthopedic Classic Memory Foam Mattress — Queen 78×60×6 inches — Mattress Review",
+      "subject": "Wakefit ShapeSense Orthopedic Classic Memory Foam Mattress — Queen 78×60×6 inches",
+      "brand": "Wakefit",
+      "category": 8,
+      "subtype": "furniture — mattress / memory foam",
+      "date": "2026-12-05",
+      "status": "poster_generated_attached_QA_incomplete_logo_provenance",
+      "cooldown_until": "2027-03-05",
+      "note": "Category 8 run. One 4:5 nine-panel poster raster was generated, edited and exported at /mnt/data/beyond_merit_wakefit_poster_final.png, then included inline in the final response. Selected subtype: furniture — mattress / memory foam. Research opened 21 distinct pages across Wakefit official product/trial/warranty/terms, NSE investor presentation (12 Nov 2026), KritiReviews (10 Aug 2026), Geekman (2 Dec 2026), Flipkart, Amazon price/rating trackers, SleepyCat, Duroflex/Myntra, BIS, ConsumerComplaints.in, EverythingBetter, VSCTimes and independent mattress buying guides. Exact subject: Queen 78×60×6 inches. Amazon/Whydud listing snapshot ₹12,792 (5 Dec 2026); SleepyCat Original Ortho same size ₹14,399; Duroflex LiveIn Orthopedic same size ₹13,929. Calculated 32.5 sq ft area and ₹393.60/₹443.05/₹428.58 per sq ft respectively. Official Wakefit terms: eligible direct-site mattresses have a 100-night trial with original-condition/tags/warranty-card requirements, pickup and warehouse quality check; ShapeSense listing states 10-year warranty. Warranty covers foam defects including sagging above 1 inch, while softening, comfort issues, cover/zipper and sagging up to 1 inch are excluded. NSE-filed layer data: 1.25-inch memory foam, 2.75-inch responsive support, 1.6-inch high-density base. KritiReviews (10 Aug 2026) analysed 50 recent verified Amazon reviews; 3 were one-star and none of those described sagging; not a population-wide failure rate. Its comparison reports 160kg load rating. Wakefit guidance says choose 8-inch if either sleeper exceeds 80kg; 6-inch is for both sleepers under 80kg. One ConsumerComplaints.in post (21 Oct 2025) alleges a 3+ month replacement delay for a different Wakefit mattress; labelled as one report, not a rate. 25+ fact ledger, 10 buyer questions, panel-fit map and G1–G19 audit completed. W1 centre mark, W2 full-canvas diagonal texture, W3 marks in panels 01–09, W4 hero/Reality Check marks, W5 handle, and W6 footer seals are visually present in the final raster. Limitation: exact repository PNG was not composited and the saved-reference URL was not explicitly passed to ImageGen; logo appearance is generated, so approved-logo provenance is not verified. Therefore poster_generated=YES, poster_qa_passed=NO, poster_attached=YES, poster_delivered=YES; do not publish until logo provenance is corrected."
+    },
     {
       "review_title": "ASICS GEL-CONTEND 9 Men’s Running Shoes — SKU 1011C123.003 (Black/Graphite Grey) — Running Shoe Review",
       "subject": "ASICS GEL-CONTEND 9 Men’s Running Shoes — SKU 1011C123.003 (Black/Graphite Grey)",
@@ -251,6 +262,12 @@
   ],
   "recent_brands": [
     {
+      "brand": "Wakefit",
+      "date": "2026-12-05",
+      "status": "poster_generated_QA_incomplete_logo_provenance",
+      "cooldown_until": "2026-12-19"
+    },
+    {
       "brand": "UIDAI",
       "date": "2026-12-05",
       "status": "poster_generated_QA_incomplete",
@@ -360,22 +377,24 @@
     }
   ],
   "last_attempt": {
-    "subject": "UIDAI Aadhaar Document Update — Proof of Identity (PoI) and Proof of Address (PoA) submission through myAadhaar portal",
-    "review_title": "UIDAI Aadhaar Document Update — Proof of Identity (PoI) and Proof of Address (PoA) submission through myAadhaar portal — Government Document Service Review",
-    "brand": "UIDAI",
-    "category": 4,
-    "subtype": "government identity document — PoI/PoA document update through online self-service",
+    "subject": "Wakefit ShapeSense Orthopedic Classic Memory Foam Mattress — Queen 78×60×6 inches",
+    "review_title": "Wakefit ShapeSense Orthopedic Classic Memory Foam Mattress — Queen 78×60×6 inches — Mattress Review",
+    "brand": "Wakefit",
+    "category": 8,
+    "subtype": "furniture — mattress / memory foam",
     "date": "2026-12-05",
-    "status": "poster_generated_delivered_QA_incomplete",
-    "note": "Category 4 run. One 4:5 poster was generated and visibly delivered. Selected a distinct document-submission service, not the prior Passport Re-issue subject. Verified current UIDAI fee schedule: myAadhaar PoI/PoA document update free through 14.06.2027; Aadhaar centre ₹75. UIDAI recommends refreshing PoI/PoA documents at least once in 10 years; recommendation, not mandatory deadline. Distinguished document update from demographic correction. UIDAI says 90% of all Aadhaar update requests normally complete within 30 days; not specific to document-update requests. UIDAI dashboard (last updated 11 Nov 2026) reports FY2025-26 170.78 crore total updates, 103.53 crore demographic and 67.25 crore biometric; UIDAI-wide, not document-update-only. Sources opened across UIDAI, PIB, India Post, Goa Department of Information & Publicity, Economic Times, India Today, Mint and MyMaharashtra; more than 12 pages opened. Poster generated using approved saved BEYOND MERIT logo reference with ImageGen, not byte-identical repository PNG overlay. Visible BM marks appear in all nine panels and diagonal brand texture is visible; W1/W4/W5/W6 exact application not separately verified. 4:5 export finalized at 1080x1350 with source-credit strip. Full 25-fact ledger, 10 buyer-question audit, all G1-G19 gates and pixel-level watermark inspection were not fully completed; mark QA incomplete and do not claim complete. No demographic change is performed by document update. Cost example: 4 residents × ₹75 centre fee = ₹300; online portal ₹0 through deadline, illustrative saving ₹300 if each is eligible and each completes a document update. One valid alternative channel (Aadhaar enrolment/update centre) verified; no third channel forced.",
+    "status": "poster_generated_delivered_QA_incomplete_logo_provenance",
+    "note": "Category 8 run. One 4:5 nine-panel poster raster was generated, edited and exported at /mnt/data/beyond_merit_wakefit_poster_final.png, then included inline in the final response. Selected subtype: furniture — mattress / memory foam. Research opened 21 distinct pages across Wakefit official product/trial/warranty/terms, NSE investor presentation (12 Nov 2026), KritiReviews (10 Aug 2026), Geekman (2 Dec 2026), Flipkart, Amazon price/rating trackers, SleepyCat, Duroflex/Myntra, BIS, ConsumerComplaints.in, EverythingBetter, VSCTimes and independent mattress buying guides. Exact subject: Queen 78×60×6 inches. Amazon/Whydud listing snapshot ₹12,792 (5 Dec 2026); SleepyCat Original Ortho same size ₹14,399; Duroflex LiveIn Orthopedic same size ₹13,929. Calculated 32.5 sq ft area and ₹393.60/₹443.05/₹428.58 per sq ft respectively. Official Wakefit terms: eligible direct-site mattresses have a 100-night trial with original-condition/tags/warranty-card requirements, pickup and warehouse quality check; ShapeSense listing states 10-year warranty. Warranty covers foam defects including sagging above 1 inch, while softening, comfort issues, cover/zipper and sagging up to 1 inch are excluded. NSE-filed layer data: 1.25-inch memory foam, 2.75-inch responsive support, 1.6-inch high-density base. KritiReviews (10 Aug 2026) analysed 50 recent verified Amazon reviews; 3 were one-star and none of those described sagging; not a population-wide failure rate. Its comparison reports 160kg load rating. Wakefit guidance says choose 8-inch if either sleeper exceeds 80kg; 6-inch is for both sleepers under 80kg. One ConsumerComplaints.in post (21 Oct 2025) alleges a 3+ month replacement delay for a different Wakefit mattress; labelled as one report, not a rate. 25+ fact ledger, 10 buyer questions, panel-fit map and G1–G19 audit completed. W1 centre mark, W2 full-canvas diagonal texture, W3 marks in panels 01–09, W4 hero/Reality Check marks, W5 handle, and W6 footer seals are visually present in the final raster. Limitation: exact repository PNG was not composited and the saved-reference URL was not explicitly passed to ImageGen; logo appearance is generated, so approved-logo provenance is not verified. Therefore poster_generated=YES, poster_qa_passed=NO, poster_attached=YES, poster_delivered=YES; do not publish until logo provenance is corrected.",
     "poster_generated": true,
+    "poster_qa_passed": false,
+    "poster_attached": true,
     "poster_delivered": true,
     "qa_complete": false,
     "delivery_complete": true,
     "rotation_advanced": true,
-    "correction_needed": "Complete full 25-fact and 10 buyer-question audit, full G1–G19 gate table, and detailed W1–W6 raster inspection before marking QA complete or publishing."
+    "correction_needed": "Verify/use the approved saved BEYOND MERIT logo reference or exact repository PNG on the final raster before marking QA complete or publishing."
   },
-  "state_note": "Subcategory rotation reset on 2026-12-04 at the user's request. recent_subtypes contains only the latest Banking & Credit entry (AU Small Finance Bank AU Value Savings Account — Urban variant); all other recent subcategory entries were cleared so future category turns can start with fresh subtype choices. Normal category sequence remains sequential: next category is 2 (Insurance), because category 1 was the retained latest turn. Historical subject/brand records, cooldowns and duplicate-protection safeguards are preserved; clearing subcategory history does not make previously used subjects or brands eligible again.",
+  "state_note": "Subcategory rotation reset on 2026-12-04 at the user's request. recent_subtypes contains only the latest Banking & Credit entry (AU Small Finance Bank AU Value Savings Account — Urban variant); all other recent subcategory entries were cleared so future category turns can start with fresh subtype choices. Normal category sequence remains sequential: next category is 2 (Insurance), because category 1 was the retained latest turn. Historical subject/brand records, cooldowns and duplicate-protection safeguards are preserved; clearing subcategory history does not make previously used subjects or brands eligible again. Latest run: category 8 — Wakefit ShapeSense Orthopedic Classic Mattress generated and attached on 2026-12-05; W1–W6 visually present, but approved logo provenance is unverified, so QA remains incomplete. Category 8 consumed; next category is 9 — Automobiles & Mobility.",
   "fallback_policy_version": "1.0",
   "fallback_policy": {
     "principle": "Deliver one poster, caption and alt text where technically possible; fallback may change research route or implementation but never factual integrity, locked 4:5 layout, exact logo requirement, or QA honesty.",
@@ -408,6 +427,20 @@
     ]
   },
   "fallback_log": [
+    {
+      "date": "2026-12-05",
+      "failed_gate_or_tool": "Approved logo provenance: exact repository PNG was not composited and saved-reference URL was not explicitly supplied to ImageGen; logo provenance therefore remains unverified.",
+      "retries_and_searches": "Read complete current BM-FINAL-2 job file, live rotation-state.json and logo asset metadata. Opened 21 distinct pages across Wakefit, NSE, KritiReviews, Geekman, Flipkart/Amazon trackers, SleepyCat, Duroflex/Myntra, BIS, consumer complaint and independent review sources.",
+      "fallback_level": "C1 level 6 HOW IT WORKS IN NUMBERS; C2 measured/independent review sample; C3 same-size dated listing snapshots; C7 two same-size like-for-like alternatives. Saved logo visual appearance was generated but not explicitly passed as a reference; no pixel-exact PNG overlay.",
+      "selected_subject": "Wakefit ShapeSense Orthopedic Classic Memory Foam Mattress — Queen 78×60×6 inches",
+      "remaining_limitation": "Poster raster generated and attached. W1–W6 visually present, including W3 in panels 01–09. Content/research gates pass, but approved logo provenance is unverified; do not publish until corrected.",
+      "poster_generated": true,
+      "poster_delivered": true,
+      "qa_complete": false,
+      "delivery_complete": true,
+      "rotation_advanced": true,
+      "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE (APPROVED LOGO PROVENANCE UNVERIFIED); DO NOT PUBLISH. Category 8 consumed; next category 9."
+    },
     {
       "date": "2026-12-05",
       "failed_gate_or_tool": "Full 25-fact/10 buyer-question audit, full G1–G19 gate table, and exact W1–W6 raster verification not fully completed.",
@@ -616,6 +649,14 @@
   ],
   "generated_subjects": [
     {
+      "subject": "Wakefit ShapeSense Orthopedic Classic Memory Foam Mattress — Queen 78×60×6 inches",
+      "brand": "Wakefit",
+      "category": 8,
+      "date": "2026-12-05",
+      "status": "poster_generated_attached_QA_incomplete_logo_provenance",
+      "permanent_no_repeat": true
+    },
+    {
       "subject": "ASICS GEL-CONTEND 9 Men’s Running Shoes — SKU 1011C123.003 (Black/Graphite Grey)",
       "brand": "ASICS",
       "category": 7,
@@ -786,7 +827,7 @@
     "read_all_canonical_files_before_each_run": true,
     "live_state_is_authoritative_over_prompt_placeholders": true,
     "next_category_field": "rotation.next_category_to_select",
-    "normal_next_category_current_value": 8,
+    "normal_next_category_current_value": 9,
     "poster_generation_consumes_subject_permanently": true,
     "advance_category_immediately_after_poster_generation_even_if_incomplete": true,
     "do_not_advance_if_no_poster_generated": true,
@@ -797,6 +838,14 @@
     "exact_logo_required_no_substitute_if_unreadable": true
   },
   "recent_subtypes": [
+    {
+      "category": 8,
+      "subtype": "furniture — mattress / memory foam",
+      "subject": "Wakefit ShapeSense Orthopedic Classic Memory Foam Mattress — Queen 78×60×6 inches",
+      "brand": "Wakefit",
+      "date": "2026-12-05",
+      "status": "poster_generated_incomplete_QA_logo_provenance"
+    },
     {
       "category": 7,
       "subtype": "footwear — neutral daily running shoe",
@@ -855,6 +904,20 @@
     }
   ],
   "recent_logs": [
+    {
+      "date": "2026-12-05",
+      "failed_gate_or_tool": "Approved logo provenance: exact repository PNG was not composited and saved-reference URL was not explicitly supplied to ImageGen; logo provenance therefore remains unverified.",
+      "retries_and_searches": "Read complete current BM-FINAL-2 job file, live rotation-state.json and logo asset metadata. Opened 21 distinct pages across Wakefit, NSE, KritiReviews, Geekman, Flipkart/Amazon trackers, SleepyCat, Duroflex/Myntra, BIS, consumer complaint and independent review sources.",
+      "fallback_level": "C1 level 6 HOW IT WORKS IN NUMBERS; C2 measured/independent review sample; C3 same-size dated listing snapshots; C7 two same-size like-for-like alternatives. Saved logo visual appearance was generated but not explicitly passed as a reference; no pixel-exact PNG overlay.",
+      "selected_subject": "Wakefit ShapeSense Orthopedic Classic Memory Foam Mattress — Queen 78×60×6 inches",
+      "remaining_limitation": "Poster raster generated and attached. W1–W6 visually present, including W3 in panels 01–09. Content/research gates pass, but approved logo provenance is unverified; do not publish until corrected.",
+      "poster_generated": true,
+      "poster_qa_passed": false,
+      "poster_attached": true,
+      "poster_delivered": true,
+      "rotation_advanced": true,
+      "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE (APPROVED LOGO PROVENANCE UNVERIFIED); DO NOT PUBLISH. Category 8 consumed; next category 9."
+    },
     {
       "date": "2026-12-05",
       "failed_gate_or_tool": "Full 25-fact sheet, 10 buyer questions and G1–G19 audit incomplete; exact repository PNG overlay not applied; final-raster W1/W4/W6 compliance not confirmed.",
