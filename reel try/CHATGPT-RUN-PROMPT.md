@@ -22,7 +22,8 @@ Fetch and read the COMPLETE current contents of every file below before making d
 9. `reel try/v3.1-typography-and-layout.md` — canvas geometry, type and phone readability.
 10. `reel try/v3.1-research-evidence.md` — source quality, claim ledger and calculations.
 11. `reel try/v3.1-quality-assurance.md` — mandatory hard gates, including Anti-Slide-Deck Composition Gate.
-12. Any applicable subject blueprint or research file in `reel try/posters/` or `reel try/research/`, only as topic-specific context; it cannot override current global standards.
+12. `reel try/v3.1-beyond-merit-analysis-endcap.md` — mandatory recurring final analysis and retention framework.
+13. Any applicable subject blueprint or research file in `reel try/posters/` or `reel try/research/`, only as topic-specific context; it cannot override current global standards.
 
 ### Additional mandatory read manifest — Reel conversion
 If and only if the user has explicitly approved the poster and asks to create/continue Reel conversion, also read the complete current:
