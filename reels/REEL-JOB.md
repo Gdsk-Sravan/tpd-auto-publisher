@@ -94,3 +94,11 @@ Do not claim a binary is stored in GitHub unless the upload and file URL are ver
 5. State which files were saved in GitHub and give links. Be explicit if any artifact could not be stored.
 
 Never deliver a poster in place of a Reel. Never claim success without verifying the actual output.
+
+
+## Additional mandatory deliverable — Reel cover
+- Create one dedicated 3:4 portrait cover image for every Reel, designed to work as the Instagram Reel cover and profile-grid thumbnail.
+- Keep all cover text in English and use the consistent BEYOND MERIT identity. Use a strong, specific hook, one clear subject visual and at most 2–3 key supporting facts. Avoid dense paragraphs and tiny text.
+- Ensure the cover's numbers, timelines, amounts and qualifications match the researched fact sheet and final Reel exactly. Do not turn a conditional rule into a universal promise.
+- Save it as `reels/covers/YYYY-MM-DD-category-subject-cover.jpg` and provide a verified download link. Upload it to GitHub when the binary upload path is available; verify the repository file before claiming it is stored.
+- Updated delivery now includes four assets: (1) Reel MP4, (2) dedicated cover image, (3) Telugu voiceover script, and (4) English Instagram caption. The three written/video core outputs remain mandatory; the cover is an additional required visual deliverable.
