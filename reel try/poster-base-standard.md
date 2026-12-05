@@ -165,3 +165,63 @@ Do not change the core direction back to a generic slide deck, repeated boxes, o
 ## 10. Separation from production
 
 All experiments and future topic poster work for this approach stay inside `reel try/`. Do not modify the locked production `reels/` folder or existing scheduled jobs unless the user explicitly asks.
+
+
+## 11. Reference geometry from the approved DICGC Aligned V2
+
+These are reference measurements from the approved 1080 × 6480 poster, not mandatory coordinates for every future subject. Reuse the proportions and grid logic, then adapt to content.
+
+### Main vertical rhythm
+| Region | Approximate Y range | Treatment |
+|---|---:|---|
+| Hero | 0–1024 | Full-width cinematic image, dark left readability gradient, logo/title/hook |
+| Baseline fact | 1100–1800 | Left-side large statistic and explanation; right-side large photo |
+| Same-order explanation | 1900–2560 | Left text/large A+B notation; right photo; gold vertical divider |
+| Main detail/reveal | 2600–3680 | Full-width deep-navy feature band; paired A+B/B+A comparison; yellow takeaway strip |
+| Practical comparison | 3740–4630 | Intro copy, two equal photo windows, aligned dark captions, two explanatory columns |
+| Checklist | 4680–5600 | Warm neutral background; left checklist; right photo and dark pull-quote panel |
+| Closing reveal | 5680–6480 | Full-width navy close; large left typography; right hero/detail photo; takeaway strip and sources |
+
+### Reference horizontal grid
+- Canvas width: 1080 px.
+- Outer safe margins: approximately 50–70 px.
+- Standard section title starts: approximately x=145 px after a large section number at x=55 px.
+- Split layout: left text zone approximately x=145–475; right photo zone approximately x=520–1040; keep a clear gutter (typically 35–60 px).
+- Photo pair: left image approximately x=52–520; right image approximately x=560–1028; equal widths and a 40 px gutter.
+- Checklist split: left copy approximately x=145–570; right visual approximately x=665–1035.
+- Do not force these exact x coordinates when the copy or subject requires a different balance. Preserve a clear text boundary, a visible gutter and aligned edges.
+
+### Reference type scale
+- Hero title: approximately 59–72 px bold.
+- Section title: approximately 29–32 px bold.
+- Main numeric fact: approximately 140 px or larger where appropriate.
+- Body copy: approximately 18–23 px, depending on line length and importance.
+- Labels/captions: approximately 15–18 px; do not go smaller unless a source footer genuinely requires it.
+- Use actual font metrics for wrapping and vertical height calculation.
+
+### Reference colour values
+| Use | Hex |
+|---|---|
+| Main navy | `#051C34` |
+| Secondary navy | `#0C3452` |
+| Warm cream | `#F6F2E6` |
+| Gold | `#E1A623` |
+| Yellow | `#FFD643` |
+| Main ink | `#172733` |
+| Muted text | `#596770` |
+| Green status | `#27844E` |
+| Red status | `#B13D41` |
+| White | `#FFFFFF` |
+
+### Rendering approach used
+- Compose with Python Pillow at the final master dimensions.
+- Load individual photographic assets and crop with a cover-fit function that preserves aspect ratio.
+- Apply rounded image masks only where they support the composition; use full-bleed imagery in the hero and full-width feature bands where suitable.
+- Draw backgrounds, dividers, highlights, comparison shapes, markers and icons as separate vector-like shapes.
+- Render all factual text separately with a chosen font and measured wrapping.
+- Use separate layers for dark readability gradients over photographs.
+- Export a lossless full-resolution PNG master and a downscaled JPG preview.
+- Inspect the preview at full poster length and inspect each section crop at 100% resolution.
+
+### Known limitation of the approved DICGC V2 artifact
+The reference implementation used a temporary logo crop from the IKEA reference image. It is approved as a layout base, but it is **not** a final brand-asset implementation. Future posters must use the exact official BM logo and watermark assets, and must not copy that temporary crop.
