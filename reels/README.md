@@ -119,3 +119,9 @@ Every Reel delivery must also include one dedicated English-language cover/thumb
 - Also check the feed preview and Reel interface overlays; keep critical text away from the far-right action rail and lower caption/control area.
 - Never deliver arbitrary dimensions such as 1024 × 1536 or a 3:4/2:3 image as the final Reel cover. Validate exact dimensions and aspect ratio after export; report width, height, format and file size.
 - Cover is a mandatory deliverable for every Reel, alongside the scrolling MP4, Telugu voiceover script and English caption.
+
+
+## Mandatory persistent brand watermark
+- Every poster master must include a visible, subtle BEYOND MERIT watermark using the exact approved logo asset. A one-time logo/header at the top does NOT satisfy this requirement.
+- Place a small, consistent watermark in a safe corner of every poster section/panel so it remains present throughout the full scroll. Maintain contrast and legibility without competing with content; do not cover evidence, labels, charts, faces or key text.
+- Inspect the full-height poster at section boundaries and verify that no long stretch is left without the watermark.
