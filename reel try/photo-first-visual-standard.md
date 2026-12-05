@@ -1,3 +1,37 @@
+# V3 LOCK — VISUAL DIRECTION UPDATE (2026-12-05)
+
+The user has now selected **V3 Dark Continuous Editorial** as the canonical BEYOND MERIT poster style. This update supersedes the earlier warm-cream/DICGC V2 direction in this document wherever they conflict.
+
+## Locked visual identity
+- One continuous, uniform deep navy background across the full poster.
+- White typography with gold emphasis; green/red only for meaningful positive/negative meaning.
+- Premium cinematic photography integrated into one continuous tall editorial composition.
+- Organic photo fades and transitions are welcome only when text remains completely separate and readable.
+- Varied asymmetrical left/right compositions; no repetitive section cards, slide-like bands, horizontal separators or alternating background colours.
+- Preserve 1080 × 6480 px as the standard master size unless the user explicitly changes it or legibility genuinely requires additional height.
+
+## Updated photo-first execution
+- Use distinct, meaningful, subject-specific photographs where they improve the story. Plan enough visual variety to create curiosity, but never force a photo quota or use generic filler.
+- Use 2–4 diagrams/comparisons only where they explain real rules, processes, proportions or differences.
+- Let visuals lead and text clarify. Keep copy concise while retaining all material qualifications.
+- Make the opening visually powerful, the middle progressively informative, and the ending memorable.
+- Avoid reusing one photograph across unrelated beats.
+- AI-generated scenes are illustrative only, never authentic evidence or real customer/document/product proof.
+- Evidence visuals must be genuine and verified. Charts must use grounded data and labels; omit decorative charts.
+
+## Mandatory V3 alignment gate
+- Define explicit text-safe and photo-safe regions before composition.
+- Use measured font metrics and wrap copy to the actual safe width.
+- No text may overlap, run behind, touch or be obscured by any photo, photo fade, diagram or decorative layer.
+- Maintain consistent margins, gutters, heading baselines, paragraph starts and caption alignment.
+- Captions sit in clear text space, not over busy photography.
+- Inspect the full-height canvas and every region at full resolution, then inspect the phone-size preview.
+- Run geometry and overlap checks; fix every collision, clipping issue, alignment drift and low-contrast text before delivery.
+- Do not call the poster approved until the user explicitly approves it.
+
+The previous 6–8 photo-scene count is a planning suggestion only, not a quota. The V3 identity and factual accuracy take precedence over density. Do not overcrowd the poster.
+
+
 # BEYOND MERIT — Photo-First Editorial Visual Standard 2.0
 
 Status: **User-approved creative direction to implement (2026-12-05)**
