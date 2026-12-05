@@ -104,3 +104,8 @@ All Reel-job configuration, state and generated files belong under `reels/` only
 - **Never edit `reel try/` or import its experimental rotation.**
 - Do not publish or schedule anything on Instagram.
 - Do not claim a poster, video, upload, source check, watermark or QA passed unless actually performed and verified.
+
+
+## Reel cover — additional required asset
+
+Every Reel delivery must also include one dedicated English-language cover/thumbnail image. This is an additional visual asset alongside the three core deliverables (MP4, Telugu voiceover script and English caption). Save it under `reels/covers/` as `YYYY-MM-DD-category-subject-cover.jpg`. The cover must be designed specifically for the Reel, readable at small thumbnail size, use the English BEYOND MERIT identity, and accurately reflect the Reel's central discovery. Do not simply use a random frame from the scroll video. Verify all claims and text on the cover against the researched fact sheet. Include the cover download link in every delivery and upload it to GitHub when binary upload is available; never claim it is stored in GitHub without verifying the uploaded file.
