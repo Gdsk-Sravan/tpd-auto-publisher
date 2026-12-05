@@ -14,7 +14,7 @@ Before every poster/Reel Try run, ChatGPT must follow the complete execution pro
 1. This README defines workspace scope and file authority.
 2. `poster-base-standard.md` defines the locked V3 identity and V3.1 canvas rules.
 3. `category-colour-registry.md` defines the fixed 22-category background colours.
-4. `v3.1-adaptive-art-direction.md`, `v3.1-content-intelligence.md`, `v3.1-asset-and-photography.md`, `v3.1-typography-and-layout.md`, `v3.1-research-evidence.md`, and `v3.1-quality-assurance.md` define their respective production disciplines.
+4. `v3.1-adaptive-art-direction.md`, `v3.1-content-intelligence.md`, `v3.1-asset-and-photography.md`, `v3.1-typography-and-layout.md`, `v3.1-research-evidence.md`, `v3.1-quality-assurance.md`, and `v3.1-beyond-merit-analysis-endcap.md` define their respective production disciplines and mandatory closing feature.
 5. `scroll-reel-production.md` controls conversion of an approved master poster into a scrolling Reel.
 6. `template-spec.md` is the end-to-end workflow and delivery specification.
 7. Topic blueprints and research files are subject-specific evidence, not global design authority.
@@ -29,7 +29,8 @@ If any older text in this folder conflicts with these current V3.1 rules, follow
 - White typography and gold brand accents remain the core identity. Green/red are reserved for meaningful positive/negative meaning.
 - Use the fixed category-specific background colour from `category-colour-registry.md`; do not independently rotate or invent a colour.
 - Every topic receives an adaptive art direction based on its subject and central discovery. Do not force every topic into one layout.
-- No slide-deck appearance, repetitive card stacks, decorative charts, filler sections or text/photo collisions.
+- No slide-deck appearance, repetitive card stacks, decorative middle separator lines, image-less story beats, filler sections or text/photo collisions.
+- Every poster closes with a visually rich, evidence-grounded BEYOND MERIT ANALYSIS moment that rewards readers who reach the end.
 - Use the exact approved BEYOND MERIT brand asset. Never redraw or approximate it.
 
 ## Canvas and Reel duration
@@ -82,6 +83,7 @@ Use the established 22 main BEYOND MERIT categories and their subcategories. Kee
 - `template-spec.md` — end-to-end production workflow.
 - `photo-first-visual-standard.md` — photography and visual storytelling.
 - `v3.1-content-intelligence.md` — discovery and content logic.
+- `v3.1-beyond-merit-analysis-endcap.md` — mandatory recurring end analysis framework and retention design.
 - `v3.1-adaptive-art-direction.md` — topic-driven visual archetypes.
 - `v3.1-asset-and-photography.md` — asset planning and image integrity.
 - `v3.1-typography-and-layout.md` — measured composition and readability.
@@ -97,3 +99,11 @@ Use the established 22 main BEYOND MERIT categories and their subcategories. Kee
 ## Trial and promotion
 
 Run three test topics across materially different subject types (finance, consumer product, technology) to test the adaptive system. Evaluate factual quality, visual distinction, readability, scroll pacing and audience metrics where available. A successful trial does not guarantee performance. Promotion into production `reels/` requires the user's explicit approval.
+
+
+## Additional V3 visual and retention rules (2026-12-05)
+
+- No decorative horizontal divider lines across the middle of posters; only meaningful chart/timeline/object lines are allowed.
+- No image-less story beat: every beat needs a purposeful subject-specific visual, otherwise merge or redesign it.
+- Every poster ends with a distinct, visually rich BEYOND MERIT ANALYSIS feature. It adds fresh interpretation and a BM verdict, not a repeated summary. The reusable format is in `v3.1-beyond-merit-analysis-endcap.md`.
+- Use a genuine question to create curiosity and resolve it at the end. Never fake suspense or withhold safety-critical information.
