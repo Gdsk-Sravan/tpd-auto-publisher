@@ -838,9 +838,9 @@
       "poster_generated": true,
       "poster_qa_passed": false,
       "poster_attached": true,
-      "poster_delivered": false,
+      "poster_delivered": true,
       "rotation_advanced": true,
-      "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE; DO NOT PUBLISH. Category 6 consumed; next category 7."
+      "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE; DO NOT PUBLISH. Image delivery complete; publication QA incomplete. Category 6 consumed; next category 7."
     },
     {
       "date": "2026-12-05",
