@@ -225,3 +225,28 @@ These are reference measurements from the approved 1080 × 6480 poster, not mand
 
 ### Known limitation of the approved DICGC V2 artifact
 The reference implementation used a temporary logo crop from the IKEA reference image. It is approved as a layout base, but it is **not** a final brand-asset implementation. Future posters must use the exact official BM logo and watermark assets, and must not copy that temporary crop.
+
+
+## 12. Photo-First Editorial Visual Standard 2.0 — current user direction (2026-12-05)
+
+The user reviewed the Bank Nomination poster and said the visuals do not make viewers want to stay: there are too few photographs, diagrams/charts and exciting visual moments, and too much text. The user approved continuing with the proposed **Photo-First Editorial 2.0** direction.
+
+Read `photo-first-visual-standard.md` for the complete mandatory standard. This section supersedes any earlier guidance in this file that would result in low photo density, long text blocks, repeated card panels or a slide-like layout.
+
+### What remains from DICGC Aligned V2
+- Keep its 1080px-wide tall master approach where suitable.
+- Keep strict alignment, margins, measured wrapping, image/text boundaries and overlap QA.
+- Keep the warm editorial cream, navy, gold and white identity as the base palette.
+- Keep its varied asymmetric composition as a useful layout reference.
+
+### What must improve
+- Use 6–8 distinct, meaningful photographic scenes where the subject supports them; not one hero photo reused with icons.
+- Use 2–4 charts/diagrams/comparisons only when they explain genuine data, rules, processes or differences.
+- Let visuals carry the story. Keep copy short and readable, with all material caveats preserved.
+- Make each beat introduce a new image, evidence detail, comparison, process or discovery.
+- Use more cinematic photography, real subject/product images, annotated close-ups, custom diagrams, timelines and visual comparisons.
+- Reduce repeated cards and identical section headers. Do not make the poster feel like a slide deck.
+- AI-generated scenes are illustrative only. Never present them as real customers, official documents, screenshots, products or evidence.
+- Exact official BM logo and watermark remain mandatory; the temporary crop used in earlier trial drafts is not acceptable for production.
+
+The DICGC poster is now the **alignment/geometry reference**, not the limit or ceiling for visual richness. Future compositions must adapt to the subject and follow the new photo-first visual QA gate.
