@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "purpose": "BEYOND MERIT dedicated Reel Job 22-category round-robin and duplicate prevention",
+  "timezone": "Asia/Kolkata",
+  "rules": {
+    "categories": "Use the exact 22-category sequence below, one category per Reel, then restart at 1.",
+    "subject_cooldown_days": 90,
+    "brand_cooldown_days": 14,
+    "advance_policy": "Advance exactly once for every actual category/subject research or rendering attempt, including incomplete attempts. Do not advance if no category/subject was genuinely selected.",
+    "override_policy": "A user-specified category/subject is recorded as an override and does not reset or reorder the normal cursor."
+  },
+  "categories": [
+    {
+      "number": 1,
+      "name": "Banking & Credit",
+      "group": "Money"
+    },
+    {
+      "number": 2,
+      "name": "Insurance",
+      "group": "Money"
+    },
+    {
+      "number": 3,
+      "name": "Investing & Wealth",
+      "group": "Money"
+    },
+    {
+      "number": 4,
+      "name": "Tax, Documents & Legal Services",
+      "group": "Money"
+    },
+    {
+      "number": 5,
+      "name": "Mobiles & Gadgets",
+      "group": "Consumer"
+    },
+    {
+      "number": 6,
+      "name": "Home Appliances & Electronics",
+      "group": "Consumer"
+    },
+    {
+      "number": 7,
+      "name": "Fashion, Beauty & Personal Care",
+      "group": "Consumer"
+    },
+    {
+      "number": 8,
+      "name": "Home, Furniture & Real Estate",
+      "group": "Consumer"
+    },
+    {
+      "number": 9,
+      "name": "Automobiles & Mobility",
+      "group": "Consumer"
+    },
+    {
+      "number": 10,
+      "name": "Food, Grocery & Dining",
+      "group": "Consumer"
+    },
+    {
+      "number": 11,
+      "name": "Kids, Parenting & Family",
+      "group": "Consumer"
+    },
+    {
+      "number": 12,
+      "name": "Education",
+      "group": "Careers & Learning"
+    },
+    {
+      "number": 13,
+      "name": "Companies & Careers",
+      "group": "Careers & Learning"
+    },
+    {
+      "number": 14,
+      "name": "Skills, Jobs & Freelancing",
+      "group": "Careers & Learning"
+    },
+    {
+      "number": 15,
+      "name": "Technology, Software & AI Tools",
+      "group": "Services & Digital"
+    },
+    {
+      "number": 16,
+      "name": "Apps, Digital Payments & Online Platforms",
+      "group": "Services & Digital"
+    },
+    {
+      "number": 17,
+      "name": "Telecom, Internet & Utilities",
+      "group": "Services & Digital"
+    },
+    {
+      "number": 18,
+      "name": "Travel, Transport & Hospitality",
+      "group": "Services & Digital"
+    },
+    {
+      "number": 19,
+      "name": "Health, Fitness & Wellness",
+      "group": "Services & Digital"
+    },
+    {
+      "number": 20,
+      "name": "Entertainment & Subscriptions",
+      "group": "Services & Digital"
+    },
+    {
+      "number": 21,
+      "name": "Public Services, Entitlements & Citizen Benefits",
+      "group": "Public"
+    },
+    {
+      "number": 22,
+      "name": "Consumer Safety, Scams & Rights",
+      "group": "Public"
+    }
+  ],
+  "rotation": {
+    "initial_anchor_category": 8,
+    "initial_anchor_note": "The latest generated subject in the Evening Review state was in category 8 (Wakefit mattress) on 2026-12-05. This is only the starting anchor; no Reel is claimed to have been completed in category 8.",
+    "last_reel_category": null,
+    "next_category_to_select": 9,
+    "last_reel_subject": null,
+    "last_reel_date": null,
+    "last_run_status": null
+  },
+  "recent_subjects": [],
+  "recent_brands": [],
+  "run_history": []
+}
