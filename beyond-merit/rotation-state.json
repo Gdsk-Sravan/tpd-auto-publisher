@@ -8,9 +8,9 @@
   },
   "rotation": {
     "last_completed_category": 0,
-    "next_category_to_select": 3,
-    "last_generated_category": 2,
-    "last_generated_subject": "Star Comprehensive Insurance Policy — UIN SHAHLIP26044V092526",
+    "next_category_to_select": 4,
+    "last_generated_category": 3,
+    "last_generated_subject": "Nippon India ETF Nifty 50 BeES — NSE: NIFTYBEES — ISIN INF204KB14I2",
     "last_generated_date": "2026-12-05",
     "requested_category_override": null,
     "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows.",
@@ -25,6 +25,17 @@
     }
   },
   "recent_subjects": [
+    {
+      "review_title": "Nippon India ETF Nifty 50 BeES — NSE: NIFTYBEES — ISIN INF204KB14I2 — ETF Review",
+      "subject": "Nippon India ETF Nifty 50 BeES — NSE: NIFTYBEES — ISIN INF204KB14I2",
+      "brand": "Nippon India Mutual Fund",
+      "category": 3,
+      "subtype": "Nifty 50 equity exchange-traded fund",
+      "date": "2026-12-05",
+      "status": "poster_generated_delivered_QA_incomplete",
+      "cooldown_until": "2027-03-05",
+      "note": "One 4:5 poster generated and visibly delivered. Opened 12+ research pages across Nippon India official scheme page and September 2026 ETF presentation, SEBI March 2026 Master Circular, AMFI TER disclosures, UTI November 2026 passive factsheet, HDFC tracking-error disclosures and September 2026 factsheet, ICICI Prudential October 2026 passive factsheet, ET Money, Morningstar, StockAnalysis, Downstox, ETFBees and Investwell. Verified product identity, Nifty 50 TRI tracking objective, exchange minimum 1 unit, creation-unit size 50,000, Sep 30 2026 AUM ₹65,179 crore, base expense ratio 0.03%, tracking error 0.02%, and 50-stock portfolio. Poster shows 2–4 Dec 2026 trading volumes from StockAnalysis. Expense comparisons use different disclosure dates and fund structures; ETF-versus-index-fund is not like-for-like. ₹30/year per ₹1 lakh uses 0.03% base expense ratio only and excludes brokerage, bid-ask spread, statutory levies and price/NAV difference. Full 25-fact ledger, 10 buyer questions, true all-in break-even, normalized alternatives, complete G1–G19 audit and exact watermark verification were not completed. Approved saved logo reference used directly; recognizable appearance, not byte-identical GitHub PNG overlay. Poster does not meet full QA; do not publish without full review."
+    },
     {
       "review_title": "Star Comprehensive Insurance Policy — UIN SHAHLIP26044V092526 — Health Insurance Review",
       "subject": "Star Comprehensive Insurance Policy — UIN SHAHLIP26044V092526",
@@ -196,6 +207,12 @@
   ],
   "recent_brands": [
     {
+      "brand": "Nippon India Mutual Fund",
+      "date": "2026-12-05",
+      "status": "poster_generated_QA_incomplete",
+      "cooldown_until": "2026-12-19"
+    },
+    {
       "brand": "Star Health",
       "date": "2026-12-05",
       "status": "poster_generated_QA_incomplete",
@@ -293,20 +310,20 @@
     }
   ],
   "last_attempt": {
-    "subject": "Star Comprehensive Insurance Policy — UIN SHAHLIP26044V092526",
-    "review_title": "Star Comprehensive Insurance Policy — UIN SHAHLIP26044V092526 — Health Insurance Review",
-    "brand": "Star Health",
-    "category": 2,
-    "subtype": "health insurance — individual/family floater indemnity plan",
+    "subject": "Nippon India ETF Nifty 50 BeES — NSE: NIFTYBEES — ISIN INF204KB14I2",
+    "review_title": "Nippon India ETF Nifty 50 BeES — NSE: NIFTYBEES — ISIN INF204KB14I2 — ETF Review",
+    "brand": "Nippon India Mutual Fund",
+    "category": 3,
+    "subtype": "Nifty 50 equity exchange-traded fund",
     "date": "2026-12-05",
     "status": "poster_generated_delivered_QA_incomplete",
-    "note": "One 4:5 nine-panel poster was generated and visibly delivered. Research opened 12+ pages across Star Health official product register and plan page, Star FY2025-26 integrated annual report, IRDAI Annual Report 2024-25, PIB, IRDAI health-insurance regulatory material, Ditto data lab and plan review, IndiaInsurances policy wording extracts, MoneyMentor UIN register, and Niva Bupa official ReAssure 2.0 rate card. Verified UIN SHAHLIP26044V092526, cover options ₹5 lakh–₹1 crore, private single A/C room category, 60-day pre- and 90-day post-hospitalisation cover, 24-month specified-disease wait, 36-month pre-existing-disease wait, 10% co-pay only for entry age 61+, 100% restoration once per policy year, and FY2025-26 company-reported retail claim settlement ratio 92% plus 15,400+ hospitals and about 5,000 claims/day. Industry comparator 92.02% is Ditto's three-year average, not a same-period FY2025-26 figure. Serious poster error: badge reverses pre-hospitalisation timing, showing 60 days after admission; correct meaning is 60 days before. Premium example, true break-even, three normalized alternatives, 25-fact sheet, 10 buyer questions, full G1–G19 audit, and exact watermark verification were not completed. Saved approved logo reference was supplied to ImageGen; appearance is recognisable, but byte-identical GitHub PNG overlay is not verified. Do not publish without correction and full QA.",
+    "note": "One 4:5 poster generated and visibly delivered. Opened 12+ research pages across Nippon India official scheme page and September 2026 ETF presentation, SEBI March 2026 Master Circular, AMFI TER disclosures, UTI November 2026 passive factsheet, HDFC tracking-error disclosures and September 2026 factsheet, ICICI Prudential October 2026 passive factsheet, ET Money, Morningstar, StockAnalysis, Downstox, ETFBees and Investwell. Verified product identity, Nifty 50 TRI tracking objective, exchange minimum 1 unit, creation-unit size 50,000, Sep 30 2026 AUM ₹65,179 crore, base expense ratio 0.03%, tracking error 0.02%, and 50-stock portfolio. Poster shows 2–4 Dec 2026 trading volumes from StockAnalysis. Expense comparisons use different disclosure dates and fund structures; ETF-versus-index-fund is not like-for-like. ₹30/year per ₹1 lakh uses 0.03% base expense ratio only and excludes brokerage, bid-ask spread, statutory levies and price/NAV difference. Full 25-fact ledger, 10 buyer questions, true all-in break-even, normalized alternatives, complete G1–G19 audit and exact watermark verification were not completed. Approved saved logo reference used directly; recognizable appearance, not byte-identical GitHub PNG overlay. Poster does not meet full QA; do not publish without full review.",
     "poster_generated": true,
     "poster_delivered": true,
     "qa_complete": false,
     "delivery_complete": false,
     "rotation_advanced": true,
-    "correction_needed": "Correct 60-day pre-hospitalisation label to BEFORE admission; complete premium/break-even and normalized alternatives; perform 25-fact/G1–G19 audit; verify logo and W1–W6."
+    "correction_needed": "Complete all-in cost/break-even, normalized alternatives, full 25-fact/G1–G19 audit and logo/watermark verification."
   },
   "state_note": "Subcategory rotation reset on 2026-12-04 at the user's request. recent_subtypes contains only the latest Banking & Credit entry (AU Small Finance Bank AU Value Savings Account — Urban variant); all other recent subcategory entries were cleared so future category turns can start with fresh subtype choices. Normal category sequence remains sequential: next category is 2 (Insurance), because category 1 was the retained latest turn. Historical subject/brand records, cooldowns and duplicate-protection safeguards are preserved; clearing subcategory history does not make previously used subjects or brands eligible again.",
   "fallback_policy_version": "1.0",
@@ -535,6 +552,14 @@
   ],
   "generated_subjects": [
     {
+      "subject": "Nippon India ETF Nifty 50 BeES — NSE: NIFTYBEES — ISIN INF204KB14I2",
+      "brand": "Nippon India Mutual Fund",
+      "category": 3,
+      "date": "2026-12-05",
+      "status": "poster_generated_delivered_QA_incomplete",
+      "permanent_no_repeat": true
+    },
+    {
       "subject": "Star Comprehensive Insurance Policy — UIN SHAHLIP26044V092526",
       "brand": "Star Health",
       "category": 2,
@@ -665,7 +690,7 @@
     "read_all_canonical_files_before_each_run": true,
     "live_state_is_authoritative_over_prompt_placeholders": true,
     "next_category_field": "rotation.next_category_to_select",
-    "normal_next_category_current_value": 3,
+    "normal_next_category_current_value": 4,
     "poster_generation_consumes_subject_permanently": true,
     "advance_category_immediately_after_poster_generation_even_if_incomplete": true,
     "do_not_advance_if_no_poster_generated": true,
@@ -676,6 +701,14 @@
     "exact_logo_required_no_substitute_if_unreadable": true
   },
   "recent_subtypes": [
+    {
+      "category": 3,
+      "subtype": "Nifty 50 equity exchange-traded fund",
+      "subject": "Nippon India ETF Nifty 50 BeES — NSE: NIFTYBEES — ISIN INF204KB14I2",
+      "brand": "Nippon India Mutual Fund",
+      "date": "2026-12-05",
+      "status": "poster_generated_incomplete_QA"
+    },
     {
       "category": 1,
       "subtype": "savings account — tiered-interest Value Savings Account",
