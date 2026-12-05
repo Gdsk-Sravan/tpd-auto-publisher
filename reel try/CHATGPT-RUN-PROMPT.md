@@ -92,3 +92,14 @@ The user explicitly requires all poster text to remain clearly readable when con
 - During Reel rendering, use a comfortable reading pace, add holds for dense information and extend runtime when necessary. The 30-second requirement is a minimum, not a reason to scroll too quickly.
 - The final BEYOND MERIT ANALYSIS and BM verdict must receive a readable closing hold.
 - If any key copy is difficult to read without zooming, fail and rebuild before asking for poster approval.
+
+
+## 2C. Locked approved visual benchmark — user-approved 2026-12-05
+
+**Mandatory:** Read and follow `V3.1-LOCKED-POSTER-BENCHMARK.md` before every Reel Try poster run, rebuild, review or Reel conversion. It is the locked visual baseline approved by the user after the UPI Failed Payment Rights poster review.
+
+- Treat the approved benchmark as locked. Do not change its visual rules unless the user explicitly says to unlock or change the design system.
+- New topics must adapt the subject matter, photography and useful evidence visuals while retaining the benchmark's cinematic photo-led composition, alignment discipline, coherent typography and organic continuity.
+- Keep the final two beats and BEYOND MERIT ANALYSIS visually consistent with the middle of the poster. No compressed, cramped or suddenly different closing design.
+- The poster master must pass the exact typography and phone-viewport gates in the locked benchmark before it can be approved or converted to Reel.
+- A request to create another poster or convert an approved poster does not authorise changes to the locked design system.
