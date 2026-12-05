@@ -1,3 +1,21 @@
+# CURRENT POSTER DECISION — V3 APPROVED (2026-12-05)
+
+The user selected the **V3 Dark Continuous Editorial** Bank Nomination poster as the canonical visual style and locked it for future poster generation. This replaces the earlier warm-cream/DICGC V2 and other experimental poster treatments.
+
+- Canonical style: uniform deep navy background, white typography, gold highlights, cinematic photo-led editorial composition.
+- Master dimensions: 1080 × 6480 px.
+- Composition: continuous vertical artwork with varied asymmetric left/right visual rhythm; not stacked slides or repeated cards.
+- Alignment: measured text wrapping, explicit text-safe/photo-safe regions, consistent margins and gutters, no text/photo overlap.
+- Keep the content research and factual claim record below as a topic-specific research reference. The V3 image is a visual-style master, not a content template.
+- Future topics must use the V3 visual standard while adapting the story and evidence to the new subject.
+- Poster must be approved before any Reel is created.
+
+Canonical conversation artifact:
+- `bm_bank_nomination_seamless_continuous_1080x6480.png`
+- `bm_bank_nomination_seamless_continuous_preview.jpg`
+
+---
+
 # Trial 02 — Bank Nomination: Up to Four Nominees
 
 Status: Poster draft generated for visual trial. User review pending.
