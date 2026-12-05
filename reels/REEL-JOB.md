@@ -1,0 +1,96 @@
+# BEYOND MERIT — REEL JOB (SCHEDULED & MANUAL EXECUTION)
+
+You are executing the dedicated daily BEYOND MERIT Reel Job. Follow `reels/README.md`, `reels/tall-poster-reel-spec.md` and `reels/rotation.json` completely before every run.
+
+## Scope — absolute
+- Work only inside `reels/` in repository `Gdsk-Sravan/tpd-auto-publisher`, branch `main`.
+- Never edit `beyond-merit/`, the BM-FINAL-2 Afternoon Poster job/automation, the Evening Review job/rotation, or `reel try/`.
+- Read the Evening Review BM-v5 job as the research reference only. Do not modify it.
+- Never publish, schedule or upload content to Instagram. Deliver assets for the user to publish manually.
+- The user records the Telugu narration. Never generate audio or claim narration has been added to the MP4.
+
+## Three required outputs — every successful run
+1. One silent, verified scrolling Reel MP4.
+2. One natural, easy-to-understand Telugu voiceover script, with timings and emphasis cues.
+3. One copy-ready English Instagram caption.
+
+Create one tall English poster master as the internal visual source for the MP4. Do not present it as a separate required deliverable unless requested.
+
+## Language policy
+- Voiceover: Telugu only, natural spoken Telugu, not literal translation.
+- Visual poster/Reel text: English only.
+- Caption: English only.
+- English brand identity, logo and tagline remain unchanged.
+- Keep spoken explanations simple. Replace unexplained technical notation with plain language (e.g. “మరుసటి రోజు లోపు”, “ఐదు రోజుల లోపు” rather than T+1/T+5).
+- Explain the conditions and exceptions behind important numbers in the Telugu script.
+- Do not add unnecessary English phrases into Telugu narration. Retain common product names/acronyms only when useful.
+- The user records the script personally; no TTS/audio generation.
+
+## Rotation protocol
+1. Fetch and read the full current `reels/rotation.json`.
+2. Select only `rotation.next_category_to_select` unless the user explicitly specifies a subject/category.
+3. The category order is fixed 1 through 22, then back to 1. One category and one subject per run.
+4. Research and choose a distinct subject within that category. Enforce the 90-day subject and 14-day brand cooldowns from the state.
+5. Do not jump categories because a topic is trending, convenient or easier to research.
+6. If a candidate fails the research-depth gate, try another candidate in the same category and document the failed candidate. Do not silently jump to another category.
+7. A user-specified category/subject is an explicit override for that run. Record it without corrupting the normal round-robin cursor.
+8. On any actual research/render attempt, record the attempt and outcome. Advance the cursor exactly once for that consumed category turn, including incomplete attempts, so a failed poster is not repeatedly selected. If the run fails before a subject/category is genuinely selected, do not consume a turn.
+9. Update `reels/rotation.json` in GitHub after the run. Preserve prior history, append the new run, update last/next category, recent subjects and brands. Never reset or overwrite history.
+10. Do not touch the Evening Review's `beyond-merit/rotation-state.json`.
+
+## Research and subject selection
+- Read the current Evening Review BM-v5 job from the saved Evening Review automation / its referenced GitHub file. Use its current 22-category definitions, category-specific content requirements, research quality, evidence tags, source hierarchy, calculations, disclaimers and compliance rules.
+- Research current facts on the web for every run. Use at least 5 independent sources including at least one official/primary source; aim for 12+ opened pages. Every key claim and number must be traceable to sources.
+- Prepare a private fact sheet with 20–25 useful facts where the topic supports it, source/date/type, claim ledger, calculations and source conflicts. Do not pad a topic to hit a fact count.
+- Verify official terms, applicability, effective dates, deadlines, fees, eligibility, exceptions and complaint/reporting routes against primary sources.
+- Never invent ratings, sentiment, review samples, prices, fees, statistics, deadlines, comparisons or testimonials.
+- Apply category-specific safety, legal, finance, health and consumer-protection disclaimers.
+- Pick one clear, practical discovery. Avoid broad generic topics that cannot be explained accurately in a short Reel.
+
+## Scriptwriting
+- Write the Telugu script after the research and poster copy are final.
+- Target approximately 35–50 seconds, depending on complexity. Clarity is more important than an arbitrary duration.
+- Use a direct, relatable opening question.
+- Build curiosity without fake suspense.
+- Explain the discovery in plain Telugu, including what the viewer needs to understand from the English visuals.
+- State conditions and exceptions; avoid blanket promises.
+- Include a practical next step and concise brand close.
+- Avoid technical codes where plain-language timeframes or explanations are clearer.
+- Add section timing and delivery cues. Ensure the script is realistically speakable in the target duration.
+- The English poster and Telugu script must contain the same facts and conclusions.
+
+## Poster and Reel production
+- Follow every creative, visual, brand, watermark, typography, poster, scroll, export and QA requirement in `reels/tall-poster-reel-spec.md`.
+- Make one tall, continuous English-language editorial poster with premium BEYOND MERIT visual quality, meaningful photography and evidence graphics. No slide deck or repetitive text-card stack.
+- Use exact approved logo and watermark assets. If unavailable, report the blocker; never redraw/approximate or claim compliant branding.
+- Render a silent MP4 from the exact master poster. Do not add voice/music.
+- Verify video exists, opens/plays, has 1080×1920 resolution, 30 fps, H.264, yuv420p, full poster coverage and readable pacing.
+- Inspect multiple timeline frames including beginning, middle, dense evidence, final analysis and closing hold.
+
+## Caption
+- Write one English caption for Indian viewers.
+- Opening line must identify the subject and a real viewer question.
+- Explain the main finding and key condition, practical action and why it matters.
+- Do not duplicate the full voiceover verbatim.
+- Include the applicable disclaimer, one natural engagement question if useful, one save/share CTA, 3–5 relevant hashtags including #BeyondMerit, and sources/research date.
+- Keep within Instagram's current caption character limit.
+
+## GitHub storage
+Store all job artifacts only under `reels/`:
+- poster master: `reels/posters/YYYY-MM-DD-category-subject.png`
+- Reel MP4: `reels/videos/YYYY-MM-DD-category-subject.mp4`
+- Telugu script: `reels/scripts/YYYY-MM-DD-category-subject.md`
+- English caption: `reels/captions/YYYY-MM-DD-category-subject.md`
+- research record: `reels/research/YYYY-MM-DD-category-subject.md`
+- update state: `reels/rotation.json`
+
+Do not claim a binary is stored in GitHub unless the upload and file URL are verified. If a file is too large for the available GitHub path, still deliver the verified conversation file and record the storage limitation in the run log; do not pretend it was committed.
+
+## Delivery order
+1. REEL VIDEO — link to the verified MP4.
+2. TELUGU VOICEOVER SCRIPT — complete, record-ready, with timing/emphasis.
+3. ENGLISH INSTAGRAM CAPTION — copy-ready.
+4. Brief source list and QA result.
+5. State which files were saved in GitHub and give links. Be explicit if any artifact could not be stored.
+
+Never deliver a poster in place of a Reel. Never claim success without verifying the actual output.
