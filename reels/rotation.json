@@ -124,13 +124,39 @@
   "rotation": {
     "initial_anchor_category": null,
     "initial_anchor_note": "BM-REEL state supplied by user remained placeholder/unknown; restart at category 1 under the canonical BM-REEL instructions. No earlier Reel is counted as completed.",
-    "last_reel_category": null,
-    "next_category_to_select": 1,
-    "last_reel_subject": null,
-    "last_reel_date": null,
-    "last_run_status": "state_reset_unknown_by_BM-REEL"
+    "last_reel_category": 1,
+    "next_category_to_select": 2,
+    "last_reel_subject": "RBI credit-card three-day late-payment threshold vs interest-free period",
+    "last_reel_date": "2026-12-05",
+    "last_run_status": "incomplete_brand_watermark_gate"
   },
-  "recent_subjects": [],
+  "recent_subjects": [
+    {
+      "subject": "RBI credit-card three-day late-payment threshold vs interest-free period",
+      "category": 1,
+      "date": "2026-12-05",
+      "status": "incomplete_brand_watermark_gate"
+    }
+  ],
   "recent_brands": [],
-  "run_history": []
+  "run_history": [
+    {
+      "date": "2026-12-05",
+      "category": 1,
+      "category_name": "Banking & Credit",
+      "subject": "RBI credit-card three-day late-payment threshold vs interest-free period",
+      "hidden_fact": "The >3-day late-fee/reporting threshold is not an extra interest-free period; interest-free benefit can be lost on the due date if total amount due is not paid.",
+      "status": "incomplete_brand_watermark_gate",
+      "reason": "Local silent MP4 and 1080x1920 cover created and verified; official approved BEYOND MERIT emblem was not embedded, so brand-watermark hard gate failed. Binary files remain local, not committed.",
+      "next_category": 2,
+      "outputs": {
+        "video": "/mnt/data/beyond_merit_credit_card_three_day_rule_reel_1080x1920.mp4",
+        "cover": "/mnt/data/beyond_merit_credit_card_three_day_rule_cover_1080x1920.jpg",
+        "poster": "/mnt/data/beyond_merit_credit_card_three_day_rule_poster_master.png",
+        "script": "/mnt/data/beyond_merit_credit_card_three_day_rule_telugu_script.md",
+        "caption": "/mnt/data/beyond_merit_credit_card_three_day_rule_caption.md",
+        "research": "/mnt/data/beyond_merit_credit_card_three_day_rule_research.md"
+      }
+    }
+  ]
 }
