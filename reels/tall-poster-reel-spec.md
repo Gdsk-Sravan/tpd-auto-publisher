@@ -1,74 +1,132 @@
-# BEYOND MERIT — Tall Poster to Scrolling Reel Specification
+# BEYOND MERIT — TALL POSTER & SCROLLING REEL PRODUCTION SPEC
 
-## Source-of-truth separation
-- Research: use the current Evening Review job's category/subcategory selection and all applicable research, evidence, calculation, sentiment, compliance, and fact-checking rules.
-- Creative production: use this `reels/` specification, not the Evening Review's 4:5 poster layout or locked nine-panel geometry.
-- Do not change the Evening Review job when updating this workflow.
+This specification applies only to the dedicated `reels/` Reel Job. The research authority is the separate Evening Review BM-v5 job; this file controls the tall creative and video production.
 
-## Intended publishing format
-- The tall master poster is a source asset for a Reel only. Do not treat it as a separate feed post unless explicitly requested.
-- The Reel is made by moving a 9:16 viewport down the exact tall master image.
-- Keep the Reel's information, visuals, and sequence identical to the master poster.
+## 1. Core creative promise
 
-## Master canvas and composition
-- Use the user's supplied tall poster as the proportion reference: very tall and narrow, with an approximately 1:6 width-to-height direction.
-- Initial canvas target: 1080 px wide × 6000–8000 px tall. Content may justify a different height; never stretch or pad merely to hit a number.
-- Distinguish target dimensions from actual output dimensions. The first successful pilot poster was 724 × 2172 px (approximately 1:3), not 1:6.
-- Keep the poster visually premium, matching regular BEYOND MERIT poster quality within the tall format.
-- Establish a consistent grid, safe margins, alignment, spacing, and typographic hierarchy from top to bottom.
-- Build a strong opening/header and hero visual, then a logical sequence of content sections, ending with the verdict and branded footer.
-- Sections may use distinct panel treatments, but should feel like one continuous infographic. Do not force the old nine-panel layout.
-- Use relevant high-quality realistic photos, clear comparison visuals, and meaningful charts/graphs where they materially improve understanding.
-- Charts must use verified data, labeled axes/units/periods, and an understandable comparison. Never use decorative or fabricated data visualizations.
-- Avoid text-heavy unstructured blocks, cramped labels, awkward line breaks, inconsistent panel heights, placeholder graphics, excessive blank space, or content clipped at the edges.
-- Text and charts must remain legible when viewed inside the 1080 × 1920 Reel viewport. Keep essential copy concise and give dense sections enough vertical room.
-- Typeset final copy and data crisply; do not rely on image-generation text for critical factual text. Proofread spelling, numbers, labels, and line breaks.
+Create one premium, research-led, English-language tall editorial infographic that tells one coherent story and reveals one useful discovery. Convert that exact poster into a smooth scrolling Reel. The result must feel like a continuous editorial feature, not a sequence of slides.
 
-## Branding and protection
-- Use the exact supplied BEYOND MERIT logo artwork. Preserve proportions and design; never recreate it as a text-only mark or substitute another logo.
-- Apply the established subtle watermark consistently, including repeated watermarking where appropriate to discourage reuse without obscuring content.
-- Maintain the established BEYOND MERIT brand styling and footer requirements from the applicable research/job rules.
+The tall poster is an internal source asset for the Reel. The three primary user-facing outputs are:
+1. silent scrolling Reel MP4;
+2. Telugu voiceover script for the user to record;
+3. English Instagram caption.
 
-## Reel motion and export
-- Export vertical 1080 × 1920 (9:16) video.
-- Scroll smoothly from the top through the complete master poster; no unrelated slide transitions or replacement images.
-- Use easing and brief holds where needed; avoid abrupt jumps, excessive speed, or motion that makes text unreadable.
-- Adjust pacing to the actual content: allow more time for charts, comparisons, calculations, and the final verdict.
-- Narration should follow the visual order and add insight rather than read every line verbatim. Add suitable background audio only after visual approval.
-- Validate the rendered video: dimensions, duration, complete coverage of the poster, smooth movement, legibility, no black gaps/cropping, and correct audio levels if audio is present.
-- For a poster scaled to 1080 px wide, calculate vertical travel as scaled poster height minus 1920 px. If this is zero or negative, do not force a scroll; fit the full image appropriately.
-- Use H.264/libx264, yuv420p, and fast-start MP4 settings for broad mobile compatibility. Keep output size practical for mobile downloads.
+Never generate audio. Never claim the Reel contains narration.
 
-## Proven pilot export profile (2026-12-03)
-- Input poster dimensions: 724 × 2172 px (approximately 1:3).
-- Scaled poster dimensions: 1080 × 3240 px, preserving aspect ratio.
-- Reel viewport: 1080 × 1920 px; the vertical scroll traversed the entire scaled poster from top to bottom.
-- Duration: 24 seconds total: 1-second opening hold, 22-second scroll, 1-second ending hold.
-- Motion: smooth cosine ease-in/ease-out progression.
-- Frame rate: 30 fps.
-- Encoding: H.264 via libx264, CRF 19, yuv420p, fast-start MP4.
-- File size: approximately 3.5 MB.
-- Audio: silent; no narration or music in this pilot.
-- Generated output filename: `beyond_merit_ikea_mattress_policy_scrolling_reel.mp4`. It was generated as a conversation deliverable; do not assume it is stored in GitHub.
-- User feedback: the user described the result as “Wonderful” and approved this as the current visual direction.
-- This profile is a proven starting point, not a universal fixed duration or mandatory source ratio. Recalculate scroll distance and pacing for each new poster.
+## 2. Research before art direction
 
-## Required deliverables
-- Tall master poster (Reel source only).
-- Scrolling Reel generated from that exact poster.
-- Caption and alt text.
-- Narration/audio when included in the approved production run.
+- Follow the current Evening Review BM-v5 research, category, source-quality, verification, calculation, compliance and duplicate-prevention rules.
+- Research live on every run. Use at least 5 independent sources including one official/primary source; aim for 12+ opened pages.
+- Prepare an internal fact sheet with IDs, source, source type, source date/version, applicability and calculation working. Target 20–25 material facts where the subject supports them.
+- Every number, deadline, fee, statistic, rating, price and claim must trace to a source. Use two matching sources or one authoritative primary source for key claims.
+- Distinguish official rules, brand claims, independent findings, media context, user reports and BEYOND MERIT analysis.
+- Never invent review sentiment. If a 30-review/3-platform sample is not available, do not manufacture a split; use other verified evidence.
+- Explain the subject's applicability, exceptions, dates and what the viewer should do.
+- Include appropriate legal/financial/health/safety disclaimers based on category.
+- If evidence is insufficient, choose another subject in the same category. Do not silently jump to another category.
 
-## QA gate
-1. Category and subcategory are correct under the Evening Review rotation.
-2. Research follows Evening Review requirements; claims and figures are verified and sourced.
-3. Poster proportions match the supplied tall reference direction; record actual source dimensions.
-4. Alignment, typography, photos, charts, and branding meet regular BEYOND MERIT visual quality.
-5. No unsupported claims, invented data, placeholder charts, clipping, overlap, unreadable text, or excessive empty space.
-6. Reel is generated from the exact poster and scrolls smoothly at a readable pace.
-7. Export dimensions, frame rate, duration, playback, and full source coverage are verified.
-8. Confirm output files exist and test their paths before sharing links. If download size causes trouble, create a smaller export and verify it.
-9. Deliver the poster, Reel, caption, and alt text for a full content run; do not claim narration exists unless it has actually been added.
+## 3. Story design
 
-## Pilot note
-The IKEA India mattress exchange policy was used as an initial visual pilot subject. The successful conversion proves the poster-to-scroll video workflow and its export baseline; it does not by itself certify the policy research or make the pilot ready to publish. Revalidate policy terms and sources against current primary sources before publishing.
+Build the story around:
+- a recognisable audience problem or decision;
+- one strong opening question or hook;
+- a surprising but verified discovery;
+- the evidence that explains it;
+- a practical consequence or comparison;
+- clear next steps;
+- a distinctive BEYOND MERIT analysis/verdict that adds interpretation rather than repeating earlier facts.
+
+Use approximately 6–9 story beats as a planning aid, not a rigid template. Each beat must add new information. Give every decision-critical fact one primary location. Remove repeated facts, filler, generic advice and redundant summaries.
+
+## 4. Tall poster master
+
+- Target 1080 px width and approximately 6000–8000 px height; adapt to the amount of verified content and legibility.
+- Maintain one consistent grid, safe margins, deliberate alignment and a clear typographic hierarchy.
+- Use premium navy/gold BEYOND MERIT styling, with white typography and meaningful green/red/amber only.
+- Use relevant, high-quality realistic subject photography, meaningful charts, diagrams, timelines and iconography where they genuinely improve understanding.
+- Charts must use verified data, clear labels, units, periods, denominators and sources. No decorative or invented charts.
+- Typeset factual text and data crisply. Do not rely on generated-image text for critical claims, labels or numbers.
+- No crude text-box stacking, repetitive card ladders, slide-like bands, awkward wrapping, cramped text, empty filler areas, clipped content or unbalanced composition.
+- Keep content visually connected and ordered for natural top-to-bottom narration.
+- Use the exact approved BEYOND MERIT logo artwork and watermark treatment. Do not redraw, approximate, substitute or create a text-only logo. If the exact approved asset is unavailable, report the blocker and do not claim logo/watermark compliance.
+- Preserve logo proportions and contrast. Watermarks must protect the artwork without obscuring content.
+- All English on-screen text must be readable in the 1080×1920 viewport on a phone. Shorten copy or expand the canvas; never shrink essential text into illegibility.
+- The visual poster must not be designed as nine fixed panels. It is a tall continuous Reel composition.
+
+## 5. Language policy — mandatory
+
+### On-screen visual language
+- All poster and Reel text is in English.
+- BEYOND MERIT logo, wordmark, tagline and brand identity remain English.
+- Use concise English headlines, labels, numbers and visual explanations. Do not put long paragraphs on screen.
+- English on-screen content should be understandable to the intended younger audience, but the Telugu narration must explain all decision-critical facts, not merely read labels.
+
+### Voiceover script
+- The original voiceover script is Telugu.
+- Write in simple, natural, conversational Telugu suitable for a confident human recording.
+- Do not produce a word-for-word translation from English. Compose it as spoken Telugu.
+- Avoid banking, legal, technical or regulatory codes when a plain-language explanation is possible. For example, prefer “మరుసటి రోజు లోపు” and “ఐదు రోజుల లోపు” over unexplained T+1/T+5.
+- Retain common product names, official acronyms and essential English terms only when they are clearer to the audience.
+- The script must match the poster's facts, sequence and timing. Explain the meaning and conditions behind numbers and rules.
+- Start with a natural, specific hook that makes the viewer recognise the problem. Avoid generic greetings or slow introductions.
+- Deliver the main discovery early enough to reward attention. End with one useful action and a natural BEYOND MERIT brand close.
+- Target 35–50 seconds for most Reels; extend only when the subject needs more time. Never rush speech to meet an arbitrary 40-second cap.
+- Include section timings, pauses and emphasis cues. The user records the voice. No generated audio, TTS or music file.
+
+### Translation accessibility
+- The user may enable Instagram/Meta AI translation for supported languages. Do not promise universal availability or automatic translation of embedded poster text.
+- Treat translated audio as a distribution aid, not as a substitute for accurate English visuals and clear Telugu narration.
+- If providing translation QA guidance, flag technical terms, dates, amounts, legal conditions and acronyms for human review.
+
+## 6. English Instagram caption
+
+- Provide one copy-ready English caption, India-focused.
+- Start with the exact subject/problem and a natural search-friendly question in the opening line.
+- Explain the main discovery, the essential condition/exception, practical action and why it matters.
+- Avoid repeating the entire voiceover word for word.
+- Include a brief educational disclaimer where relevant.
+- Include a useful save/share prompt, one natural question if appropriate, and 3–5 relevant hashtags including #BeyondMerit.
+- Include sources used and research date in a compact caption footer or separate source note; no fabricated links.
+- Keep within Instagram's current caption limit and avoid keyword stuffing.
+- Alt text may be supplied as supporting accessibility metadata, but it is not one of the three primary deliverables.
+
+## 7. Reel conversion and export
+
+- Render a 1080×1920 (9:16) vertical MP4.
+- Use the exact completed tall poster master as the only visual source; preserve aspect ratio.
+- Smoothly scroll from the top through the complete poster. No unrelated slide transitions, extra slide artwork or skipped poster sections.
+- Use easing and readable pacing. Pause or slow at dense charts, key numbers, the main discovery and final analysis.
+- A 30–45 second Reel is a typical target; adjust duration to content and readability. Do not accelerate merely to meet a target.
+- The Reel MP4 is silent, ready for the user's own voice recording/Instagram audio workflow.
+- Encode H.264/libx264, yuv420p, 30 fps, fast-start MP4. Keep mobile file size practical.
+- Proven pilot baseline: 1-second opening hold, smooth scroll, 1-second closing hold; 30 fps, H.264, yuv420p. Recalculate scroll distance and duration for every poster; do not blindly reuse the pilot's dimensions or timing.
+- Confirm that the full poster is covered, no black gaps or cropping appear, and the ending receives a readable hold.
+
+## 8. Mandatory QA gates
+
+Before delivery, verify and record:
+1. Correct rotation category and no cooldown violation.
+2. Research source count and official/primary-source verification.
+3. Claim ledger: every key claim and number has a source.
+4. No invented or unsupported figures, deadlines, comparisons or sentiment.
+5. Telugu script is natural, understandable, complete and consistent with the English poster.
+6. No unexplained T+1/T+5 or other technical shorthand in the spoken script where plain language is possible.
+7. English visual text is proofread and readable on a phone.
+8. No duplicate facts or redundant story beats.
+9. Approved logo and watermark are actually present and inspected.
+10. Tall poster composition is continuous and not a slide deck.
+11. Reel uses the exact poster master and covers it fully.
+12. MP4 properties, playback, duration, smoothness and file path are verified.
+13. English caption is copy-ready, accurate and does not overstate.
+14. GitHub rotation state and output records are updated successfully.
+
+If a mandatory gate fails, fix it before delivery. If a blocker cannot be fixed, state it honestly and do not label the run fully passed.
+
+## 9. Output contract
+
+Deliver exactly these three primary outputs in this order:
+1. **REEL VIDEO** — verified silent MP4 download link.
+2. **TELUGU VOICEOVER SCRIPT** — complete record-ready script with timings and emphasis.
+3. **ENGLISH INSTAGRAM CAPTION** — copy-ready caption.
+
+Then provide a concise research/source note and QA summary. Do not substitute a poster image for the Reel. The tall poster is a source asset, not a fourth required user-facing output.
