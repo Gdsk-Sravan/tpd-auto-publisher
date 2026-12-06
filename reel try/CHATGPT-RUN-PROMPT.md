@@ -38,7 +38,7 @@ Every time the user says to run, trigger, continue or execute the Reel job, firs
 - Only after the read checklist is complete should research/design/rendering begin.
 
 ### Additional mandatory read manifest — Reel conversion
-If and only if the user has explicitly approved the poster and asks to create/continue Reel conversion, also read the complete current:
+When the poster passes all hard gates and automatic Reel conversion is next, also read the complete current:
 1. `reel try/scroll-reel-production.md` — complete scrolling timeline, encoding and coverage rules.
 2. Re-read `reel try/template-spec.md` immediately before rendering.
 3. Re-read `reel try/v3.1-quality-assurance.md` immediately before rendering.
@@ -69,7 +69,7 @@ Inspect the live `reel try/` root and check whether `reel try/rotation-state.jso
 - Use the exact approved brand asset only. If the actual approved logo/watermark file is unavailable, do not redraw, approximate or claim it was applied. Report the blocker and follow the current brand gate.
 - Minimum poster canvas 1080 px wide × 6000 px high; default 6480 px. Extend when content requires it.
 - Deliver master PNG and preview JPG, with factual/source QA and explicit composition-gate result.
-- Never create a scrolling Reel before explicit user approval of the poster. After approval, scroll the exact approved master; do not redesign it as slides. Reel must be at least 30 seconds and pass full timeline/coverage QA.
+- For routine runs, after the poster passes all hard gates, automatically create the scrolling/layered Reel from the exact final master; do not request separate per-run poster approval. Poster-only/review-only requests override this. Reel must be at least 30 seconds and pass full timeline/coverage QA.
 
 ## 3. Mandatory composition rejection before export
 
@@ -131,7 +131,7 @@ During research, aim for five credible independent sources including primary evi
 
 Independently verify material calculations twice and preserve both workings. Label claims as verified fact, BEYOND MERIT analysis, estimate or illustrative example. Give each important fact one primary location; remove unnecessary duplication across poster, charts, caption and endcap.
 
-Before delivery, run and report every added QA gate. These additions do not authorise changes to the locked visual benchmark, poster dimensions, composition, layout, typography, approval sequence, scrolling Reel process, file formats or delivery requirements.
+Before delivery, run and report every added QA gate. These additions do not authorise changes to the locked visual benchmark, poster dimensions, composition, layout, typography, scrolling Reel process, file formats or delivery requirements.
 
 
 ## 2E. Picture-led retention and automatic Reel handoff — user-approved 2026-12-06
