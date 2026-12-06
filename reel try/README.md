@@ -139,3 +139,13 @@ These additions strengthen research and editorial reliability only. They do not 
 The current poster and scrolling Reel must be picture-led: every beat and every viewport needs a meaningful visual anchor, using relevant photography, accurate illustrative scenes, visual metaphors or purposeful diagrams. Text-only beats and long text-dominant stretches fail. Motion should animate the idea itself; charts are optional and evidence-led. See `photo-first-visual-standard.md`, `v3.1-asset-and-photography.md` and `v3.1-quality-assurance.md`.
 
 For ordinary Reel Try runs, automatically continue from a completed, correctly sized poster to scrolling MP4 rendering once all hard gates pass. Do not ask for separate poster approval each time. Explicit poster-only/review-only requests override this. If a hard gate fails, stop and state the blocker. Never publish or schedule.
+
+## 2026-12-06 — Approved hybrid visuals, layered motion and complete delivery
+
+The approved visual approach is hybrid: realistic, rights-safe photography for context; original 3D/illustrations for abstract mechanisms; charts/diagrams only when they clarify verified evidence. A visual storyboard and individual asset inventory are mandatory before image generation. Every story beat and every 1080×1920 viewport must have a meaningful visual focal point. The existing continuous composition, canvas, typography, category colour, brand identity and locked benchmark remain unchanged.
+
+The scrolling Reel retains the exact poster as its continuous base and adds layered motion from independent visual assets where safe: restrained parallax, camera push-ins, object movement, marker travel, document reveals and meaningful highlights. Reel remains silent; deliver Telugu script only.
+
+**Automatic handoff:** Routine runs proceed from a fully QA-passed poster to Reel rendering without separate per-run poster approval. Explicit poster-only/review-only requests override this. A failed hard gate blocks delivery until corrected.
+
+**Complete package:** poster PNG, matching preview JPG, separate 1080×1920 cover PNG, finished silent layered MP4, timestamped Telugu voiceover script, English meaning, English caption, alt text, source register/claim ledger, visual asset inventory and QA report. Never publish or schedule.
