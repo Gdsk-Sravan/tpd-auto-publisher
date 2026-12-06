@@ -163,3 +163,20 @@ Apply `v3.1-beyond-merit-analysis-endcap.md` to every poster.
 The poster master must be legible when viewed through the 1080 × 1920 Reel viewport and on an ordinary phone screen. Apply the minimum sizes in `v3.1-typography-and-layout.md`: body 40 px minimum (42–48 px target), story headlines 54–72 px, chart/callout labels 34 px minimum, and source/essential caveats 28 px minimum. Main hook and key numbers should generally be 84–120 px.
 
 Do not compress copy or shrink type to preserve a fixed poster height. Expand the poster or simplify the writing while preserving the evidence and qualifications. A 30-second minimum Reel runtime is not a target to rush through dense content. Set scroll speed and timing so a viewer can read each viewport comfortably; add pauses/holds at dense charts, critical comparisons and the final BEYOND MERIT ANALYSIS. Extend the runtime whenever needed. Inspect each 1080 × 1920 viewport crop at phone scale before delivery.
+
+
+## Approved research and editorial gates — additive, no design or delivery changes
+
+Apply the approved additions in `v3.1-research-evidence.md` and `v3.1-content-intelligence.md` during the existing workflow:
+1. Validate the audience question and category fit before committing to a subject.
+2. Reject weak or merely ordinary “hidden facts”; require a meaningful, defensible reader consequence.
+3. Aim for at least five credible independent sources, including primary evidence. If that evidence base does not exist, document the limitation rather than padding it.
+4. Verify the central discovery with primary/official evidence and independent corroboration.
+5. Record publication, effective/update and checked dates; date changing figures with an appropriate “as of” reference.
+6. Independently recompute material calculations twice and retain both workings.
+7. Label facts, BEYOND MERIT analysis, estimates and illustrative examples distinctly.
+8. Give every important fact one primary location and remove unnecessary repetition.
+9. Ensure the story answers one specific audience question and ends with a concrete practical verification/action.
+10. Carry the expanded checks into the existing QA process.
+
+These gates do not change the existing poster dimensions, story-beat flexibility, composition, layout, typography, visual benchmark, poster approval stage, Reel conversion, output formats or delivery sequence.
