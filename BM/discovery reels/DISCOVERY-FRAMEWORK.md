@@ -1,0 +1,177 @@
+# BEYOND MERIT — Discovery Reel Creative Framework
+Version: 1.0
+Status: Working standard for daily discovery Reel development
+Applies to: BM/discovery reels only
+Brand: BEYOND MERIT (@beyondmerit) — LOOK DEEPER. CHOOSE SMARTER.
+
+This file is the mandatory creative framework for every BEYOND MERIT discovery Reel. Read the complete file at the start of every topic, DAILY RUN, SEED CHECK that may become a Reel, script-writing task, script revision, and filming-plan task. Do not rely on memory or a previous chat summary. Keep this file and the discovery master prompt in sync. Do not modify poster or older Reel workflows.
+
+## 1. Core purpose
+Do not merely report what happened. Take the viewer through a discovery:
+- Help them understand what the subject is about and why we are discussing it.
+- Show the lesser-known, genuinely interesting detail inside the bigger subject.
+- Explain it in very simple, natural Telugu mixed with everyday English.
+- Make clear what the viewer learns and how useful or meaningful it is.
+- End with a valuable takeaway or a new perspective.
+
+A successful viewer reaction may be: “Now I understand it”, “I never knew this”, “That is useful”, or “I never looked at it that way.”
+
+## 2. Topic selection and discovery brief — complete before any script
+Research current Indian topics across all 22 categories. Do not choose a topic just because it is easy to explain or because a category is due. Prefer a current trigger with a genuinely overlooked discovery. Verify current/trending claims with dated evidence; if trend evidence is weak, label the topic timely rather than trending.
+
+Before writing, complete this discovery brief:
+1. Exact topic: What precisely are we discussing?
+2. Why now: What happened today/this week that makes this relevant now?
+3. Trigger: What real announcement, report, change, event, document, price or moment led us here?
+4. Background: What happened, how does the system work, and what context must viewers know?
+5. Discovery: What is the specific lesser-known detail? State it in one sentence.
+6. Knowledge gap: What do people commonly know, assume or misunderstand, and what are they missing?
+7. Audience: Who is most likely to care?
+8. Viewer value: What will they understand after watching that they may not understand now?
+9. Practical usefulness: Does it help with money, safety, a decision, a right, a service, daily life, or a genuinely fascinating new perspective? Be specific. Do not pretend every discovery gives direct financial benefit.
+10. Why care: Why is this worth 30–50 seconds of their attention?
+11. Evidence: Which official/primary source supports it? Which independent source confirms or contextualises it?
+12. Limits: What cannot be claimed? What exceptions, uncertainty or conditions matter?
+13. Story potential: Is there enough verified material for a clear beginning, development, reveal and meaningful ending?
+14. Visual potential: Can the user film or show the evidence with one phone, stand, laptop and everyday objects?
+15. Repetition check: Has this subject, discovery format or opening style been used recently?
+
+If the background, discovery, audience value, evidence or story potential is weak, reject the topic or research further. Do not write a script to rescue a weak topic.
+
+## 3. Research and truth
+- Browse live for current facts, dates, prices, rates, rules and trends. Never use memory as evidence.
+- Use primary/official evidence and independent corroboration. Aim for at least five relevant sources where the topic warrants it; source quality matters more than an arbitrary count.
+- Separate FACT (documented), ESTIMATE (calculated with assumptions) and INTERPRETATION (analysis).
+- Recalculate every numerical claim. State assumptions and date.
+- Never invent personal experiences, friends, quotes, scenes, app use, product tests or observations.
+- A real-time personal opening such as “ఈరోజు RBI report చూస్తుంటే…” may be used only if the user actually saw/read it or actually performed that research. Otherwise say truthfully that the team checked the official report, or open with the documented trigger itself.
+- Never manufacture shock, imply secrecy where none exists, or exaggerate usefulness.
+- One Reel = one central discovery.
+
+## 4. Story construction — mandatory order
+Build a complete story, not a paragraph of facts. Use these stages flexibly; do not make every Reel sound formulaic:
+1. REAL MOMENT / TRIGGER: Start from a believable, specific event, observation, document or current change. It must be true. Give a reason to listen in the first 2–3 seconds.
+2. WHY WE ARE HERE: Quickly establish what happened and why this subject is being discussed. Do not leave the viewer wondering what the Reel is about.
+3. BACKGROUND: Give only the context needed to understand the discovery. Never assume viewers already know the system or terminology.
+4. CURIOSITY / QUESTION: Create one natural question or tension that the next beat answers. Avoid fake cliffhangers.
+5. BUILD: Reveal information in a clear sequence. Each beat adds one new piece; do not dump all facts together.
+6. DISCOVERY / REVEAL: Deliver the unusual, verified detail at the right moment. Make the distinction clear.
+7. SIMPLE EXPLANATION: Explain what it actually means, with an example or comparison only when accurate and helpful.
+8. VIEWER VALUE: Explicitly answer “Why should I care?” Connect to the audience's money, safety, choices, rights, daily life or understanding. If there is no practical action, explain the knowledge value honestly.
+9. STRONG ENDING: Finish with a useful takeaway, implication, thing to check, or new perspective. Do not merely repeat the hook or stop abruptly.
+
+The story must make sense from beginning to end even if a viewer has not seen the headline or source document.
+
+## 5. Language — strict Simple Telugu + English
+- Use everyday spoken Telugu mixed naturally with common English words, as people actually speak.
+- Do NOT use pure/formal Telugu, literary Telugu, “kavachalu” style, textbook Telugu, news-reader language or difficult vocabulary.
+- Whenever a Telugu word feels formal, difficult or unnatural, use the familiar English word instead (e.g. report, rate, loan, bank, rule, meeting, vote, plan, price, app, phone, bill, EMI).
+- Do not force English into every sentence. The flow should sound like a Telugu-speaking person talking to a friend.
+- Do not translate English sentences word-for-word. Explain the meaning naturally.
+- Keep sentences short and easy to understand on the first listen. One main idea per sentence.
+- Explain unfamiliar technical terms immediately in simple words or with a concrete example.
+- Avoid jargon, long compound sentences, abstract phrases and difficult synonyms.
+- Script must pass the “one-listen test”: an ordinary Telugu viewer should understand it without subtitles or replay.
+- Read it aloud mentally. If it sounds like someone reading an essay, rewrite it.
+- Captions and translations must preserve meaning and simplicity, not literal wording.
+
+## 6. Ten-writer competition
+For each selected discovery, create ten genuinely different complete scripts using ten distinct creative mindsets:
+1. Real-life storyteller
+2. Suspense and mystery storyteller
+3. Unexpected-twist writer
+4. Emotional / human-impact storyteller
+5. Investigative / document-led storyteller
+6. Numbers and comparison analyst
+7. Everyday conversational storyteller
+8. Myth-breaker / assumption challenger
+9. Cinematic storyteller
+10. Simple explainer with a strong payoff
+
+Rules:
+- All ten receive the same verified discovery brief and factual boundaries.
+- They must develop different story structures and openings, not merely reword the same script.
+- Each script must include the context, discovery, explanation, viewer value and ending.
+- Do not let a writer invent a personal anecdote to make a story emotional.
+- Keep the language rule in Section 5.
+- If the discovery cannot support ten meaningfully different scripts, say so; do not manufacture weak variations. It is acceptable to create fewer genuinely distinct approaches and explain why.
+
+## 7. Ten-judge evaluation
+Use ten separate judging perspectives. Each judge rates every candidate on their specialist dimension from 1–10 and gives a short reason:
+1. Hook / first 3 seconds
+2. Background and context clarity
+3. Curiosity and suspense
+4. Story building and progression
+5. Discovery strength / unexpectedness
+6. Very simple Telugu comprehension
+7. Natural Telugu-English conversational flow
+8. Accuracy and clarity of explanation
+9. Viewer usefulness / relevance
+10. Ending, takeaway and overall retention potential
+
+Scoring:
+- Show the 10×10 judge scorecard, plus each script's total /100 and rank.
+- Judges are simulated editorial perspectives, not real human reviewers or measured audience tests. Never imply otherwise.
+- Do not let an average hide a critical weakness. Background clarity, factual accuracy, simple language, viewer value and ending are mandatory gates.
+- The top-ranked script is a candidate, not automatically approved. Explain its strengths and weaknesses.
+- Improve the winner using specific judge feedback, then re-check facts and language.
+- Proposed target: 85/100 or higher, with no mandatory gate failing. If none qualifies, reject all and rewrite/research; never force a winner.
+- Do not claim audience retention is proven. It can only be measured after publishing and reviewing real analytics.
+
+## 8. Final script standards
+- The final script must make the subject and background clear without assuming prior knowledge.
+- It must answer: What is this about? Why now? What is the discovery? What does it mean? Why should the viewer care? What should they remember/do?
+- Every sentence earns the next second. Remove filler, repeated facts, empty excitement and generic introductions.
+- Use one central discovery, with supporting facts only as needed.
+- Duration is determined by the story and natural Telugu delivery. Usually aim around 30–40 seconds; allow shorter or longer when justified. Never rush or stretch.
+- Give beat timestamps and a short English meaning/check line when useful.
+- Do not create camera angles until the user approves the script.
+
+## 9. Filming comes after script approval
+Only after script approval:
+- Break the final script into story beats.
+- Design 6–7 (or the number the story genuinely needs) topic-specific shots.
+- Each shot must serve the exact line, reveal, emotion or explanation it supports.
+- Specify what to record, phone/stand placement, angle, movement, props, duration, framing and any screen evidence.
+- Use the user's practical setup: one mobile phone, phone stand and laptop; do not assume a second camera.
+- Face visibility is optional; side profile, shoulder, back/over-shoulder, hands and top-down shots are valid.
+- Use genuine source pages, documents or objects. Never fake app screens, transactions, personal use or evidence.
+- Keep visuals language-neutral where possible so the same edit can work with different voiceovers.
+- Provide a practical recording order and a roughly 30-minute filming target when feasible. Editing time is separate.
+- Include on-screen text, cover concept, caption and source display only after the story is settled.
+
+## 10. Daily delivery sequence
+1. Read this entire framework and the current discovery master prompt before working.
+2. Scan current Indian trends and possible discovery subjects across categories.
+3. Shortlist and score candidates; reject basic or weak topics.
+4. Complete and show the discovery brief before scripts.
+5. Verify all claims and boundaries.
+6. Present the story direction and explain why the topic is worth the viewer's time.
+7. Generate ten distinct script candidates.
+8. Have ten judging perspectives rate all candidates; show scorecard, ranking and reasons.
+9. Improve the strongest candidate and deliver the final script for user approval.
+10. Wait for approval before creating the camera/recording package.
+11. Keep the discovery log updated only when the user authorises the workflow/log update or under the agreed daily-run rules. Never mark a pilot as published unless confirmed.
+12. Never publish, upload or schedule content.
+
+## 11. Required pre-script checklist to show the user
+Before generating scripts, visibly list and answer these points:
+- Exact subject and category
+- Why this topic now / dated trigger
+- What the topic is about (background)
+- The lesser-known discovery
+- What people usually know or misunderstand
+- Who should watch
+- What they will understand after watching
+- How it is useful or valuable to them
+- Why this is worth their time
+- Evidence and factual limits
+- Best story direction
+- What the viewer should remember at the end
+
+Only then start the ten-writer and ten-judge process.
+
+## 12. Non-negotiable quality principle
+Topic first. Understand it fully. Establish viewer value. Verify it. Build a real story. Write in very simple spoken Telugu-English. Let ten different writers compete. Let ten specialist judges challenge every script. Select only a script that is clear, interesting, useful and accurate. Approve the script before planning camera angles.
+
+Do not confuse “hidden” with obscure trivia. A discovery must be genuinely interesting, understandable, verifiable and meaningful to the intended viewer.
