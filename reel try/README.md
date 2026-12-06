@@ -132,3 +132,10 @@ The following current standards include additional approved content-quality gate
 - `v3.1-quality-assurance.md`: expanded factual, editorial, visual-purpose and duplicate-content checks.
 
 These additions strengthen research and editorial reliability only. They do not change canvas dimensions, layout, composition, typography, the locked visual benchmark, poster-first approval, scrolling Reel conversion, output formats or delivery sequence.
+
+
+## User-approved 2026-12-06 workflow update
+
+The current poster and scrolling Reel must be picture-led: every beat and every viewport needs a meaningful visual anchor, using relevant photography, accurate illustrative scenes, visual metaphors or purposeful diagrams. Text-only beats and long text-dominant stretches fail. Motion should animate the idea itself; charts are optional and evidence-led. See `photo-first-visual-standard.md`, `v3.1-asset-and-photography.md` and `v3.1-quality-assurance.md`.
+
+For ordinary Reel Try runs, automatically continue from a completed, correctly sized poster to scrolling MP4 rendering once all hard gates pass. Do not ask for separate poster approval each time. Explicit poster-only/review-only requests override this. If a hard gate fails, stop and state the blocker. Never publish or schedule.
