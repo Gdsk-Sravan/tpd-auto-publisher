@@ -272,3 +272,40 @@ The goal is not to force 30 hooks into the video. Generate many distinct routes,
 
 ### E. Mandatory final delivery addition
 For each run, include a compact “Opening concepts considered” section with the best five distinct approaches and the selected approach. Then deliver only one final voiceover, 40–50 seconds maximum. Do not present multiple full scripts unless asked.
+
+
+## 18. USER CLARIFICATION — SIMPLE SPOKEN TELUGU + EASY-TO-FOLLOW STORY (2026-12-06)
+
+This section is mandatory for every script and overrides any earlier tendency toward formal, technical, dense or difficult language.
+
+### A. Write for an ordinary viewer listening once
+- Use very simple, natural, everyday Telugu that people commonly speak. Use familiar English words only when they are easier and more natural than a Telugu equivalent.
+- Avoid literary Telugu, formal government-style Telugu, complicated sentence structures, jargon, unexplained abbreviations and long English phrases.
+- If a technical term is essential (for example, “district”, “cells”, “postpaid”, “prepaid”, “rebate”), explain it immediately in simple words. Do not assume the viewer knows what a regulator, consultation paper, LSA, significant outage or proportional rent rebate means.
+- Prefer short sentences with one idea at a time. The script must be easy to understand while listening; viewers should not need to replay it to understand the basic point.
+
+### B. Make the complete concept understandable, not just the words
+- Before writing, identify the topic's central question in one plain sentence: what happened, why an ordinary person should care, and what they can do.
+- Build a clear cause-and-effect story: (1) what the narrator / friends / relatives / people around them experienced or what was genuinely observed; (2) what problem or loss this created; (3) what question came to the narrator's mind; (4) what the narrator searched first; (5) what that source revealed; (6) what remained unclear and why another source was checked; (7) what the final answer means for the people in the opening; (8) what they should do next.
+- Each research step must be explained in plain language. Do not say only “I checked the draft and final regulation” or name documents without explaining what changed and why that matters.
+- Explain important distinctions with familiar wording and a simple contrast. Example: instead of only saying “10% of cells”, explain that the rule counts affected network coverage units, not simply 10% of customers. Keep the explanation accurate and avoid overloading the short voiceover.
+- Do not introduce a new rule, number or exception without explaining how it connects to the original problem.
+
+### C. Keep the opening human and the research understandable
+- Preserve the user's preferred story direction: “నాకు కూడా ఎదురైంది / నా friends, relatives కూడా ఇబ్బంది పడ్డారు / చుట్టూ కొంతమంది పడుతున్న కష్టం చూశాను” where true and supported by the user's supplied experience. Do not fabricate personal incidents or claim the user experienced something they have not confirmed.
+- The first 2–4 lines should make the viewer understand the real-life problem before introducing TRAI, a government department, a law or a technical term.
+- Use the official source as the discovery in the story, not as the opening subject. Explain why the narrator went looking for the answer.
+
+### D. Spoken-language and comprehension QA
+Reject and rewrite if:
+1. A viewer who does not know the topic cannot explain the basic issue after one listen.
+2. Any sentence contains multiple unfamiliar concepts or too many numbers.
+3. A technical word appears without a plain-language explanation.
+4. The story jumps from incident to document names without explaining the connection.
+5. The ending does not clearly answer the opening question and tell the viewer what to do.
+6. The script sounds like a news bulletin, government notification, classroom lecture or translated legal document instead of a person telling a clear story.
+
+Keep the existing 40–50 second maximum. If the concept cannot be explained simply within that time, narrow the story to one central discovery instead of compressing several technical conditions into confusing narration.
+
+### E. Delivery requirement
+Alongside the final script, add a short “What this story means” explanation in very simple language (for the creator, not part of the voiceover), covering the central issue, what the research discovered, who qualifies and the practical takeaway. Use this to confirm the creator understands the complete concept before recording.
