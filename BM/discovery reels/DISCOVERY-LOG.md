@@ -45,3 +45,7 @@ Each selected topic gets one entry:
 - **Notes:** Applies to policies issued from 15 December 2026 for private cars and two-wheelers. Third-party liability is mandatory; owner-insured personal accident cover remains subject to applicable rules; occupant/pillion legal-liability cover, additional personal accident cover for occupants/pillion riders, and own-damage cover are optional. Existing third-party policyholders can add occupant legal-liability cover mid-term from the same insurer for extra premium, effective only from the date/time in the insurer's endorsement. Do not imply all covers are mandatory, premiums will fall, or that passenger legal-liability and passenger personal-accident cover are interchangeable.
 
 
+
+
+## Operating-standard update — 2026-12-06
+The creative direction has evolved from a hidden-discovery-only concept to **adaptive, audience-first Reels**. Use the current standard in DISCOVERY-FRAMEWORK.md: five content pillars (Understand, Decide, Protect, Discover, Opportunities), multiple topic formats, complete context, a coherent start/context/development/pre-climax/climax/ending, natural Telugu-English narration, and a hard 45-second maximum (preferred 35–42 seconds). The earlier 2026-12-06 motor-insurance proposal remains historical and must still count for duplicate prevention; do not erase it. The new category rotation state is intentionally fresh and empty.
