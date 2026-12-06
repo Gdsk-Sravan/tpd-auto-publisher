@@ -407,3 +407,73 @@ Do not provide shot plans or recording directions until the user approves the sc
 
 ## K. Rotation and history
 The 22 categories remain available for broad coverage, but rotation must not force a weak topic. The rotation state starts fresh and empty. Do not assume a last-used category or silently advance a counter. The topic log remains the historical record; preserve prior entries and use them for duplicate prevention. Add a new proposed topic only when a complete topic/script is actually selected and delivered. Never clear or overwrite historical topic entries.
+
+
+---
+
+# ⭐ NON-NEGOTIABLE DEFAULT — EVERYDAY MOMENT → RESEARCH JOURNEY (USER RECONFIRMED 2026-12-06)
+**This section has priority over any older wording that says the research journey is optional or that a direct explainer is an equally preferred default.** Adaptive topic formats remain; the storytelling experience must still feel like a journey.
+
+## The required feeling
+The Reel should feel as though the narrator was already doing an ordinary, relatable activity, noticed or encountered something connected to the topic, became curious, and then followed that curiosity through research until the subject became clear.
+
+The viewer should feel:
+**I was doing something familiar → I noticed/found/heard/read something → it made me wonder → I checked further → one finding led me to another → I reached the important explanation → now I understand what it means.**
+
+This is not a decorative opening line. The everyday moment must genuinely lead into the subject and the investigation. The story should unfold with the viewer, not start as a finished lecture.
+
+## Mandatory story movement
+1. **EVERYDAY START / DEPARTURE:** Begin in the middle of a recognisable activity relevant to the topic: checking a restaurant bill, comparing prices while shopping, looking at a payslip, using an app, reading a college placement report, checking a product label, paying a bill, planning a trip, or another suitable activity. Show what the narrator was doing and what they came across. Avoid generic greetings or topic announcements.
+2. **THE THING THAT CAUGHT ATTENTION:** Identify the exact word, number, claim, charge, condition, message, comparison or event that made the narrator pause. This must be specific to the chosen topic.
+3. **WHY I LOOKED FURTHER:** Make the curiosity natural and clear. What did the narrator want to understand? The viewer should know the subject and the question before research begins.
+4. **RESEARCH TRAIL / MIDDLE:** Show the investigation in a compact but logical sequence. What was checked first? What did it explain? What new question did that raise? What did the next source or comparison reveal? Each step must cause or motivate the next. Do not merely list facts.
+5. **PRE-CLIMAX:** Bring the viewer to the key uncertainty, contradiction, overlooked condition or question that the research is about to resolve. Build anticipation from real evidence, not artificial suspense.
+6. **CLIMAX / MAIN UNDERSTANDING:** Deliver the central answer or most valuable finding, with enough context that an ordinary viewer understands it fully.
+7. **RETURN + ENDING:** Return to the everyday activity or original question. Explain what the narrator now understands and what that means for the viewer. The ending must feel earned by the research journey, not like generic advice appended afterward.
+
+## Opening requirements
+- Default opening style is an ordinary activity already in progress, followed by the discovery of a specific clue or topic.
+- Prefer concrete openings such as: "Restaurant bill check చేస్తుంటే...", "Phoneలో offers compare చేస్తుంటే...", "ఒక college placement report చూస్తుంటే...", "Monthly payslip చూసేటప్పుడు...", "Online order status check చేస్తుంటే..." — choose only a truthful and topic-relevant action.
+- Do not begin with a detached announcement such as "A new rule has come", "Today we are discussing...", "I want to tell you...", "Did you know...", or an abstract headline.
+- The first 2–4 seconds should show the ordinary activity and the exact thing that interrupts it.
+- The hook should introduce the subject naturally, not hide the subject so long that viewers cannot understand what the Reel is about.
+
+## Truthfulness — how to make the scene recordable
+- Never claim an event spontaneously happened if it did not.
+- The user may stage or recreate an ordinary, illustrative activity for filming (for example, inspect a sample restaurant bill or compare two product listings). If staged, the script must not falsely claim a real personal incident, actual purchase, actual payment or real-world encounter.
+- Use accurate framing such as "ఒక restaurant billలో..." or "Restaurant bill check చేస్తుంటే..." when the scene is a demonstrative setup; use first-person past-tense personal claims only when the action genuinely happened.
+- Do not invent a conversation, purchase, app notification, message, fee or document. Use a real example, a clearly illustrative example, or an accurately described public case.
+- The research itself must be real and traceable to sources checked for this Reel. Do not narrate research steps that were not performed.
+
+## Keep the full subject intact
+- The everyday moment is only the doorway. Do not let the hook consume the Reel or turn it into a different subject.
+- Explain the full context needed to understand the selected subject before narrowing to the main finding.
+- Keep the research journey on one subject. Each new detail must answer or naturally create the next question about that same subject.
+- Never jump abruptly from one narrow detail to unrelated rules, sections, announcements or advice.
+- If the topic needs context, give it early in plain language. Do not make the viewer wait until the ending to understand what the Reel is about.
+- The pre-climax is the last meaningful question or evidence turn before the main answer. It is not a mandatory twist.
+- The ending must return to the opening activity/question and show what the research changed or clarified.
+
+## Anti-patterns
+Do not:
+- write a detached explainer and add "Instagram scroll చేస్తుంటే..." as a decorative first line;
+- open with a formal announcement or headline summary;
+- say "I researched this" without showing what question led to the research and what was found along the way;
+- list five facts without showing why one led to the next;
+- create an artificial shock or label an ordinary fact "hidden";
+- use a generic "check before buying" ending that does not resolve the opening;
+- invent personal browsing or lived experience.
+
+## Script-specific silent test
+Before presenting a script, confirm:
+- Does the opening show an ordinary activity already in progress?
+- Is there a specific clue or moment that triggers curiosity?
+- Is the reason for researching clear?
+- Does the middle show at least one meaningful research step and a finding that leads to the next step?
+- Is the pre-climax a real question or uncertainty?
+- Does the climax explain the main subject completely enough?
+- Does the ending return to the original moment/question?
+- Is every claim truthful and the scene recordable?
+- Does the complete narration stay within 45 seconds without deleting essential context?
+
+If the script reads like a conventional explainer with a decorative anecdotal hook, rewrite the story. Do not present it as ready.
