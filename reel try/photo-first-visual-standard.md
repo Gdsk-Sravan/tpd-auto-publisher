@@ -82,3 +82,19 @@ A poster fails if it looks like slides, repeats the same visual pattern without 
 - Never publish a story beat that is only a heading and paragraph. Each beat needs a purposeful subject-specific photo, evidence visual, chart, diagram, map, meaningful iconography or original editorial illustration. Merge/rethink any beat that cannot be given a relevant visual; never add irrelevant stock filler.
 - The final BEYOND MERIT ANALYSIS endcap must also contain a purposeful visual and feel like the natural final scene of the same continuous artwork.
 - V3 reference is the quality benchmark for cinematic photography, visual variety, asymmetric image placement, big-number moments and meaningful charts. It is a benchmark for craft, not a fixed layout to copy.
+
+
+## 8. Picture-led retention standard — user-approved 2026-12-06
+
+**Core principle: the viewer should understand and want to keep watching through pictures, not be forced to read a wall of text.** This is a visual-storytelling requirement, not a request to decorate every blank space.
+
+- Every story beat must have a meaningful visual anchor: a relevant photograph, a close-up, a visual metaphor, an illustrated scene, a diagram, an animated object or a compact comparison. A heading plus paragraph alone fails.
+- Prefer real, subject-specific photography when available and rights-safe. If an exact photograph is unavailable, create a believable illustrative scene or visual metaphor that accurately communicates the concept. Do not leave a beat text-only merely because a photo is unavailable.
+- For financial, legal, insurance and policy topics, use visual objects that explain the actual mechanism: policy documents, calendar pages, clocks, coins, renewal folders, two-cover timelines, claim files, shields, checklists and clear process flows.
+- Give each beat a distinct visual composition. Do not reuse one hero photo as a filler image or repeat the same icon/diagram treatment throughout.
+- Keep factual labels, numbers and chart text typeset separately. Generated photography must not contain invented readable text, fake documents, fake app screens, fake logos or implied documentary evidence.
+- Use diagrams, charts and timelines only where they genuinely clarify the mechanism. Do not substitute a chart for a relevant human/context photograph or illustration.
+- Aim for visual coverage across the whole canvas: inspect every 1080 × 1920 viewport and flag any extended text-dominant stretch with no visual anchor. A small icon beside a long paragraph does not count as sufficient visual coverage.
+- Motion should be planned from the visual assets: animated clock hands, moving timeline markers, coins flowing, document reveals, highlights, photo parallax, camera push-ins and meaningful transitions. Motion must explain or focus attention, not merely add random movement.
+- Before export, create a beat-by-beat visual coverage map with asset, purpose, crop, motion and evidence boundary. Rework any beat that depends mainly on reading.
+- No arbitrary photo quota: the subject determines the assets. However, every beat and every Reel viewport must offer a reason to look, not just words to read.
