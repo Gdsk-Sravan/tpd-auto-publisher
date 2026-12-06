@@ -313,3 +313,34 @@ The emotional flow:
 - The story returns to the exact opening thought/situation.
 - Viewer receives a specific practical takeaway.
 - Constructed scenes are never falsely represented as true personal memories.
+
+
+## 14. USER CLARIFICATION — FIRST-PERSON LIVED-EXPERIENCE OPENING (2026-12-06)
+
+This section has highest priority for opening style and overrides any earlier wording that suggests “ఊహించండి”, “imagine”, “suppose”, “let's assume”, “a hypothetical situation”, “a composite scene”, or a detached third-person setup.
+
+### The opening must sound like the narrator came across the issue in real life
+- Start in the narrator's first-person perspective, as a natural account of encountering something: “ఒకసారి బయటికి వెళ్లినప్పుడు నాకు mobile network issue ఎదురైంది…”, “నా friend ఒక విషయం చెప్పాడు…”, “మా relative ఈ problem face చేశారని తెలిసింది…”, “నేను కొన్ని చోట్ల people ఇదే issue face అవడం చూశాను…”, or a topic-appropriate equivalent.
+- Choose the most natural trigger for the subject: something the narrator personally experienced, a friend/relative shared, a conversation they had, something they observed people doing/facing, or a confusing detail they noticed in an app, bill, product, service or public process.
+- Do NOT begin with “ఊహించండి”, “ఒకసారి ఇలా imagine చేయండి”, “let's assume”, “suppose”, “imagine a situation”, “ఒక common conversationలో” or any wording that tells the viewer to imagine a made-up situation. The user explicitly rejects this style because it sounds hypothetical and weakens the lived-in opening.
+- Do not use a generic topic announcement or newsreader hook. Begin inside the incident/observation, then explain what made the narrator curious enough to research.
+
+### Truthfulness boundary — do not fabricate a specific autobiographical claim
+- Prefer a real incident, observation or conversation supplied by the creator. If the creator has not supplied one, construct a plausible, non-specific composite encounter in first-person editorial narration without inventing identifying details, dates, locations, named people, exact quotes, purchases, bills or other verifiable particulars.
+- Never attribute a made-up event or exact dialogue to the creator, a named friend or relative as a confirmed fact. Do not claim a particular incident genuinely happened if it was not provided/verified. Keep the scene general and non-specific while preserving the natural first-person storytelling voice; do not announce that it is hypothetical or ask viewers to imagine it.
+- The opening is a narrative entry point, not evidence. All research findings, documents, figures and source checks must be real and independently verified.
+
+### Research journey must be spoken as an unfolding investigation
+The voiceover itself—not merely the research notes, source list or clip plan—must explicitly narrate:
+1. What happened / what the narrator heard, saw or noticed.
+2. What exact doubt or question that created and why the narrator chose to investigate it.
+3. What search or official website/document the narrator checked first, what was found there, and what remained unanswered.
+4. What new question emerged from that first finding and why the narrator went to a second source/document.
+5. What the second source revealed, including any surprise, exception, contradiction or missing condition.
+6. How the narrator returned to the original incident/claim and reinterpreted it in light of the findings.
+7. What the narrator now thinks, decided to do, or recommends the viewer check/do.
+
+Use natural spoken transitions such as “అది చూసాక నాకు doubt వచ్చింది…”, “అందుకే ముందు… search చేశాను”, “ఆ websiteలో ఇది కనిపించింది… కానీ ఇంకో విషయం clear కాలేదు”, “అది తెలుసుకోవడానికి original notification open చేశాను”, “అక్కడే అసలు twist కనిపించింది”, “ఇప్పుడు మొదట్లో జరిగిన విషయం గుర్తొస్తే…”, “అందుకే నేను ఇకపై…”. Only narrate research actions that were actually completed.
+
+### Non-negotiable script test
+If the voiceover can be reduced to “I checked source 1, then source 2, here is the answer”, it has failed. The viewer must hear the narrator's motivation, search progression, question changes, discovery and return to the original incident. A separate source list or screen-recording plan does not compensate for a missing spoken research journey.
