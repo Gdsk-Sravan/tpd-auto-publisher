@@ -116,3 +116,19 @@ The user explicitly requires all poster text to remain clearly readable when con
 - Keep the final two beats and BEYOND MERIT ANALYSIS visually consistent with the middle of the poster. No compressed, cramped or suddenly different closing design.
 - The poster master must pass the exact typography and phone-viewport gates in the locked benchmark before it can be approved or converted to Reel.
 - A request to create another poster or convert an approved poster does not authorise changes to the locked design system.
+
+
+## 2D. Approved research and editorial-strengthening rules
+
+For every new poster, continuation or review, apply the additional requirements in:
+- `v3.1-research-evidence.md` — five credible independent sources where available, primary evidence, source/effective/check dates, as-of dates for changing figures, double verification of material calculations and claim classification.
+- `v3.1-content-intelligence.md` — hidden-discovery validation, category-specific research fit, one audience question, practical takeaway and one primary location for each important fact.
+- `v3.1-quality-assurance.md` — expanded factual, visual-purpose and duplicate-content gates.
+
+Before design, record the audience question, category fit, candidate hidden discovery, reader consequence and evidence plan. Do not proceed with a weak or merely ordinary fact presented as a discovery.
+
+During research, aim for five credible independent sources including primary evidence. The central discovery requires primary/official support and independent corroboration. If five credible sources genuinely do not exist, document that limitation rather than padding the source list. Record publisher, source title, URL, publication/update/effective date and date checked. Date changing figures with an appropriate “as of” reference.
+
+Independently verify material calculations twice and preserve both workings. Label claims as verified fact, BEYOND MERIT analysis, estimate or illustrative example. Give each important fact one primary location; remove unnecessary duplication across poster, charts, caption and endcap.
+
+Before delivery, run and report every added QA gate. These additions do not authorise changes to the locked visual benchmark, poster dimensions, composition, layout, typography, approval sequence, scrolling Reel process, file formats or delivery requirements.
