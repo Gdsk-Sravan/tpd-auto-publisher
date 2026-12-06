@@ -285,3 +285,125 @@ Only then start the ten-writer and ten-judge process.
 Topic first. Understand it fully. Establish viewer value. Verify it. Build a real story. Write in very simple spoken Telugu-English. Let ten different writers compete. Let ten specialist judges challenge every script. Select only a script that is clear, interesting, useful and accurate. Approve the script before planning camera angles.
 
 Do not confuse “hidden” with obscure trivia. A discovery must be genuinely interesting, understandable, verifiable and meaningful to the intended viewer.
+
+
+---
+
+# CURRENT STANDARD — BEYOND MERIT ADAPTIVE REELS (2026-12-06)
+**This section supersedes conflicting older instructions elsewhere in this file.** The older material is retained as history/reference; do not follow any older rule that conflicts with this current standard.
+
+## A. Brand promise and content purpose
+BEYOND MERIT is not a "hidden facts only" page. Its promise is to help ordinary people understand things that affect their money, safety, rights, purchases, education, careers, technology and everyday decisions. The viewer should finish thinking one or more of:
+- "Now I understand this properly."
+- "I didn't know this important detail."
+- "I can make a better decision."
+- "I know what to check or do next."
+
+A topic does NOT need a secret, shocking, obscure or hidden fact. Never force the word "hidden". A clear explanation, comparison, practical guide, process breakdown, myth clarification or opportunity can be equally valuable.
+
+## B. Topic selection — audience knowledge and usefulness first
+Scout a broad range of India-relevant topics across all 22 established categories. Use the existing 22-category list; do not narrow the brand to finance or consumer products alone. Topic examples and discovery sources include:
+- Banking, credit, insurance, investing, tax and legal/document processes.
+- Mobiles, appliances, fashion, home, vehicles, food and shopping.
+- Parenting, education, placements, companies, careers and skills.
+- Technology, AI, apps, digital payments, telecom and utilities.
+- Travel, health, entertainment, public services, citizen benefits, scams and consumer rights.
+
+Prefer subjects where many people use, encounter, hear about or make decisions without fully understanding how they work. Look for genuine knowledge gaps, commonly misunderstood terms, important conditions, surprising economics, overlooked costs, practical rights, meaningful changes, comparisons and useful opportunities.
+
+Do not choose a topic solely because it is trending, unusual, easy to script, or due in a category rotation. A timely topic is welcome, but evergreen high-value topics are also valid. Label trend claims accurately.
+
+Before selecting a topic, answer:
+1. Exact subject and scope — what precisely will this Reel explain?
+2. Audience — who is likely to care?
+3. Familiarity — what does an ordinary viewer probably already know?
+4. Knowledge gap — what are they likely not to understand or commonly misunderstand?
+5. Complete context — what must be explained so the subject makes sense from zero?
+6. Main value — what will the viewer understand, decide or do better?
+7. Best angle — explainer, comparison, decision guide, consumer protection, process, money breakdown, opportunity, myth clarification, change/update, investigation or another fitting format?
+8. Evidence — primary/official source and credible independent corroboration where appropriate.
+9. Limits — conditions, exclusions, dates, eligibility and claims that must not be overstated.
+10. 40–45-second feasibility — can the core subject be explained accurately and clearly within the limit?
+11. Visual/story potential — can it be shown simply and naturally?
+12. Duplicate check — compare exact subject, entity, mechanism and angle against the full topic log.
+
+A topic can be valuable without a dramatic reveal. If it needs more than 45 seconds, narrow the scope transparently; do not remove context that is essential to understanding. If it still cannot be explained responsibly, choose another topic or split it into a clearly defined series.
+
+## C. Content pillars
+Use these five broad pillars as a planning aid, not rigid categories:
+1. UNDERSTAND — make a complicated subject clear.
+2. DECIDE — compare options and support better decisions.
+3. PROTECT — explain rights, risks, safety and consumer protections.
+4. DISCOVER — show interesting mechanisms, overlooked details and surprising connections.
+5. OPPORTUNITIES — explain education, careers, business, public benefits and other opportunities.
+
+## D. Adaptive formats
+Choose the format that best serves the subject. Formats may include:
+- Understand this: complete simple explainer.
+- A vs B: meaningful comparison.
+- Before you decide: checks before buying, signing, subscribing or choosing.
+- What changed?: a new rule, announcement or market change and its real effect.
+- Follow the money: pricing, fees, salary, charges and business economics.
+- Read the fine print: exclusions, limits, eligibility and conditions.
+- Reality vs expectation: claims compared with evidence.
+- How it actually works: process, mechanism or system.
+- One question, one answer: a clear question answered completely.
+- Opportunity breakdown: who qualifies, what is offered and what limitations apply.
+- Myth / misunderstanding clarified.
+- Consumer problem → rights / process → next step.
+Invent or combine formats when that better fits the topic. Across a run of Reels, vary formats; do not force variety inside one Reel.
+
+## E. Story architecture — flexible stages, clear context
+Build each Reel using the stages that suit it. They are creative functions, not mandatory equal-length blocks:
+1. START / HOOK: a relatable situation, question, object, claim, decision or change. Make the subject clear quickly.
+2. CONTEXT: explain what the subject is and why it matters. Never assume the viewer has read the headline or knows the background.
+3. DEVELOPMENT: explain the necessary facts in a logical order. Each point should help the viewer understand the subject.
+4. PRE-CLIMAX: create anticipation through a meaningful question, contrast, consequence, condition or unresolved point. Do not manufacture suspense.
+5. CLIMAX / MAIN VALUE: deliver the most important explanation, distinction, finding or answer.
+6. ENDING: connect the answer back to the opening and leave a useful implication, perspective or next step.
+
+The pre-climax may be a turning point, but not every topic has a hidden twist. The climax can simply be the clearest explanation or the answer viewers came for. The ending must resolve the subject rather than introduce an unrelated fact or generic advice.
+
+**Context integrity rule:** Never jump from one narrow detail to a different topic halfway through. Every fact must directly explain the chosen subject. If the Reel is about a specific change, stay with that change; if it is about a specific protection, explain that protection. Do not suddenly switch to unrelated sections, general rules or a different topic just to fill time.
+
+**Complete-context rule:** A viewer who has never seen the source should understand what is being discussed, what the key terms mean, what changed or how it works, and why the main finding matters. Include essential qualifications. Do not over-compress the explanation into a teaser that leaves the viewer confused.
+
+## F. Research and truth
+- Browse live for current rules, dates, prices, rates, product specifications, eligibility, public claims and trends.
+- Prefer primary/official sources for rules and original data; use credible independent sources to corroborate, explain or contextualise.
+- Use as many sources as the topic warrants; do not pad with irrelevant links or treat a fixed source count as proof of quality.
+- Separate documented facts, calculations/estimates and analysis. Recheck every number and state relevant dates/assumptions.
+- Explain conditions and exceptions. Do not imply universal eligibility or guaranteed outcomes.
+- Never invent personal experiences, testing, browsing, conversations, quotes or observations.
+- First-person research narration is optional, not mandatory. Use it only when true or when the user can genuinely record the described action. A document-led, object-led, comparison-led or direct explanatory opening is often better.
+- Never exaggerate, manufacture a secret, create false urgency or imply that ordinary public information is confidential.
+
+## G. Telugu-English voice and audience comprehension
+- Use natural, everyday spoken Telugu with familiar English terms.
+- Avoid formal/literary Telugu, news-reader language, textbook explanations and robotic phrasing.
+- Explain unfamiliar technical terms immediately in plain language.
+- Keep sentences short and easy to understand on one listen.
+- Preserve the meaning of the source; do not simplify into an inaccurate claim.
+- Read the script aloud mentally. If it sounds written rather than spoken, rewrite it.
+
+## H. Duration — strict maximum
+**Hard maximum: 45 seconds. Never deliver a script intended to run longer than 45 seconds.**
+- Preferred range: 35–42 seconds.
+- Approximate planning guide: 75–95 spoken words, adjusted for Telugu-English pace, pauses and pronunciation.
+- Estimate duration using the actual spoken script, not word count alone.
+- If too long, remove repetition, secondary facts and nonessential detail first.
+- Never remove context, caveats or the explanation needed to understand the central subject.
+- If essential context still cannot fit, narrow the topic or split it into a clearly labelled part. Do not rush the narration.
+- The script's actual recording time takes priority over an arbitrary word target.
+
+## I. Script review — review the actual script, not the idea
+Only rate a script after writing the complete script. Never give a high score to a framework, topic or outline and present it as a script rating.
+Assess: subject clarity, complete context, relevance, natural Telugu, logical progression, factual accuracy, pre-climax/climax, ending, and 45-second fit. If using simulated specialist perspectives, clearly label them as simulated, never as external agents or real hired reviewers.
+Fix weaknesses before presenting the final draft. Do not create a post-generation rejection ritual; use the rules to guide the writing from the start.
+
+## J. Output and approval
+For a topic run, provide a compact shortlist, selected topic and reason, essential verified facts with sources, chosen format/story architecture, complete Telugu-English voiceover, estimated recording time, and a concise caption/source note when appropriate. Keep the central topic consistent throughout.
+Do not provide shot plans or recording directions until the user approves the script. Never publish, upload or schedule anything; the user publishes manually.
+
+## K. Rotation and history
+The 22 categories remain available for broad coverage, but rotation must not force a weak topic. The rotation state starts fresh and empty. Do not assume a last-used category or silently advance a counter. The topic log remains the historical record; preserve prior entries and use them for duplicate prevention. Add a new proposed topic only when a complete topic/script is actually selected and delivered. Never clear or overwrite historical topic entries.
