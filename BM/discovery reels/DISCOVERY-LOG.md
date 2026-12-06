@@ -222,3 +222,53 @@ A script passes only if all are true:
 6. Voiceover duration is 40–50 seconds maximum.
 7. Clip plan uses only the confirmed solo setup: one mobile, one stand, one laptop, one table, one room; creator alone. Only direct-to-camera, genuine laptop/mobile screen recording, desk shot with same phone, or simple editing graphics.
 8. No hypothetical “imagine/suppose” opening, invented named friend/area/quote, family role-play, second person, extra equipment, props or external location.
+
+
+## 17. USER CLARIFICATION — 20–40 OPENING OPTIONS BEFORE STORY SELECTION (2026-12-06)
+
+This is a mandatory ideation stage for every Reel. Do not jump from topic selection to one opening line or reuse one default friend/relative formula.
+
+### A. Generate a broad opening bank first
+Before drafting the script, internally generate **20–40 materially distinct opening approaches** for the selected topic (default 30). These are alternatives, not 20–40 lines to put into the final Reel. They must explore genuinely different narrative entry points, such as:
+- Personal inconvenience or loss the narrator actually supplied.
+- A friend or relative's problem (only if supplied/verified; otherwise frame as a general observation, not a fabricated named person).
+- Repeated problems noticed among people in different places.
+- A conversation, disagreement, question or surprising claim the narrator actually heard (do not invent a witnessed exchange).
+- Seeing people repeatedly trying a workaround or making a costly mistake.
+- A bill, app screen, plan, product label, receipt or service detail that raised a question (only if actually available/observed; do not invent artefacts).
+- A current news/event that made the narrator check what it means for ordinary consumers.
+- A comparison between two people, providers, plans, places, outcomes or time periods supported by evidence.
+- A customer complaint, viral claim, public post or reported incident that prompted verification (identify it as reported, not personally witnessed).
+- A money trigger: wasted recharge, avoidable fee, missed refund, unused benefit, recurring charge, hidden condition, penalty or potential saving.
+- A rule change, deadline, eligibility threshold, exception, loophole, enforcement order or surprising fine-print detail.
+- A “what happens if…?” question rooted in a real observed behaviour or documented case, not a hypothetical scene presented as real.
+- A before/after, expectation/reality, common belief/actual rule or headline/fine-print contrast.
+- A practical moment of choosing, paying, renewing, claiming, cancelling, complaining or comparing.
+
+The list above is a set of creative directions, not a fixed 14-item template. Generate diverse topic-specific approaches; avoid paraphrasing one idea 30 times.
+
+### B. Score and select the strongest opening
+For the opening bank, evaluate:
+1. Believability / naturalness.
+2. Topic relevance and specificity.
+3. Curiosity created.
+4. Personal or social relatability.
+5. Clear money/consumer consequence.
+6. Ability to lead organically into a real multi-step research journey.
+7. Truthfulness and evidence safety.
+8. Fit with 40–50 second voiceover.
+
+Select the strongest one or combine compatible elements only when the result remains truthful and coherent. Keep a short internal rejection rationale for weak/repetitive openings. In the delivered package, show a concise shortlist of the **best 5 distinct opening concepts**, identify the selected one and explain why it wins. Do not expose all 20–40 unless the user asks; the full bank is an ideation/selection requirement.
+
+### C. Truthfulness and attribution rules for all options
+- Never fabricate a specific personal experience, named friend/relative, exact conversation, argument, location, transaction, bill, app screen, complaint or quote.
+- If a real incident is not supplied, use truthful general observation language (“నా చుట్టూ ఇలాంటి సమస్యలు ఎదుర్కొంటున్న వాళ్లను గమనించాను…”, “ఇలాంటి complaints గురించి reportsలో చూశాను…”) only when it is reasonable and not falsely claimed as a particular witnessed event. For a news/report trigger, say it was reported or appeared in coverage; do not say “I saw it happen”.
+- Brand, provider, city/area and case names must be supported by a supplied incident or verified source. Never invent a Jio/Airtel/Vi coverage issue in a specific locality.
+- Avoid hypothetical invitation words (“ఊహించండి”, “imagine”, “suppose”, “let's assume”) and generic fake family dialogue.
+- The selected opening must transition into: why it triggered research → first actual source/search → finding → new question → second/related research → discovery → return to opening → money-focused practical action.
+
+### D. Do not mistake option count for story quality
+The goal is not to force 30 hooks into the video. Generate many distinct routes, choose one compelling truthful route, and build one coherent story. The final voiceover remains 40–50 seconds maximum. Opening options that cannot lead to a genuine source-backed investigation or useful financial/consumer takeaway must be rejected.
+
+### E. Mandatory final delivery addition
+For each run, include a compact “Opening concepts considered” section with the best five distinct approaches and the selected approach. Then deliver only one final voiceover, 40–50 seconds maximum. Do not present multiple full scripts unless asked.
