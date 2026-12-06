@@ -132,3 +132,17 @@ During research, aim for five credible independent sources including primary evi
 Independently verify material calculations twice and preserve both workings. Label claims as verified fact, BEYOND MERIT analysis, estimate or illustrative example. Give each important fact one primary location; remove unnecessary duplication across poster, charts, caption and endcap.
 
 Before delivery, run and report every added QA gate. These additions do not authorise changes to the locked visual benchmark, poster dimensions, composition, layout, typography, approval sequence, scrolling Reel process, file formats or delivery requirements.
+
+
+## 2E. Picture-led retention and automatic Reel handoff — user-approved 2026-12-06
+
+Apply the new picture-led rules in `photo-first-visual-standard.md`, `v3.1-asset-and-photography.md`, `v3.1-quality-assurance.md` and `template-spec.md`:
+- Every beat and every 1080 × 1920 viewport needs a meaningful visual anchor. Text-only beats and long text-dominant stretches fail.
+- Prefer relevant, distinct photography; use accurate illustrative scenes, visual metaphors or diagrams when exact photography is unavailable.
+- Animate the visual idea itself in the Reel: clock hands, date markers, money flows, document reveals, photo parallax, camera push-ins and meaningful transitions.
+- Do not use charts as a default or as a substitute for useful pictures. Use only when they genuinely clarify the subject.
+- Never generate fake readable documents, policy text, apps, logos or factual labels inside imagery. Typeset facts separately.
+- Keep the locked V3.1 visual benchmark, category colours, canvas, typography, continuous composition and all hard QA gates unchanged.
+
+### Automatic poster-to-Reel handoff
+For ordinary Reel Try runs, once the poster master is complete, correctly sized and passes all factual, brand, typography, composition, picture-led coverage and technical gates, automatically continue to create and QA the scrolling MP4. Do not ask for separate per-run poster approval. Stop only for a real hard-gate failure and report it precisely. Explicit poster-only/review-only instructions override automatic handoff. Never publish or schedule.
