@@ -6,5 +6,30 @@
   "last_subject": "UPI Lite balance is a virtual on-device balance while actual funds are held and maintained by the issuing bank",
   "last_trend_trigger": "Prior pilot topic; next production run must scout current trends afresh",
   "last_score": 90,
-  "next_category_number": 17
+  "next_category_number": 17,
+  "category_sequence": [
+    "Banking & Credit",
+    "Insurance",
+    "Investing & Wealth",
+    "Tax, Documents & Legal",
+    "Mobiles & Gadgets",
+    "Home Appliances & Electronics",
+    "Fashion, Beauty & Personal Care",
+    "Home, Furniture & Real Estate",
+    "Automobiles & Mobility",
+    "Food, Grocery & Dining",
+    "Kids, Parenting & Family",
+    "Education",
+    "Companies & Careers",
+    "Skills, Jobs & Freelancing",
+    "Technology, Software & AI Tools",
+    "Apps, Digital Payments & Online Platforms",
+    "Telecom, Internet & Utilities",
+    "Travel, Transport & Hospitality",
+    "Health, Fitness & Wellness",
+    "Entertainment & Subscriptions",
+    "Public Services, Entitlements & Citizen Benefits",
+    "Consumer Safety, Scams & Rights"
+  ],
+  "rotation_rule": "Use next_category_number as the only live pointer. Advance only after a topic passes all gates and the package is prepared; do not infer from historical pilot log entries."
 }
