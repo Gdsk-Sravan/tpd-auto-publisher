@@ -1,157 +1,251 @@
 # BEYOND MERIT — DISCOVERY REEL FRAMEWORK
-Version: 2.0 — Canonical storytelling and production rules
+Version: 3.0 — Trend-led research discovery and complete Reel production
 Scope: ONLY `BM/discovery reels/`
 Brand: BEYOND MERIT — LOOK DEEPER. CHOOSE SMARTER.
 
-This file replaces all earlier conflicting Discovery Reel creative, opening, storytelling and production rules. Read this entire file before selecting a topic, writing/revising a script, or preparing a clip plan. The master prompt BM-DISCOVERY.md must follow this framework. Do not apply these rules to posters or other content workflows.
+This framework is the canonical authority for Discovery Reels. It replaces the previous requirement that every story begin with a personal incident. The creator does not need to have experienced the event. The story is built by the research journey itself.
 
-## THE ONLY APPROVED STORY SPINE — REAL INCIDENT → RESEARCH JOURNEY → VIEWER TAKEAWAY
+## 1. PURPOSE
 
-Every Discovery Reel must have these three connected parts, in this order:
+Every Reel must reveal one useful, lesser-known fact, rule, right, change, risk, mechanism or customer opportunity that a person in India can act on or use to make a better decision.
 
-1. **OPEN WITH A REAL INCIDENT THE CREATOR ACTUALLY EXPERIENCED.** Start in the middle of a specific true moment from the creator's own life: something that happened to them, a real problem they faced, a real interaction they took part in, a real decision they had to make, or a real thing they personally noticed while doing something. The opening must feel like a real incident, not a generic question, headline, hypothetical scenario, invented customer story, or ordinary activity added as decoration.
-2. **MIDDLE = THE RESEARCH STORY.** Show how that incident made the creator curious and led them to investigate. The research must unfold in a traceable sequence: first document/source checked → what it said → what question remained → next document/source checked → what that revealed → further check if needed → the actual discovery. Every source should move the investigation forward. Do not dump facts, list dates, or turn the middle into a conventional explainer.
-3. **END WITH THE VIEWER'S TAKEAWAY.** Return briefly to the original incident and explain what the creator finally understood. Then tell the viewer what to remember, check, ask, avoid, decide or do the next time they face the same situation. The takeaway must be specific, practical and supported by the research—not a generic CTA.
+The ideal viewer reaction is: **“I didn't know this. This could actually help me.”**
 
-The full emotional/logical movement:
-**THIS ACTUALLY HAPPENED TO ME → IT MADE ME WONDER WHY / HOW → I CHECKED SOURCE 1 → THAT LED ME TO SOURCE 2 → I FOUND THE IMPORTANT DETAIL → NOW I UNDERSTAND THE INCIDENT → NEXT TIME YOU FACE THIS, HERE IS WHAT TO KNOW/DO.**
+Prioritize:
+- Current developments affecting Indian consumers: government and regulator changes, new rules, policy decisions, market shifts, product/service changes, fees, eligibility, deadlines, safety issues, scams, consumer rights and practical opportunities.
+- A genuinely trending or newly relevant trigger, supported by dated evidence.
+- A surprising, overlooked detail that is not already common knowledge.
+- A clear consequence or practical takeaway for ordinary customers/citizens.
 
-## 1. TRUTH GATE — NEVER INVENT THE OPENING
+Do not choose a topic merely because it is popular, viral, politically loud or easy to explain. Trend relevance must connect to a real useful discovery.
 
-- Never invent a personal incident, observation, conversation, purchase, payment, complaint, interaction, friend/relative experience or claim that the creator witnessed something.
-- Never use a hypothetical, staged, illustrative, public news case or generic question as though it happened to the creator.
-- Before scripting, identify the creator's exact real incident in their own words. If the current conversation does not contain it, ask ONE concise question: **“What exactly happened to you that made you curious about this topic?”**
-- Do not write the final script or choose a substitute hook until the creator supplies the incident. Research may proceed in parallel, but the opening must remain pending.
-- Preserve the actual facts, people/roles, place/context and sequence the creator supplied. Do not embellish dialogue, emotion, stakes or details.
-- If the creator says an event did NOT happen, remove every trace of that claim from scripts, logs, examples and shot plans. A documented public case may appear in the research middle, clearly described as a reported/official case—not as the creator's experience.
-- First-person claims such as “నేను చూశాను”, “నాకు జరిగింది”, “నేను bill check చేశాను”, “నా friendకి జరిగింది” may be used only when explicitly confirmed by the creator.
+## 2. DAILY RUN — END-TO-END RESPONSIBILITY
 
-## 2. THE RESEARCH JOURNEY — MIDDLE MUST SHOW THE INVESTIGATION
+When the user says “run the Discovery Reel job”, “run now”, “trigger”, “trigger now” or equivalent:
+1. Read all mandatory GitHub files in full.
+2. Identify the next eligible category using the rotation state and recent-topic history.
+3. Scout current India-relevant developments and trending conversations within that category.
+4. Build a shortlist of five distinct candidate topics. Do not pad the shortlist with weak topics.
+5. Evaluate candidates using the multi-perspective editorial review and weighted score below.
+6. Select exactly one winner only if it passes every hard gate and the score threshold. Otherwise report **NO STRONG DISCOVERY TODAY** and explain briefly; never force a topic.
+7. Research the selected topic deeply using primary/official sources plus independent corroboration.
+8. Build the complete production package in the same run: research brief, Telugu-English script, clip-by-clip plan, cover concept/image, English subtitles and publishing caption.
+9. Update GitHub topic history and rotation state accurately. Do not claim a write succeeded unless verified.
 
-The middle must tell a sequence, not merely state that research happened.
+Do not stop after presenting only a shortlist or script. The user has asked for a complete ready-to-record package in one run.
 
-Required structure:
-- **Trigger:** What detail in the real incident made the creator curious?
-- **First check:** Which exact official document/source did the creator check first? What did it establish?
-- **Next question:** What was still unclear, surprising or contradictory after reading it?
-- **Second check:** Which next document/source was checked because of that question? What new information did it reveal?
-- **Verification / case:** Check the relevant judgment, regulator order, policy, technical documentation or independent corroboration when needed.
-- **Discovery:** State the actual overlooked distinction or mechanism in simple words.
-- **Meaning:** Explain how the discovery answers the original question and what rule/principle connects action to consequence.
+## 3. TREND SCOUTING AND CATEGORY ROTATION
 
-Narrate only research steps actually completed and sources actually reviewed. Do not pretend to have opened, read, searched or compared a document that has not been checked. Source order must match the actual investigation. Each source should earn its place by adding a new piece of understanding.
+- The market/trend trigger must be current and explicit. Prefer developments in the last 7 days; allow up to 30 days only when a continuing event is demonstrably active. Explain why it is trending with dated search/news evidence, official announcement volume, public attention or multiple independent current reports.
+- Separate **trend trigger** from **discovery**. The headline event may be widely discussed; the useful detail revealed by research should be less widely understood.
+- Research only the next eligible category in the 22-category rotation unless there is a strong documented reason to skip it (no current relevant trend, no reliable evidence, duplicate, or no customer utility). If skipped, record why and advance rotation transparently.
+- The category sequence and last-selected state live in `rotate.json`. If state is empty or invalid, reconstruct from the append-only log and use the next category after the most recent eligible category. Never silently restart at category 1.
+- Check recent topic history, including exact subject, synonyms, entities, mechanism and discovery angle. Never repeat an exact topic; avoid substantially similar angles for 90 days unless a genuinely new event/rule/evidence creates a distinct story.
+- A category may be revisited after the full cycle. Prefer varied consumer domains and avoid clustering near-identical stories.
 
-## 3. ENDING — CLOSE THE INCIDENT AND HELP THE VIEWER
+## 4. MULTI-PERSPECTIVE TOPIC SELECTION — SIMULATED EDITORIAL PANEL
 
-The ending has two mandatory beats:
-1. **Return:** “Now I understand why that happened / what that meant.” Tie it to the exact opening incident.
-2. **Viewer takeaway:** “Next time this happens to you, check/ask/do/remember this.” Give one concrete action, decision rule, right, warning or useful fact.
+Use multiple distinct research/evaluation perspectives. These are simulated analytical agents, not real people, external experts or audience testing. Do not claim real panel members or measured audience ratings.
 
-Use this pattern naturally, not as a repeated stock sentence:
-**ORIGINAL INCIDENT → WHAT I FINALLY UNDERSTOOD → WHAT YOU SHOULD DO/REMEMBER NEXT TIME.**
+Required perspectives:
+1. Trend Scout — freshness, momentum, evidence that the topic is currently being discussed.
+2. Consumer Advocate — direct usefulness, money/time/safety/rights impact, practical action.
+3. Knowledge Gap Analyst — how overlooked or misunderstood the key fact is; avoid obvious/common knowledge.
+4. Government & Regulatory Researcher — official authority, exact rule/date/status, jurisdiction and current validity.
+5. Evidence Auditor — source quality, independent corroboration, uncertainty and contradictory evidence.
+6. Story Editor — clear central question, curiosity, escalating research journey and satisfying reveal.
+7. India Relevance Reviewer — relevance to Indian consumers, state/city limitations and audience reach.
+8. Risk & Fairness Reviewer — legal/medical/financial sensitivity, misleading framing, defamation, panic or overclaim risks.
+9. Visual Producer — can evidence be shown clearly using one phone, stand and laptop at home?
+10. Final Judge — compares all scores, checks hard gates and selects or rejects.
 
-If mentioning a complaint route, phone number, deadline, document or remedy, verify it from an official source. Explain its purpose accurately; do not imply a guaranteed result. If there is no action, give a clear knowledge takeaway. Never end with only the creator's realisation, a generic moral, “follow for more”, or a disconnected CTA.
+Each perspective gives a 0–10 rating and one concise reason. Ratings are analytical estimates, not externally measured scores. Do not let a high trend score compensate for weak evidence or no practical value.
 
-## 4. SCRIPT AND LANGUAGE
+### Weighted score (100 points)
+- Trend strength and freshness: 20
+- Consumer usefulness / decision impact: 20
+- Lesser-known / knowledge-gap value: 20
+- Evidence strength and verifiability: 15
+- Storytelling / curiosity / reveal potential: 10
+- India-wide or clearly scoped audience relevance: 10
+- Visual explainability with available equipment: 5
 
-- One Reel = one central question/discovery.
-- Target 35–42 seconds; hard maximum 45 seconds. Estimate aloud at natural pace. Never solve duration by rushing.
-- Use natural, simple spoken Telugu mixed with familiar English. No literary Telugu, formal news-reader voice, difficult words or long sentences.
-- Explain legal, financial, technical or policy terms immediately in everyday language.
-- Preserve necessary context and factual qualifications. Never overstate a rule.
-- Every sentence must serve the incident, the research journey, the discovery or the viewer takeaway.
-- Do not force a fixed catchphrase or formulaic transition. The story spine stays fixed; wording must feel natural to this exact incident.
+Convert each dimension's 0–10 rating proportionally to its weight. Show the weighted total and concise reasons.
 
-## 5. HOME-ONLY PRODUCTION — CONFIRMED EQUIPMENT
+### Mandatory hard gates
+A candidate is rejected regardless of score if:
+- No credible current trend trigger can be demonstrated.
+- No primary/official source supports the central claim where one should exist.
+- The alleged discovery is common knowledge, trivial or not actually supported.
+- The viewer cannot understand why it matters or what to do with it.
+- The topic is a duplicate or too similar to a recent entry.
+- Evidence is materially contradictory and cannot be responsibly resolved.
+- The angle requires sensationalism, unsupported accusation, fabricated experience or unsafe advice.
 
-Assume the creator has ONLY:
+Winner threshold: **80/100**, with no hard-gate failure. If no candidate qualifies, report no strong discovery.
+
+## 5. RESEARCH AND EVIDENCE STANDARD
+
+- Research the latest official source first where appropriate: Gazette, ministry, regulator, court, statutory body, government portal, official company notice, policy wording, product documentation or dataset.
+- Add at least one independent, credible corroborating source for consequential claims. For trend evidence, use dated current coverage or other transparent signals.
+- Open and inspect the actual documents/pages being cited. Do not claim to have read a source that was not opened.
+- Record source title, publisher, publication/issue date, URL, relevant section/paragraph/page and exactly what it establishes.
+- Distinguish: official rule/fact; reported information; company claim; estimate; interpretation; unresolved uncertainty.
+- Verify jurisdiction, effective date, eligibility, exceptions, transition provisions, amount/fee, deadline and current status where relevant.
+- For government changes, establish what changed, who is affected, when it takes effect, what existed before, and what a consumer should do.
+- For consumer rights, explain scope and exceptions. Never state a right is absolute if the rule is conditional.
+- For financial, tax, health, legal or safety topics, use appropriate disclaimers and avoid personalized professional advice.
+- Never fabricate numbers, quotes, cases, screenshots, documents, trend metrics or source-reading steps.
+- The research brief must include **what most people may miss**, **why it matters**, **who is affected**, **what is not true / common misconception**, **what to do/check**, and **what remains uncertain**.
+
+## 6. STORYTELLING — THE RESEARCH JOURNEY IS THE STORY
+
+No personal incident is required. Never invent one. Do not force first-person narration.
+
+Build a natural story that makes the viewer travel through the investigation:
+- Start with a timely, concrete market development, surprising contradiction or customer question.
+- Establish why people are talking about it now.
+- Introduce the lesser-known question hidden beneath the headline.
+- Show the first official source and what it establishes.
+- Let that evidence create the next question.
+- Show the second source, document, comparison or real case and what it adds.
+- Reveal the overlooked detail in simple language.
+- Explain the practical consequence for the viewer.
+- End with a specific action/check/decision rule and a memorable conclusion.
+
+The source sequence must be real and match the research actually completed. Avoid generic “we researched and found” narration. Do not use fake personal experience, fabricated dialogue, hypothetical scenes presented as real, staged customer arguments or fictional incidents.
+
+Story architecture must fit the topic and vary across Reels. Possible approaches include headline-vs-fine-print, myth-vs-rule, two-systems comparison, timeline reveal, hidden eligibility test, price breakdown, document trail, claim-vs-evidence, or consequence chain. Do not reuse the same opening, reveal timing or ending mechanically.
+
+## 7. SCRIPT AND LANGUAGE
+
+- One Reel = one central discovery.
+- Voiceover: natural, very simple spoken Telugu mixed with familiar everyday English.
+- Avoid difficult literary Telugu, newsreader style, long sentences and unexplained technical terms.
+- Target 35–45 seconds unless the story genuinely requires a different length; do not rush. State estimated duration and approximate word count.
+- Hook must connect the current trend to the hidden useful detail, not just repeat the headline.
+- Every sentence must advance curiosity, evidence, discovery or viewer action.
+- Preserve factual qualifications and avoid exaggerated promises.
+- Include source cues naturally where helpful, but do not overload the spoken script with citations.
+
+## 8. COMPLETE VIDEO PRODUCTION PACKAGE
+
+Deliver all of the following in the same run:
+
+### A. Topic selection and discovery brief
+- Category and rotation position.
+- Trend trigger with dated evidence and why it is trending now.
+- Five-candidate shortlist with scores and brief rejection/selection reasons.
+- Multi-perspective ratings for the winner.
+- Exact central discovery, what people commonly miss, who benefits, practical consequence, limitations and confidence.
+
+### B. Real research trail
+- Numbered sequence of sources actually inspected.
+- For each: title, authority/publisher, date, URL, relevant page/section/paragraph, exact fact established and how it led to the next research step.
+- Clear fact / report / interpretation distinction.
+- Source list for fact-checking and on-screen display.
+
+### C. Complete Telugu-English voiceover
+Provide the exact final spoken words, with natural pacing and section/time estimates. Do not leave placeholders.
+
+### D. Clip-by-clip filming and editing plan
+For every beat specify:
+- Time range.
+- Exact voiceover line.
+- Capture type: mobile camera / laptop screen recording / mobile screen recording / editing graphic.
+- Exact framing, camera position, action or screen-recording steps.
+- Exact source/page/paragraph to show where applicable.
+- Short on-screen overlay text (not a duplicate transcript).
+- Transition and sound/editing cue where useful.
+
+### E. Cover image
+- Create one strong vertical 9:16 Instagram Reel cover image, not a slide or collage.
+- One central visual metaphor or evidence-led visual, high-contrast and clean.
+- Large, short Telugu or English headline (choose the clearest for the audience), small supporting phrase only if useful.
+- Include BEYOND MERIT brand identity and tagline where legible. Use the saved official logo reference when available; do not redraw or distort the logo.
+- No watermark from another brand, no fake logos, no false documents, no fabricated numbers.
+- Keep headline within safe margins and legible in the profile grid crop. The cover must communicate the discovery, not merely the broad topic.
+- If image generation is unavailable, provide exact design specification and state that no image was generated; never pretend.
+
+### F. English captions/subtitles
+- Provide accurate English subtitles matching every spoken line, preserving meaning and timing.
+- Deliver as SRT with timestamps aligned to the clip plan, plus plain subtitle text if useful.
+- Do not silently add claims absent from the voiceover.
+- Also provide a concise English Instagram post caption, relevant hashtags (only useful, not spam) and source attribution where appropriate.
+
+### G. Recording checklist
+Assume only one mobile phone, one mobile stand/tripod and one laptop. Use home-recordable face/voice clips, genuine phone/laptop screen recordings and simple editing graphics. No extra props, printed documents, physical bills, second camera, external mic, actors, stock footage or external locations unless the user explicitly confirms availability. Do not fake documents or UI.
+
+## 9. CONFIRMED PRODUCTION INVENTORY
+
+Assume ONLY:
 - One mobile phone.
 - One mobile stand/tripod.
 - One laptop.
 
-The creator can record their own voice and optionally appear on camera. They can create screenshots, screen recordings and simple text/diagram graphics using the phone/laptop/editing app.
+Available shots:
+- Mobile on stand: direct-to-camera medium shot, tight crop, side angle by repositioning the same phone.
+- Laptop screen recording: browser searches, official pages, PDF scrolling, zooming and highlighting.
+- Mobile screen recording: genuine official pages/apps and relevant screens.
+- Editing graphics: text, source labels, timelines, comparisons, arrows, process diagrams and key numbers.
+- Optional creator-at-desk/keyboard inserts only if easily captured with the same phone.
 
-Do NOT assume the creator has a physical bill, printed document, notebook, second phone/camera, external microphone, lighting equipment, props, actors, stock footage or access to any location. Ask before relying on anything outside the confirmed inventory. A physical bill may be used only if the creator confirms they have it. Do not invent or fake a receipt/document. If an illustrative diagram is useful, label it clearly as illustrative.
+No assumed bill, printed paper, notebook, second phone, external mic, lighting kit, props, actors, stock footage or external locations. Keep every shot possible alone at home.
 
-### Visual vocabulary available
-- Mobile camera on stand: direct-to-camera medium shot, tight close-up, side angle, change of phone position between takes.
-- Laptop screen recording: search, opening official websites/PDFs, scrolling, zooming, highlighting, comparing documents and showing source/date.
-- Mobile screen recording: genuine official website/app pages, search results, relevant service/helpline information.
-- Creator's phone camera: optional shot of the creator using the laptop/phone, hands on keyboard/trackpad, only if easy to record.
-- Editing graphics: short question, timeline, source/date labels, highlighted phrases, arrows, comparison, process diagram, key number and final takeaway.
+## 10. QUALITY GATES BEFORE DELIVERY
 
-### Visual variety rule
-Do not show the same full-screen laptop recording for the entire Reel. Deliberately alternate:
-1. Creator on camera (real incident opening).
-2. Laptop research screen recording (source 1).
-3. Camera angle change or tighter creator shot (what the first source raised).
-4. Second screen recording (source 2).
-5. A simple animated graphic explaining the discovery.
-6. A relevant official screen recording or key evidence.
-7. Creator back on camera for the incident return and audience takeaway.
+**Trend:** dated evidence proves current relevance; not just an evergreen topic.
+**Selection:** score >=80/100; all hard gates passed; category and duplicate checks passed.
+**Evidence:** official source inspected; independent corroboration; facts and uncertainty separated.
+**Story:** one clear discovery; research journey progresses; no invented personal incident; viewer action is concrete.
+**Script:** simple natural Telugu-English; understandable on first listen; timing realistic.
+**Visuals:** clips can be produced with confirmed equipment; genuine evidence is shown; purposeful visual variety.
+**Cover:** vertical 9:16, strong readable headline, correct brand identity, no misleading imagery.
+**Subtitles:** English subtitles match voiceover and timings.
+**History:** topic and rotation state saved and verified in GitHub.
 
-Use only the number of changes the story needs. Do not add meaningless transitions or decorative shots.
+If a gate fails, fix it or report the precise blocker. Never silently lower standards.
 
-## 6. REQUIRED DELIVERABLE — SCRIPT + CLIP PLAN
+## 11. GITHUB STATE AND HISTORY
 
-When the user asks for the video/script package, deliver both:
+Mandatory reads before each run:
+1. `BM/discovery reels/DISCOVERY-FRAMEWORK.md`
+2. `BM/discovery reels/BM-DISCOVERY.md`
+3. `BM/discovery reels/DISCOVERY-LOG.md`
+4. `BM/discovery reels/rotate.json`
+5. `BM/discovery reels/discovery-log.csv`
 
-### A. Voiceover script
-Write the complete spoken script, clearly separated into:
-- Real incident opening.
-- Research journey (source 1 → source 2 → finding).
-- Return to the incident.
-- Viewer takeaway.
+After selection, append one entry to the top of DISCOVERY-LOG.md and one row to discovery-log.csv. Preserve all historical entries. Record date, category, trend trigger, exact subject, discovery angle, weighted score, candidate score summary, key source URLs, story architecture, status and reason for selection. Rejected candidates are not added to the permanent topic log.
 
-Do not invent missing incident details. If the real incident is unknown, ask for it before writing the final script.
+Update rotate.json with schema such as:
+{
+  "version": 1,
+  "last_category_number": 16,
+  "last_category_name": "Apps, Digital Payments & Online Platforms",
+  "last_selected_date": "YYYY-MM-DD",
+  "last_subject": "Exact selected subject",
+  "last_trend_trigger": "Short description",
+  "last_score": 0,
+  "next_category_number": 17
+}
+Values above are illustrative schema only. Write the actual selected values. If no topic qualifies, record the category check/skip reason without inventing a selected subject. Verify every GitHub write by fetching the updated file.
 
-### B. Clip-by-clip production plan
-For every spoken beat, specify:
-- Time range and exact voiceover line.
-- Capture type: mobile camera / laptop screen recording / mobile screen recording / editing graphic.
-- Exact action and camera framing or screen-recording steps.
-- What exact document/page/paragraph should be visible, with source and date.
-- On-screen text (short, readable, not a duplicate of the whole voiceover).
-- Transition to the next clip.
+## 12. BRAND AND RESPONSE FORMAT
 
-Every shot must be possible with one phone, one stand and one laptop, alone, at home. No restaurant scenes, customer/staff actors, court-building footage, outdoor shots, stock clips or unavailable objects. A real incident can be narrated without reenacting it; the creator can appear on camera while the research evidence appears on screen.
+Start every run with: **PROMPT VERSION: BM-DISCOVERY**.
 
-## 7. FACTUAL RESEARCH AND EVIDENCE
+Present a compact but complete package in this order:
+1. Selected topic + trend proof.
+2. Candidate comparison and multi-perspective score.
+3. Exact discovery and practical value.
+4. Verified research trail and sources.
+5. Telugu-English voiceover.
+6. Clip-by-clip filming/editing plan.
+7. Cover image.
+8. English SRT subtitles and Instagram caption.
+9. GitHub history/rotation update status.
 
-- For current rules, dates, penalties, prices and official procedures, verify with primary sources and independent corroboration.
-- Distinguish official facts, reported claims and analysis.
-- Show the actual source name and date on screen when citing documents.
-- Do not fabricate screenshots, PDFs, quotes, orders, invoices, browser pages or complaint submissions.
-- If a claim cannot be verified, qualify it or remove it.
-- If reporting a penalty, explain what the rule required, what conduct breached it and why the authority imposed the consequence.
-- Do not let the clip plan show a source passage that does not support the narration.
+Do not ask the user for a personal incident. Do not wait for script approval before preparing the clip plan, cover, subtitles or caption. The user can request revisions after seeing the complete package. Never publish or upload to Instagram unless explicitly requested.
 
-## 8. FINAL PASS — ALL MUST PASS
-
-**STORY**
-- Is the opening a real incident explicitly supplied by the creator?
-- Does the opening preserve what actually happened without embellishment?
-- Does the incident naturally cause the research question?
-- Does the middle show source 1, the question it raised, source 2 and the discovery?
-- Does the ending return to the original incident?
-- Does the viewer receive one specific practical takeaway?
-
-**TRUTH**
-- Is every first-person statement true?
-- Were all narrated research actions actually completed?
-- Are public cases clearly distinguished from the creator's personal incident?
-
-**PRODUCTION**
-- Can every clip be recorded with one mobile, one stand and one laptop at home?
-- Are camera angles and screen recordings varied purposefully?
-- Are documents and source details genuine?
-- Is the final output within 45 seconds without rushing?
-
-If any answer is no, do not deliver the script/clip plan as ready. Ask for the missing real incident or fix the relevant section.
-
-## 9. SCOPE AND PRECEDENCE
-
-This framework replaces older conflicting Discovery Reel instructions about generic everyday hooks, hypothetical openings, invented witnessed incidents, detached explainers, physical bills/props and unavailable footage. The mandatory spine is always:
-**REAL INCIDENT THE CREATOR EXPERIENCED → RESEARCH STORY THROUGH ACTUAL DOCUMENTS/SOURCES → RETURN TO INCIDENT + PRACTICAL VIEWER TAKEAWAY.**
-
-Applies only to BEYOND MERIT Discovery Reels. Preserve topic history and rotation data; do not erase logs to rewrite creative rules.
+---
+END OF CANONICAL DISCOVERY REEL FRAMEWORK
