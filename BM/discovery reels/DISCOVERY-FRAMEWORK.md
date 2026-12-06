@@ -159,6 +159,21 @@ If any answer is no, the script is NOT READY. Do not let the ten-writer scorecar
 
 ---
 
+## ⭐ STORY ENDING — CLOSE THE JOURNEY, DON'T JUST GIVE ADVICE ⭐
+
+The ending is the final part of the research journey, not a separate CTA or generic takeaway.
+- Return clearly to the exact question, object, assumption or moment that started the story.
+- Show what the investigation changed in the narrator's understanding.
+- Resolve the curiosity created at the beginning. The viewer should feel: "Now I know what that first clue actually meant."
+- Let the final line grow naturally from the discovery. It may leave the viewer with a changed perspective, a precise implication or a practical next step, but it must complete the story first.
+- Do not end with a disconnected instruction such as "check your policy", a vague moral, a repeated summary, or "so now you know".
+- The final 1–2 lines should make the opening and ending feel connected. If the opening question is removed, the ending should lose some of its meaning; if so, the story loop is probably closed well.
+- Never force a dramatic twist. A quiet, clear realisation is better than a manufactured punchline.
+
+**Ending test:** What did we set out to understand? What did we discover along the way? What can we now say about the original question that we could not say at the start? The final line must express that resolution in natural spoken language.
+
+---
+
 ## 5C. Permanent topic history and duplicate prevention — mandatory
 The canonical topic history is `BM/discovery reels/DISCOVERY-LOG.md` on the main branch.
 - Read the complete current log before every daily run, shortlist, seed check, script-writing/revision task, or topic selection. Do not rely on chat memory or the automation's prior output.
