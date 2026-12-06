@@ -189,3 +189,13 @@ Opening and ending are equally important. The ending must return to the exact ex
 Video editing must follow the same personal journey. Start with the actual/recreated experience; then show the narrator checking sources, finding the official rule, checking the case/order, understanding the violation and consequence, and finally return visually to the opening object/event. No unrelated stock footage, slide-deck treatment or disconnected B-roll. Keep recreated footage honest and clearly illustrative.
 
 Before delivery, confirm the opening experience is truthful, the narrator's reason for researching is clear, the research path progresses, the rule/theory is explained, the violation is connected to the consequence, and the ending closes the opening loop. This rule overrides generic everyday activity hooks and conventional explainers.
+
+
+=== ⭐ MANDATORY ENDING: CLOSE THE STORY + GIVE THE VIEWER A TAKEAWAY ⭐ ===
+Every Reel ending must do BOTH things. (1) Return to the exact personal experience/person/event/question from the opening and show what the narrator now understands. (2) Give the audience one clear, useful, topic-specific takeaway: what they should know, check, ask for, decide or do. The viewer must not finish with only the narrator's realisation; they must gain something usable too.
+
+Required ending flow: RETURN TO OPENING → NARRATOR'S NEW UNDERSTANDING → VIEWER TAKEAWAY / VERIFIED ACTION. Keep it concise, usually 1–3 sentences. The takeaway must come directly from the rule/evidence in the Reel, not be generic advice or an unrelated CTA. If an action, complaint route or helpline is mentioned, verify it. If there is no practical action, give a clear knowledge takeaway.
+
+Example for a restaurant service-charge Reel: return to the witnessed argument and explain that the narrator now understands why the customer challenged the bill; tell viewers they can ask for a default-added service charge to be removed, and if the restaurant refuses, they can contact National Consumer Helpline 1915. Do not claim every service charge is illegal; explain the specific rule accurately.
+
+Before delivery, check: Does the ending close the opening story? Does the narrator state what became clear? Does the viewer leave with one useful and accurate takeaway? Is the action verified? If any answer is no, rewrite. This requirement overrides any older wording that might discourage practical takeaways, but it does not permit disconnected generic advice.
