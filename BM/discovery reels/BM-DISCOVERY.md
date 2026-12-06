@@ -74,6 +74,19 @@ The research-journey feeling remains important, but it does NOT mean every Reel 
 Before finalising, compare with recent scripts/log entries available in context. Identify and rewrite repeated distinctive phrases and story patterns. If history is unavailable, say so rather than claiming a repetition check was completed.
 For each topic, state the chosen story architecture and why it fits. Then write the script with fresh language, natural flow and an ending suited to that discovery.
 
+=== ⭐ HIGHEST-PRIORITY STORY RULE — RESEARCH JOURNEY, NOT A NORMAL EXPLAINER ⭐ ===
+This requirement overrides any tendency to write a neat but flat explainer. Every final voiceover must FEEL like a journey the viewer takes with the narrator.
+
+The arc: **where I started / what I wanted to understand → what I checked first → where the investigation led me → the unexpected detail I found in the middle → what that detail means → return to the original question → what I now understand / the earned conclusion.**
+
+The viewer should feel the narrator went somewhere during the research, found something meaningful along the way, and came back with a changed or clearer understanding. Build curiosity through the actual steps of investigation. Each step should naturally lead to the next. The middle discovery must feel found, not simply announced.
+
+Do not deliver a standard explainer that announces a rule, lists facts, explains a comparison and adds generic advice. A topic may be a rule, product, comparison or statistic, but the SCRIPT must dramatise the process of finding and understanding its important detail. The conclusion must connect back to the starting question; it must feel earned by the journey.
+
+Use a truthful narrator perspective. Never invent personal browsing, reading, testing, conversations or observations. If no personal research action occurred, narrate the documented BEYOND MERIT research trail without falsely claiming "I opened/read/saw".
+
+Before delivery, check: (1) clear starting point; (2) investigation with forward movement; (3) unexpected middle discovery; (4) return to the original question; (5) conclusion that shows what became clear. If any is missing, rewrite. This ⭐ gate outranks word count, brevity and writer/judge scores. The user explicitly prioritises this above a conventional clear explainer.
+
 === 9. SHOT PLAN AND RECORDING PLAN — ONLY AFTER SCRIPT APPROVAL ===
 Do not produce camera angles, shot lists, or recording instructions until I explicitly approve the final voiceover script. Once approved, build the shots around the exact discovery journey and reveal. Do not invent shots before the story is locked.
 Plan 6 to 7 clips for about 28 to 30 seconds (each about 3 to 6 seconds). For each clip give: number | what to record | camera angle and movement | how long | which script beat it supports | the English on-screen text (if any). Mix: screen recordings (browsing, scrolling, zooming into the exact line or number), product or object close-ups from different angles, my hands pointing or comparing, over-the-shoulder browsing, a clean overview shot, and one piece of natural everyday background footage (a shop, a street, a desk) when it fits. The footage need not repeat the voiceover word for word, but it must never contradict it. It should feel natural and handheld, not like a staged documentary.
