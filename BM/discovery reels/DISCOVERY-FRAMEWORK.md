@@ -117,6 +117,48 @@ A "real research journey" is a creative principle, not a mandatory first-person 
 After choosing the architecture, briefly state why it suits this topic. Then write the script in extra-simple everyday Telugu + English, with fresh wording. Preserve accuracy and one central discovery.
 
 
+## ⭐ HIGHLIGHTED — NON-NEGOTIABLE: THE REEL MUST FEEL LIKE A RESEARCH JOURNEY ⭐
+
+**This is the most important storytelling requirement. Do not downgrade it to a normal explainer.**
+
+The viewer must feel that the narrator started with one genuine question, clue, headline, object or problem; began checking it; followed an interesting trail; found an unexpected detail somewhere along the way; understood what that detail actually means; and then came back to the original question with a clearer conclusion.
+
+The emotional and logical movement should feel like:
+**I noticed / wanted to understand something → I started checking → one thing led me somewhere unexpected → I found the important detail → I connected it back to the original question → now I understand what it really means.**
+
+This is a STORY ARC, not a checklist to recite aloud. Build the journey naturally for the specific subject:
+1. **Departure:** What first caught the narrator's attention? Establish the original question or reason for looking.
+2. **Investigation:** What did the narrator check first? Let the viewer travel through the research with them. Each step should create the reason for the next step.
+3. **Detour / discovery:** What unexpected detail, contradiction, distinction or clue did the research uncover? This is the meaningful "I went looking for X, but found Y" moment.
+4. **Understanding:** Explain how the new detail changes or completes the picture. Do not dump the answer before the viewer has travelled the path.
+5. **Return:** Come back to the original question or starting point. Show what the narrator now understands that they did not understand at the beginning.
+6. **Conclusion:** End with the insight, implication or useful thing the viewer can now see differently.
+
+**The return to the starting point is essential.** The ending should feel earned because of the journey, not like a generic advice line added after an explanation.
+
+Do NOT write a script that simply:
+- announces a new rule;
+- lists facts in order;
+- explains two options directly;
+- gives the discovery immediately and then paraphrases it;
+- ends with a generic "check your policy" instruction.
+
+A comparison, rule change, product fact or statistic can still be the subject, but it must be discovered through a narrative path. Even a 30-second Reel needs movement: starting question, investigation, unexpected finding, return and conclusion.
+
+Use first person only for research actions that genuinely happened or can truthfully be filmed/performed. Never fabricate personal browsing, reading, testing, conversations or observations. If the narrator did not personally perform the research, frame the journey truthfully as the BEYOND MERIT research process or follow the evidence trail without pretending.
+
+**Mandatory script test before delivery:**
+- Can the viewer identify where the journey started?
+- Can they feel the narrator moving through the investigation rather than receiving a lecture?
+- Is there a genuine middle discovery or detour?
+- Does the narrator return to the original question near the end?
+- Does the conclusion show what became clear because of that journey?
+- If we remove the story framing, does the script collapse into a plain explainer? If not, rewrite it with stronger narrative movement.
+
+If any answer is no, the script is NOT READY. Do not let the ten-writer scorecard, word count or short duration override this requirement. Mark this rule with a visible ⭐ in every internal script checklist and treat it as the highest-priority creative gate.
+
+---
+
 ## 5C. Permanent topic history and duplicate prevention — mandatory
 The canonical topic history is `BM/discovery reels/DISCOVERY-LOG.md` on the main branch.
 - Read the complete current log before every daily run, shortlist, seed check, script-writing/revision task, or topic selection. Do not rely on chat memory or the automation's prior output.
