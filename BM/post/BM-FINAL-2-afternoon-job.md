@@ -1,3 +1,37 @@
+=== CANONICAL PATH + HISTORY-EXHAUSTION RECOVERY OVERRIDE — 2026-12-06 ===
+This block supersedes every older repository path or chat-history assumption in this file and in any automation prompt.
+
+1. CANONICAL SOURCE PATHS (branch main only):
+   - Job instructions: BM/post/BM-FINAL-2-afternoon-job.md
+   - Live state: BM/post/rotation-state.json
+   - Exact approved logo PNG: BM/post/IMG_20261203_175755.png
+   - Repository: Gdsk-Sravan/tpd-auto-publisher
+   Older references in this document to beyond-merit/ or other legacy folders are historical references only. NEVER fetch those legacy paths when reading the live job or state.
+
+2. PRE-RUN READ AND PATH RECOVERY:
+   - Fetch the three canonical paths above from main. For the PNG, request base64/binary-safe retrieval; never decode it as UTF-8 text or treat a Base64 string as a local image.
+   - If a canonical read returns 404, verify repository spelling, branch main, and exact case-sensitive path, then retry that same canonical path once.
+   - Do not fall back to an old path, cached chat summary, prior conversation, or guessed state. If the canonical source still cannot be read, stop before research/rendering; report exactly which path failed. Do not consume a category or modify rotation-state.json.
+   - A 404 on a legacy path is not evidence that the repository is inaccessible when the canonical BM/post paths work.
+
+3. CHAT / CONTEXT HISTORY EXHAUSTION:
+   - Every run is self-contained. GitHub main is the source of truth; the prior chat transcript is not required.
+   - If prior chat history is unavailable, too long, truncated, or reports that its history/context limit has been reached, restart from the three canonical GitHub files. Read the full instruction file in sequential, non-overlapping chunks if needed; do not rely on a truncated fetch or a previous assistant summary.
+   - Rebuild only the minimal working context needed: live next_category_to_select, generated_subjects/cooldowns, last_attempt, recent_logs, and the relevant category guide/fallback chains. Never print or paste the entire instruction file into the user-facing result.
+   - If the state file itself is truncated or invalid JSON, retry the canonical fetch once. If still invalid, stop safely without guessing or writing state.
+
+4. EVIDENCE / CHART-HISTORY FALLBACK:
+   - If a historical chart, review-history series, price-history series, or other time-series source is unavailable, expired, empty, or blocked, do not show an empty chart and do not claim a trend.
+   - Retry the same source once using a different route/query. Then use the next evidence level explicitly allowed by the relevant C1/C2/C3/category fallback chain (for example: current dated snapshot, official/provider record, regulator/sector series, independent test, or HOW IT WORKS IN NUMBERS as prescribed).
+   - Label the actual fallback and its period/denominator. Never fabricate missing historical points, interpolate unsupported values, or turn a one-day snapshot into a historical trend.
+   - If no valid fallback remains, change to another cooldown-eligible subject in the SAME locked category. Try at least three eligible subjects as already required. If the category still cannot meet mandatory evidence gates, stop with a concise blocker report; do not silently skip the category.
+
+5. OUTPUT / DELIVERY RECOVERY:
+   - A run blocked before image generation must return a useful concise failure report: failed step, exact error/path/source, retries attempted, fallback level reached, whether rotation was consumed (NO), and next category from the freshly read state.
+   - Never return a blank result merely because history/context is unavailable. Never fabricate a poster, chart, research, QA, attachment, or state write.
+   - Preserve all existing design, research, logo, watermark, nine-panel, and rotation requirements. This override changes recovery and source routing only.
+=== END CANONICAL PATH + HISTORY-EXHAUSTION RECOVERY OVERRIDE ===
+
 === FINAL RENDER-FAILURE AND LOGO PRIORITY OVERRIDE — 2026-12-05 ===
 This block is the highest-priority execution rule for every manual and scheduled afternoon run. It resolves the conflicting legacy fallback and watermark instructions below. It changes execution/failure handling only; it does not change the approved poster design.
 
