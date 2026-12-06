@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "last_category_number": 16,
-  "last_category_name": "Apps, Digital Payments & Online Platforms",
+  "last_category_number": 17,
+  "last_category_name": "Telecom, Internet & Utilities",
   "last_selected_date": "2026-12-06",
-  "last_subject": "UPI Lite balance is a virtual on-device balance while actual funds are held and maintained by the issuing bank",
-  "last_trend_trigger": "Prior pilot topic; next production run must scout current trends afresh",
-  "last_score": 90,
-  "next_category_number": 17,
+  "last_subject": "TRAI mobile network outage relief: the district-level condition matters",
+  "last_trend_trigger": "TRAI QoS Amendment Regulations 2026 notified 30 Nov; official release 1 Dec; coverage 1-3 Dec",
+  "last_score": 93,
+  "next_category_number": 18,
   "category_sequence": [
     "Banking & Credit",
     "Insurance",
@@ -31,5 +31,5 @@
     "Public Services, Entitlements & Citizen Benefits",
     "Consumer Safety, Scams & Rights"
   ],
-  "rotation_rule": "Use next_category_number as the only live pointer. Advance only after a topic passes all gates and the package is prepared; do not infer from historical pilot log entries."
+  "rotation_rule": "Use next_category_number as the only live pointer. Advance only after a topic passes all gates and the complete package is prepared; historical pilot entries remain for duplicate prevention and do not override this pointer."
 }
