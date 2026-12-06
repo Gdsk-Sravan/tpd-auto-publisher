@@ -39,8 +39,9 @@ Every time the user says to run, trigger, continue or execute the Reel job, firs
 
 ### Additional mandatory read manifest — Reel conversion
 If and only if the user has explicitly approved the poster and asks to create/continue Reel conversion, also read the complete current:
-13. `reel try/scroll-reel-production.md`
-14. Re-read `reel try/template-spec.md` and `reel try/v3.1-quality-assurance.md` immediately before rendering the video.
+1. `reel try/scroll-reel-production.md` — complete scrolling timeline, encoding and coverage rules.
+2. Re-read `reel try/template-spec.md` immediately before rendering.
+3. Re-read `reel try/v3.1-quality-assurance.md` immediately before rendering.
 
 ### Rotation and state
 Inspect the live `reel try/` root and check whether `reel try/rotation-state.json` actually exists on the current branch. Also inspect any separate state/history files referenced by the current prompt or README. If a relevant state file exists, read it completely and follow it. If it is absent or unreadable, report that fact; do not fabricate state, assume a next category, consume a category or silently use another job's rotation. A standalone user-selected test topic may proceed without claiming a rotation turn. Never read or write `beyond-merit/rotation-state.json` for Reel Try.
