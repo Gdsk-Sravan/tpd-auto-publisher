@@ -174,3 +174,41 @@ Reject and rewrite the package if:
 - Ending lacks a specific action to prevent recurrence, reduce risk or protect oneself.
 - Any clip requires another person, another camera/phone, external mic, lighting, props, printed material or external location.
 - The clip plan does not clearly explain how one person can record every shot alone in the room with one phone, one stand, one laptop and a table.
+
+
+## 16. USER CLARIFICATION — INCIDENT-LED, MONEY-FIRST STORY ENGINE (2026-12-06)
+
+This section is mandatory and has priority over generic conversation/composite-scene wording in earlier sections.
+
+### A. Start from a specific observed problem, not a broad topic
+- Open in first person with a concrete, everyday incident/observation tied to the selected topic. The strongest pattern is: “నా friend [network/service/product] వాడుతున్నప్పుడు [specific area/situation]లో [specific problem] face అవుతున్నాడు/అవుతోంది. అది చూసి నాకు ఒక doubt వచ్చింది…” Adapt the incident to the topic: friend/relative experience, something the narrator noticed people facing, a conversation, or a personally encountered issue.
+- Name a specific brand/provider/location only when grounded in a real supplied incident or reliable source. If no real incident was supplied, use a non-specific but natural observation (“నా చుట్టూ కొంతమంది ఇదే problem face అవడం గమనించాను…”) without inventing a named friend, exact area, quote, transaction or autobiographical fact. Never use “ఊహించండి”, “imagine”, “suppose”, “let's assume”, “common conversationలో” or an artificial family dialogue.
+- The incident must immediately create a practical question: “దీనివల్ల అతనికి డబ్బు నష్టం అవుతోందా?”, “దీనికి compensation/refund/discount/benefit ఏమైనా ఉందా?”, “ఈ charge avoid చేయచ్చా?”, “ఏ rule వల్ల money save అవుతుంది?” Choose the relevant money/consumer consequence for the topic.
+
+### B. Middle = escalating investigation, with multiple connected research stops
+- Narrate the investigation chronologically in first person. Say what question triggered the search, what exact official website/document was opened first, what it revealed, and what doubt remained.
+- Let the first finding create a second question. Then search a related official rule, original notification, FAQ, court/regulator order, eligibility clause, older-vs-newer draft, comparable incident, enforcement case, or another credible source. Use at least two meaningful research stops; use more when they add real value and still fit the time limit.
+- Where useful, examine a similar incident/case or compare the draft rule with the final rule. Explain what the comparison revealed and why it matters to the opening person's situation.
+- The voiceover must tell this story. Do not merely list “I checked TRAI, then a PDF”; explain the question, discovery, remaining uncertainty and reason for the next search. Do not invent research actions or cases.
+
+### C. Ending = return to incident + money-focused takeaway
+- Return explicitly to the opening friend/person/observation and answer the original question using the evidence.
+- Make the financial/consumer value clear wherever the topic genuinely has one: money saved, refund or rebate recoverable, unnecessary charge avoided, benefit claimed, penalty avoided, loss prevented, better value obtained, or a costly mistake avoided. Do not force money into topics where it is not relevant; explain the closest tangible consumer benefit instead.
+- End with a concrete next step: what the narrator/person should check, document, compare, ask for, switch off, claim, complain about or do before paying. Explain how to avoid the same loss in future. Avoid vague “be aware” endings.
+
+### D. Strict duration and word budget
+- Complete spoken voiceover must be 40–50 seconds, never above 50 seconds. Target 42–47 seconds and roughly 95–115 Telugu-English spoken words, adjusting for actual speaking pace.
+- Keep the structure compact: incident + money question (6–9s); first research finding (8–10s); follow-up research / related evidence (12–16s); return + money-saving action (10–13s).
+- Do not add a second long explanation, repeated facts or a lengthy disclaimer. Put supporting detail in on-screen evidence/description, not extra narration.
+- If the story cannot fit accurately in 50 seconds, narrow the discovery; do not speed-read or exceed the limit.
+
+### E. Non-negotiable script acceptance test
+A script passes only if all are true:
+1. First-person specific incident/observation opens it and naturally motivates the research.
+2. The question is tied to a tangible consumer/money consequence.
+3. The middle narrates at least two connected research steps and a new question arising between them.
+4. A similar case/comparison is included when it adds evidence and can fit without clutter.
+5. The ending returns to the original incident and states how to save money, claim a benefit, avoid a loss or take a concrete protective step.
+6. Voiceover duration is 40–50 seconds maximum.
+7. Clip plan uses only the confirmed solo setup: one mobile, one stand, one laptop, one table, one room; creator alone. Only direct-to-camera, genuine laptop/mobile screen recording, desk shot with same phone, or simple editing graphics.
+8. No hypothetical “imagine/suppose” opening, invented named friend/area/quote, family role-play, second person, extra equipment, props or external location.
