@@ -180,3 +180,16 @@ Apply the approved additions in `v3.1-research-evidence.md` and `v3.1-content-in
 10. Carry the expanded checks into the existing QA process.
 
 These gates do not change the existing poster dimensions, story-beat flexibility, composition, layout, typography, visual benchmark, poster approval stage, Reel conversion, output formats or delivery sequence.
+
+
+## 2026-12-06 — Picture-led poster and Reel standard
+
+The user wants the poster and scrolling Reel to retain viewers through relevant pictures and visual storytelling rather than text-heavy screens.
+
+- Apply the picture-led retention standard in `photo-first-visual-standard.md` and asset rules in `v3.1-asset-and-photography.md`.
+- Give every beat a meaningful visual anchor. Do not leave text-only areas as a fallback.
+- Use distinct relevant photographs, illustrative scenes, visual metaphors and meaningful diagrams; never repeat one generic image as filler.
+- Plan visual motion at the asset/beat level: clock hands, timeline markers, money flows, document reveals, photo parallax and camera movement.
+- Charts are optional and only used when they improve understanding.
+- Inspect each 1080 × 1920 viewport for a visual focal point; extended text-dominant stretches fail.
+- Preserve the locked brand identity, canvas, typography, category colours, continuous composition and all factual/brand gates.
