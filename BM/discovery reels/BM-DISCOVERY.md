@@ -35,14 +35,11 @@ When the user says “run”, “run now”, “trigger”, “trigger now”, �
 - Never fabricate source checks, quotes, numbers, documents, screenshots, personal experiences or customer stories.
 - Explain what people commonly miss, why it matters, who is affected, the misconception/limitation and a verified practical action.
 
-## STORY AND SCRIPT
-- The research journey itself is the story: current trigger → hidden question → first source → remaining question → next source/corroboration → surprising discovery → practical viewer takeaway.
-- No personal incident is required. Never invent first-person experiences, dialogue, a customer scene or a personal purchase/complaint.
-- Choose a story architecture appropriate to the selected subject; vary hook, reveal timing, transitions and ending across runs. Do not reuse stock phrases or force a template.
-- Voiceover must be natural, very simple spoken Telugu mixed with familiar everyday English. No difficult literary Telugu or unexplained technical words.
-- One central discovery. Target 35–45 seconds, natural pacing, no rushed narration.
-- Explain the real customer consequence and one specific thing the viewer should check, ask, remember or do.
+## MANDATORY CONVERSATION-TO-RESEARCH STORY
+Open with a believable everyday conversational scene (for example, a brother/friend discussion, a familiar claim, or a confusing app/bill situation). If no real incident was supplied, construct a clearly illustrative/composite scene; never claim it truly happened to the creator or invent real dialogue as evidence. Use natural Telugu framing such as “ఒక common conversationలో…” or an equivalent topic-specific phrase.
 
+Follow the exact connected arc: everyday trigger and specific claim/doubt → narrator's curiosity → first official source actually inspected → a new question raised by that source → second related source/document actually inspected → return explicitly to the opening claim/situation → reveal the lesser-known discovery and one practical viewer action. The research trail must be the plot, not a list of facts. Source 2 must answer the question raised by source 1. Narrate only research checks genuinely completed. Never use a generic news bulletin or “Did you know?” opening.
+ 
 ## COMPLETE DELIVERABLE — REQUIRED IN THE SAME RUN
 1. **Topic and trend proof:** category, rotation position, trend trigger, dates, evidence and why it matters now.
 2. **Candidate shortlist:** five candidates, weighted scores and concise rejection reasons.
