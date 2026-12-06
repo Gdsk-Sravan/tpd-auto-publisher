@@ -8,7 +8,7 @@ Repository: `Gdsk-Sravan/tpd-auto-publisher`
 Branch: `main`
 Workspace: `reel try/`
 
-Fetch and read the COMPLETE current contents of every file below before making design or content decisions. Do not rely on memory, previous chat summaries, cached excerpts, file names alone or an earlier version. Do not skip a file because another file appears to repeat it.
+Every time the user says to run, trigger, continue or execute the Reel job, first enter `reel try/` and perform this read-and-plan phase. Do not start research, image generation, coding, poster composition or video rendering until it is complete. GitHub on `main` is the live source of truth. Fetch and read the COMPLETE current contents of every mandatory file below, then inspect the workspace directories to identify every additional file relevant to the selected category, subject, existing draft, assets or state. Read those relevant files in full too. Decide relevance from actual contents and the current task, not from filenames alone. Do not rely on memory, previous chat summaries, cached excerpts or an earlier version. Do not skip a relevant file because another file appears to repeat it.
 
 ### Mandatory read manifest — poster creation/rebuild/review
 1. `reel try/README.md` — workspace scope, authority and protection.
@@ -23,8 +23,19 @@ Fetch and read the COMPLETE current contents of every file below before making d
 10. `reel try/v3.1-research-evidence.md` — source quality, claim ledger and calculations.
 11. `reel try/v3.1-quality-assurance.md` — mandatory hard gates, including Anti-Slide-Deck Composition Gate.
 12. `reel try/v3.1-beyond-merit-analysis-endcap.md` — mandatory recurring final analysis and retention framework.
-13. `reel try/V3.1-PRODUCTION-PLAYBOOK.md` — repeatable production method, asset handling, programmatic typesetting, rebuild discipline and current iteration lessons.
-14. Any applicable subject blueprint or research file in `reel try/posters/` or `reel try/research/`, only as topic-specific context; it cannot override current global standards.
+13. `reel try/V3.1-LOCKED-POSTER-BENCHMARK.md` — locked visual benchmark; mandatory for every poster run, rebuild, review and Reel conversion.
+14. `reel try/V3.1-PRODUCTION-PLAYBOOK.md` — repeatable production method, asset handling, programmatic typesetting, rebuild discipline and current iteration lessons.
+15. Any applicable subject blueprint or research file in `reel try/posters/` or `reel try/research/`.
+16. Any existing poster master/preview, visual reference, source record, claim ledger, asset inventory or run log that relates to the current subject or iteration. Inspect actual directory contents and read relevant text files; inspect relevant image/video assets rather than guessing from filenames. These materials provide context but cannot override current global standards.
+
+### Task classification and relevance discovery — mandatory on every run
+- First classify the request: (A) new poster/test, (B) continue or improve an existing poster, (C) review/QA, or (D) convert an explicitly approved poster into a Reel. If the user says “run Reel job” without specifying a subject, inspect the Reel Try rotation state and applicable subject history before selecting the next subject.
+- Read the entire mandatory poster manifest for every run, including when continuing an existing draft. Then inspect `reel try/posters/`, `reel try/research/`, and any other relevant workspace directories on the live branch. Discover files by listing the actual GitHub directory contents; do not assume files exist or do not exist based on memory.
+- Determine which additional files are relevant: the current topic's blueprint, claim ledger, source research, previous master/preview, design notes, asset notes, prior QA and any current state. Read all relevant text files completely. Open and inspect relevant image references and generated assets. Record a run checklist of mandatory files, relevant files, and any unavailable items.
+- For a new category/subject, inspect the category registry and rotation history, then choose a subject only after understanding applicable category requirements and cooldowns. Never invent a rotation state.
+- If the task is to continue a poster, locate and inspect the latest actual master and preview in `reel try/`; continue from the best verified artifact, not an assumed local path or a previous chat description. Preserve known-good work and improve it incrementally unless a structural rebuild is necessary.
+- If any mandatory or materially relevant file cannot be read/inspected, stop before production and report the exact path and blocker. Do not silently proceed with partial instructions.
+- Only after the read checklist is complete should research/design/rendering begin.
 
 ### Additional mandatory read manifest — Reel conversion
 If and only if the user has explicitly approved the poster and asks to create/continue Reel conversion, also read the complete current:
@@ -32,11 +43,11 @@ If and only if the user has explicitly approved the poster and asks to create/co
 14. Re-read `reel try/template-spec.md` and `reel try/v3.1-quality-assurance.md` immediately before rendering the video.
 
 ### Rotation and state
-Check whether `reel try/rotation-state.json` actually exists on the current branch. If it exists, read it completely and follow it. If it is absent or unreadable, report that fact; do not fabricate state, assume a next category, consume a category or silently use another job's rotation. A standalone user-selected test topic may proceed without claiming a rotation turn. Never read or write `beyond-merit/rotation-state.json` for Reel Try.
+Inspect the live `reel try/` root and check whether `reel try/rotation-state.json` actually exists on the current branch. Also inspect any separate state/history files referenced by the current prompt or README. If a relevant state file exists, read it completely and follow it. If it is absent or unreadable, report that fact; do not fabricate state, assume a next category, consume a category or silently use another job's rotation. A standalone user-selected test topic may proceed without claiming a rotation turn. Never read or write `beyond-merit/rotation-state.json` for Reel Try.
 
 ### Fail-closed reading protocol
-- Read each required file in full, not just README, selected excerpts or the first few lines.
-- Record a private checklist of each path and whether the full current content was successfully retrieved.
+- Read each required and materially relevant file in full, not just README, selected excerpts or the first few lines. The locked benchmark is mandatory and must be included in the poster manifest.
+- Record a run checklist of each mandatory and relevant path, whether its full current content was successfully retrieved, and which assets were visually inspected. Summarise the completed read checklist to the user before reporting production results.
 - If any mandatory file cannot be fetched, stop before design and report the exact missing/unreadable path. Do not claim all instructions were read.
 - Resolve conflicts using README's authority order and each file's stated scope. Current V3.1 rules override historical/legacy material.
 - Before rendering, re-check the manifest against the live GitHub branch so a changed rule is not missed.
