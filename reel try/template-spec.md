@@ -193,3 +193,29 @@ The user wants the poster and scrolling Reel to retain viewers through relevant 
 - Charts are optional and only used when they improve understanding.
 - Inspect each 1080 × 1920 viewport for a visual focal point; extended text-dominant stretches fail.
 - Preserve the locked brand identity, canvas, typography, category colours, continuous composition and all factual/brand gates.
+
+## 2026-12-06 — Approved hybrid visual and complete end-to-end workflow
+
+This section supersedes any conflicting per-run poster-approval instructions or flat-scroll-only descriptions above. It does not alter poster dimensions, the continuous composition, typography, colour registry, locked benchmark, research standards or brand assets.
+
+### Visual production
+1. Lock research, central discovery, claim ledger and audience question.
+2. Create a beat-by-beat hybrid visual storyboard and asset inventory before image generation.
+3. Use realistic photography for human/product/place context; 3D/illustrations for abstract mechanisms; charts/timelines only when they genuinely explain verified information.
+4. Generate/source individual assets, not a preassembled collage. Maintain style consistency and record each asset's editorial purpose, evidence boundary, crop and planned motion.
+5. Ensure every beat and every 1080×1920 viewport has a meaningful visual focal point. Text-only beats and extended text-dominant stretches fail.
+6. Integrate assets into the existing continuous V3.1 poster composition without changing canvas, typography, colour, layout or benchmark.
+
+### Automatic Reel production
+After the poster is generated and passes every factual, source, logo/brand, canvas, typography, Anti-Slide-Deck, visual-density and asset QA gate, automatically proceed to create the Reel; no separate per-run poster approval is required. Keep the exact poster as the continuous scroll base and add separate asset/object motion layers wherever safe. Use the layered motion rules in scroll-reel-production.md. The Reel remains silent; deliver Telugu script only.
+
+### Complete deliverables
+- Poster master PNG and matching preview JPG.
+- Separate 1080×1920 cover PNG.
+- Finished silent scrolling/layered Reel MP4.
+- Timestamped Telugu-script voiceover and English meaning for each beat.
+- English Instagram caption and one-sentence alt text.
+- Research source register, claim ledger, visual asset inventory and QA/build log.
+- Clearly report any deliverable that could not be produced. Never claim unverified exports or uploads.
+
+Explicit poster-only/review-only requests override automatic Reel handoff. Never publish or schedule.
