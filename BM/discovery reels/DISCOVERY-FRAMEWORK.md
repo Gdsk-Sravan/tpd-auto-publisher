@@ -116,6 +116,18 @@ A "real research journey" is a creative principle, not a mandatory first-person 
 
 After choosing the architecture, briefly state why it suits this topic. Then write the script in extra-simple everyday Telugu + English, with fresh wording. Preserve accuracy and one central discovery.
 
+
+## 5C. Permanent topic history and duplicate prevention — mandatory
+The canonical topic history is `BM/discovery reels/DISCOVERY-LOG.md` on the main branch.
+- Read the complete current log before every daily run, shortlist, seed check, script-writing/revision task, or topic selection. Do not rely on chat memory or the automation's prior output.
+- Check exact subjects AND semantic duplicates: synonyms, alternate names, same product/entity, same underlying mechanism, and the same discovery angle. Never repeat an exact subject. Avoid substantially similar topics/angles for at least 90 days. A later revisit requires genuinely new evidence, a new rule/event, or a clearly distinct discovery; explain the difference.
+- Check the last five log entries for opening, discovery format, story architecture, narrator stance, reveal timing, distinctive transitions and ending style. Vary them.
+- When a topic is selected and its script is delivered, append its log entry to the top of the history in the same run, even if the script is awaiting approval. This is a PROPOSED reservation to prevent the next run from selecting it again. Do not log weak/rejected candidates or a no-strong-discovery day.
+- Use the exact entry format in the log file. Include date, category, exact subject, discovery angle, search terms/entities, discovery format, story architecture, opening style, narrator stance/reveal/ending, status and sources.
+- Status lifecycle: PROPOSED — SCRIPT AWAITING APPROVAL; APPROVED — SCRIPT; FILMED — USER CONFIRMED; PUBLISHED — USER CONFIRMED; REJECTED — USER REJECTED. Update the existing entry when the user confirms a status change; never infer approval, filming or publication.
+- The log is append-only for topic history. Preserve old entries. Do not delete history to make a topic eligible.
+- If the log cannot be read or the GitHub update fails, clearly disclose that duplicate protection/logging was not completed. Never claim it was saved. Do not silently proceed as though the history check passed.
+
 ## 6. Ten-writer competition
 For each selected discovery, create ten genuinely different complete scripts using ten distinct creative mindsets:
 1. Real-life storyteller
