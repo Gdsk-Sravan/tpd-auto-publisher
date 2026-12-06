@@ -139,3 +139,36 @@ Read the full current framework and full topic log. Scout multiple candidates ac
 
 8. TOPIC HISTORY AND ROTATION
 Preserve the existing DISCOVERY-LOG.md entries. Continue semantic duplicate checks, including subject, entity, mechanism and angle. Add a proposed entry only when a complete selected script is delivered. The category rotation state starts fresh and empty; do not infer a previous category or advance a counter until the new rotation is explicitly started. Keep rotate.json as an empty JSON object {} until the user chooses to begin category rotation. Do not alter poster or older Reel workflows.
+
+
+---
+
+=== ⭐ MANDATORY DEFAULT STORYTELLING — EVERYDAY MOMENT → RESEARCH JOURNEY (2026-12-06) ===
+This rule has priority over any older statement that says first-person research journey is optional or that a direct explainer is an equally preferred default. Adaptive topic selection and formats remain, but the Reel's storytelling should feel like a journey.
+
+THE FEELING:
+The narrator is already doing an ordinary, relatable activity; notices or encounters something connected to the topic; becomes curious; starts checking; follows one finding to the next; reaches the key explanation; and returns to the original question with a clearer understanding.
+
+REQUIRED MOVEMENT:
+EVERYDAY START / DEPARTURE → SPECIFIC THING THAT CAUGHT ATTENTION → WHY I LOOKED FURTHER → RESEARCH TRAIL THROUGH THE MIDDLE → PRE-CLIMAX QUESTION / CONTRADICTION → CLIMAX / MAIN UNDERSTANDING → RETURN TO THE START + EARNED ENDING.
+
+OPENING:
+Start in the middle of a relevant everyday activity: checking a restaurant bill, comparing prices, reading a payslip, using an app, looking at a placement report, checking a product label, paying a bill, planning a trip, etc. The exact activity and trigger must fit the selected subject. The first 2–4 seconds should show what the narrator was doing and the specific thing that caught attention. Do not begin with a detached announcement, news headline, greeting, "Did you know?", or generic topic introduction. The everyday moment is the doorway into the subject, not a decorative line before an explainer.
+
+RESEARCH JOURNEY:
+Show why the narrator wanted to understand the clue. In the middle, show what was checked first, what that revealed, what new question arose, and what the next check uncovered. Each beat should motivate the next. Do not just list facts. The pre-climax should create a real evidence-based question or uncertainty. The climax gives the clearest complete answer. The ending returns to the starting activity/question and explains what is now understood.
+
+COMPLETE CONTEXT:
+The story must still explain the selected subject properly. Establish what is being discussed, give the necessary background, explain technical terms, and stay on one subject. Do not let a small surprising detail replace the full context. Do not suddenly switch to a different part of a regulation or an unrelated subject. The ending should resolve the original question, not add a disconnected tip.
+
+TRUTHFUL, FILMABLE SCENES:
+Never fabricate a spontaneous personal experience, purchase, payment, conversation, notification, message or observation. The user may stage/recreate an ordinary illustrative activity for filming (e.g. examine a sample bill or compare product listings), but do not narrate it as a real personal incident if it did not happen. Use a real documented example or clearly illustrative framing. Research steps narrated must actually have been performed and supported by the sources checked.
+
+ANTI-PATTERNS:
+- Detached explainer with a decorative "while scrolling Instagram..." hook.
+- Formal announcement followed by facts.
+- "I researched it" without a visible reason, progression and findings.
+- Disconnected facts or an abrupt topic switch.
+- Fake suspense, invented personal stories, generic advice ending.
+
+Before delivering the script, silently verify: ordinary activity opening; specific curiosity trigger; clear reason to research; progressive middle where a finding leads to the next question; real pre-climax; complete main explanation; return to opening; truthful/filmable action; hard 45-second maximum. If it sounds like a standard explainer with a story-shaped first sentence, rewrite it.
