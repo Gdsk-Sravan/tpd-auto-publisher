@@ -25,3 +25,14 @@ Poster height does not guarantee Reel duration. Calculate the scroll from the ac
 
 ## Approval gate
 Do not create the Reel until the user explicitly approves the poster. After approval, use that exact poster as the source; do not redesign it into unrelated slides.
+
+
+## 2026-12-06 — Automatic poster-to-Reel handoff
+
+The user has removed the recurring per-run poster approval prompt. For routine Reel Try production:
+- Once the poster master is generated, has the required dimensions (minimum 6000 px high; 6480 px default), and passes the complete factual, brand, typography, composition, picture-led coverage and technical QA gates, automatically continue to render the scrolling Reel.
+- Do not stop to ask for separate poster approval on each run.
+- The poster must still be inspected and must pass all hard gates. If a critical factual, rights/asset, logo/watermark, readability, composition or rendering gate fails, stop and report the exact blocker; never push a known-bad poster into a Reel.
+- The user may explicitly request poster-only or review-only, which overrides automatic handoff.
+- Preserve both deliverables: poster master/preview and finished scrolling MP4. State clearly which files were actually produced.
+- Do not publish or schedule Instagram content.
