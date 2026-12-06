@@ -550,3 +550,36 @@ Keep this ending short: usually 1–3 spoken sentences. Do not let the takeaway 
 - Does the ending remain concise and sound like the natural final step of the same story?
 
 If story closure or audience value is missing, the script is not ready. This rule overrides any earlier wording that could be read as discouraging a practical viewer takeaway. The takeaway is mandatory; generic or disconnected advice is not.
+
+
+## ⭐ HOME-ONLY VIDEO PRODUCTION STANDARD — MOBILE + LAPTOP ⭐
+
+Every Discovery Reel filming plan must be executable by one person at home, in one room, using only a mobile phone, laptop, desk, available documents/bills, and simple household props. Do not design a shot that depends on a restaurant, shop, office, court building, street, actor, customer/staff interaction, drone, location footage, or inaccessible real-world scene. Do not assume the user can obtain stock footage. No shot may depend on footage the user cannot realistically record or capture.
+
+### Allowed footage and capture methods
+1. **Mobile camera footage:** talking to camera; over-the-shoulder laptop use; hands typing/scrolling; close-ups of a bill, label, document, notebook, phone or everyday object; pointing/highlighting; placing documents beside the laptop; simple desk-level demonstrations.
+2. **Laptop screen recording:** actual search process; opening and scrolling official websites/PDFs; zooming into the exact relevant paragraph; comparing source documents; viewing a dated order/report; showing the evidence trail. Hide personal data, browser notifications and unrelated tabs.
+3. **Mobile screen recording:** actual official websites/apps, complaint portals, settings, product listings or other relevant interfaces. Capture only genuine screens and current flows; do not fake app screens or imply a complaint was submitted when it was not.
+4. **Physical evidence:** user's actual bill/document where available; otherwise a clearly labelled illustrative/sample bill or a recreated prop. Never present a sample as a real consumer invoice or as evidence in the case.
+5. **Simple original graphics:** numbers, dates, short quotations, arrows, flow diagrams, comparisons, highlighted words, source labels and concise takeaway cards. Use these to clarify evidence, not as a substitute for the story.
+6. **Voice and face:** the user can appear for the opening, transitions or ending, and record narration separately. Do not require face-to-camera if a desk/hand/voiceover approach works better.
+
+### Required shot-plan format
+For every script line or beat, specify:
+- **What the viewer hears** (the matching voiceover line or beat).
+- **What to film at home** (exact mobile-camera framing/action; or state that no camera shot is needed).
+- **What to screen-record** (exact laptop/mobile action, page/document and relevant passage; only when available and actually checked).
+- **On-screen text/graphic** (short and readable; include source/date for factual evidence).
+- **Transition** into the next beat.
+
+Provide practical setup notes: phone orientation (vertical 9:16), camera position, screen-recording needs, props/documents, privacy precautions, and editing order. The clip plan must be a realistic production checklist, not a mood board or list of aspirational scenes. Clearly distinguish footage the user records from source material captured as a screen recording and graphics created in editing.
+
+### Truth and evidence safeguards
+- A witnessed event may be narrated as witnessed, but do not ask the user to recreate it with actors or imply a staged reenactment is documentary footage. Instead, use a bill/document close-up, a simple text cue such as "ఆ రోజు జరిగిన argument", and the narrator's voice to refer to it.
+- If the user has a real bill, do not expose names, phone numbers, GSTIN, address, payment details, order IDs or other personal data. Blur/redact them before filming.
+- Use only official pages/documents and reliable reports actually checked. Show exact relevant passages, dates and source names. Do not fabricate a browser page, legal document, notification, receipt, fine notice or complaint confirmation.
+- Do not instruct the user to call a number merely as visual decoration. Verify the number and explain its purpose. A helpline is a route to register a grievance, not a guarantee of resolution.
+- If a shot requires unavailable footage, replace it with an achievable laptop screen recording, mobile close-up, physical document, narration-led shot or original graphic. Never leave an impossible shot in the plan.
+
+### Mandatory feasibility gate
+Before delivering any clip plan, verify every shot can be produced at home by this user alone with the stated equipment. Remove every location-dependent or actor-dependent shot. A successful plan must be filmable, evidence-led, privacy-safe and synchronized to the actual voiceover.
