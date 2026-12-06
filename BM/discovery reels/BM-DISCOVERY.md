@@ -172,3 +172,20 @@ ANTI-PATTERNS:
 - Fake suspense, invented personal stories, generic advice ending.
 
 Before delivering the script, silently verify: ordinary activity opening; specific curiosity trigger; clear reason to research; progressive middle where a finding leads to the next question; real pre-climax; complete main explanation; return to opening; truthful/filmable action; hard 45-second maximum. If it sounds like a standard explainer with a story-shaped first sentence, rewrite it.
+
+
+=== ⭐ PERSONAL EXPERIENCE → RESEARCH JOURNEY → RETURN — NON-NEGOTIABLE ⭐ ===
+The user's lived experience is the story. Do not replace it with a generic narrator inspecting an object or explaining a topic. Start from a truthful personal experience, a real event involving a friend/relative, something the narrator genuinely witnessed, or a real account they heard. Examples of possible openings (use only when true): "నాకు ఇలా జరిగింది...", "నా friendకి ఇలా జరిగింది...", "మా relative ఈ విషయం చెప్పాడు...", "ఒకసారి ఒక customer దీనిపై argue చేయడం చూశాను...", "ఒక bill/report చూస్తున్నప్పుడు ఈ detail కనిపించింది...".
+
+Do not invent which of these happened. If the user has not supplied the actual experience and the choice materially affects the story, ask one short clarification. If the user has supplied the experience, use it directly and keep the narration in that first-person point of view. A staged scene is only an illustration; never narrate it as a real personal incident.
+
+Required story arc:
+REAL PERSONAL EXPERIENCE / WITNESSED EVENT → WHAT CAUGHT MY ATTENTION → MY QUESTION / WHY I WANTED TO KNOW → I STARTED RESEARCHING → ONE FINDING LED TO THE NEXT → THE ACTUAL RULE / THEORY IN SIMPLE WORDS → WHAT WAS NOT FOLLOWED AND WHY THE PENALTY / CONSEQUENCE FOLLOWED → RETURN TO THE ORIGINAL EXPERIENCE → WHAT I NOW UNDERSTAND.
+
+The script must teach the underlying rule, policy, principle, mechanism or theory whenever that is necessary to understand the incident. Never report a fine or consequence without clearly explaining: (1) what the authority's rule required, (2) what the person/company did or failed to do, and (3) why that led to the consequence. Keep this explanation short, simple and directly connected to the story.
+
+Opening and ending are equally important. The ending must return to the exact experience/person/event/question from the opening and show what the narrator understands now. Do not tack on generic advice or a CTA instead of closing the story. The middle must feel like an investigation, not a list of dates or facts. Each discovery should create the reason for the next research step.
+
+Video editing must follow the same personal journey. Start with the actual/recreated experience; then show the narrator checking sources, finding the official rule, checking the case/order, understanding the violation and consequence, and finally return visually to the opening object/event. No unrelated stock footage, slide-deck treatment or disconnected B-roll. Keep recreated footage honest and clearly illustrative.
+
+Before delivery, confirm the opening experience is truthful, the narrator's reason for researching is clear, the research path progresses, the rule/theory is explained, the violation is connected to the consequence, and the ending closes the opening loop. This rule overrides generic everyday activity hooks and conventional explainers.
