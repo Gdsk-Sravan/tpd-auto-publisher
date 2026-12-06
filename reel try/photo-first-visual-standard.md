@@ -98,3 +98,17 @@ A poster fails if it looks like slides, repeats the same visual pattern without 
 - Motion should be planned from the visual assets: animated clock hands, moving timeline markers, coins flowing, document reveals, highlights, photo parallax, camera push-ins and meaningful transitions. Motion must explain or focus attention, not merely add random movement.
 - Before export, create a beat-by-beat visual coverage map with asset, purpose, crop, motion and evidence boundary. Rework any beat that depends mainly on reading.
 - No arbitrary photo quota: the subject determines the assets. However, every beat and every Reel viewport must offer a reason to look, not just words to read.
+
+## 2026-12-06 — Hybrid picture-led visual storytelling (approved)
+
+The approved approach is **hybrid**: realistic, rights-safe photography + custom 3D/illustrative visual metaphors + purposeful diagrams/data visuals. The existing V3.1 canvas, composition, type, colour, brand and continuous editorial layout remain locked.
+
+- Every story beat must have a meaningful visual focal point. A heading and paragraph, or a small icon beside a long paragraph, is not sufficient.
+- Plan a visual storyboard before image generation. For every beat record: editorial purpose, intended viewer emotion/understanding, asset type, exact subject, crop/position, text-safe area, evidence boundary and Reel motion.
+- Prefer real subject-specific photographs for human context, products, places and use cases. Use original 3D/illustrations for abstract mechanisms that photography cannot explain clearly. Use charts/timelines only when they materially improve comprehension.
+- Generate/source individual assets, not a preassembled collage. Separate assets must be available for independent cropping and animation.
+- Give each beat a distinct visual focal point and vary visual grammar naturally. Avoid generic stock filler, repeated hero photos and repeated identical icon treatments.
+- Every 1080×1920 viewport must contain a meaningful visual focal point. Inspect overlapping viewport crops from top to bottom; long text-dominant stretches fail.
+- Use the existing continuous poster composition; this rule does not create new cards, panels, bands or fixed layout slots.
+- Visuals must not imply evidence they do not contain. Generated scenes are illustrative; never depict fabricated real customer testimonials, official documents, policy wording, bank app screens, logos or data.
+- Motion-ready composition should be planned from the asset stage: isolate objects where practical, leave clean text-safe areas, and define the movement that explains the discovery.
