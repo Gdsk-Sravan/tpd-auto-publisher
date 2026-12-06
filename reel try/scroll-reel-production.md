@@ -36,3 +36,27 @@ The user has removed the recurring per-run poster approval prompt. For routine R
 - The user may explicitly request poster-only or review-only, which overrides automatic handoff.
 - Preserve both deliverables: poster master/preview and finished scrolling MP4. State clearly which files were actually produced.
 - Do not publish or schedule Instagram content.
+
+## 2026-12-06 — Layered motion Reel production (approved)
+
+The Reel remains a silent 1080×1920, 30 fps, H.264 MP4 with a minimum runtime of 30 seconds. Telugu voiceover is delivered as a timestamped script only; do not generate or embed a voice track.
+
+### Source and layers
+- Use the exact final poster master as the continuous vertical scrolling base; do not redesign it as slides.
+- Use separately generated/source visual assets from the approved asset inventory as independent motion layers wherever practical.
+- Keep the poster's factual copy, logo, watermark, source notes and all typography unchanged during conversion.
+- If asset separation risks halos, cut-out artefacts, altered facts or unreadable text, do not force it; retain that area as part of the base poster and use safe camera motion instead.
+
+### Layered motion
+- Combine smooth full-poster scrolling with restrained, purposeful motion: photo parallax, camera push-ins, clock/indicator movement, timeline marker travel, document reveals, object movement and highlight sweeps.
+- Each animation must have a documented editorial purpose and match the storyboard. No random motion, excessive transitions, flashing, shaking or distracting zooms.
+- Keep text readable and within safe areas throughout; motion must not hide, alter or contradict a claim.
+- Use easing and holds to support reading. The final takeaway/BEYOND MERIT ANALYSIS must receive a readable closing hold.
+- Preserve full top-to-bottom poster coverage and minimum 30-second runtime; extend duration rather than speeding beyond the readability limit.
+
+### Automatic handoff and QA
+- For a normal Reel Try run, after the poster master passes all factual, source, brand, dimensions, composition, typography, picture-led viewport and asset QA gates, automatically proceed to Reel rendering. No separate per-run poster approval prompt.
+- A failed hard gate blocks the handoff; fix and rerun QA or report the exact blocker. Never render from a known-bad poster.
+- Explicit user requests for poster-only, review-only or stop-before-Reel override automatic handoff.
+- Verify MP4 dimensions, frame rate, codec, duration, full scroll coverage, smoothness, text readability, layer integrity and audio state. Expected audio state is silent.
+- Never publish or schedule Instagram content.
