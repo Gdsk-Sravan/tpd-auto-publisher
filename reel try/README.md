@@ -15,7 +15,7 @@ Before every poster/Reel Try run, ChatGPT must follow the complete execution pro
 2. `poster-base-standard.md` defines the locked V3 identity and V3.1 canvas rules.
 3. `category-colour-registry.md` defines the fixed 22-category background colours.
 4. `v3.1-adaptive-art-direction.md`, `v3.1-content-intelligence.md`, `v3.1-asset-and-photography.md`, `v3.1-typography-and-layout.md`, `v3.1-research-evidence.md`, `v3.1-quality-assurance.md`, and `v3.1-beyond-merit-analysis-endcap.md` define their respective production disciplines and mandatory closing feature.
-5. `scroll-reel-production.md` controls conversion of an approved master poster into a scrolling Reel.
+5. `scroll-reel-production.md` controls automatic conversion of a fully QA-passed master poster into a scrolling/layered Reel.
 6. `template-spec.md` is the end-to-end workflow and delivery specification.
 7. `V3.1-PRODUCTION-PLAYBOOK.md` records the repeatable hybrid photo-generation/programmatic-typesetting workflow, asset handling, rebuild discipline and V17 lessons. It supplements but never weakens the locked benchmark or QA gates.
 8. Topic blueprints and research files are subject-specific evidence, not global design authority.
@@ -64,8 +64,8 @@ Use the established 22 main BEYOND MERIT categories and their subcategories. Kee
 6. Set the poster height at 6000 px or greater; use 6480 px by default and expand as needed.
 7. Build one continuous 1080 px-wide master poster with the assigned category colour.
 8. Run content, visual, geometry, brand, evidence, phone-readability and scroll-coverage QA.
-9. Deliver the poster master and preview for explicit user approval.
-10. Only after approval, convert that exact approved master into a smooth scrolling Reel of at least 30 seconds.
+9. If the poster passes all hard gates, automatically proceed to Reel production without separate per-run approval.
+10. Convert the exact QA-passed master into a smooth scrolling/layered Reel of at least 30 seconds.
 11. QA the full MP4 timeline and deliver the Reel, caption, alt text and source record.
 12. Keep all trial assets and state in `reel try/`. Do not promote the workflow without explicit user approval.
 
