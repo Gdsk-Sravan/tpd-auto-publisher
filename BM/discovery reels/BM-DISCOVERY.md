@@ -135,3 +135,42 @@ Use natural spoken transitions such as “అది చూసాక నాకు
 
 ### Non-negotiable script test
 If the voiceover can be reduced to “I checked source 1, then source 2, here is the answer”, it has failed. The viewer must hear the narrator's motivation, search progression, question changes, discovery and return to the original incident. A separate source list or screen-recording plan does not compensate for a missing spoken research journey.
+
+
+## 15. USER CLARIFICATION — TAKEAWAY ENDING + SOLO HOME PRODUCTION ONLY (2026-12-06)
+
+This section is mandatory and overrides any conflicting older production or story examples.
+
+### Story shape: opening takeaway, research middle, closing takeaway
+- **Opening:** Start in the narrator's first-person perspective with a natural, specific everyday trigger (an issue personally encountered, something a friend/relative shared, a conversation, or something observed people facing). Immediately establish why it mattered and what question triggered the research. Avoid hypothetical prompts such as “ఊహించండి”, “imagine”, “suppose”, “let's assume”, “ఒక common conversationలో”. Do not invent specific autobiographical details or claim an unverified incident as fact; use a non-specific, truthful first-person editorial framing if no real incident has been supplied.
+- **Middle:** This is the main story. Show the investigation unfolding in sequence: what was searched, which first website/document was opened, what was found, what question remained, why a second source was needed, what similar/related incidents or cases were checked, what those comparisons revealed, and how the evidence changed the narrator's understanding. Use multiple relevant research stops when the topic warrants them; each must advance the same central question. Do not dump facts or merely name sources. The spoken voiceover must narrate the decisions and discoveries.
+- **Ending:** Return to the opening problem and state what the narrator now understands. Then give a concrete prevention/avoidance/mitigation takeaway: what the narrator will do next time, what viewers should check before the issue occurs, which settings/documents/records to keep, what warning signs to watch, or what steps reduce the chance/impact of recurrence. The final lines must answer “ఇకపై మళ్లీ ఇలా జరగకుండా ఉండాలంటే మనం ఏం చేయాలి?” where prevention is possible; where it cannot be fully prevented, explain how to reduce risk or protect oneself. Do not end only with a summary, slogan or vague “be aware”.
+
+### Mandatory solo filming constraints — do not exceed this inventory
+The creator records alone in one room. Available equipment and setting ONLY:
+1. One mobile phone.
+2. One mobile stand/tripod.
+3. One laptop.
+4. One table/desk and the room itself.
+
+Allowed shot types:
+- Creator alone speaking directly to the mobile camera, with the mobile mounted on the stand. Vary only framing/angle/distance by repositioning the same stand (front medium shot, tighter face shot, side/over-shoulder desk shot).
+- Genuine laptop browser or PDF screen recording, showing the actual official website/document researched. The creator may open tabs, search, scroll, zoom and highlight relevant passages.
+- Genuine mobile screen recording using the same phone, when the topic genuinely requires an app/mobile webpage demonstration.
+- Simple editing graphics made in post-production: text labels, arrows, timelines, comparison panels, basic diagrams and highlights.
+- A desk-level shot of the creator using the laptop/mobile, filmed with the same mobile and stand.
+
+Strictly prohibited unless the creator explicitly confirms new equipment or access:
+- No family discussion scene, second person, friend/relative actor, interviewer, customer/staff role-play or off-camera dialogue.
+- No second phone/camera, external microphone, lighting kit, printed documents, physical bills, notebook, props, stock footage, borrowed clips, outdoor/location filming or staged incident recreation.
+- Do not instruct the creator to show a real incident they cannot reproduce or to fabricate a screen, app, bill, website or document.
+
+Every clip-plan row must specify only one of the allowed capture types above and give executable solo instructions: where to place the same mobile stand, whether the creator is on camera or screen recording, what exact laptop page/tab to open, what to scroll/highlight, or what simple editing graphic to add. If a beat cannot be filmed with the listed inventory, redesign it as a direct-to-camera explanation, genuine screen recording or simple editing graphic. Never add extra people, props or equipment as a workaround.
+
+### Mandatory final QA
+Reject and rewrite the package if:
+- Opening does not feel like a first-person everyday encounter/observation that naturally motivates research.
+- Middle does not narrate a real, connected, multi-step investigation, including a related case/example where useful.
+- Ending lacks a specific action to prevent recurrence, reduce risk or protect oneself.
+- Any clip requires another person, another camera/phone, external mic, lighting, props, printed material or external location.
+- The clip plan does not clearly explain how one person can record every shot alone in the room with one phone, one stand, one laptop and a table.
