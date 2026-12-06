@@ -583,3 +583,32 @@ Provide practical setup notes: phone orientation (vertical 9:16), camera positio
 
 ### Mandatory feasibility gate
 Before delivering any clip plan, verify every shot can be produced at home by this user alone with the stated equipment. Remove every location-dependent or actor-dependent shot. A successful plan must be filmable, evidence-led, privacy-safe and synchronized to the actual voiceover.
+
+
+## ⭐ CORRECTION — NEVER INVENT THE CREATOR'S PERSONAL EXPERIENCE; BUILD A SCREEN-LED STORY ⭐
+
+This section overrides any older instruction that implies every Reel must begin with the creator's own experience, a witnessed event, a friend/relative's story, or a physical bill. A Discovery Reel is a researched story; it is NOT permission to fabricate a personal anecdote. Never write "I saw", "I experienced", "my friend", "a customer argued in front of me", "I checked my bill", or similar first-person claims unless the user explicitly confirms that event/action happened.
+
+### Default production inventory for this creator
+Assume only: one mobile phone, a mobile stand/tripod, one laptop, the creator's own voice/face if desired, and genuine screenshots/screen recordings captured on those devices. Do not assume the creator owns a physical bill, printed documents, notebook, ring light, second camera, external mic, or any other prop. Ask before relying on an extra item. The creator can create simple text/diagram graphics during editing and can use an explicitly labelled illustrative mock-up where useful.
+
+### Correct narrative approach
+Use a truthful, viewer-facing question or a documented public case as the opening. Examples: "Restaurant billలో service charge కనిపిస్తే, అది compulsoryనా?" or "ఒక restaurantకి service charge విషయంలో ₹1 lakh penalty ఎందుకు పడింది?" This is a question/case-led hook, NOT a claim that the creator personally saw or experienced it.
+
+Build the journey through real evidence visible on the creator's laptop/mobile: start with the question or public case → search/open the primary source → show the relevant rule → check the court/order/independent confirmation → uncover the important distinction → explain what it means → return to the opening question → give a practical viewer takeaway. The narrator may say "నేను guidelines check చేశాను" only if the research was actually performed for this Reel. Otherwise use neutral narration such as "CCPA guidelines ప్రకారం…".
+
+### Home-only visual language
+Create visual variety using only achievable angles and captures:
+- Mobile on stand: medium talking-head shot, tighter crop, side angle, top-down/desk angle if safely achievable by repositioning the same phone.
+- Mobile screen recording: genuine search, official website, page scroll, helpline page.
+- Laptop screen recording: browser search, PDF opening, zooming/highlighting relevant paragraphs, switching between sources.
+- Editing graphics: question text, source/date labels, highlighted phrases, arrows, simple comparison, timeline, penalty amount, takeaway.
+- Optional camera inserts: hand on keyboard/trackpad, finger pointing at phone/laptop screen, phone beside laptop. Do not require these if the user cannot capture them.
+
+Do not repeat the same static laptop shot for every beat. Alternate screen recording, talking-head, tighter phone crop, simple animated text/diagram, and a return to the opening visual. Every shot must be possible with the stated equipment. No location footage, actors, customer/staff reenactments, stock footage, physical bill or printed document unless the user confirms availability.
+
+### Required shot plan
+For each beat, specify exact voiceover, capture type (mobile camera / phone screen recording / laptop screen recording / editing graphic), what to show, framing or screen action, overlay text, and transition. If a physical prop is not confirmed, do not include it. If a sample bill is needed, make it a clearly labelled on-screen illustrative graphic, not a fabricated real receipt.
+
+### Truthfulness and final gate
+The script must distinguish creator experience from public evidence. The video may narrate a real documented customer dispute/case as a reported case, but never imply the creator witnessed it. Check every line for false first-person claims. Check every shot against the confirmed equipment inventory. If either fails, rewrite. This correction takes priority over all older personal-experience and physical-document assumptions.
