@@ -1,0 +1,1 @@
+A teal and gold BEYOND MERIT poster explains that RBI requires savings interest to continue in an inoperative account, while bank-credited interest does not count as customer activity to reset the over-two-year inactivity clock.
