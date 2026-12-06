@@ -122,3 +122,13 @@ Run three test topics across materially different subject types (finance, consum
 
 Add to Files:
 - `V3.1-LOCKED-POSTER-BENCHMARK.md` — user-approved locked visual, typography, endcap and pre-delivery standard.
+
+
+## Approved research and editorial-strengthening requirements
+
+The following current standards include additional approved content-quality gates:
+- `v3.1-research-evidence.md`: source coverage, primary evidence, source dates, as-of dates, double-checked calculations and claim classification.
+- `v3.1-content-intelligence.md`: hidden-discovery validation, category-specific discovery fit, audience question, practical takeaway and fact-placement/repetition discipline.
+- `v3.1-quality-assurance.md`: expanded factual, editorial, visual-purpose and duplicate-content checks.
+
+These additions strengthen research and editorial reliability only. They do not change canvas dimensions, layout, composition, typography, the locked visual benchmark, poster-first approval, scrolling Reel conversion, output formats or delivery sequence.
