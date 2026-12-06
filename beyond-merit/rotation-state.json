@@ -8,12 +8,12 @@
   },
   "rotation": {
     "last_completed_category": 0,
-    "next_category_to_select": 10,
-    "last_generated_category": 9,
-    "last_generated_subject": "Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT — Compact SUV Review",
+    "next_category_to_select": 11,
+    "last_generated_category": 10,
+    "last_generated_subject": "Lay's India's Magic Masala Potato Chips — 90 g pouch — Packaged Food Review",
     "last_generated_date": "2026-12-06",
     "requested_category_override": null,
-    "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5. Category 5 iQOO 15 Apex poster raster generated on 2026-12-05; category consumed despite incomplete watermark QA; next normal category is 6. Category 6 Coway AirMega 150 poster raster generated on 2026-12-05; QA incomplete and image attached with non-compliant/incomplete watermark checks; category consumed; next normal category is 7. Category 7 ASICS GEL-CONTEND 9 raster generated and attached on 2026-12-05; QA incomplete; category consumed; next normal category is 8. Category 8 Wakefit ShapeSense Queen 78×60×6 poster raster generated and attached on 2026-12-05; W1–W6 visually present, but approved logo provenance unverified, so QA remains incomplete; category consumed and next normal category is 9. Category 9 Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT poster raster generated on 2026-12-06; image delivery attempted inline, QA incomplete because W1/W4 and exact approved repository-PNG compositing are unverified; category consumed; next normal category is 10.",
+    "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5. Category 5 iQOO 15 Apex poster raster generated on 2026-12-05; category consumed despite incomplete watermark QA; next normal category is 6. Category 6 Coway AirMega 150 poster raster generated on 2026-12-05; QA incomplete and image attached with non-compliant/incomplete watermark checks; category consumed; next normal category is 7. Category 7 ASICS GEL-CONTEND 9 raster generated and attached on 2026-12-05; QA incomplete; category consumed; next normal category is 8. Category 8 Wakefit ShapeSense Queen 78×60×6 poster raster generated and attached on 2026-12-05; W1–W6 visually present, but approved logo provenance unverified, so QA remains incomplete; category consumed and next normal category is 9. Category 9 Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT poster raster generated on 2026-12-06; image delivery attempted inline, QA incomplete because W1/W4 and exact approved repository-PNG compositing are unverified; category consumed; next normal category is 10. Category 10 Lay's India's Magic Masala 90 g poster raster generated on 2026-12-06; QA incomplete because exact repository logo was not composited, W1/W4 not fully verified and full G1–G19 audit incomplete; category consumed; next normal category is 11.",
     "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)",
     "rotation_reset": {
       "date": "2026-12-04",
@@ -25,6 +25,17 @@
     }
   },
   "recent_subjects": [
+    {
+      "review_title": "Lay's India's Magic Masala Potato Chips — 90 g pouch — Packaged Food Review",
+      "subject": "Lay's India's Magic Masala Potato Chips — 90 g pouch — Packaged Food Review",
+      "brand": "Lay's",
+      "category": 10,
+      "subtype": "packaged food — potato chips / flavoured potato crisps",
+      "date": "2026-12-06",
+      "cooldown_until": "2027-03-06",
+      "status": "poster_generated_attached_QA_incomplete_logo_provenance_and_full_gate_audit",
+      "note": "Category 10 packaged-food review. Candidate selected from live next_category_to_select=10. Pre-check: Lay's was absent from the recent 14-day brand cooldown; exact product subject absent from the 90-day subject cooldown and permanent generated-subject list. Sunfeast YiPPee! attempt from 2026-12-04 was excluded as a used subject/brand. Research: 13+ pages opened across BigBasket retailer product/review pages, Unbox Health exact-product lab report and brand index, Unbox Health lab methodology/FAQ, CleanPlate label analysis, Zepto ingredient/nutrition listing, Blinkit and BigBasket comparison listings, KPN Fresh, FSSAI labelling rules and recall portal, FSSAI Eat Right India label guidance, ICMR-NIN Dietary Guidelines 2024, and FSSAI cereal-method manual. More than 25 facts compiled and 10 buyer questions considered. Exact subject: Lay's India's Magic Masala Potato Chips, 90 g pouch. BigBasket snapshot: ₹35 incl. tax, ₹38.89/100g; retailer rating snapshot 4.1/5, 40,800 ratings and 143 written reviews (single platform; no multi-platform sentiment split claimed). Potato listed as 83%; retailer listing shows 0.7g added sugar/100g, 14.9g saturated fat/100g, 33.2g total fat/100g, 546 kcal/100g, 6.9g protein/100g, 54.9g carbohydrate/100g, 1.1g total sugar/100g, 0.1g trans fat/100g, sodium 663mg/100g; ingredients include onion/garlic, flavour enhancers INS 627/631, FSSAI licence 10014064000435. One published independent product lab assessment located: Unbox Health, live 23 May 2025, open-market Instamart sample batch N2 020225, third-party testing at up to 3 NABL-accredited FSSAI-approved labs; per 100g: protein 7.4g, carbs 53.73g, fat 31.35g, fibre 4.03g, total sugar 0.84g, saturated fat 14.19g, trans fat 0g, sodium 350.94mg, cadmium 0.06ppm, lead/arsenic/mercury 0ppm; product rating C; reported all toxicity checks passed. This is one tested batch, not a fresh 2026 batch guarantee. CleanPlate's October 24 2026 review is a label analysis, not a second lab test, and was not counted as lab testing. FSSAI recall portal searched; no subject-specific recall evidence located in indexed result. ICMR-NIN 2024 says salt should not exceed 5g/day and names chips among processed foods to restrict. Like-for-like price snapshots: Bingo Mad Angles Achaari Masti 100g ₹37/100g (Blinkit listing); Uncle Chipps Spicy Treat 82g ₹30 = ₹36.59/100g (BigBasket). Prices are platform snapshots, not a controlled same-store basket. Worked comparison uses common unit ₹/100g. BM Reality Check compares 678mg/100g label claim with 350.94mg/100g measured in batch N2 020225; difference 327.06mg lower in that sample only, not every batch. Poster generated 1122×1402 (4:5), panel 02 heading corrected to RETAILER RATING SNAPSHOT to avoid falsely labelling a single platform as sentiment. W2 diagonal texture, W3 panel marks, W5 handle and W6 footer seals are visually present. W1 and W4 were attempted with low-opacity BM textual watermark marks but cannot be confirmed as fully compliant at normal viewing size. Exact approved repository PNG was fetched/read but not composited into final raster; logo provenance therefore remains unverified. Full G1–G19 gate table was not independently completed. poster_generated=YES, poster_qa_passed=NO, poster_attached=YES (inline sandbox image in final response), poster_delivered=YES. Do not publish until exact logo provenance and all W1–W6 checks are verified."
+    },
     {
       "review_title": "Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT — Compact SUV Review",
       "subject": "Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT",
@@ -272,6 +283,12 @@
   ],
   "recent_brands": [
     {
+      "brand": "Lay's",
+      "date": "2026-12-06",
+      "status": "poster_generated_attached_QA_incomplete_logo_provenance_and_full_gate_audit",
+      "cooldown_until": "2026-12-20"
+    },
+    {
       "brand": "Mahindra",
       "date": "2026-12-06",
       "status": "poster_generated_QA_incomplete_logo_and_W1_W4",
@@ -393,14 +410,14 @@
     }
   ],
   "last_attempt": {
-    "subject": "Wakefit ShapeSense Orthopedic Classic Memory Foam Mattress — Queen 78×60×6 inches",
-    "review_title": "Wakefit ShapeSense Orthopedic Classic Memory Foam Mattress — Queen 78×60×6 inches — Mattress Review",
-    "brand": "Wakefit",
-    "category": 8,
-    "subtype": "furniture — mattress / memory foam",
-    "date": "2026-12-05",
-    "status": "poster_generated_delivered_QA_incomplete_logo_provenance",
-    "note": "Category 8 run. One 4:5 nine-panel poster raster was generated, edited and exported at /mnt/data/beyond_merit_wakefit_poster_final.png, then included inline in the final response. Selected subtype: furniture — mattress / memory foam. Research opened 21 distinct pages across Wakefit official product/trial/warranty/terms, NSE investor presentation (12 Nov 2026), KritiReviews (10 Aug 2026), Geekman (2 Dec 2026), Flipkart, Amazon price/rating trackers, SleepyCat, Duroflex/Myntra, BIS, ConsumerComplaints.in, EverythingBetter, VSCTimes and independent mattress buying guides. Exact subject: Queen 78×60×6 inches. Amazon/Whydud listing snapshot ₹12,792 (5 Dec 2026); SleepyCat Original Ortho same size ₹14,399; Duroflex LiveIn Orthopedic same size ₹13,929. Calculated 32.5 sq ft area and ₹393.60/₹443.05/₹428.58 per sq ft respectively. Official Wakefit terms: eligible direct-site mattresses have a 100-night trial with original-condition/tags/warranty-card requirements, pickup and warehouse quality check; ShapeSense listing states 10-year warranty. Warranty covers foam defects including sagging above 1 inch, while softening, comfort issues, cover/zipper and sagging up to 1 inch are excluded. NSE-filed layer data: 1.25-inch memory foam, 2.75-inch responsive support, 1.6-inch high-density base. KritiReviews (10 Aug 2026) analysed 50 recent verified Amazon reviews; 3 were one-star and none of those described sagging; not a population-wide failure rate. Its comparison reports 160kg load rating. Wakefit guidance says choose 8-inch if either sleeper exceeds 80kg; 6-inch is for both sleepers under 80kg. One ConsumerComplaints.in post (21 Oct 2025) alleges a 3+ month replacement delay for a different Wakefit mattress; labelled as one report, not a rate. 25+ fact ledger, 10 buyer questions, panel-fit map and G1–G19 audit completed. W1 centre mark, W2 full-canvas diagonal texture, W3 marks in panels 01–09, W4 hero/Reality Check marks, W5 handle, and W6 footer seals are visually present in the final raster. Limitation: exact repository PNG was not composited and the saved-reference URL was not explicitly passed to ImageGen; logo appearance is generated, so approved-logo provenance is not verified. Therefore poster_generated=YES, poster_qa_passed=NO, poster_attached=YES, poster_delivered=YES; do not publish until logo provenance is corrected.",
+    "subject": "Lay's India's Magic Masala Potato Chips — 90 g pouch — Packaged Food Review",
+    "review_title": "Lay's India's Magic Masala Potato Chips — 90 g pouch — Packaged Food Review",
+    "brand": "Lay's",
+    "category": 10,
+    "subtype": "packaged food — potato chips / flavoured potato crisps",
+    "date": "2026-12-06",
+    "status": "poster_generated_attached_QA_incomplete_logo_provenance_and_full_gate_audit",
+    "note": "Category 10 packaged-food review. Candidate selected from live next_category_to_select=10. Pre-check: Lay's was absent from the recent 14-day brand cooldown; exact product subject absent from the 90-day subject cooldown and permanent generated-subject list. Sunfeast YiPPee! attempt from 2026-12-04 was excluded as a used subject/brand. Research: 13+ pages opened across BigBasket retailer product/review pages, Unbox Health exact-product lab report and brand index, Unbox Health lab methodology/FAQ, CleanPlate label analysis, Zepto ingredient/nutrition listing, Blinkit and BigBasket comparison listings, KPN Fresh, FSSAI labelling rules and recall portal, FSSAI Eat Right India label guidance, ICMR-NIN Dietary Guidelines 2024, and FSSAI cereal-method manual. More than 25 facts compiled and 10 buyer questions considered. Exact subject: Lay's India's Magic Masala Potato Chips, 90 g pouch. BigBasket snapshot: ₹35 incl. tax, ₹38.89/100g; retailer rating snapshot 4.1/5, 40,800 ratings and 143 written reviews (single platform; no multi-platform sentiment split claimed). Potato listed as 83%; retailer listing shows 0.7g added sugar/100g, 14.9g saturated fat/100g, 33.2g total fat/100g, 546 kcal/100g, 6.9g protein/100g, 54.9g carbohydrate/100g, 1.1g total sugar/100g, 0.1g trans fat/100g, sodium 663mg/100g; ingredients include onion/garlic, flavour enhancers INS 627/631, FSSAI licence 10014064000435. One published independent product lab assessment located: Unbox Health, live 23 May 2025, open-market Instamart sample batch N2 020225, third-party testing at up to 3 NABL-accredited FSSAI-approved labs; per 100g: protein 7.4g, carbs 53.73g, fat 31.35g, fibre 4.03g, total sugar 0.84g, saturated fat 14.19g, trans fat 0g, sodium 350.94mg, cadmium 0.06ppm, lead/arsenic/mercury 0ppm; product rating C; reported all toxicity checks passed. This is one tested batch, not a fresh 2026 batch guarantee. CleanPlate's October 24 2026 review is a label analysis, not a second lab test, and was not counted as lab testing. FSSAI recall portal searched; no subject-specific recall evidence located in indexed result. ICMR-NIN 2024 says salt should not exceed 5g/day and names chips among processed foods to restrict. Like-for-like price snapshots: Bingo Mad Angles Achaari Masti 100g ₹37/100g (Blinkit listing); Uncle Chipps Spicy Treat 82g ₹30 = ₹36.59/100g (BigBasket). Prices are platform snapshots, not a controlled same-store basket. Worked comparison uses common unit ₹/100g. BM Reality Check compares 678mg/100g label claim with 350.94mg/100g measured in batch N2 020225; difference 327.06mg lower in that sample only, not every batch. Poster generated 1122×1402 (4:5), panel 02 heading corrected to RETAILER RATING SNAPSHOT to avoid falsely labelling a single platform as sentiment. W2 diagonal texture, W3 panel marks, W5 handle and W6 footer seals are visually present. W1 and W4 were attempted with low-opacity BM textual watermark marks but cannot be confirmed as fully compliant at normal viewing size. Exact approved repository PNG was fetched/read but not composited into final raster; logo provenance therefore remains unverified. Full G1–G19 gate table was not independently completed. poster_generated=YES, poster_qa_passed=NO, poster_attached=YES (inline sandbox image in final response), poster_delivered=YES. Do not publish until exact logo provenance and all W1–W6 checks are verified.",
     "poster_generated": true,
     "poster_qa_passed": false,
     "poster_attached": true,
@@ -408,7 +425,7 @@
     "qa_complete": false,
     "delivery_complete": true,
     "rotation_advanced": true,
-    "correction_needed": "Verify/use the approved saved BEYOND MERIT logo reference or exact repository PNG on the final raster before marking QA complete or publishing."
+    "correction_needed": "Composite the exact approved repository PNG or verify the permitted approved reference method; verify W1–W6 on the final raster; complete G1–G19 and full fact/question audit before publication."
   },
   "state_note": "Subcategory rotation reset on 2026-12-04 at the user's request. recent_subtypes contains only the latest Banking & Credit entry (AU Small Finance Bank AU Value Savings Account — Urban variant); all other recent subcategory entries were cleared so future category turns can start with fresh subtype choices. Normal category sequence remains sequential: next category is 2 (Insurance), because category 1 was the retained latest turn. Historical subject/brand records, cooldowns and duplicate-protection safeguards are preserved; clearing subcategory history does not make previously used subjects or brands eligible again. Latest run: category 8 — Wakefit ShapeSense Orthopedic Classic Mattress generated and attached on 2026-12-05; W1–W6 visually present, but approved logo provenance is unverified, so QA remains incomplete. Category 8 consumed; next category is 9 — Automobiles & Mobility.",
   "fallback_policy_version": "1.0",
@@ -679,6 +696,14 @@
   ],
   "generated_subjects": [
     {
+      "subject": "Lay's India's Magic Masala Potato Chips — 90 g pouch — Packaged Food Review",
+      "brand": "Lay's",
+      "category": 10,
+      "date": "2026-12-06",
+      "status": "poster_generated_attached_QA_incomplete_logo_provenance_and_full_gate_audit",
+      "permanent_no_repeat": true
+    },
+    {
       "subject": "Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT",
       "brand": "Mahindra",
       "category": 9,
@@ -865,7 +890,7 @@
     "read_all_canonical_files_before_each_run": true,
     "live_state_is_authoritative_over_prompt_placeholders": true,
     "next_category_field": "rotation.next_category_to_select",
-    "normal_next_category_current_value": 10,
+    "normal_next_category_current_value": 11,
     "poster_generation_consumes_subject_permanently": true,
     "advance_category_immediately_after_poster_generation_even_if_incomplete": true,
     "do_not_advance_if_no_poster_generated": true,
@@ -876,6 +901,14 @@
     "exact_logo_required_no_substitute_if_unreadable": true
   },
   "recent_subtypes": [
+    {
+      "category": 10,
+      "subtype": "packaged food — potato chips / flavoured potato crisps",
+      "subject": "Lay's India's Magic Masala Potato Chips — 90 g pouch — Packaged Food Review",
+      "brand": "Lay's",
+      "date": "2026-12-06",
+      "status": "poster_generated_incomplete_QA"
+    },
     {
       "category": 9,
       "subtype": "petrol SUV — compact SUV / 1.2 turbo petrol manual",
@@ -950,6 +983,20 @@
     }
   ],
   "recent_logs": [
+    {
+      "date": "2026-12-06",
+      "failed_gate_or_tool": "Exact approved repository PNG not composited; W1/W4 final-raster visibility and full G1–G19 audit incomplete.",
+      "retries_and_searches": "Read complete canonical job file, rotation-state.json and approved logo asset. Opened 13+ research pages across retailer ratings/prices, exact-product independent lab assessment, lab methodology, label analysis, official FSSAI/ICMR-NIN material and like-for-like alternatives. Screened subject/brand cooldowns and excluded the prior Sunfeast YiPPee! attempt.",
+      "fallback_level": "C1 retailer rating snapshot only (single platform; no sentiment split); C2 one published independent exact-product lab assessment (all located exact-product lab reports checked); C3 dated retailer price snapshots; C7 Bingo Mad Angles and Uncle Chipps same-class comparisons.",
+      "selected_subject": "Lay's India's Magic Masala Potato Chips — 90 g pouch — Packaged Food Review",
+      "remaining_limitation": "Poster raster generated and attached. Panel 02 heading corrected to RETAILER RATING SNAPSHOT. W2/W3/W5/W6 visually present; W1/W4 not fully verified. Exact repository PNG was not composited, so logo provenance remains unverified. Full G1–G19 table not completed. Do not publish until corrected.",
+      "poster_generated": true,
+      "poster_qa_passed": false,
+      "poster_attached": true,
+      "poster_delivered": true,
+      "rotation_advanced": true,
+      "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE; DO NOT PUBLISH. Category 10 consumed; next category 11."
+    },
     {
       "date": "2026-12-06",
       "failed_gate_or_tool": "Approved logo provenance and W1/W4 final-raster verification incomplete.",
