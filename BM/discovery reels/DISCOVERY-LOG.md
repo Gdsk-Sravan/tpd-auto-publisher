@@ -31,4 +31,17 @@ Each selected topic gets one entry:
 ---
 
 ## Topic history
-No topics have been logged in this file yet. Start with the first successful Discovery Reel run. Do not treat topics discussed in a private script experiment as published; add them only if the daily job formally selects them, or add them as a clearly marked pilot if the user explicitly asks.
+
+### 2026-12-06 — IRDAI four-layer motor insurance: the difference between passenger liability and passenger accident cover
+- **Category:** 2 — Insurance
+- **Discovery angle:** From 15 December 2026, motor insurance policies for private cars and two-wheelers are split into four clearly named sections; importantly, cover for the owner's legal liability to passengers is not the same as personal accident cover for passengers.
+- **Search terms / entities:** IRDAI four-layer motor insurance, IRDAI/CIR/MOT/10/2026, 15 December 2026, third-party liability, occupant/pillion legal liability, passenger personal accident cover, own-damage cover, Customer Information Sheet, option form, Bima Sugam.
+- **Discovery format:** Two similar-sounding protections, one important difference; rule change in plain words.
+- **Story architecture:** Decode a familiar motor-insurance policy into its four separate protections, then reveal the commonly confused passenger-cover distinction.
+- **Opening style:** Familiar document / policy breakdown, not first-person anecdote.
+- **Narrator stance / reveal / ending:** Curious explainer; reveal passenger legal-liability cover and passenger personal-accident cover are distinct; end by telling buyers to check the four choices and separate premiums on the policy schedule.
+- **Status:** PROPOSED — SCRIPT AWAITING APPROVAL
+- **Sources:** IRDAI circular IRDAI/CIR/MOT/10/2026 dated 2 November 2026 (circular text); PRS Legislative Research, November 2026 Monthly Policy Review; Business Standard, 4 November 2026; Moneycontrol, 4 November 2026; Mint, 4 November 2026; ETBFSI, 12 November 2026.
+- **Notes:** Applies to policies issued from 15 December 2026 for private cars and two-wheelers. Third-party liability is mandatory; owner-insured personal accident cover remains subject to applicable rules; occupant/pillion legal-liability cover, additional personal accident cover for occupants/pillion riders, and own-damage cover are optional. Existing third-party policyholders can add occupant legal-liability cover mid-term from the same insurer for extra premium, effective only from the date/time in the insurer's endorsement. Do not imply all covers are mandatory, premiums will fall, or that passenger legal-liability and passenger personal-accident cover are interchangeable.
+
+
