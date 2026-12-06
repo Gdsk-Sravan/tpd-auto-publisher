@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "workspace": "reel try",
+  "status": "initialised_with_unverified_history",
+  "last_completed_category": null,
+  "next_category": null,
+  "history_completeness": "unknown",
+  "recent_subjects": [],
+  "known_prior_subjects": [
+    {
+      "subject": "DICGC joint account deposit insurance coverage",
+      "category": "Banking & Credit",
+      "date": null,
+      "cooldown_status": "unknown_date_not_counted"
+    },
+    {
+      "subject": "Bank nomination rules and four nominees",
+      "category": "Banking & Credit",
+      "date": null,
+      "cooldown_status": "unknown_date_not_counted"
+    }
+  ],
+  "rules": {
+    "subject_cooldown_days": 90,
+    "do_not_infer_missing_dates": true,
+    "do_not_consume_rotation_for_configuration_or_standalone_test": true
+  },
+  "note": "Prior subject files exist, but their dates and complete posting history have not been verified. Do not claim the 90-day cooldown history is complete. Populate verified dates before relying on cooldown decisions."
+}
