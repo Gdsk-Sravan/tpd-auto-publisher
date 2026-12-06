@@ -3,7 +3,36 @@ Version: 3.0 — Trend-led research discovery and complete Reel production
 Scope: ONLY `BM/discovery reels/`
 Brand: BEYOND MERIT — LOOK DEEPER. CHOOSE SMARTER.
 
-This framework is the canonical authority for Discovery Reels. It replaces the previous requirement that every story begin with a personal incident. The creator does not need to have experienced the event. The story is built by the research journey itself.
+This framework is the canonical authority for Discovery Reels. Each Reel opens with a believable everyday conversational situation. When the creator has not supplied a real incident, use a clearly illustrative/composite scene; never present it as an actual autobiographical memory. The genuine research journey is the story.
+
+## CANONICAL 22-CATEGORY ROTATION
+
+The following numbered sequence is the single category-name authority for this Discovery Reel workflow. It is aligned to the approved BEYOND MERIT 22-category registry in `BM/post/BM-FINAL-2-afternoon-job.md`; category colours are not imported into this workflow.
+
+- 01 Banking & Credit
+- 02 Insurance
+- 03 Investing & Wealth
+- 04 Tax, Documents & Legal
+- 05 Mobiles & Gadgets
+- 06 Home Appliances & Electronics
+- 07 Fashion, Beauty & Personal Care
+- 08 Home, Furniture & Real Estate
+- 09 Automobiles & Mobility
+- 10 Food, Grocery & Dining
+- 11 Kids, Parenting & Family
+- 12 Education
+- 13 Companies & Careers
+- 14 Skills, Jobs & Freelancing
+- 15 Technology, Software & AI Tools
+- 16 Apps, Digital Payments & Online Platforms
+- 17 Telecom, Internet & Utilities
+- 18 Travel, Transport & Hospitality
+- 19 Health, Fitness & Wellness
+- 20 Entertainment & Subscriptions
+- 21 Public Services, Entitlements & Citizen Benefits
+- 22 Consumer Safety, Scams & Rights
+
+Rotation advances only after a topic is selected and its complete package is prepared. If no topic passes the gates, do not consume the category. `rotate.json` is the live pointer; the append-only topic log and CSV are duplicate-prevention history, not competing rotation pointers.
 
 ## 1. PURPOSE
 
@@ -98,25 +127,23 @@ Winner threshold: **80/100**, with no hard-gate failure. If no candidate qualifi
 - Never fabricate numbers, quotes, cases, screenshots, documents, trend metrics or source-reading steps.
 - The research brief must include **what most people may miss**, **why it matters**, **who is affected**, **what is not true / common misconception**, **what to do/check**, and **what remains uncertain**.
 
-## 6. STORYTELLING — THE RESEARCH JOURNEY IS THE STORY
+## 6. STORYTELLING — CONVERSATION-LED RESEARCH JOURNEY
 
-No personal incident is required. Never invent one. Do not force first-person narration.
+Every Reel must begin with a realistic everyday moment: a discussion with a brother/friend, a claim someone might make, a confusing app/bill detail, or a familiar situation. If the creator has not supplied a real incident, construct a clearly illustrative/composite scene. It should feel natural, but must never be falsely claimed as something the creator actually experienced. Use light framing such as “ఒక common conversationలో…”, “మన ఇంట్లో discussion వచ్చినట్టు…”, or a topic-specific equivalent. Do not invent a real person's words, transaction, bill, complaint or event as evidence.
 
-Build a natural story that makes the viewer travel through the investigation:
-- Start with a timely, concrete market development, surprising contradiction or customer question.
-- Establish why people are talking about it now.
-- Introduce the lesser-known question hidden beneath the headline.
-- Show the first official source and what it establishes.
-- Let that evidence create the next question.
-- Show the second source, document, comparison or real case and what it adds.
-- Reveal the overlooked detail in simple language.
-- Explain the practical consequence for the viewer.
-- End with a specific action/check/decision rule and a memorable conclusion.
+Required connected progression:
+1. Everyday trigger: a relatable conversation/situation and one specific claim or doubt.
+2. Curiosity: why the narrator decides to check it.
+3. First research stop: inspect a relevant official source and explain what it establishes.
+4. Follow-up question: let a detail in source 1 create a related question, exception, mechanism or eligibility issue.
+5. Second research stop: inspect a second source/document that answers that question and advances the investigation.
+6. Return to the exact opening claim/situation and connect the evidence.
+7. Reveal the lesser-known discovery and give one specific practical action/check.
 
-The source sequence must be real and match the research actually completed. Avoid generic “we researched and found” narration. Do not use fake personal experience, fabricated dialogue, hypothetical scenes presented as real, staged customer arguments or fictional incidents.
+Narrate the real research progression in a natural investigator voice (“ముందు official rule చూశాను…”, “అక్కడ ఇంకో doubt వచ్చింది…”, “అది clear చేసుకోవడానికి notificationలోని next section చూశాను…”). These lines describe checks actually completed by the research process, not a fabricated personal visit or lived incident. Source 2 must answer a question raised by source 1; do not stack unrelated facts. The return to the opening is mandatory.
 
-Story architecture must fit the topic and vary across Reels. Possible approaches include headline-vs-fine-print, myth-vs-rule, two-systems comparison, timeline reveal, hidden eligibility test, price breakdown, document trail, claim-vs-evidence, or consequence chain. Do not reuse the same opening, reveal timing or ending mechanically.
-
+Quality gates: natural conversation rather than a news bulletin; specific opening doubt; connected source 1 → question → source 2; explicit return to opening; one clear discovery; practical takeaway; honest illustrative framing. Vary scene and story architecture by topic; do not reuse a mechanical template.
+ 
 ## 7. SCRIPT AND LANGUAGE
 
 - One Reel = one central discovery.
@@ -197,7 +224,7 @@ No assumed bill, printed paper, notebook, second phone, external mic, lighting k
 **Trend:** dated evidence proves current relevance; not just an evergreen topic.
 **Selection:** score >=80/100; all hard gates passed; category and duplicate checks passed.
 **Evidence:** official source inspected; independent corroboration; facts and uncertainty separated.
-**Story:** one clear discovery; research journey progresses; no invented personal incident; viewer action is concrete.
+**Story:** one clear discovery; research journey progresses; illustrative scene is honestly framed and not falsely autobiographical; viewer action is concrete.
 **Script:** simple natural Telugu-English; understandable on first listen; timing realistic.
 **Visuals:** clips can be produced with confirmed equipment; genuine evidence is shown; purposeful visual variety.
 **Cover:** vertical 9:16, strong readable headline, correct brand identity, no misleading imagery.
@@ -245,7 +272,7 @@ Present a compact but complete package in this order:
 8. English SRT subtitles and Instagram caption.
 9. GitHub history/rotation update status.
 
-Do not ask the user for a personal incident. Do not wait for script approval before preparing the clip plan, cover, subtitles or caption. The user can request revisions after seeing the complete package. Never publish or upload to Instagram unless explicitly requested.
+Do not ask the user for a personal incident; construct an honestly framed illustrative everyday scene when none is supplied. Do not wait for script approval before preparing the clip plan, cover, subtitles or caption. The user can request revisions after seeing the complete package. Never publish or upload to Instagram unless explicitly requested.
 
 ---
 END OF CANONICAL DISCOVERY REEL FRAMEWORK
