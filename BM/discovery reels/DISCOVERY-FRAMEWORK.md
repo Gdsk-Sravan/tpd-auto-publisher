@@ -75,6 +75,16 @@ The story must make sense from beginning to end even if a viewer has not seen th
 - Read it aloud mentally. If it sounds like someone reading an essay, rewrite it.
 - Captions and translations must preserve meaning and simplicity, not literal wording.
 
+
+## 5A. Extra-simple spoken language — mandatory final pass
+- The research journey and story progression are now the approved default style: show what caught the user's attention, why they checked it, what they understood while reading, what they checked next, and the lesser-known detail they found.
+- The narrator should sound like they are explaining what they personally understood from the research, not teaching a lesson or reading a report. Use natural bridges such as "నేను చదివాక అర్థమైంది ఏంటంటే…", "ఇంకా కొంచెం చూశాను…", and "అక్కడ ఇంకో విషయం కనిపించింది…" only where they fit truthfully.
+- After drafting, do a separate EXTRA-SIMPLE LANGUAGE PASS. Replace difficult Telugu and technical English with the simplest everyday words. If a technical term is essential, explain it immediately in ordinary language and avoid repeating the technical term.
+- Avoid unexplained terms such as "recurring mandate", "standing instruction", "outward debit", "lien", "debit transaction", and formal phrases such as "దీని పరిధిలోకి రావు". Say what actually happens in everyday words. Do not assume the viewer knows banking, legal, insurance or technology vocabulary.
+- Prefer a familiar example over a technical label, but only if the example is factually accurate. Keep sentences short and easy to understand on the first listen.
+- Final test: would a person with no knowledge of the subject understand every sentence after hearing it once? If not, simplify again. Do not weaken or distort the underlying fact just to make the wording shorter.
+- The approved style is a real research journey, not a fabricated personal anecdote. Never claim the user saw, opened, tested or did something unless it is true or they can genuinely record that action.
+
 ## 6. Ten-writer competition
 For each selected discovery, create ten genuinely different complete scripts using ten distinct creative mindsets:
 1. Real-life storyteller
