@@ -523,3 +523,30 @@ The ending must connect to the same person, event, object, disagreement or quest
 - Does the ending return to the opening experience and show what the narrator now understands?
 
 If the opening and ending do not belong to the same story, rewrite. Never invent the narrator's experience to make the story more engaging.
+
+
+## ⭐ FINAL ENDING MUST DELIVER BOTH STORY CLOSURE AND AUDIENCE TAKEAWAY ⭐
+
+A strong personal story is not complete merely because the narrator understands what happened. The viewer must leave with something useful they can remember or do. Every Reel must deliver BOTH:
+
+1. **Story closure:** Return to the exact personal experience, person, event, object or question from the opening. Show what the narrator now understands because of the research. This closes the emotional and logical loop.
+2. **Audience takeaway:** Give the viewer one clear, subject-specific lesson, decision point, right, warning or practical action. It must answer: "After watching this, what should I understand, notice, decide or do?" Make it concrete and usable, not a generic moral or CTA.
+
+### Required ending sequence
+**RETURN TO THE OPENING → WHAT I NOW UNDERSTAND → WHAT THIS MEANS FOR YOU / WHAT YOU CAN DO.**
+
+The takeaway should grow directly out of the rule, evidence or discovery explained in the Reel. Where relevant, state the exact action and the correct route (for example, what to ask for, what document/line to check, whom to contact, or which official helpline to use). Do not add a helpline or action unless it is verified and relevant. If no practical action exists, give a clear knowledge takeaway instead.
+
+Keep this ending short: usually 1–3 spoken sentences. Do not let the takeaway become a second topic, a long list, a generic "be careful" message or a detached CTA. Do not sacrifice the story return to fit advice; combine them naturally.
+
+### Example pattern (adapt, never copy mechanically)
+"అప్పుడు ఆ argument ఎందుకు వచ్చిందో నాకు అర్థమైంది. మీ billలో charge ముందే add చేసి ఉంటే, remove చేయమని అడగొచ్చు. Restaurant ఒప్పుకోకపోతే NCH 1915కి complaint చేయొచ్చు."
+
+### Final ending gate
+- Does the ending return to the opening experience?
+- Does it clearly state what the narrator now understands?
+- Does the viewer get one useful and accurate takeaway?
+- Is any action/helpline verified and directly relevant?
+- Does the ending remain concise and sound like the natural final step of the same story?
+
+If story closure or audience value is missing, the script is not ready. This rule overrides any earlier wording that could be read as discouraging a practical viewer takeaway. The takeaway is mandatory; generic or disconnected advice is not.
