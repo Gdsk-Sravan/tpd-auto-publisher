@@ -96,11 +96,11 @@ Read `v3.1-adaptive-art-direction.md` and `v3.1-asset-and-photography.md`. Choos
 9. Compose the complete poster as one continuous artwork.
 10. Run geometry, factual, contrast, branding, phone-readability and Anti-Slide-Deck Composition Gate checks.
 11. Export master PNG and preview JPG only after every mandatory gate passes.
-12. Deliver the poster for explicit user approval.
+12. If all poster hard gates pass, automatically proceed to Reel conversion; do not ask for separate per-run approval.
 
 ## 9. Reel conversion and timeline QA
 
-Only after explicit poster approval:
+After the poster passes all hard QA gates:
 1. Use the exact approved poster master.
 2. Set the visible 9:16 viewport to 1080 × 1920.
 3. Calculate vertical travel as poster height minus viewport height.
@@ -127,11 +127,11 @@ Apply `v3.1-quality-assurance.md`. Mandatory failures include:
 - slide-deck-like composition or failure of the Anti-Slide-Deck Composition Gate;
 - Reel shorter than 30 seconds;
 - incomplete scroll coverage or missing closing hold;
-- Reel generated before poster approval.
+- Reel generated from a poster that has not passed all hard QA gates.
 
 ## 11. Deliverables
 
-Poster approval stage:
+Poster production stage:
 - Full-resolution poster PNG.
 - Preview JPG.
 - Short QA summary and research record, including a recorded PASS/FAIL for the Anti-Slide-Deck Composition Gate.
