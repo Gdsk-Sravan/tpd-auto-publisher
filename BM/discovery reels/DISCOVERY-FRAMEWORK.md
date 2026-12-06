@@ -477,3 +477,49 @@ Before presenting a script, confirm:
 - Does the complete narration stay within 45 seconds without deleting essential context?
 
 If the script reads like a conventional explainer with a decorative anecdotal hook, rewrite the story. Do not present it as ready.
+
+
+---
+
+## ⭐ PERSONAL EXPERIENCE IS THE STORY — NOT A DETACHED RESEARCH NARRATOR ⭐
+
+This rule is mandatory and takes priority over generic everyday-object openings. The narrator's own lived experience, or a real experience they witnessed/heard directly, should be the emotional and narrative starting point whenever the subject genuinely allows it.
+
+### Approved opening sources — choose only what is true for this narrator
+- **I experienced it:** "నాకు ఇలా జరిగింది...", "నేను bill చూసినప్పుడు...", "నేను try చేసినప్పుడు..."
+- **A friend experienced it:** "నా friendకి ఇలా జరిగింది..."
+- **A relative explained it:** "మా relative ఒకసారి ఈ విషయం చెప్పాడు..."
+- **I witnessed it:** "ఒకసారి అక్కడ ఒక customer దీనిపై staffతో argue చేయడం చూశాను..."
+- **I heard a real account:** "ఈ విషయం గురించి ఒకరి దగ్గర విన్నప్పుడు..."
+- **I encountered a real document/claim:** "ఒక report / bill / message చూస్తున్నప్పుడు..."
+
+Do not treat these as interchangeable fictional hooks. Select the actual source of the narrator's curiosity. Do not upgrade hearsay into a witnessed event, or a staged sample into a personal experience. If the user has not told us which experience happened, ask one concise question rather than inventing one. If a truthful first-person experience is unavailable, use a clearly labelled illustrative scenario or a documented public case, without pretending it happened to the narrator.
+
+### Personal journey — mandatory progression
+1. Tell the viewer what happened to the narrator, friend, relative, or what the narrator witnessed.
+2. Identify the exact detail that caused confusion, surprise, disagreement or a question.
+3. Explain the narrator's natural thought: why did this happen / is this allowed / what does this actually mean?
+4. Show the narrator deciding to look into it. The research should be motivated by the opening experience.
+5. Let one finding lead to the next: first the rule/source, then the relevant case/exception/argument, then the reason or consequence.
+6. Explain the key rule or theory in simple words. The viewer must learn the actual principle, not only hear an incident.
+7. Return to the original experience and show what the narrator now understands. The last line should close the loop.
+
+### Ending — return to the narrator's starting experience
+The ending must connect to the same person, event, object, disagreement or question used in the opening. It should sound like: "అప్పుడు ఆ విషయం ఎందుకు జరిగిందో నాకు అర్థమైంది..." or another fresh, topic-specific natural line. Do not automatically end with generic advice or a helpline. Include a practical next step only if it naturally follows after the story has been resolved.
+
+### Editing must preserve the personal point of view
+- Show the narrator's actual or faithfully recreated experience first; do not replace it with unrelated stock footage.
+- Use hands, the relevant bill/document/object, the narrator's phone/laptop research, the actual official rule, and the real case/order as the story progresses.
+- Recreated scenes must be clearly illustrative; never imply an actor is the real customer or that a staged event genuinely happened.
+- The video order must follow the voiceover's lived experience → curiosity → research trail → rule/evidence → consequence → return to the original experience.
+- Do not make the video a sequence of unrelated B-roll clips or a slide deck. Every shot must advance the same story.
+
+### Mandatory final check
+- Is the opening based on a real experience, witnessed event, or accurately labelled illustration?
+- Is the narrator personally motivated to research this exact issue?
+- Does the viewer follow what the narrator checked and what each discovery led to?
+- Is the actual rule/theory explained simply and correctly?
+- Is the incident's consequence explicitly connected to the rule that was not followed?
+- Does the ending return to the opening experience and show what the narrator now understands?
+
+If the opening and ending do not belong to the same story, rewrite. Never invent the narrator's experience to make the story more engaging.
