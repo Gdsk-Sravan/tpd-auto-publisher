@@ -146,3 +146,15 @@ Apply the new picture-led rules in `photo-first-visual-standard.md`, `v3.1-asset
 
 ### Automatic poster-to-Reel handoff
 For ordinary Reel Try runs, once the poster master is complete, correctly sized and passes all factual, brand, typography, composition, picture-led coverage and technical gates, automatically continue to create and QA the scrolling MP4. Do not ask for separate per-run poster approval. Stop only for a real hard-gate failure and report it precisely. Explicit poster-only/review-only instructions override automatic handoff. Never publish or schedule.
+
+## 2F. User-approved hybrid visual production and automatic full-package delivery — 2026-12-06
+
+**Approved preferences:** hybrid visuals (realistic photography + 3D/illustrations + purposeful diagrams); layered Reel animation; Telugu script only (no generated voice track).
+
+Before any image generation, complete and record a beat-by-beat visual storyboard and asset inventory. Every beat and every 1080×1920 viewport must have a meaningful visual focal point. Generate/source individual assets, not a combined collage. Use photographs for context, 3D/illustrations for abstract mechanisms, and charts only when they genuinely clarify verified information. Each asset must have a purpose, crop, text-safe area, evidence boundary, source/licence or generated ID, and planned motion. Preserve the existing continuous V3.1 poster layout, canvas dimensions, type, category colour, brand and locked benchmark.
+
+For normal runs, after the poster passes all factual, source, brand, canvas, typography, composition, picture-led coverage and asset gates, automatically render the Reel without asking for per-run poster approval. Keep the exact poster as the continuous scroll base; add independent asset/object motion layers where safe. If layer extraction risks damage or misleading content, keep that part static or use safe camera motion. The Reel remains silent. Deliver a timestamped Telugu-script voiceover, English meaning per beat, English caption and alt text.
+
+**Complete output checklist:** final poster PNG; matching preview JPG; separate 1080×1920 Reel cover PNG; finished silent scrolling/layered MP4; timestamped Telugu script; English meaning; English caption; alt text; source register/claim ledger; visual asset inventory; final QA report. Never claim an output exists unless its exact file was generated, opened/inspected and verified.
+
+**Approval conflict resolution:** This section supersedes earlier lines in this prompt, template, README or older run notes that require explicit poster approval before routine Reel conversion. Automatic handoff applies only after all hard gates pass. Explicit user poster-only/review-only/stop-before-Reel requests override it. No publishing or scheduling.
