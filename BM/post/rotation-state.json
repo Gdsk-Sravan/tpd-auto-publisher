@@ -8,12 +8,12 @@
   },
   "rotation": {
     "last_completed_category": 0,
-    "next_category_to_select": 11,
-    "last_generated_category": 10,
-    "last_generated_subject": "Lay's India's Magic Masala Potato Chips — 90 g pouch — Packaged Food Review",
-    "last_generated_date": "2026-12-06",
+    "next_category_to_select": 12,
+    "last_generated_category": 11,
+    "last_generated_subject": "Joie i-Spin Safe™ Rear-Facing Child Car Seat — Child Car Seat Review",
+    "last_generated_date": "2026-12-07",
     "requested_category_override": null,
-    "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5. Category 5 iQOO 15 Apex poster raster generated on 2026-12-05; category consumed despite incomplete watermark QA; next normal category is 6. Category 6 Coway AirMega 150 poster raster generated on 2026-12-05; QA incomplete and image attached with non-compliant/incomplete watermark checks; category consumed; next normal category is 7. Category 7 ASICS GEL-CONTEND 9 raster generated and attached on 2026-12-05; QA incomplete; category consumed; next normal category is 8. Category 8 Wakefit ShapeSense Queen 78×60×6 poster raster generated and attached on 2026-12-05; W1–W6 visually present, but approved logo provenance unverified, so QA remains incomplete; category consumed and next normal category is 9. Category 9 Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT poster raster generated on 2026-12-06; image delivery attempted inline, QA incomplete because W1/W4 and exact approved repository-PNG compositing are unverified; category consumed; next normal category is 10. Category 10 Lay's India's Magic Masala 90 g poster raster generated on 2026-12-06; QA incomplete because exact repository logo was not composited, W1/W4 not fully verified and full G1–G19 audit incomplete; category consumed; next normal category is 11.",
+    "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5. Category 5 iQOO 15 Apex poster raster generated on 2026-12-05; category consumed despite incomplete watermark QA; next normal category is 6. Category 6 Coway AirMega 150 poster raster generated on 2026-12-05; QA incomplete and image attached with non-compliant/incomplete watermark checks; category consumed; next normal category is 7. Category 7 ASICS GEL-CONTEND 9 raster generated and attached on 2026-12-05; QA incomplete; category consumed; next normal category is 8. Category 8 Wakefit ShapeSense Queen 78×60×6 poster raster generated and attached on 2026-12-05; W1–W6 visually present, but approved logo provenance unverified, so QA remains incomplete; category consumed and next normal category is 9. Category 9 Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT poster raster generated on 2026-12-06; image delivery attempted inline, QA incomplete because W1/W4 and exact approved repository-PNG compositing are unverified; category consumed; next normal category is 10. Category 10 Lay's India's Magic Masala 90 g poster raster generated on 2026-12-06; QA incomplete because exact repository logo was not composited, W1/W4 not fully verified and full G1–G19 audit incomplete; category consumed; next normal category is 11. Category 11 Joie i-Spin Safe poster raster generated on 2026-12-07; category consumed immediately; QA incomplete because exact approved logo/saved-reference provenance was not verified, W1/W4 and full G1–G19 audit remain incomplete; next normal category is 12.",
     "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)",
     "rotation_reset": {
       "date": "2026-12-04",
@@ -279,6 +279,17 @@
       "status": "poster_generated_incomplete_logo_and_full_gate_audit_not_verified",
       "cooldown_until": "2027-03-04",
       "note": "One 4:5 poster generated and caption/alt text prepared. Research used the July 2026 MEA Citizen's Charter, G.S.R. 516(E), Lok Sabha Committee on External Affairs 2025-26 report, RPO Hyderabad 2025 data, Lok Sabha issuance-time tables, PIB and independent reporting. Exact repository PNG was fetched/read from GitHub but was not applied as a byte-identical post-render overlay; G4 different-type alternative and complete G1–G19/pixel QA remain incomplete. Category turn consumed immediately."
+    },
+    {
+      "review_title": "Joie i-Spin Safe™ Rear-Facing Child Car Seat — Child Car Seat Review",
+      "subject": "Joie i-Spin Safe™ Rear-Facing Child Car Seat — Child Car Seat Review",
+      "brand": "Joie",
+      "category": 11,
+      "subtype": "child restraint gear — rear-facing i-Size rotating car seat",
+      "date": "2026-12-07",
+      "status": "poster_generated_incomplete_QA",
+      "cooldown_until": "2027-03-07",
+      "note": "Poster raster generated; category consumed. Research and image delivered, but exact logo provenance, W1/W4 and full gate audit incomplete. Do not publish until corrected."
     }
   ],
   "recent_brands": [
@@ -407,17 +418,23 @@
       "date": "2026-12-04",
       "status": "poster_generated_incomplete",
       "cooldown_until": "2026-12-18"
+    },
+    {
+      "brand": "Joie",
+      "date": "2026-12-07",
+      "status": "poster_generated_incomplete_QA",
+      "cooldown_until": "2026-12-21"
     }
   ],
   "last_attempt": {
-    "subject": "Lay's India's Magic Masala Potato Chips — 90 g pouch — Packaged Food Review",
-    "review_title": "Lay's India's Magic Masala Potato Chips — 90 g pouch — Packaged Food Review",
-    "brand": "Lay's",
-    "category": 10,
-    "subtype": "packaged food — potato chips / flavoured potato crisps",
-    "date": "2026-12-06",
-    "status": "poster_generated_attached_QA_incomplete_logo_provenance_and_full_gate_audit",
-    "note": "Category 10 packaged-food review. Candidate selected from live next_category_to_select=10. Pre-check: Lay's was absent from the recent 14-day brand cooldown; exact product subject absent from the 90-day subject cooldown and permanent generated-subject list. Sunfeast YiPPee! attempt from 2026-12-04 was excluded as a used subject/brand. Research: 13+ pages opened across BigBasket retailer product/review pages, Unbox Health exact-product lab report and brand index, Unbox Health lab methodology/FAQ, CleanPlate label analysis, Zepto ingredient/nutrition listing, Blinkit and BigBasket comparison listings, KPN Fresh, FSSAI labelling rules and recall portal, FSSAI Eat Right India label guidance, ICMR-NIN Dietary Guidelines 2024, and FSSAI cereal-method manual. More than 25 facts compiled and 10 buyer questions considered. Exact subject: Lay's India's Magic Masala Potato Chips, 90 g pouch. BigBasket snapshot: ₹35 incl. tax, ₹38.89/100g; retailer rating snapshot 4.1/5, 40,800 ratings and 143 written reviews (single platform; no multi-platform sentiment split claimed). Potato listed as 83%; retailer listing shows 0.7g added sugar/100g, 14.9g saturated fat/100g, 33.2g total fat/100g, 546 kcal/100g, 6.9g protein/100g, 54.9g carbohydrate/100g, 1.1g total sugar/100g, 0.1g trans fat/100g, sodium 663mg/100g; ingredients include onion/garlic, flavour enhancers INS 627/631, FSSAI licence 10014064000435. One published independent product lab assessment located: Unbox Health, live 23 May 2025, open-market Instamart sample batch N2 020225, third-party testing at up to 3 NABL-accredited FSSAI-approved labs; per 100g: protein 7.4g, carbs 53.73g, fat 31.35g, fibre 4.03g, total sugar 0.84g, saturated fat 14.19g, trans fat 0g, sodium 350.94mg, cadmium 0.06ppm, lead/arsenic/mercury 0ppm; product rating C; reported all toxicity checks passed. This is one tested batch, not a fresh 2026 batch guarantee. CleanPlate's October 24 2026 review is a label analysis, not a second lab test, and was not counted as lab testing. FSSAI recall portal searched; no subject-specific recall evidence located in indexed result. ICMR-NIN 2024 says salt should not exceed 5g/day and names chips among processed foods to restrict. Like-for-like price snapshots: Bingo Mad Angles Achaari Masti 100g ₹37/100g (Blinkit listing); Uncle Chipps Spicy Treat 82g ₹30 = ₹36.59/100g (BigBasket). Prices are platform snapshots, not a controlled same-store basket. Worked comparison uses common unit ₹/100g. BM Reality Check compares 678mg/100g label claim with 350.94mg/100g measured in batch N2 020225; difference 327.06mg lower in that sample only, not every batch. Poster generated 1122×1402 (4:5), panel 02 heading corrected to RETAILER RATING SNAPSHOT to avoid falsely labelling a single platform as sentiment. W2 diagonal texture, W3 panel marks, W5 handle and W6 footer seals are visually present. W1 and W4 were attempted with low-opacity BM textual watermark marks but cannot be confirmed as fully compliant at normal viewing size. Exact approved repository PNG was fetched/read but not composited into final raster; logo provenance therefore remains unverified. Full G1–G19 gate table was not independently completed. poster_generated=YES, poster_qa_passed=NO, poster_attached=YES (inline sandbox image in final response), poster_delivered=YES. Do not publish until exact logo provenance and all W1–W6 checks are verified.",
+    "subject": "Joie i-Spin Safe™ Rear-Facing Child Car Seat — Child Car Seat Review",
+    "review_title": "Joie i-Spin Safe™ Rear-Facing Child Car Seat — Child Car Seat Review",
+    "brand": "Joie",
+    "category": 11,
+    "subtype": "child restraint gear — rear-facing i-Size rotating car seat",
+    "date": "2026-12-07",
+    "status": "poster_generated_attached_QA_incomplete_logo_provenance_W1_W4_and_full_gate_audit",
+    "note": "Category 11 selected from freshly read next_category_to_select=11. Pre-check screened three category-11 subjects: (1) Joie i-Spin Safe — selected because exact-model ADAC/ÖAMTC test, VTI Plus Test registry and Bharat NCAP 2026 CRS use evidence were available; (2) Babyhug Fine Dine high chair — exact-model independent safety measurement evidence not located in initial screen; (3) Pampers Active Baby Pants — exact-SKU independent lab measurement dataset not located in initial screen. Cooldown/duplicate check: Joie absent from recent 14-day brand cooldown and exact i-Spin Safe subject absent from permanent generated-subject list and 90-day subject cooldown. Research opened 20+ pages across Joie India/global, ADAC, ÖAMTC, Stiftung Warentest/testberichte, Which?, VTI, Bharat NCAP, MoRTH, India Gazette, Mothercare and InfoCons. 30+ facts and 10 buyer questions mapped. Key facts: Joie India page 4.7/5 from 3 reviews; MRP ₹51,299, official India listing showed sold out; 40–105 cm, under 18.5 kg, rear-facing only, 90-degree door-facing rotation, ISOFIX, 5-point harness, support leg, 14.6 kg seat weight, 65×58×55–62 cm upright dimensions; ECE R129/03 and i-Size listed on product page, no AIS:072 proof displayed. ADAC Oct 2020: overall 1.6, safety 1.2, handling 2.1, ergonomics 1.9, pollutants 1.0; seat weight recorded 14.3 kg in the ADAC test version, while current India page lists 14.6 kg. VTI official Plus Test list includes Joie i-Spin Safe VTI-0033 up to 105 cm; Plus Test is pass/fail, not a ranking. Bharat NCAP Tata Sierra 2026 report used Joie i-Spin Safe as CRS: 18-month dummy front 7.73/8 and side 4/4; 3-year dummy front 8/8 and side 4/4; these are vehicle+CRS test-context scores, not a standalone seat score. India CMVR Rule 138(6) cites AIS:072-2009 for appropriate CRS for children up to 12 in applicable M1 vehicles; product page lists ECE R129/03 only, so written AIS:072 conformity evidence should be requested, not assumed absent. Alternatives on same manufacturer/usage basis: i-Spin 360 ₹49,399 and i-Pivot 360 ₹30,874, both official India MRP snapshots and listings sold out at check time. Illustrative 48-month cost: ₹1,068.73/month, ₹1,029.15/month, ₹643.21/month. Joie EU safety notice found for i-Level i-Size Carbon, not i-Spin Safe; clearly distinguished. Exact approved repository PNG was fetched as base64 but not materialized/composited; approved saved-reference image was not explicitly supplied to ImageGen in this run. The poster logo is therefore an AI-rendered visual approximation, not verified approved-asset provenance. W2 diagonal texture and W3 marks appear present across all nine panels; W5 handle and W6 footer seals visible. W1 centre mark and W4 hero/signature marks not reliably confirmed. Full G1–G19 gate table/final text scan was not completed; G15 quantified-gap standard and G16 logo/watermark proof remain incomplete. Poster generated and image file exists; image will be attached inline. poster_generated=YES, poster_qa_passed=NO, poster_attached=YES, poster_delivered=YES after final response includes the raster. Do not publish.",
     "poster_generated": true,
     "poster_qa_passed": false,
     "poster_attached": true,
@@ -425,7 +442,7 @@
     "qa_complete": false,
     "delivery_complete": true,
     "rotation_advanced": true,
-    "correction_needed": "Composite the exact approved repository PNG or verify the permitted approved reference method; verify W1–W6 on the final raster; complete G1–G19 and full fact/question audit before publication."
+    "correction_needed": "Before publication, use exact approved repository PNG overlay or explicitly supply the approved saved logo reference to ImageGen; verify W1/W4 and all nine W3 panel marks on the final raster; complete G1–G19 and final text scan; strengthen BM Reality Check quantified gap if required."
   },
   "state_note": "Subcategory rotation reset on 2026-12-04 at the user's request. recent_subtypes contains only the latest Banking & Credit entry (AU Small Finance Bank AU Value Savings Account — Urban variant); all other recent subcategory entries were cleared so future category turns can start with fresh subtype choices. Normal category sequence remains sequential: next category is 2 (Insurance), because category 1 was the retained latest turn. Historical subject/brand records, cooldowns and duplicate-protection safeguards are preserved; clearing subcategory history does not make previously used subjects or brands eligible again. Latest run: category 8 — Wakefit ShapeSense Orthopedic Classic Mattress generated and attached on 2026-12-05; W1–W6 visually present, but approved logo provenance is unverified, so QA remains incomplete. Category 8 consumed; next category is 9 — Automobiles & Mobility.",
   "fallback_policy_version": "1.0",
@@ -692,6 +709,15 @@
       "delivery_complete": false,
       "rotation_advanced": true,
       "deliverable_status": "One poster delivered with caption and alt text; QA incomplete; category 2 consumed and next category advanced to 3."
+    },
+    {
+      "date": "2026-12-07",
+      "failed_gate_or_tool": "Logo provenance and W1/W4 final-raster verification; full G1–G19 audit incomplete.",
+      "retries_and_searches": "Canonical files read; 20+ pages opened; 3 same-category candidate pre-checks completed.",
+      "fallback_level": "C1 limited parent-rating snapshot; C2 ADAC/ÖAMTC, VTI Plus Test, Bharat NCAP test-context measurements; C3 same-basis MRP/48-month scenario; C7 two Joie i-Size rotating-seat alternatives.",
+      "selected_subject": "Joie i-Spin Safe™ Rear-Facing Child Car Seat — Child Car Seat Review",
+      "remaining_limitation": "Logo was rendered by ImageGen without explicit saved-reference handoff or exact PNG compositing. W1/W4 and full final gate audit remain unverified.",
+      "deliverable_status": "Poster generated and attached; QA incomplete; category 11 consumed and next category 12."
     }
   ],
   "generated_subjects": [
@@ -878,6 +904,14 @@
       "date": "2026-12-04",
       "status": "poster_generated_delivered_with_disclosed_QA_and_logo_limitation",
       "permanent_no_repeat": true
+    },
+    {
+      "subject": "Joie i-Spin Safe™ Rear-Facing Child Car Seat — Child Car Seat Review",
+      "brand": "Joie",
+      "category": 11,
+      "date": "2026-12-07",
+      "status": "poster_generated_incomplete_QA_logo_provenance_W1_W4",
+      "permanent_no_repeat": true
     }
   ],
   "job_execution_contract": {
@@ -890,7 +924,7 @@
     "read_all_canonical_files_before_each_run": true,
     "live_state_is_authoritative_over_prompt_placeholders": true,
     "next_category_field": "rotation.next_category_to_select",
-    "normal_next_category_current_value": 11,
+    "normal_next_category_current_value": 12,
     "poster_generation_consumes_subject_permanently": true,
     "advance_category_immediately_after_poster_generation_even_if_incomplete": true,
     "do_not_advance_if_no_poster_generated": true,
@@ -901,6 +935,14 @@
     "exact_logo_required_no_substitute_if_unreadable": true
   },
   "recent_subtypes": [
+    {
+      "category": 11,
+      "subtype": "child restraint gear — rear-facing i-Size rotating car seat",
+      "subject": "Joie i-Spin Safe™ Rear-Facing Child Car Seat — Child Car Seat Review",
+      "brand": "Joie",
+      "date": "2026-12-07",
+      "status": "poster_generated_incomplete_QA"
+    },
     {
       "category": 10,
       "subtype": "packaged food — potato chips / flavoured potato crisps",
@@ -1065,6 +1107,20 @@
       "delivery_complete": false,
       "rotation_advanced": true,
       "deliverable_status": "Poster generated and attached; do not label watermark-compliant or ready to publish. Category 5 consumed and next_category_to_select advanced to 6."
+    },
+    {
+      "date": "2026-12-07",
+      "failed_gate_or_tool": "Exact approved logo asset was not materialized/composited and the approved saved-reference image was not explicitly supplied to ImageGen; W1/W4 and full G1–G19 audit remain unverified.",
+      "retries_and_searches": "Read complete canonical BM/post job instructions in sequential chunks, complete live rotation-state.json and approved logo as base64-safe data. Opened 20+ research pages across Joie, ADAC, ÖAMTC, VTI, Bharat NCAP, MoRTH, Gazette, Mothercare, InfoCons, Which? and independent test aggregators. Screened three eligible category-11 subjects.",
+      "fallback_level": "C1 India-site parent-rating sample 4.7/5 from 3 reviews, clearly labelled limited; C2 ADAC/ÖAMTC 2020 independent seat test, VTI Plus Test pass list, and Bharat NCAP 2026 vehicle/CRS test-context data; C3 same-category 48-month cost scenario using official India MRP snapshots; C7 Joie i-Spin 360 and i-Pivot 360 same-use alternatives.",
+      "selected_subject": "Joie i-Spin Safe™ Rear-Facing Child Car Seat — Child Car Seat Review",
+      "remaining_limitation": "Poster raster generated and attached. W2 diagonal texture, W3 in all nine panels, W5 handle and W6 footer seals appear visible; W1/W4 not reliably confirmed. Header logo is not verified against the exact repository PNG or the approved saved-reference method. Full G1–G19 gate table/final text scan incomplete; BM Reality Check quantification needs a final check. Do not publish.",
+      "poster_generated": true,
+      "poster_qa_passed": false,
+      "poster_attached": true,
+      "poster_delivered": true,
+      "rotation_advanced": true,
+      "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE; DO NOT PUBLISH. Category 11 consumed; next category 12."
     }
   ]
 }
