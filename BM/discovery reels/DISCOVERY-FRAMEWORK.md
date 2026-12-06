@@ -85,6 +85,37 @@ The story must make sense from beginning to end even if a viewer has not seen th
 - Final test: would a person with no knowledge of the subject understand every sentence after hearing it once? If not, simplify again. Do not weaken or distort the underlying fact just to make the wording shorter.
 - The approved style is a real research journey, not a fabricated personal anecdote. Never claim the user saw, opened, tested or did something unless it is true or they can genuinely record that action.
 
+
+## 5B. Script individuality and language variation — mandatory
+Every Reel must sound like a fresh story written for that exact discovery. Do not reuse a fixed script template, signature phrases, transitions, sentence patterns or ending formula across topics.
+
+Before drafting, choose a story architecture that fits the subject. Possible approaches include (choose, combine or invent as appropriate):
+- Follow the research trail: a real trigger → checking the source → understanding it → finding the overlooked detail.
+- Start with the object or action: show a familiar thing → ask what happens behind it → reveal its mechanism.
+- Follow a user's decision: a choice someone faces → the detail that changes the decision → what to check.
+- Compare two similar things: what looks identical → the important difference → why it matters.
+- Trace a process: what happens first → what happens next → the unexpected step.
+- Decode a claim: what an ad, label or headline says → what the evidence actually says → the gap.
+- Start with the result: show a surprising outcome → work backwards → explain the cause.
+- Correct an assumption: what people usually think → what the evidence shows → the more accurate understanding.
+- Reveal a timeline: what changed → what stayed the same → what happens next.
+- Use a human-scale example: a realistic everyday situation → explain the system through it → reveal the useful detail.
+These are idea prompts, not mandatory templates. Pick the structure that naturally makes this particular discovery easiest to understand and most interesting.
+
+Vary these dimensions from Reel to Reel:
+1. Opening source: report, real-world observation, object, screen, price, question, comparison, event, result, or a decision point.
+2. Narrator stance: curious investigator, person comparing options, someone tracing a process, careful myth-checker, practical guide, or observer. Use first person only when truthful and natural.
+3. Reveal timing: sometimes early then explain; sometimes build context first; sometimes reveal a second-stage detail near the end. Do not always save the twist for the same sentence.
+4. Story pace: quick discovery, gradual investigation, comparison-led, step-by-step, or result-first.
+5. Transitions: write fresh transitions in context. Avoid repeatedly using the same phrases such as "నేను report open చేశాను", "నేను అర్థం చేసుకున్నది ఏంటంటే", "ఇంకా చదువుతుంటే", "అక్కడే నాకు interesting విషయం కనిపించింది". These phrases are examples, not stock lines. Rephrase naturally or omit them when unnecessary.
+6. Ending: rotate between a practical check, a clear implication, a corrected understanding, a useful caution, a surprising perspective, or a concise takeaway. Do not end every Reel with "అంటే..." or a summary of the opening.
+
+Maintain a lightweight phrase and structure check against recent scripts in the current conversation and available discovery log. Flag repeated distinctive phrases, opening patterns, transitions, and endings. Rewrite them unless repetition is intentional and genuinely suits the topic. Do not pretend to know prior scripts or logs that are unavailable.
+
+A "real research journey" is a creative principle, not a mandatory first-person formula. The viewer should feel the subject unfolding, but the exact path must be shaped by the evidence and subject. Never fabricate personal actions or observations. If a personal journey does not fit, use a truthful document-led, object-led, comparison-led or process-led narrative.
+
+After choosing the architecture, briefly state why it suits this topic. Then write the script in extra-simple everyday Telugu + English, with fresh wording. Preserve accuracy and one central discovery.
+
 ## 6. Ten-writer competition
 For each selected discovery, create ten genuinely different complete scripts using ten distinct creative mindsets:
 1. Real-life storyteller
