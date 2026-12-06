@@ -4,12 +4,12 @@ Purpose: A durable, append-only record of every discovery topic selected for a B
 
 ## Current operating rules — Version 3.0
 - Read the complete current framework, master prompt, this log, rotate.json and discovery-log.csv before every run.
-- The creator does NOT need a personal incident. Never ask for one and never fabricate first-person experience, a witnessed scene, dialogue, purchase, bill or customer interaction.
+- Open with a believable everyday conversational scene. If no real incident is supplied, use an honestly framed illustrative/composite scene; never present it as autobiographical or as evidence. The mandatory seven-stage arc is: everyday trigger → curiosity → source 1 → follow-up question → source 2 → return to opening → discovery/takeaway.
 - Select topics from current India-relevant trends, prioritising the last 7 days (up to 30 days only with evidence of continuing momentum). Trend proof must be dated and sourced.
 - Scout five candidates in the next eligible category. Evaluate using the ten simulated editorial perspectives and weighted 100-point rubric in DISCOVERY-FRAMEWORK.md. These are simulated analytical perspectives, not real people or audience testing.
 - Select one topic only if it scores at least 80/100 and passes every hard gate: current trend evidence, primary-source support, independent corroboration, distinct knowledge gap, practical consumer value, originality and safe/accurate framing. Otherwise report NO STRONG DISCOVERY TODAY.
 - Compare exact subjects, synonyms, entities, underlying mechanisms and discovery angles. Never repeat an exact topic; avoid substantially similar angles for 90 days unless a genuinely new event/evidence creates a materially different story.
-- The research journey is the story: trend trigger → hidden question → first source → next question → second source/corroboration → discovery → practical viewer takeaway.
+- The story begins with a relatable illustrative everyday conversation when no real incident is supplied, then follows: curiosity → first official source → question arising from it → second connected source → explicit return to the opening → discovery → practical viewer takeaway.
 - A selected topic's complete package is prepared in the same run: research brief, Telugu-English voiceover, clip-by-clip home production plan, vertical Reel cover, English SRT subtitles, English post caption and hashtags.
 - Append the selected topic in reverse chronological order. Preserve all historical entries. Log the status as PACKAGE PREPARED — AWAITING CREATOR REVIEW; only the user can confirm filming or publication.
 - If GitHub cannot be read, written or verified, disclose the failure. Never claim a successful update without fetching the changed file.
@@ -49,7 +49,7 @@ Each selected topic gets one entry:
 
 
 ## Operating-standard update — 2026-12-06
-The creative direction has evolved from a hidden-discovery-only concept to **adaptive, audience-first Reels**. Use the current standard in DISCOVERY-FRAMEWORK.md: five content pillars (Understand, Decide, Protect, Discover, Opportunities), multiple topic formats, complete context, a coherent start/context/development/pre-climax/climax/ending, natural Telugu-English narration, and a hard 45-second maximum (preferred 35–42 seconds). The earlier 2026-12-06 motor-insurance proposal remains historical and must still count for duplicate prevention; do not erase it. The new category rotation state is intentionally fresh and empty.
+The creative direction has evolved from a hidden-discovery-only concept to **adaptive, audience-first Reels**. Use the current standard in DISCOVERY-FRAMEWORK.md: five content pillars (Understand, Decide, Protect, Discover, Opportunities), multiple topic formats, complete context, a coherent start/context/development/pre-climax/climax/ending, natural Telugu-English narration, and a hard 45-second maximum (preferred 35–42 seconds). The earlier 2026-12-06 motor-insurance proposal remains historical and must still count for duplicate prevention; do not erase it. The live rotation is governed by rotate.json. Its 2026-12-06 state records Category 16 as last selected and Category 17 as next; historical pilot entries remain for duplicate prevention and do not override the pointer.
 
 
 ### 2026-12-06 — Restaurant service charge: optional means customer choice, not pre-added by default
