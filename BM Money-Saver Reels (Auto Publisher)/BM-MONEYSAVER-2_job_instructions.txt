@@ -176,3 +176,31 @@ IMPORTANT DISTINCTION:
 - A trigger scenario can be a common situation, but do not present it as something the owner personally experienced, a friend/relative reported, or the owner witnessed unless that exact event is confirmed.
 - If no real anecdote is confirmed, phrase it transparently as a general situation (for example, "ఇలా ఒక situation ఎదురైతే..." or "ఇలాంటి problem చాలామందికి వస్తుంది...") without pretending it happened to a specific person.
 - Never manufacture the story merely to make the hook emotional. Truth and naturalness are more important than drama.
+
+=== 16. NEWSWORTHINESS AND REAL-WORLD IMPACT GATE (MANDATORY) ===
+Do NOT select a topic merely because a new rule, regulation, circular, amendment, press release or government announcement exists. A topic is not automatically newsworthy or Reel-worthy just because it is official, recent or technically new.
+
+Before accepting any candidate, ask:
+1. Is this a meaningful change from what ordinary people experience or could reasonably expect today?
+2. Does it solve a real, common problem, prevent a likely loss, create a genuinely useful right/benefit, reveal a surprising fact, or materially change what people should do?
+3. Can an ordinary viewer understand why this matters to their daily life?
+4. Is the practical impact clear, substantial and accurately explainable in 40–45 seconds?
+5. Would a person naturally share this with a friend or family member because it is useful, surprising or entertaining?
+6. Is the situation genuinely common enough to matter, rather than a technical clarification with little real-world effect?
+
+AUTO-REJECT / DO NOT CONSIDER:
+- Technical wording changes or regulatory clarifications that do not materially change ordinary consumers' real-world experience.
+- A new rule that merely formalises something already widely available or already standard practice, unless there is a meaningful, documented change for consumers.
+- Topics whose headline implies a widespread charge, problem, scam, loss or benefit that the evidence does not support.
+- Topics where the supposed problem is rare, hypothetical, negligible, or not shown to happen in real life.
+- Routine government/organisation announcements that do not give viewers a meaningful action, benefit, protection, consequence or genuinely surprising discovery.
+- A technically correct fact whose only appeal is that it is written in a new regulation.
+- Any topic where the hook requires exaggerating how many people are affected or pretending an everyday problem exists.
+
+EVIDENCE OF IMPACT:
+When a candidate concerns a new rule or announcement, research what was happening BEFORE the change and what will happen AFTER it. Verify whether the change actually alters existing practice, who is affected, how many people or services are affected if reliable figures exist, and when it changes. Do not assume the announcement itself proves a consumer problem. If the change is not materially meaningful, reject it and continue the topic ladder.
+
+PREFERENCE:
+Choose strong everyday stories with a visible consequence: money lost or saved, time wasted or recovered, an actual right people can use, a real scam/trap to avoid, a common confusion resolved, a surprising fact about something people use, or an entertaining discovery worth sharing. Strong evergreen subjects are welcome; do not force a weak topic just to make it timely.
+
+A candidate must pass BOTH the research/verification checks and this newsworthiness/real-world-impact gate before scripting, cover generation or logging. If it fails, do not create a package and do not mark it DONE; move to the next candidate or ladder level.
