@@ -1,4 +1,8 @@
-# BEYOND MERIT REEL TRY — V3.1 ADAPTIVE EDITORIAL INTELLIGENCE
+# CURRENT BRAND / LOGO OVERRIDE
+
+This experimental workflow also uses Indian Reality Hub. Short mark: IRH. Handle: @indianrealityhub. Use the exact repository logo at `brand-assets/indian-reality-hub-logo.png`; if unavailable locally, use saved reference sediment://file_00000000f068820b8914230d889c23fc. Opinion/endcap label: IRH ANALYSIS. Never use the old BEYOND MERIT logo/reference.
+
+# Indian Reality Hub REEL TRY — V3.1 ADAPTIVE EDITORIAL INTELLIGENCE
 
 **Status: V3.1 operating standard approved for the experimental Reel Try workspace.**  
 **Updated: 2026-12-05**
@@ -24,15 +28,15 @@ If any older text in this folder conflicts with these current V3.1 rules, follow
 
 ## V3.1 identity
 
-**BEYOND MERIT V3.1 — Adaptive Editorial Intelligence**
+**Indian Reality Hub V3.1 — Adaptive Editorial Intelligence**
 
 - Preserve the V3 continuous editorial identity: premium, coherent, cinematic, photo-led and research-led.
 - White typography and gold brand accents remain the core identity. Green/red are reserved for meaningful positive/negative meaning.
 - Use the fixed category-specific background colour from `category-colour-registry.md`; do not independently rotate or invent a colour.
 - Every topic receives an adaptive art direction based on its subject and central discovery. Do not force every topic into one layout.
 - No slide-deck appearance, repetitive card stacks, decorative middle separator lines, image-less story beats, filler sections or text/photo collisions.
-- Every poster closes with a visually rich, evidence-grounded BEYOND MERIT ANALYSIS moment that rewards readers who reach the end.
-- Use the exact approved BEYOND MERIT brand asset. Never redraw or approximate it.
+- Every poster closes with a visually rich, evidence-grounded IRH ANALYSIS moment that rewards readers who reach the end.
+- Use the exact approved Indian Reality Hub brand asset. Never redraw or approximate it.
 
 ## Canvas and Reel duration
 
@@ -52,7 +56,7 @@ Use approximately eight story beats as a planning target, not a rigid section co
 
 ## 22-category rotation
 
-Use the established 22 main BEYOND MERIT categories and their subcategories. Keep Reel Try rotation state separate from all other jobs. Do not silently change category names, order or rotation state. The category colour is fixed by the registry and must never alter rotation.
+Use the established 22 main Indian Reality Hub categories and their subcategories. Keep Reel Try rotation state separate from all other jobs. Do not silently change category names, order or rotation state. The category colour is fixed by the registry and must never alter rotation.
 
 ## Workflow
 
@@ -106,7 +110,7 @@ Run three test topics across materially different subject types (finance, consum
 
 - No decorative horizontal divider lines across the middle of posters; only meaningful chart/timeline/object lines are allowed.
 - No image-less story beat: every beat needs a purposeful subject-specific visual, otherwise merge or redesign it.
-- Every poster ends with a distinct, visually rich BEYOND MERIT ANALYSIS feature. It adds fresh interpretation and a BM verdict, not a repeated summary. The reusable format is in `v3.1-beyond-merit-analysis-endcap.md`.
+- Every poster ends with a distinct, visually rich IRH ANALYSIS feature. It adds fresh interpretation and a IRH verdict, not a repeated summary. The reusable format is in `v3.1-beyond-merit-analysis-endcap.md`.
 - Use a genuine question to create curiosity and resolve it at the end. Never fake suspense or withhold safety-critical information.
 
 
@@ -115,7 +119,7 @@ Run three test topics across materially different subject types (finance, consum
 **The V3.1 poster visual baseline is LOCKED by explicit user approval.** The controlling specification is `V3.1-LOCKED-POSTER-BENCHMARK.md`.
 
 - This is the mandatory visual standard for all future Reel Try posters and their scrolling Reels.
-- Preserve its cinematic photo-led storytelling, organic full-height continuity, varied asymmetry, alignment discipline, consistent type scale, meaningful evidence visuals and strong BEYOND MERIT ANALYSIS ending.
+- Preserve its cinematic photo-led storytelling, organic full-height continuity, varied asymmetry, alignment discipline, consistent type scale, meaningful evidence visuals and strong IRH ANALYSIS ending.
 - No decorative middle separators, image-less beats, repetitive slide/card rhythm, cramped ending or reduced final-section typography.
 - Do not change/unlock this standard unless the user explicitly asks.
 - Read the locked benchmark before every run. It does not replace the other V3.1 research, brand, asset, typography or QA standards.
