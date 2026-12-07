@@ -8,9 +8,9 @@
   },
   "rotation": {
     "last_completed_category": 0,
-    "next_category_to_select": 16,
-    "last_generated_category": 15,
-    "last_generated_subject": "GitHub Copilot Pro — AI Coding Assistant Review",
+    "next_category_to_select": 17,
+    "last_generated_category": 16,
+    "last_generated_subject": "PhonePe UPI Payments App — UPI Payments Review",
     "last_generated_date": "2026-12-07",
     "requested_category_override": null,
     "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5. Category 5 iQOO 15 Apex poster raster generated on 2026-12-05; category consumed despite incomplete watermark QA; next normal category is 6. Category 6 Coway AirMega 150 poster raster generated on 2026-12-05; QA incomplete and image attached with non-compliant/incomplete watermark checks; category consumed; next normal category is 7. Category 7 ASICS GEL-CONTEND 9 raster generated and attached on 2026-12-05; QA incomplete; category consumed; next normal category is 8. Category 8 Wakefit ShapeSense Queen 78×60×6 poster raster generated and attached on 2026-12-05; W1–W6 visually present, but approved logo provenance unverified, so QA remains incomplete; category consumed and next normal category is 9. Category 9 Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT poster raster generated on 2026-12-06; image delivery attempted inline, QA incomplete because W1/W4 and exact approved repository-PNG compositing are unverified; category consumed; next normal category is 10. Category 10 Lay's India's Magic Masala 90 g poster raster generated on 2026-12-06; QA incomplete because exact repository logo was not composited, W1/W4 not fully verified and full G1–G19 audit incomplete; category consumed; next normal category is 11. Category 11 Joie i-Spin Safe poster raster generated on 2026-12-07; category consumed immediately; QA incomplete because exact approved logo/saved-reference provenance was not verified, W1/W4 and full G1–G19 audit remain incomplete; next normal category is 12. Category 12 VIT Vellore B.Tech CSE poster raster generated on 2026-12-07; QA incomplete because output aspect ratio is not 4:5, exact logo provenance and W1/W2/W4/W5/W6 are not verified, and full fact/question/G1–G19 audit is incomplete; category consumed; next normal category is 13. Category 13 Infosys employer-review poster raster generated on 2026-12-07 at exact 1080×1350; attached in response. QA incomplete: exact logo pixel overlay and full watermark/fact/question/G1–G19 audits not verified. Category consumed; next normal category is 14. Category 14 Upwork Freelancer Platform poster raster generated on 2026-12-07; saved approved logo reference route used (not pixel-identical PNG overlay); QA incomplete because W1/W4, exact header/panel/footer text checks and final text scan remain incomplete; category consumed; next normal category is 15.",
@@ -25,6 +25,17 @@
     }
   },
   "recent_subjects": [
+    {
+      "review_title": "PhonePe UPI Payments App — UPI Payments Review",
+      "subject": "PhonePe UPI Payments App — UPI Payments Review",
+      "brand": "PhonePe",
+      "category": 16,
+      "subtype": "UPI app — bank-to-bank person-to-person and merchant payments",
+      "date": "2026-12-07",
+      "cooldown_until": "2027-03-07",
+      "status": "poster_generated_attached_QA_incomplete_logo_W1_W4_G16_limit_detail_full_gate_audit",
+      "note": "Category 16 selected from live rotation.next_category_to_select=16. Candidate subject PhonePe UPI Payments App selected; Google Pay and Paytm screened as same-use UPI alternatives. PhonePe brand and exact subject were not present in the current cooldown lists or permanent generated-subject ledger. Research opened 20+ pages across PhonePe official grievance and privacy policies, PhonePe Google Play listing, NPCI UPI statistics and transaction-limit circulars, RBI annual report and failed-transaction TAT circular, Government of India PIB UPI charges clarification, Google Pay official help, Paytm official UPI help/terms, Payments Report app-wise NPCI data, Adarsh Mohan NPCI data tracker and AppMetis listing tracker. Verified: Google Play listing 4.4/5 from 14.4M reviews and 1B+ downloads (store snapshot; rating is not a safety score); PhonePe processed 11.48bn UPI transactions in Oct 2026, 45.06% of all app transactions (Payments Report arithmetic from NPCI table); PhonePe policy version 10.1 dated 23 Nov 2026; first response target within 24 hours, standard Level 1 resolution target 15 business days, Level 2 and Level 3 target 7 business days; refund reflection can take 3–10 business days depending on payment instrument; RBI failed UPI transfer auto-reversal T+1 day with ₹100/day compensation beyond T+1; merchant payment failure auto-reversal T+5 days with ₹100/day beyond T+5; normal P2P UPI transfer ceiling generally ₹1 lakh per transaction, with higher ceilings only for eligible verified merchant categories and bank/app internal limits may be lower; standard customer UPI payments remain free per Government of India PIB clarification 8 Aug 2026; illustrative ₹1,000 bank-to-bank UPI payment user fee ₹0; cashback not guaranteed and merchant MDR is not the same as a customer fee; PhonePe privacy policy updated 15 May 2026 describes data sharing with business partners, service providers, merchants, PhonePe entities, regulators and financial institutions as applicable; policy describes encryption/security controls and says no system is impenetrable; never share UPI PIN/OTP, verify payee name/QR, save transaction ID and report fraud promptly to bank. Google Pay and Paytm compared as alternatives; Google Pay dispute option available after 2 days; Paytm support lets users raise UPI complaints in-app and escalate through PSP bank/NPCI. Poster generated at 1122×1402 (0.8003 ratio), with nine numbered panels, five numeric badges, cobalt category styling, and caption-ready source/date footer. Visible in the raster: W2 diagonal texture, W3 small BM-like marks appear in panels 01–09 (not separately crop-audited), W5 @beyondmerit handle and W6 footer save mark. Not verified: exact approved repository PNG or approved saved-reference route was not passed into the image-generation call; W1 and W4 not confirmed; W3 not crop-audited; exact master-template side-by-side comparison not performed; full 25-fact/10-question/panel-fit/G1–G19/native-resolution text audit incomplete. Panel 04 does not display the exact standard ₹1 lakh P2P ceiling, so category limit detail is incomplete. poster_generated=true, poster_qa_passed=false, poster_attached=true, poster_delivered=false under strict QA contract; do not publish. Category 16 consumed immediately after raster generation; next category 17."
+    },
     {
       "review_title": "GitHub Copilot Pro — AI Coding Assistant Review",
       "subject": "GitHub Copilot Pro — AI Coding Assistant Review",
@@ -338,6 +349,12 @@
   ],
   "recent_brands": [
     {
+      "brand": "PhonePe",
+      "date": "2026-12-07",
+      "status": "poster_generated_attached_QA_incomplete_logo_W1_W4_G16_limit_detail_full_gate_audit",
+      "cooldown_until": "2026-12-21"
+    },
+    {
       "brand": "GitHub Copilot",
       "date": "2026-12-07",
       "status": "poster_generated_attached_QA_incomplete_logo_W1_W4_full_gate_audit",
@@ -495,14 +512,14 @@
     }
   ],
   "last_attempt": {
-    "subject": "GitHub Copilot Pro — AI Coding Assistant Review",
-    "review_title": "GitHub Copilot Pro — AI Coding Assistant Review",
-    "brand": "GitHub Copilot",
-    "category": 15,
-    "subtype": "AI coding assistant — individual Pro subscription",
+    "subject": "PhonePe UPI Payments App — UPI Payments Review",
+    "review_title": "PhonePe UPI Payments App — UPI Payments Review",
+    "brand": "PhonePe",
+    "category": 16,
+    "subtype": "UPI app — bank-to-bank person-to-person and merchant payments",
     "date": "2026-12-07",
-    "status": "poster_generated_attached_QA_incomplete_logo_W1_W4_full_gate_audit",
-    "note": "Category 15 selected from live rotation.next_category_to_select=15. Candidate screen: GitHub Copilot Pro selected; Amazon Q Developer Pro and Claude Pro (includes Claude Code) screened as coding-assistant alternatives. Cursor Start was researched but excluded from the comparison because official Cursor and redirected Grok Build plan pages showed conflicting legacy/new subscription states; no uncertain Cursor price was published. GitHub Copilot brand and exact plan title were absent from the 14-day brand and 90-day exact-subject cooldown records. Research opened 15+ distinct pages across GitHub official pricing, GitHub Docs privacy/policies/model hosting, GitHub Status incident history, G2, MDPI peer-reviewed full-stack comparison, LiveSWEBench benchmark, AWS official pricing/end-of-support, Anthropic official pricing, and Upstox USD/INR. Research ledger: Free tier 2,000 completions/month; Free chat/agent use is limited; Pro $10/user/month; Pro includes unlimited code completions and next-edit suggestions; Pro includes cloud agent and code review; Pro supports model selection; Pro enables third-party agents including Claude Code and Codex; Pro includes $15 monthly total AI credits; agent mode, code review, Copilot in cloud, CLI and app consume AI credits; credit usage varies by model/feature; G2 rating snapshot 4.4/5 from 405 reviews, page updated 6 Dec 2026; individual Free/Pro/Pro+/Max subscribers may have prompts, outputs and code snippets used to train/improve models unless they opt out in Copilot settings; the model-training setting is configurable per individual account; public-code matching suggestions can be blocked in Copilot settings; Copilot requests can be processed by different model providers and hosting arrangements; GitHub status was all systems operational at check; GitHub Status reported a Dec 2 MAI Code 2 issue with average 47% request failures and peak 67%, limited to that model; Dec 3 Copilot AI model provider degradation was also listed; MDPI study dated 19 Sep 2026 evaluated a 25-function full-stack project and recorded 66% less implementation time for Copilot vs manual baseline, while noting chronological model/tool configuration confounds; study logged 336 bugs across all tools and found hallucinated code elements and incomplete multi-file changes frequent; LiveSWEBench snapshot reports GitHub Copilot average 43.04% across agent/edit/autocomplete tasks (Copilot tested in pre-release VS Code Insiders and all tools mostly used Claude 3.7 Sonnet, so version and harness limits apply); Claude Pro $20/month (Claude Code included); Amazon Q Developer Pro $19/user/month and Free 50 agentic requests/month; AWS announced end of support for Q Developer IDE plugins on 30 Apr 2027; USD/INR Upstox mid-market 7 Dec 2026 13:00 IST = ₹92.858424; illustrative $10 conversion ₹928.58 before GST, 18% GST scenario ₹167.15, estimated total ₹1,095.73 ≈ ₹1,096/month; 12-month scenario ≈ ₹13,149 before card FX markup; bank/card FX markup excluded; Amazon Q comparison price $19/user/month, Claude Pro $20/month and includes Claude Code. Poster created 1122×1402 (0.8003 ratio), exactly five spec badges and nine numbered panels, and a correction to alternatives strip/source footer was applied in raster. Visible: W2 diagonal text texture; W3 BM-like marks appear in all nine panels but exact panel-by-panel inspection incomplete; W5 @beyondmerit header/footer; W6 footer seals. Not verified: exact repository logo PNG layer (poster uses generated logo appearance), W1 centre mark, W4 hero/banner marks, and native-resolution text-by-text comparison. Full G1–G19 gate table and final OCR/legibility audit not completed. Therefore poster_generated=true, poster_qa_passed=false, poster_attached=true, poster_delivered=false; do not publish or describe as fully compliant. Category is consumed after raster generation; next category is 16.",
+    "status": "poster_generated_attached_QA_incomplete_logo_W1_W4_G16_limit_detail_full_gate_audit",
+    "note": "Category 16 selected from live rotation.next_category_to_select=16. Candidate subject PhonePe UPI Payments App selected; Google Pay and Paytm screened as same-use UPI alternatives. PhonePe brand and exact subject were not present in the current cooldown lists or permanent generated-subject ledger. Research opened 20+ pages across PhonePe official grievance and privacy policies, PhonePe Google Play listing, NPCI UPI statistics and transaction-limit circulars, RBI annual report and failed-transaction TAT circular, Government of India PIB UPI charges clarification, Google Pay official help, Paytm official UPI help/terms, Payments Report app-wise NPCI data, Adarsh Mohan NPCI data tracker and AppMetis listing tracker. Verified: Google Play listing 4.4/5 from 14.4M reviews and 1B+ downloads (store snapshot; rating is not a safety score); PhonePe processed 11.48bn UPI transactions in Oct 2026, 45.06% of all app transactions (Payments Report arithmetic from NPCI table); PhonePe policy version 10.1 dated 23 Nov 2026; first response target within 24 hours, standard Level 1 resolution target 15 business days, Level 2 and Level 3 target 7 business days; refund reflection can take 3–10 business days depending on payment instrument; RBI failed UPI transfer auto-reversal T+1 day with ₹100/day compensation beyond T+1; merchant payment failure auto-reversal T+5 days with ₹100/day beyond T+5; normal P2P UPI transfer ceiling generally ₹1 lakh per transaction, with higher ceilings only for eligible verified merchant categories and bank/app internal limits may be lower; standard customer UPI payments remain free per Government of India PIB clarification 8 Aug 2026; illustrative ₹1,000 bank-to-bank UPI payment user fee ₹0; cashback not guaranteed and merchant MDR is not the same as a customer fee; PhonePe privacy policy updated 15 May 2026 describes data sharing with business partners, service providers, merchants, PhonePe entities, regulators and financial institutions as applicable; policy describes encryption/security controls and says no system is impenetrable; never share UPI PIN/OTP, verify payee name/QR, save transaction ID and report fraud promptly to bank. Google Pay and Paytm compared as alternatives; Google Pay dispute option available after 2 days; Paytm support lets users raise UPI complaints in-app and escalate through PSP bank/NPCI. Poster generated at 1122×1402 (0.8003 ratio), with nine numbered panels, five numeric badges, cobalt category styling, and caption-ready source/date footer. Visible in the raster: W2 diagonal texture, W3 small BM-like marks appear in panels 01–09 (not separately crop-audited), W5 @beyondmerit handle and W6 footer save mark. Not verified: exact approved repository PNG or approved saved-reference route was not passed into the image-generation call; W1 and W4 not confirmed; W3 not crop-audited; exact master-template side-by-side comparison not performed; full 25-fact/10-question/panel-fit/G1–G19/native-resolution text audit incomplete. Panel 04 does not display the exact standard ₹1 lakh P2P ceiling, so category limit detail is incomplete. poster_generated=true, poster_qa_passed=false, poster_attached=true, poster_delivered=false under strict QA contract; do not publish. Category 16 consumed immediately after raster generation; next category 17.",
     "poster_generated": true,
     "poster_qa_passed": false,
     "poster_attached": true,
@@ -510,9 +527,9 @@
     "qa_complete": false,
     "delivery_complete": false,
     "rotation_advanced": true,
-    "correction_needed": "Do not publish until exact approved logo provenance is established, W1/W4 are applied and verified, W3 is checked in all nine panel regions, and the complete G1–G19 gate plus native-resolution text/legibility audit passes."
+    "correction_needed": "Do not publish until approved logo provenance is established, W1/W4 are applied and verified, W3 is checked in all nine panel regions, exact P2P limit is added/verified, and full 25-fact/10-question/panel-fit/G1–G19/native-resolution text QA is completed."
   },
-  "state_note": "Canonical afternoon-job files are directly inside BM/post/ on main. Category 12 VIT Vellore B.Tech CSE poster raster generated and attached on 2026-12-07; QA incomplete because the raster is not 4:5, exact logo provenance and W1/W2/W4/W5/W6 are not verified, and full fact/question/G1–G19 audit is incomplete. Category 12 consumed; next normal category is 13 — Companies & Careers. Preserve all prior history and cooldowns.",
+  "state_note": "Canonical afternoon-job files are directly inside BM/post/ on main. Category 16 PhonePe UPI Payments App poster raster generated and attached on 2026-12-07; QA incomplete because approved logo provenance, W1/W4 and W3 crop audit are not verified, exact P2P limit detail is absent from panel 04, and full 25-fact/10-question/G1–G19/native-resolution audit is incomplete. Category 16 consumed; next normal category is 17 — Telecom, Internet & Utilities. Preserve all prior history and cooldowns.",
   "fallback_policy_version": "1.0",
   "fallback_policy": {
     "principle": "Deliver one poster, caption and alt text where technically possible; fallback may change research route or implementation but never factual integrity, locked 4:5 layout, exact logo requirement, or QA honesty.",
@@ -545,6 +562,20 @@
     ]
   },
   "fallback_log": [
+    {
+      "date": "2026-12-07",
+      "failed_gate_or_tool": "Approved logo asset provenance (saved reference was not passed to image generation); W1/W4 final-raster verification; W3 nine-panel crop audit; exact ₹1 lakh P2P limit absent from panel 04; full G1–G19, 25-fact, 10-buyer-question, panel-fit and native-resolution text audit incomplete.",
+      "retries_and_searches": "Fetched all three canonical BM/post files from main. Read the full 866-line instruction file and parsed live rotation-state.json. Opened 20+ research pages across PhonePe official grievance/privacy policies, Google Play, NPCI, RBI, PIB, Google Pay, Paytm and independent NPCI data trackers. Screened PhonePe against Google Pay and Paytm alternatives.",
+      "fallback_level": "C1 Google Play rating snapshot (4.4/5, 14.4M reviews; no sentiment split claimed); C2 NPCI app-wise transaction statistics, RBI annual-report/payment-fraud and failed-transaction TAT records, PhonePe privacy and grievance policy; C3 ₹1,000 bank-to-bank UPI scenario at ₹0 user fee based on PIB's consumer-fee clarification; C7 Google Pay and Paytm same-use UPI alternatives.",
+      "selected_subject": "PhonePe UPI Payments App — UPI Payments Review",
+      "remaining_limitation": "Poster raster generated and attached visibly. Logo appearance was generated but approved repository PNG/saved-reference provenance is not verified. W1/W4 not verified; W3 all nine marks not crop-audited; panel 04 lacks exact ₹1 lakh P2P ceiling; full research/QA gates not complete. Do not publish.",
+      "poster_generated": true,
+      "poster_qa_passed": false,
+      "poster_attached": true,
+      "poster_delivered": false,
+      "rotation_advanced": true,
+      "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE; DO NOT PUBLISH. Category 16 consumed; next category 17."
+    },
     {
       "date": "2026-12-06",
       "failed_gate_or_tool": "Exact repository logo PNG was read but could not be composited; saved logo reference not supplied to ImageGen. W1 centre mark and W4 hero/signature placements not confirmed on final raster.",
@@ -818,6 +849,14 @@
   ],
   "generated_subjects": [
     {
+      "subject": "PhonePe UPI Payments App — UPI Payments Review",
+      "brand": "PhonePe",
+      "category": 16,
+      "date": "2026-12-07",
+      "status": "poster_generated_attached_QA_incomplete_logo_W1_W4_G16_limit_detail_full_gate_audit",
+      "permanent_no_repeat": true
+    },
+    {
       "subject": "GitHub Copilot Pro — AI Coding Assistant Review",
       "brand": "GitHub Copilot",
       "category": 15,
@@ -1066,6 +1105,14 @@
   },
   "recent_subtypes": [
     {
+      "category": 16,
+      "subtype": "UPI app — bank-to-bank person-to-person and merchant payments",
+      "subject": "PhonePe UPI Payments App — UPI Payments Review",
+      "brand": "PhonePe",
+      "date": "2026-12-07",
+      "status": "poster_generated_incomplete_QA"
+    },
+    {
       "category": 14,
       "subtype": "freelance platform — global marketplace for independent professionals",
       "subject": "Upwork Freelancer Platform — India-based Freelancer Review",
@@ -1179,6 +1226,20 @@
     }
   ],
   "recent_logs": [
+    {
+      "date": "2026-12-07",
+      "failed_gate_or_tool": "Approved logo asset provenance (saved reference was not passed to image generation); W1/W4 final-raster verification; W3 nine-panel crop audit; exact ₹1 lakh P2P limit absent from panel 04; full G1–G19, 25-fact, 10-buyer-question, panel-fit and native-resolution text audit incomplete.",
+      "retries_and_searches": "Fetched all three canonical BM/post files from main. Read the full 866-line instruction file and parsed live rotation-state.json. Opened 20+ research pages across PhonePe official grievance/privacy policies, Google Play, NPCI, RBI, PIB, Google Pay, Paytm and independent NPCI data trackers. Screened PhonePe against Google Pay and Paytm alternatives.",
+      "fallback_level": "C1 Google Play rating snapshot (4.4/5, 14.4M reviews; no sentiment split claimed); C2 NPCI app-wise transaction statistics, RBI annual-report/payment-fraud and failed-transaction TAT records, PhonePe privacy and grievance policy; C3 ₹1,000 bank-to-bank UPI scenario at ₹0 user fee based on PIB's consumer-fee clarification; C7 Google Pay and Paytm same-use UPI alternatives.",
+      "selected_subject": "PhonePe UPI Payments App — UPI Payments Review",
+      "remaining_limitation": "Poster raster generated and attached visibly. Logo appearance was generated but approved repository PNG/saved-reference provenance is not verified. W1/W4 not verified; W3 all nine marks not crop-audited; panel 04 lacks exact ₹1 lakh P2P ceiling; full research/QA gates not complete. Do not publish.",
+      "poster_generated": true,
+      "poster_qa_passed": false,
+      "poster_attached": true,
+      "poster_delivered": false,
+      "rotation_advanced": true,
+      "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE; DO NOT PUBLISH. Category 16 consumed; next category 17."
+    },
     {
       "date": "2026-12-07",
       "failed_gate_or_tool": "W1/W4 final-raster verification; G11 exact header/panel label comparison; G13 exact footer comparison; G19 final native-resolution text scan.",
@@ -1319,8 +1380,8 @@
       "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE; DO NOT PUBLISH. Category 13 consumed; next category 14."
     }
   ],
-  "last_generated_category": 15,
-  "last_generated_subject": "GitHub Copilot Pro — AI Coding Assistant Review",
+  "last_generated_category": 16,
+  "last_generated_subject": "PhonePe UPI Payments App — UPI Payments Review",
   "last_generated_date": "2026-12-07",
-  "next_category_to_select": 16
+  "next_category_to_select": 17
 }
