@@ -367,3 +367,108 @@ After the script, include a short plain-language checklist for the creator:
 - What result can the viewer reasonably expect, and what is not guaranteed?
 
 The creator must be able to explain these points without reading legal or technical language before recording.
+
+
+## 20. USER CLARIFICATION — FIVE-GATE SCRIPT APPROVAL + REGRET HOOK + DISCOVERY-TO-BENEFIT STORY ARC (2026-12-07)
+
+This section is a mandatory update and takes precedence over any earlier conflicting duration, hook, story-order or script-approval instructions in this file. In particular, the voiceover must now be **LESS THAN 40 SECONDS**. Do not use the older 40–50 second target.
+
+### A. Mandatory story arc — follow this order
+
+Every script must follow this clear progression:
+
+1. **Starting line / hook:** Open with one short, powerful, topic-specific line that creates an immediate feeling of missed money, missed opportunity, regret, surprise or shock. The emotional idea is: “I wish I had known this earlier; I may have lost money or missed a benefit because I didn't know.” Keep it to one sentence, ideally one or one-and-a-half visual lines. Do not drag the hook into an explanation, use a long question, or begin with a generic topic announcement. Vary the wording for every topic; never repeat one fixed template mechanically. Do not falsely claim the creator personally lost money or experienced an incident unless the creator confirmed it. Use a truthful audience-facing or editorial hook when personal experience is unverified.
+2. **Build the doubt:** Immediately introduce the specific everyday problem or common belief that makes the viewer wonder whether they have missed something. State the exact question that needs answering. Do not explain everything at once.
+3. **Investigation and discovery:** Briefly narrate the real research progression. Show what official source/document was checked first, what it revealed, what question remained, and why a second source or original rule was checked. Each research stop must add something. Do not merely list source names.
+4. **Root cause / real explanation:** Clearly explain what actually causes the problem, what rule or hidden condition changes the outcome, who it applies to, and the most important exception. The viewer must understand the reason—not just memorise a number.
+5. **What the viewer can do:** Give exact, executable steps in the simplest possible order. Prefer app/online routes first. Name the exact official app/site/section, what to open/select/enter/submit, what evidence or reference number to save, and when/how to escalate. A branch or physical visit is only the last fallback, and if mentioned, explain exactly what to take and what to request.
+6. **What the viewer can benefit from:** Finish by making the realistic benefit explicit: money saved, refund/compensation pursued, charge avoided, right exercised, deadline met, risk reduced or better decision made. State only benefits supported by the evidence; never guarantee an outcome that is not guaranteed.
+
+The voiceover should feel like one connected story:
+**short regret hook → doubt/question → investigation → discovery → root cause → exact viewer action → realistic benefit.**
+
+### B. Hook rules — highest priority
+
+- The first spoken line is the hook; no greeting, introduction, brand introduction or background before it.
+- It must be short: one sentence, ideally one or one-and-a-half lines on a phone screen.
+- The desired emotional direction is missed opportunity/regret: “If I had known this earlier, I could have saved money / avoided this loss / claimed this benefit.” Adapt naturally to the topic.
+- Surprise or shock must come from a real finding, not exaggeration.
+- Generate 20–40 materially different opening concepts internally; show the best five in the full package and select one. The five must be genuinely different approaches, not the same sentence reworded.
+- Do not keep reusing “Ee vishayam teliyaka…” or any other fixed opening. Create a new topic-specific line each time.
+- Never invent a personal loss, transaction, conversation, named friend/relative or observed incident. If no real personal incident was supplied, use a short truthful audience-facing hook or editorial framing without pretending it happened to the creator.
+
+### C. Strict duration and spoken-language rules
+
+- The complete spoken voiceover must be **under 40 seconds** at a natural, understandable speaking pace. Target approximately 32–38 seconds; do not rush to squeeze in details.
+- If the concept cannot be explained accurately in under 40 seconds, narrow the topic to one discovery or choose a simpler, stronger topic. Never omit essential eligibility, exception or action details merely to preserve a broad topic.
+- Use simple, natural Telugu-English that a 10th-class student can understand after one listen.
+- Keep sentences short and conversational. Explain technical words immediately or remove them.
+- Do not spend too much time narrating research source names. The investigation must be understandable, but the discovery and viewer action deserve the most time.
+- The hook must remain short; never use the first line to explain the entire problem.
+
+### D. Five mandatory approval gates — ALL MUST PASS
+
+A script may be delivered only after all five gates below pass. A failed gate requires more research, a new angle, a rewrite or—if necessary—a different topic. Keep working until a valid script is produced. The script is a mandatory deliverable; do not stop at research notes or a hook shortlist. However, never invent facts to force a pass. If one topic cannot be made accurate and actionable, select another topic that can pass.
+
+**Gate 1 — HOOK**
+- [ ] First line is a short, powerful, topic-specific scroll-stopper.
+- [ ] It creates a regret / missed-benefit / surprise feeling where appropriate.
+- [ ] It is one sentence, ideally one or one-and-a-half lines.
+- [ ] It is not generic, lengthy, repetitive or a topic announcement.
+- [ ] It does not falsely claim personal experience or loss.
+
+**Gate 2 — DISCOVERY**
+- [ ] There is a genuinely non-obvious, useful discovery.
+- [ ] The script builds a clear doubt/question before revealing it.
+- [ ] Research leads to the discovery; it is not an unsupported dramatic twist.
+- [ ] The root cause or reason behind the issue is explained simply.
+- [ ] The exact audience and key eligibility/exception are clear.
+
+**Gate 3 — ACCURACY**
+- [ ] Official/primary sources have been checked wherever available.
+- [ ] Every amount, deadline, rule, eligibility condition, exception and process is verified.
+- [ ] The first and follow-up research stops are genuinely connected and actually checked.
+- [ ] No personal incident, source check, app screen, menu, contact, deadline or guaranteed result is invented.
+- [ ] Claims and expected benefits are stated with their real limitations.
+
+**Gate 4 — ACTION**
+- [ ] The viewer knows exactly what to do next.
+- [ ] Online/app/website routes are explained before any physical visit.
+- [ ] Exact website/app, section, navigation, fields, request and submission steps are verified.
+- [ ] Required proof, screenshots, transaction/document details and acknowledgement numbers are identified.
+- [ ] A realistic escalation route and its trigger/waiting period are explained where applicable.
+- [ ] No vague instruction is left unexplained: “contact them”, “raise a complaint”, “go to the website” or “visit a branch” is not sufficient.
+
+**Gate 5 — FINAL DELIVERY**
+- [ ] Complete voiceover is under 40 seconds at natural pace.
+- [ ] Language is simple, conversational Telugu-English and understandable after one listen.
+- [ ] Story follows hook → doubt → investigation/discovery → root cause → exact action → realistic benefit.
+- [ ] No filler, repeated idea, unnecessary background or rushed list of facts.
+- [ ] Ending makes clear what the viewer can realistically save, claim, avoid, protect or decide.
+- [ ] The complete script is included; it is never replaced by research notes alone.
+
+**Approval rule: 5/5 gates required. Any FAIL = REVISE AND RECHECK. Do not display PASS unless the check was actually completed.**
+
+### E. Mandatory final review and deliverables
+
+Before presenting a script:
+1. Internally assess all five gates and the detailed checklist above.
+2. Rewrite any weak hook, unclear explanation, unverified step or generic instruction.
+3. Recheck the full voiceover duration at a natural pace.
+4. If the topic still fails, change the angle or topic and continue research until a script passes.
+5. Deliver the final script, selected hook, concise best-five hook alternatives, exact viewer action path, supporting sources, and a short creator comprehension check (“what happened, what was discovered, root cause, who benefits, what to do, and what benefit is realistic”).
+6. Show a truthful five-gate PASS report with all five marked PASS. Never tick a box just for presentation.
+
+### F. Final audience test
+
+Ask: after watching once, can an ordinary viewer explain:
+- What did I possibly miss?
+- What question made this worth investigating?
+- What did the research discover?
+- What is the actual reason/root cause?
+- Does this apply to me?
+- Exactly where do I go and what do I do?
+- What proof should I keep?
+- What can I realistically save, claim, avoid or protect?
+
+If not, the script is not approved.
