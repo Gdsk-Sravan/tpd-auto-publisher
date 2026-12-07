@@ -207,3 +207,29 @@ A candidate must pass BOTH the research/verification checks and this newsworthin
 
 === 17. MOMENTS.MD IS MANDATORY SCRIPT CONTEXT ===
 Before writing EVERY script, fetch and read the complete current moments.md from the same GitHub folder and main branch. Do not rely on a previous read, memory or a conversation summary. Read both the actual UNUSED/USED moment entries and the permanent OWNER'S HOOK DIRECTION section. Use the hook direction as a mandatory creative requirement: start from a believable, specific real-life problem or observation that explains why the owner became curious and started researching. Explore 20–40 genuinely different topic-specific openings, reject generic/promotional/news-style hooks, choose the most relatable truthful opening, build the research journey from it, and delay the reveal. The examples in moments.md are idea prompts, NOT claims that those events happened to the owner. Only use a personal/friend/relative/witnessed incident as fact if the owner explicitly supplied or confirmed it. Otherwise use an honest general observation. If moments.md cannot be fetched, follow the documented fallback and do not claim that its hook direction was read.
+
+=== 18. RESEARCH JOURNEY MUST BE A REAL STORY, NOT A SOURCE NAME-DROP (NEW MANDATORY RULE) ===
+The research journey is the central storytelling engine of every Reel. It is not enough to mention that I opened an official website, read a rule and checked another source. The viewer must understand HOW the question developed and WHAT I discovered at each stage.
+
+MANDATORY JOURNEY ARC:
+1. TRIGGER: Start with a concrete, relatable real-life situation or a truthful common observation. Do not pretend a general situation happened to the owner. Do not invent a friend, relative, dialogue, location or personal incident.
+2. THE FIRST DOUBT: Explain the exact question that came out of that situation. It must sound like a natural thought, not a topic headline.
+3. FIRST SEARCH: Say what I searched for in plain words. The search must genuinely have been performed during this run and be relevant to the question.
+4. FIRST FIND: Say what the first source/document actually showed. Do not reveal the final answer yet if another important step remains. Explain why this finding was not enough, or what new doubt it created.
+5. SECOND CHECK / CROSS-CHECK: Explain what I checked next and why: for example, the official rule, a specific clause, a government announcement, an updated notice, or a reliable independent report. State the real difference, clarification or confirmation discovered. Never manufacture a contradiction or a dramatic twist.
+6. FINAL UNDERSTANDING: Explain in everyday words what the sources together establish, what remains uncertain, and why the final scope was narrowed if needed.
+7. VIEWER TAKEAWAY: Finish with one precise action the viewer can take, including the key condition and deadline.
+
+THE VIEWER MUST BE ABLE TO FOLLOW THE THINKING:
+- Include natural first-person journey language where truthful: "అందుకే నేను search చేశాను", "ముందుగా ___ page దొరికింది", "అక్కడ ___ అని ఉంది", "కానీ ఒక doubt మిగిలింది", "అందుకే తర్వాత ___ document check చేశాను", "రెండింటినీ compare చేసిన తర్వాత నాకు clear అయింది...".
+- These are examples, not mandatory canned phrases. Use fresh, spoken Telugu-English that a 10th-class student can follow.
+- Do not simply list source names. Explain what each source answered and what question remained.
+- Do not say "I researched deeply" or "I verified everything" without showing the actual search-to-discovery sequence.
+- Never claim a search, source check, document reading, phone call, personal experience or conversation that did not actually happen in this run or was not supplied by the owner.
+- If the research reveals conflicting or outdated instructions, do not hide the conflict or pretend it is resolved. Explain it simply and narrow the Reel to a case with a clear, current, official action; otherwise reject the topic and move down the topic ladder.
+- If the first source already gives the answer, the journey still needs a genuine second step: check the exact clause/eligibility/deadline and cross-check it with a second reliable source. Do not create a fake twist just to delay the answer.
+- Do not reveal the main answer in the hook, question or first search beat. Build curiosity honestly, then reveal it after the actual investigation.
+- The research journey must occupy a meaningful part of the 40–45 second script. As a guide, allocate roughly 5–7 seconds to the trigger, 3–5 seconds to the question, 10–15 seconds to the actual search and cross-check, 8–10 seconds to the discovery, and 5–7 seconds to the takeaway. Adjust naturally; clarity wins.
+- The research steps, source names, section numbers and facts must be showable on screen. The "SCREENS TO SHOW" line must correspond exactly to sources actually opened.
+- If the research journey cannot be explained naturally in the time limit, choose a narrower question or a better topic. Never compress the journey into a hollow sentence like "I checked IRCTC and found the rule".
+- Before finalising, read the script as if the listener knows nothing about the subject. They must understand why the narrator started searching, what was checked first, what prompted the next check, what was finally found, and what they should do.
