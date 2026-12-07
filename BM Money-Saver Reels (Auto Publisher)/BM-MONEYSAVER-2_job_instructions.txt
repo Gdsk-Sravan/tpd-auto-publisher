@@ -690,3 +690,25 @@ STRICT RULE — NO CHANGES WITHOUT EXPLICIT OWNER APPROVAL:
 - This policy itself is recorded outside the protected folders. Do not enter either protected folder to add, copy or propagate this rule.
 
 === END OF REPOSITORY CHANGE-CONTROL RULE ===
+
+=== MONEY SAVING TIPS SERIES LABEL + FOLLOW CTA (OWNER-APPROVED 2026-12-07) ===
+
+SERIES IDENTITY — REQUIRED FOR EVERY MONEY-SAVER REEL:
+- Use the exact series name: MONEY SAVING TIPS.
+- Number every episode in sequence using three digits: MONEY SAVING TIPS #001, MONEY SAVING TIPS #002, MONEY SAVING TIPS #003, and so on.
+- The next episode to produce is MONEY SAVING TIPS #003. Continue sequentially from #003; do not restart at #001.
+- Display the series name and episode number as a small, consistent on-screen label at the top of the video.
+- The label is on-screen text, not a spoken introduction. Never let it delay, replace or weaken the first spoken hook.
+- Keep the episode number consistent across the cover/visual package and any script delivery where the series label is shown. Do not invent a different series name or numbering style.
+
+ENDING CTA — REQUIRED FOR EVERY TELUGU MONEY-SAVER VOICEOVER:
+- End with a short, natural platform-appropriate invitation to follow the BEYOND MERIT channel for more money-saving tips.
+- Instagram wording: "ఇలాంటి money-saving tips ఇంకా చూడాలంటే, BEYOND MERIT ని follow అవ్వండి!"
+- YouTube wording: use "subscribe అవ్వండి" instead of "follow అవ్వండి".
+- Keep the CTA simple enough for a 10th-class student to understand after one listen.
+- Include the CTA within the total voiceover duration. The under-40-second limit remains mandatory; make room by tightening the story or selecting a narrower topic, never by rushing the delivery or dropping essential facts/actions.
+- Do not use "follow" for YouTube or "subscribe" for Instagram.
+
+This is an owner-approved permanent series-format rule for the main Money-Saver job. It does not authorize edits to the protected reels/ or BM/discovery reels/ folders.
+
+=== END OF MONEY SAVING TIPS SERIES LABEL + FOLLOW CTA ===
