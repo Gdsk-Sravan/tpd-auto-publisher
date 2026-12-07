@@ -293,3 +293,40 @@ If any test fails, rewrite. If it still fails, select another candidate. Never d
 
 OWNER FEEDBACK LOOP:
 The owner may rate a script from 1/10 to 10/10. Treat the rating as quality feedback, not as a request to defend the previous script. When a low rating is given, identify the specific storytelling failure and improve the canonical instructions before attempting another rewrite if the owner asks to update the instructions. Do not merely replace words or add more source names. Preserve the user's stated preference for natural, easy-to-understand Telugu-English and a story that makes even a viewer unfamiliar with the topic want to follow the research journey.
+
+=== 20. OPENING QUALITY — OWNER FEEDBACK FROM SCRIPT RATINGS (MANDATORY) ===
+The owner rated the previous railway script opening 2/10 and the overall script 6/10. Treat this as a clear correction to the creative standard. The previous opening pattern ("Train app లో Delayed అని చూపిస్తోంది... ఇలాంటి సమయంలో...") is rejected and must not be reused or lightly reworded.
+
+THE OWNER'S PREFERRED SOURCE OF OPENINGS:
+Use familiar passenger situations the owner can naturally relate to because he has commonly seen, heard, gone through, faced or discussed them. The owner has described this as situations "from my side". This is permission to explore ordinary passenger-life observations, NOT permission to invent a particular trip, person, conversation, dialogue, location or incident. Unless an exact incident is confirmed, speak from a broad, honest observation and do not claim a specific witnessed event.
+
+DO NOT OPEN WITH:
+- A train app notification, status label, display-board announcement or generic "train delayed" statement.
+- A direct question about refund eligibility.
+- "Train late అయితే...", "ఒకసారి station లో గమనించండి...", "చాలామంది passengers...", or similar generic awareness/explainer starts.
+- A source name, government rule, clause number, date or answer.
+- A setup that could fit any transport topic by changing one noun.
+- A rhetorical question with no human situation or consequence behind it.
+
+WHAT THE OPENING MUST DO:
+1. Begin inside a recognisable passenger dilemma or behaviour, not with an announcement about the train.
+2. Show one concrete human detail that makes the moment feel real: a passenger weighing whether to keep waiting or leave; a family deciding whether to continue waiting; someone with luggage and onward plans; a passenger unsure whether leaving means losing the ticket amount. These are scenario prompts only; do not claim they happened to the owner or a named person.
+3. Make the consequence visible: losing the journey, wasting more hours, missing another connection, or possibly losing the ticket fare. Do not exaggerate or invent a financial loss.
+4. Create a curiosity gap: the viewer should wonder what happens next, but the opening must not state "3 hours", "TDR", "full refund", "IRCTC rule" or the final answer.
+5. Use natural, conversational Telugu mixed with everyday English. It should sound like the owner telling a friend about a familiar passenger-life situation, not performing a dramatic voiceover.
+6. Move directly from that moment to the specific doubt that motivated the research. Avoid a separate generic "నాకు ఒక doubt వచ్చింది" filler line if the question can be expressed naturally in the story.
+
+OPENING CANDIDATE SELECTION:
+- Silently create at least 20 genuinely different openings from different passenger dilemmas and human details; do not produce 20 paraphrases of "train late".
+- Score the best candidates for specificity, familiarity, consequence, curiosity, natural Telugu-English speech and truthful framing.
+- Reject any candidate that is merely a question, announcement, app notification or a description of a train being late.
+- Reject melodrama, fake dialogue, invented people, invented family relationships, exact stations, exact journeys or fabricated personal memories.
+- Prefer a small human decision with a consequence over a big generic problem.
+- The first two spoken lines must make the viewer want to hear what the narrator discovered. If they only introduce the topic, the opening fails.
+- The opening should earn at least 8/10 on an internal quality scale. If no truthful opening reaches that bar, do not pretend it does; narrow or change the angle, or ask the owner for a real moment when necessary.
+
+SCRIPT-ONLY REDO RULE:
+When the owner explicitly asks to "redo only script", deliver only the revised script and its spoken word count / estimated duration, plus the permitted "SCREENS TO SHOW" line if useful. Do not regenerate a cover, caption, YouTube title, YouTube description or log line. Do not claim GitHub log changes.
+
+QUALITY FEEDBACK:
+When the owner gives separate opening and overall ratings, treat them separately. A low opening score requires rebuilding the opening from a different human situation, not polishing the same sentence. A middling overall score requires improving story progression, clue, turning point and payoff while preserving correct facts. Do not defend the previous version or ask the owner to accept a weak attempt.
