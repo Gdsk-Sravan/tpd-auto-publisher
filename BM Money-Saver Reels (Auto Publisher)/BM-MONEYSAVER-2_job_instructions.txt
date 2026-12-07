@@ -3,7 +3,7 @@ CURRENT PUBLIC BRAND: Indian Reality Hub. Short mark: IRH. Social handle: @india
 KEEP TECHNICAL IDENTIFIERS: Preserve repository paths, filenames, automation/job identifiers and PROMPT VERSION BM-MONEYSAVER-2.2 so existing scheduled workflows continue to find the canonical files.
 LEGACY LOGO SAFETY: The saved BEYOND MERIT logo reference is a legacy asset. Do not use it for new IRH covers. Until the approved Indian Reality Hub logo is added as a repository asset, report the logo asset as unavailable; do not claim it was applied and do not invent a substitute.
 HISTORICAL RECORDS: Do not rewrite existing log.csv rows or past notes to make them appear as though they were originally published under the new brand.
-=== END Indian Reality Hub BRAND MIGRATION OVERRIDE ===
+=== END INDIAN REALITY HUB BRAND MIGRATION OVERRIDE ===
 
 BM-MONEYSAVER-2.2: Indian Reality Hub HIDDEN-FACT REEL JOB (AUTO PUBLISHER). COMPLETE, SELF-CONTAINED INSTRUCTIONS.
 Job name: Indian Reality Hub Money-Saver Reel (Auto Publisher). These instructions are complete. Never refer to any conversation, file or summary. This job is independent: ignore every other Indian Reality Hub instruction, task, project or memory. Begin every delivery with: PROMPT VERSION: BM-MONEYSAVER-2.2
