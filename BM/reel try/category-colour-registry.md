@@ -1,4 +1,8 @@
-# FIXED 22-CATEGORY COLOUR REGISTRY — BEYOND MERIT
+# CURRENT BRAND / LOGO OVERRIDE
+
+This experimental workflow also uses Indian Reality Hub. Short mark: IRH. Handle: @indianrealityhub. Use the exact repository logo at `brand-assets/indian-reality-hub-logo.png`; if unavailable locally, use saved reference sediment://file_00000000f068820b8914230d889c23fc. Opinion/endcap label: IRH ANALYSIS. Never use the old BEYOND MERIT logo/reference.
+
+# FIXED 22-CATEGORY COLOUR REGISTRY — Indian Reality Hub
 
 **Status: Preserve the existing user-approved 22-category colour assignments.**  
 These colours are fixed by main category, not rotated between posts. Do not change the category order or HEX values without explicit user approval.
