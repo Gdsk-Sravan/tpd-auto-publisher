@@ -1,6 +1,10 @@
+# CURRENT BRAND / LOGO OVERRIDE
+
+This experimental workflow also uses Indian Reality Hub. Short mark: IRH. Handle: @indianrealityhub. Use the exact repository logo at `brand-assets/indian-reality-hub-logo.png`; if unavailable locally, use saved reference sediment://file_00000000f068820b8914230d889c23fc. Opinion/endcap label: IRH ANALYSIS. Never use the old BEYOND MERIT logo/reference.
+
 # REEL TRY — CHATGPT EXECUTION PROMPT (V3.1)
 
-Use this prompt whenever the user asks to create, rebuild, review or convert a BEYOND MERIT Reel Try poster/Reel. This is the experimental `reel try/` workflow only. It is NOT the BM-FINAL-2 Afternoon Poster job and NOT the production `reels/` workflow.
+Use this prompt whenever the user asks to create, rebuild, review or convert a Indian Reality Hub Reel Try poster/Reel. This is the experimental `reel try/` workflow only. It is NOT the BM-FINAL-2 Afternoon Poster job and NOT the production `reels/` workflow.
 
 ## 1. GitHub is the live source of truth — read before every run
 
@@ -81,11 +85,11 @@ All Reel Try files and outputs stay under `reel try/`. Do not modify production 
 
 ## 2A. Additional mandatory visual and editorial rules — user-approved 2026-12-05
 
-Read and apply `v3.1-beyond-merit-analysis-endcap.md` for every poster. It is mandatory and defines the permanent BEYOND MERIT ANALYSIS closing feature.
+Read and apply `v3.1-beyond-merit-analysis-endcap.md` for every poster. It is mandatory and defines the permanent IRH ANALYSIS closing feature.
 
 - Never insert decorative horizontal separator lines across the middle of the poster or between story beats. No repeated gold rules, divider strokes or section separators. Lines are permitted only when they are meaningful parts of a chart, timeline, scale, pointer or real photographed object.
 - Never leave a story beat as heading + paragraph only. Every beat needs a purposeful image, evidence image, chart, diagram, map, meaningful iconography or other subject-specific visual. If no visual can explain that beat, merge it into a neighbouring beat or rethink the story; do not add irrelevant filler photography.
-- Every poster must end with a visually rich **BEYOND MERIT ANALYSIS** feature. It must contain fresh, subject-specific interpretation and a memorable BM verdict, not a generic recap. The endcap must include a purposeful visual and must not look like a boxed summary slide.
+- Every poster must end with a visually rich **IRH ANALYSIS** feature. It must contain fresh, subject-specific interpretation and a memorable IRH verdict, not a generic recap. The endcap must include a purposeful visual and must not look like a boxed summary slide.
 - Build reader retention honestly: introduce a real unresolved question early, develop the evidence through the poster, and answer it in the final analysis. Never withhold safety-critical information or manufacture a cliffhanger.
 - Preserve V3's visual language: cinematic subject-specific photography, varied left/right composition, large meaningful numbers, useful charts/diagrams and organic visual transitions. No text-only bands or slide-like section dividers.
 
@@ -103,7 +107,7 @@ The user explicitly requires all poster text to remain clearly readable when con
 - Inspect every 1080 × 1920 viewport crop and simulate 360–430 px phone-width viewing.
 - Record the smallest font size and readability result in QA.
 - During Reel rendering, use a comfortable reading pace, add holds for dense information and extend runtime when necessary. The 30-second requirement is a minimum, not a reason to scroll too quickly.
-- The final BEYOND MERIT ANALYSIS and BM verdict must receive a readable closing hold.
+- The final IRH ANALYSIS and IRH verdict must receive a readable closing hold.
 - If any key copy is difficult to read without zooming, fail and rebuild before asking for poster approval.
 
 
@@ -113,7 +117,7 @@ The user explicitly requires all poster text to remain clearly readable when con
 
 - Treat the approved benchmark as locked. Do not change its visual rules unless the user explicitly says to unlock or change the design system.
 - New topics must adapt the subject matter, photography and useful evidence visuals while retaining the benchmark's cinematic photo-led composition, alignment discipline, coherent typography and organic continuity.
-- Keep the final two beats and BEYOND MERIT ANALYSIS visually consistent with the middle of the poster. No compressed, cramped or suddenly different closing design.
+- Keep the final two beats and IRH ANALYSIS visually consistent with the middle of the poster. No compressed, cramped or suddenly different closing design.
 - The poster master must pass the exact typography and phone-viewport gates in the locked benchmark before it can be approved or converted to Reel.
 - A request to create another poster or convert an approved poster does not authorise changes to the locked design system.
 
@@ -129,7 +133,7 @@ Before design, record the audience question, category fit, candidate hidden disc
 
 During research, aim for five credible independent sources including primary evidence. The central discovery requires primary/official support and independent corroboration. If five credible sources genuinely do not exist, document that limitation rather than padding the source list. Record publisher, source title, URL, publication/update/effective date and date checked. Date changing figures with an appropriate “as of” reference.
 
-Independently verify material calculations twice and preserve both workings. Label claims as verified fact, BEYOND MERIT analysis, estimate or illustrative example. Give each important fact one primary location; remove unnecessary duplication across poster, charts, caption and endcap.
+Independently verify material calculations twice and preserve both workings. Label claims as verified fact, IRH analysis, estimate or illustrative example. Give each important fact one primary location; remove unnecessary duplication across poster, charts, caption and endcap.
 
 Before delivery, run and report every added QA gate. These additions do not authorise changes to the locked visual benchmark, poster dimensions, composition, layout, typography, scrolling Reel process, file formats or delivery requirements.
 
