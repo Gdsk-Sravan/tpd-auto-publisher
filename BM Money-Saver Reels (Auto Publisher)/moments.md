@@ -1,4 +1,4 @@
-# Beyond Merit moments bank
+# Indian Reality Hub moments bank
 # One line per real moment: STATUS | moment in my own words
 # STATUS is UNUSED or USED. The job uses the first suitable UNUSED line and tells me to mark it USED.
 # Add new lines at the bottom whenever something real happens.
