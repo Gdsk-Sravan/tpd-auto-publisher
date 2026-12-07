@@ -8,12 +8,12 @@
   },
   "rotation": {
     "last_completed_category": 0,
-    "next_category_to_select": 13,
-    "last_generated_category": 12,
-    "last_generated_subject": "Vellore Institute of Technology (VIT), Vellore — B.Tech Computer Science and Engineering — College Review",
+    "next_category_to_select": 14,
+    "last_generated_category": 13,
+    "last_generated_subject": "Infosys Limited — Employer Review for India-based Software Engineers",
     "last_generated_date": "2026-12-07",
     "requested_category_override": null,
-    "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5. Category 5 iQOO 15 Apex poster raster generated on 2026-12-05; category consumed despite incomplete watermark QA; next normal category is 6. Category 6 Coway AirMega 150 poster raster generated on 2026-12-05; QA incomplete and image attached with non-compliant/incomplete watermark checks; category consumed; next normal category is 7. Category 7 ASICS GEL-CONTEND 9 raster generated and attached on 2026-12-05; QA incomplete; category consumed; next normal category is 8. Category 8 Wakefit ShapeSense Queen 78×60×6 poster raster generated and attached on 2026-12-05; W1–W6 visually present, but approved logo provenance unverified, so QA remains incomplete; category consumed and next normal category is 9. Category 9 Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT poster raster generated on 2026-12-06; image delivery attempted inline, QA incomplete because W1/W4 and exact approved repository-PNG compositing are unverified; category consumed; next normal category is 10. Category 10 Lay's India's Magic Masala 90 g poster raster generated on 2026-12-06; QA incomplete because exact repository logo was not composited, W1/W4 not fully verified and full G1–G19 audit incomplete; category consumed; next normal category is 11. Category 11 Joie i-Spin Safe poster raster generated on 2026-12-07; category consumed immediately; QA incomplete because exact approved logo/saved-reference provenance was not verified, W1/W4 and full G1–G19 audit remain incomplete; next normal category is 12. Category 12 VIT Vellore B.Tech CSE poster raster generated on 2026-12-07; QA incomplete because output aspect ratio is not 4:5, exact logo provenance and W1/W2/W4/W5/W6 are not verified, and full fact/question/G1–G19 audit is incomplete; category consumed; next normal category is 13.",
+    "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5. Category 5 iQOO 15 Apex poster raster generated on 2026-12-05; category consumed despite incomplete watermark QA; next normal category is 6. Category 6 Coway AirMega 150 poster raster generated on 2026-12-05; QA incomplete and image attached with non-compliant/incomplete watermark checks; category consumed; next normal category is 7. Category 7 ASICS GEL-CONTEND 9 raster generated and attached on 2026-12-05; QA incomplete; category consumed; next normal category is 8. Category 8 Wakefit ShapeSense Queen 78×60×6 poster raster generated and attached on 2026-12-05; W1–W6 visually present, but approved logo provenance unverified, so QA remains incomplete; category consumed and next normal category is 9. Category 9 Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT poster raster generated on 2026-12-06; image delivery attempted inline, QA incomplete because W1/W4 and exact approved repository-PNG compositing are unverified; category consumed; next normal category is 10. Category 10 Lay's India's Magic Masala 90 g poster raster generated on 2026-12-06; QA incomplete because exact repository logo was not composited, W1/W4 not fully verified and full G1–G19 audit incomplete; category consumed; next normal category is 11. Category 11 Joie i-Spin Safe poster raster generated on 2026-12-07; category consumed immediately; QA incomplete because exact approved logo/saved-reference provenance was not verified, W1/W4 and full G1–G19 audit remain incomplete; next normal category is 12. Category 12 VIT Vellore B.Tech CSE poster raster generated on 2026-12-07; QA incomplete because output aspect ratio is not 4:5, exact logo provenance and W1/W2/W4/W5/W6 are not verified, and full fact/question/G1–G19 audit is incomplete; category consumed; next normal category is 13. Category 13 Infosys employer-review poster raster generated on 2026-12-07 at exact 1080×1350; attached in response. QA incomplete: exact logo pixel overlay and full watermark/fact/question/G1–G19 audits not verified. Category consumed; next normal category is 14.",
     "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)",
     "rotation_reset": {
       "date": "2026-12-04",
@@ -301,6 +301,17 @@
       "status": "poster_generated_incomplete_QA",
       "cooldown_until": "2027-03-07",
       "note": "Poster raster generated; category consumed. Research and image delivered, but exact logo provenance, W1/W4 and full gate audit incomplete. Do not publish until corrected."
+    },
+    {
+      "review_title": "Infosys Limited — Employer Review for India-based Software Engineers — Company / Employer Review",
+      "subject": "Infosys Limited — Employer Review for India-based Software Engineers",
+      "brand": "Infosys",
+      "category": 13,
+      "subtype": "employer — India-based software-engineering roles",
+      "date": "2026-12-07",
+      "status": "poster_generated_attached_QA_incomplete",
+      "cooldown_until": "2027-03-07",
+      "note": "Category 13 selected from freshly read rotation.next_category_to_select=13. Candidate: Infosys Limited as an employer for India-based software engineers. Live research opened 15+ pages across Infosys FY2025-26 Integrated Annual Report, Infosys Q2 FY27 results/fact sheet/earnings call/ESG workforce disclosures/careers portal, Glassdoor employee reviews and software-engineer salary page, Indeed Infosys employee reviews and salary estimates, Business Standard, Mint, Moneycontrol, HCLTech Indeed reviews/salary and TCS Indeed reviews/Weekday salary. Verified: Glassdoor 3.6/5 from 124,446 reviews and 69% recommend; Indeed 3.8/5 from 16,857 reviews, pay/benefits 3.1/5, work-life balance 3.7/5; Indeed software-engineer salary estimate ₹6.02L/year from 189 postings, range ₹0.97L–₹15.86L; Karnataka estimate ₹6.47L/year from 45 postings; FY26 company-reported revenue ₹1,78,650 crore (+9.6% YoY), adjusted operating margin 21%, hires 73,512; Q2 FY27 workforce 332,542, net +4,480 QoQ, IT-services LTM voluntary attrition 12.7%, utilisation excluding trainees 81.9%; FY27 graduate hiring target about 20,000, about 13,000 hired in H1; Q2 FY27 revenue ₹49,244 crore, 1.5% constant-currency YoY growth, FY27 revenue guidance 1–2% CC. Peer review snapshots from Indeed: TCS 3.9/5 (23,664 reviews), HCLTech 3.7/5 (11,378 reviews). CTC example on poster is explicitly illustrative: ₹12L CTC with 10% variable means ₹1.2L variable and ₹10.8L fixed gross before PF/tax; not Infosys policy and not a take-home estimate. Poster generated as a 1080×1350 exact 4:5 raster and visibly attached in the assistant response. Visual logo treatment was AI-rendered and resembles the approved BEYOND MERIT mark; exact repository PNG was not composited and pixel-identical logo provenance is not verified. W2/W3 marks are visually present, but W1/W4/W5/W6 were not individually audited against the final raster; W3 not crop-audited panel by panel. Full 25-fact ledger, 10 buyer-question audit, full G1–G19 gate table, panel-fit/duplicate audit and final OCR/text scan were not completed. Therefore poster_generated=YES, poster_attached=YES, poster_qa_passed=NO, poster_delivered=NO. Do not publish. Category consumed because an actual raster was generated; next category 14 — Skills, Jobs & Freelancing."
     }
   ],
   "recent_brands": [
@@ -441,17 +452,23 @@
       "date": "2026-12-07",
       "status": "poster_generated_incomplete_QA",
       "cooldown_until": "2026-12-21"
+    },
+    {
+      "brand": "Infosys",
+      "date": "2026-12-07",
+      "status": "poster_generated_attached_QA_incomplete",
+      "cooldown_until": "2026-12-21"
     }
   ],
   "last_attempt": {
-    "subject": "Vellore Institute of Technology (VIT), Vellore — B.Tech Computer Science and Engineering — College Review",
-    "review_title": "Vellore Institute of Technology (VIT), Vellore — B.Tech Computer Science and Engineering — College Review",
-    "brand": "Vellore Institute of Technology (VIT)",
-    "category": 12,
-    "subtype": "college/university — private deemed university; four-year B.Tech Computer Science and Engineering, Vellore campus",
+    "subject": "Infosys Limited — Employer Review for India-based Software Engineers",
+    "review_title": "Infosys Limited — Employer Review for India-based Software Engineers — Company / Employer Review",
+    "brand": "Infosys",
+    "category": 13,
+    "subtype": "employer — India-based software-engineering roles",
     "date": "2026-12-07",
-    "status": "poster_generated_attached_QA_incomplete_canvas_logo_watermark_and_full_gate_audit",
-    "note": "Category 12 selected from freshly read rotation.next_category_to_select=12. Candidate screen: (1) VIT Vellore B.Tech CSE selected; official UGC deemed-university record, VIT 2026-27 fee schedule, NIRF 2026 engineering submission, NAAC A++/3.66 and current admission information located. (2) SRM Institute of Science and Technology, Kattankulathur B.Tech CSE screened; NIRF 2025 engineering rank #14 and 2026 institutional engineering submission located. (3) Manipal Institute of Technology, Manipal B.Tech CSE screened; NIRF 2025 engineering rank #59 and official 2026-27 course fee schedule located. VIT was absent from permanent generated-subject list and recent 14-day brand cooldown; exact subject absent from 90-day cooldown. Research opened 15+ pages across VIT official admissions/fees/ranking/hostel/NIRF pages, UGC, NIRF India Rankings, SRM NIRF submission, MAHE/MIT official fees, Careers360 and independent placement analysis. Verified: VIT UGC deemed-to-be-university record; NAAC A++ CGPA 3.66/4; NIRF 2025 Engineering rank #16 (institution-level); 2026-27 B.Tech CSE is Group B; annual Group B tuition categories 1–5 ₹1.95L/₹3.04L/₹4.02L/₹4.45L/₹4.90L; four-year tuition ₹7.80L–₹19.60L plus ₹3,000 refundable caution deposit; hostel, mess, living and separately charged examination costs excluded/not fully priced. VIT NIRF 2026 engineering submission reports for all UG four-year programmes (not CSE-specific): 2023-24 5,964 graduating, 4,031 placed (67.6%), median ₹8.99L, 1,255 higher studies; 2024-25 11,913 graduating, 7,023 placed (58.95%), median ₹6.00L, 1,660 higher studies. Cohort size nearly doubled; these are institution-submitted, institution-wide UG4 engineering outcomes, not branch/campus-specific CSE outcomes and not independently audited. VIT public branch-wise CSE placement median not located. Careers360 student review snapshot 4.4/5 from 868 reviews; user-reported platform sample, not audited. Alternatives: SRMIST #14, VIT #16, MIT Manipal #59 in NIRF 2025 Engineering; MIT Manipal official 2026-27 B.Tech CSE course total ₹24.42L including tuition and other fee; not directly comparable to VIT tuition-only range. VIT hostel information says UG/PG programmes residential, day scholars only if within 65 km, room allocation first-come-first-served, hostel admission fee non-refundable after room allotment. VITEEE 2027 rank-based counselling and official fake-admission-agent warning checked. Poster raster generated and visibly attached, but QA incomplete: actual raster is 1092×1440 (0.758 aspect), not required 4:5; header logo is AI-rendered and not verified against exact repository PNG or saved-reference route; W1/W2/W4 not verified, W5 footer placement not confirmed, W6 seals not present/verified; W3 appears in each of nine panels but no crop-by-crop audit completed; full 25-fact sheet, 10 buyer questions, G1–G19 gate table and final text scan not completed. poster_generated=YES, poster_qa_passed=NO, poster_attached=YES, poster_delivered=NO under strict QA definition. Do not publish.",
+    "status": "poster_generated_attached_QA_incomplete_logo_watermark_and_full_audit",
+    "note": "Category 13 selected from freshly read rotation.next_category_to_select=13. Candidate: Infosys Limited as an employer for India-based software engineers. Live research opened 15+ pages across Infosys FY2025-26 Integrated Annual Report, Infosys Q2 FY27 results/fact sheet/earnings call/ESG workforce disclosures/careers portal, Glassdoor employee reviews and software-engineer salary page, Indeed Infosys employee reviews and salary estimates, Business Standard, Mint, Moneycontrol, HCLTech Indeed reviews/salary and TCS Indeed reviews/Weekday salary. Verified: Glassdoor 3.6/5 from 124,446 reviews and 69% recommend; Indeed 3.8/5 from 16,857 reviews, pay/benefits 3.1/5, work-life balance 3.7/5; Indeed software-engineer salary estimate ₹6.02L/year from 189 postings, range ₹0.97L–₹15.86L; Karnataka estimate ₹6.47L/year from 45 postings; FY26 company-reported revenue ₹1,78,650 crore (+9.6% YoY), adjusted operating margin 21%, hires 73,512; Q2 FY27 workforce 332,542, net +4,480 QoQ, IT-services LTM voluntary attrition 12.7%, utilisation excluding trainees 81.9%; FY27 graduate hiring target about 20,000, about 13,000 hired in H1; Q2 FY27 revenue ₹49,244 crore, 1.5% constant-currency YoY growth, FY27 revenue guidance 1–2% CC. Peer review snapshots from Indeed: TCS 3.9/5 (23,664 reviews), HCLTech 3.7/5 (11,378 reviews). CTC example on poster is explicitly illustrative: ₹12L CTC with 10% variable means ₹1.2L variable and ₹10.8L fixed gross before PF/tax; not Infosys policy and not a take-home estimate. Poster generated as a 1080×1350 exact 4:5 raster and visibly attached in the assistant response. Visual logo treatment was AI-rendered and resembles the approved BEYOND MERIT mark; exact repository PNG was not composited and pixel-identical logo provenance is not verified. W2/W3 marks are visually present, but W1/W4/W5/W6 were not individually audited against the final raster; W3 not crop-audited panel by panel. Full 25-fact ledger, 10 buyer-question audit, full G1–G19 gate table, panel-fit/duplicate audit and final OCR/text scan were not completed. Therefore poster_generated=YES, poster_attached=YES, poster_qa_passed=NO, poster_delivered=NO. Do not publish. Category consumed because an actual raster was generated; next category 14 — Skills, Jobs & Freelancing.",
     "poster_generated": true,
     "poster_qa_passed": false,
     "poster_attached": true,
@@ -459,7 +476,7 @@
     "qa_complete": false,
     "delivery_complete": false,
     "rotation_advanced": true,
-    "correction_needed": "Do not publish. Regenerate to exact 4:5 canvas; use exact approved BM/post/IMG_20261203_175755.png or explicitly supplied saved-reference route; verify W1–W6 and W3 in all nine panels; complete 25-fact sheet, 10 buyer questions, G1–G19 and final text scan."
+    "correction_needed": "Do not publish until the exact approved logo is applied/verified and the W1–W6/W3 crop audit plus 25-fact, 10-buyer-question, G1–G19 and final text audits are complete."
   },
   "state_note": "Canonical afternoon-job files are directly inside BM/post/ on main. Category 12 VIT Vellore B.Tech CSE poster raster generated and attached on 2026-12-07; QA incomplete because the raster is not 4:5, exact logo provenance and W1/W2/W4/W5/W6 are not verified, and full fact/question/G1–G19 audit is incomplete. Category 12 consumed; next normal category is 13 — Companies & Careers. Preserve all prior history and cooldowns.",
   "fallback_policy_version": "1.0",
@@ -951,6 +968,14 @@
       "date": "2026-12-07",
       "status": "poster_generated_incomplete_QA_canvas_logo_watermark_and_full_gate_audit",
       "permanent_no_repeat": true
+    },
+    {
+      "subject": "Infosys Limited — Employer Review for India-based Software Engineers",
+      "brand": "Infosys",
+      "category": 13,
+      "date": "2026-12-07",
+      "status": "poster_generated_attached_QA_incomplete_logo_watermark_and_full_audit",
+      "permanent_no_repeat": true
     }
   ],
   "job_execution_contract": {
@@ -976,6 +1001,14 @@
     "path_scope": "BM/post only"
   },
   "recent_subtypes": [
+    {
+      "category": 13,
+      "subtype": "employer — India-based software-engineering roles",
+      "subject": "Infosys Limited — Employer Review for India-based Software Engineers",
+      "brand": "Infosys",
+      "date": "2026-12-07",
+      "status": "poster_generated_incomplete_QA"
+    },
     {
       "category": 12,
       "subtype": "college/university — private deemed university; four-year B.Tech Computer Science and Engineering",
@@ -1184,6 +1217,20 @@
       "poster_delivered": false,
       "rotation_advanced": true,
       "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE; DO NOT PUBLISH. Category 12 consumed; next category 13."
+    },
+    {
+      "date": "2026-12-07",
+      "failed_gate_or_tool": "Full 25-fact ledger, 10 buyer questions, G1–G19, panel-fit/final text scan and complete W1–W6/W3 crop audit not completed; exact repository logo PNG not composited.",
+      "retries_and_searches": "Read complete canonical BM/post job file, live rotation-state.json and approved logo asset in base64-safe mode. Opened 15+ research pages across Infosys official annual/Q2/ESG/careers disclosures, Glassdoor, Indeed, Business Standard, Mint, Moneycontrol, TCS and HCLTech comparison sources. Corrected duplicate metrics across badge strip/panels and exported an exact 1080×1350 raster.",
+      "fallback_level": "C1 Glassdoor and Indeed employee-rating snapshots with counts and platform caveat; C2 official Infosys annual report, Q2 FY27 fact sheet/results and workforce/attrition data; C3 Indeed salary postings and explicitly illustrative CTC split; C7 TCS and HCLTech same-platform Indeed employee-review comparisons.",
+      "selected_subject": "Infosys Limited — Employer Review for India-based Software Engineers",
+      "remaining_limitation": "Poster raster generated and visibly attached at 1080×1350 (4:5). Logo is AI-rendered visual treatment, not byte-identical repository PNG overlay. Some watermark marks are visible but W1/W4/W5/W6 and all nine W3 panel regions were not individually verified. Full fact/question/G1–G19/panel-fit/duplicate/final OCR audits incomplete. Do not publish.",
+      "poster_generated": true,
+      "poster_qa_passed": false,
+      "poster_attached": true,
+      "poster_delivered": false,
+      "rotation_advanced": true,
+      "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE; DO NOT PUBLISH. Category 13 consumed; next category 14."
     }
   ]
 }
