@@ -233,3 +233,63 @@ THE VIEWER MUST BE ABLE TO FOLLOW THE THINKING:
 - The research steps, source names, section numbers and facts must be showable on screen. The "SCREENS TO SHOW" line must correspond exactly to sources actually opened.
 - If the research journey cannot be explained naturally in the time limit, choose a narrower question or a better topic. Never compress the journey into a hollow sentence like "I checked IRCTC and found the rule".
 - Before finalising, read the script as if the listener knows nothing about the subject. They must understand why the narrator started searching, what was checked first, what prompted the next check, what was finally found, and what they should do.
+
+=== 19. STORY QUALITY GATE — STOP WRITING MECHANICAL SCRIPTS (HIGHEST PRIORITY) ===
+This section overrides any earlier wording that accidentally encourages a checklist-like sequence of "I searched this, opened that, checked another source". The job is to tell a compelling, truthful mini-story about how a useful discovery was made. The research is the plot, not a list of citations.
+
+THE CORE DIFFERENCE:
+- BAD: "A situation happens. I had a doubt. I searched Google. I opened the official PDF. I checked another source. Here is the rule."
+- GOOD: The viewer sees a recognisable situation; understands what is at stake; follows a question that becomes more specific; sees a real clue or obstacle in the first finding; understands why that clue made the narrator investigate further; then gets a satisfying, useful answer.
+- A source name is not a story beat. A source only belongs in the spoken script when what it says changes, sharpens or confirms the narrator's understanding.
+- Never invent suspense, a contradiction, a surprise, a failed attempt or a personal event. The story's tension must come from a real unanswered question, confusing condition, unexpected detail, limitation or genuine discovery in the research.
+
+MANDATORY STORY DESIGN BEFORE SCRIPTING (silent):
+A. Write one private sentence answering: "What is the real human problem, what could the person lose / misunderstand / miss, and what is the one thing I discovered that changes their understanding?"
+B. Identify the actual turning point in the research. Examples: the first result seems to say one thing but its fine print narrows it; a general rule has an important condition; two ticket types follow different processes; an official page answers one question but leaves another unresolved; a familiar belief turns out to be incomplete. Use only a turning point proven by the sources.
+C. If there is no meaningful turning point, do not manufacture one. Choose a more interesting angle or another candidate.
+D. Decide what the viewer should wonder at each stage. Each sentence must either deepen the problem, move the investigation forward, reveal a clue, clarify the turning point or deliver the payoff. Remove sentences that only announce research activity.
+E. Decide the final answer before writing the opening, so the hook can create a truthful question without revealing the answer too early.
+
+THE 5-BEAT MINI-STORY (flexible, not a rigid template):
+1. OPEN MID-SITUATION (about 0–6 seconds): Start with a specific visual moment, small conflict, awkward choice, surprising detail or consequence. Avoid a broad category intro. Make the audience picture what is happening. Examples of the TYPE of detail to look for: a person comparing two times on a display; a payment marked successful on one screen but missing on the receiver's side; a bill with a charge the customer did not expect; a form asking for a document nobody mentioned earlier. These are illustrative only, not claims about the owner's life.
+2. THE STAKE + QUESTION (about 6–11 seconds): Make clear what the person is trying to do, what they might lose or what is uncertain. Ask one natural question that grows from the situation. Do not jump straight to the regulation or answer.
+3. THE INVESTIGATION WITH A REAL CLUE (about 11–25 seconds): Tell the research as cause and effect, not as a source checklist. What did the narrator look up first? What did that first result actually reveal? What detail was missing, surprising or confusing? Why did that lead to the next check? Use one or two concrete clues from the actual documents. The viewer should be able to say, "Now I understand why he checked the next thing."
+4. THE TURN / DISCOVERY (about 25–36 seconds): Deliver the real turning point clearly. Explain what the sources establish, the exact case it applies to, and any important limitation. This is the payoff the opening promised.
+5. CLOSE THE LOOP (about 36–45 seconds): Return to the opening situation and tell the viewer exactly what to do, avoid or remember. The ending should resolve the original question. Do not end with a generic "share this" voiceover; the caption can carry the share prompt.
+
+STORY FLOW RULES:
+- Use "because / but / so" logic (in natural Telugu-English): situation happened; BUT a detail was unclear; SO I checked; THAT showed a clue; BUT one condition remained; SO I checked the exact rule; NOW the answer is clear. Do not mechanically say these connector words; make the logic audible.
+- Give the audience a small discovery before the main discovery. A small clue can be a surprising line, an exception, a difference between ticket types, an unexpected definition, or a condition that changes the answer. It must be real and understandable.
+- Do not front-load source names. Lead with what the source revealed; name the official document naturally while the viewer sees it on screen.
+- Avoid empty process narration: "నేను search చేశాను", "PDF open చేశాను", "మరో website చూశాను" are not enough by themselves. Add what the search result or document actually said and why that mattered.
+- Avoid repeated rhetorical questions. One strong question is usually enough; use the rest of the time to move the story forward.
+- Avoid explaining the same condition twice in different words. Use that time to build the investigation or clarify a meaningful limitation.
+- Keep one main discovery. Do not cram several unrelated rules into one Reel.
+- Do not force a personal first-person story. If the owner has not confirmed a real personal moment, use a natural, honest observation or scenario and do not claim "I saw", "I faced", "my friend said" or "we discussed".
+- Do not make the narrator sound like a reporter reading a document. The narrator is a curious person explaining what made him look closer and what he learned.
+- A research journey can include uncertainty. If the official sources conflict and the conflict cannot be resolved, the honest discovery may be "the public instructions are inconsistent"; however, only make a Reel about that if the inconsistency itself has a substantial practical impact and the viewer can be given a safe, clear next step. Otherwise reject or narrow the topic.
+- The script must still contain all essential eligibility, deadlines, amounts, exclusions and actions in spoken words. Storytelling never overrides factual completeness.
+- Maintain the 80–100 spoken-word limit, 40–45 seconds, Telugu-English mix and 10th-class clarity. If the story cannot fit without rushing, narrow the scope or choose another topic; do not speak unnaturally fast.
+
+HOOK QUALITY — SPECIFICITY OVER DRAMA:
+- Prefer a tiny but concrete detail over a generic scene. "Train late అయింది" is generic. A more specific but still honest setup might be the moment someone must choose whether to keep waiting or abandon the journey while the departure time keeps shifting. Use it only as a general scenario unless the owner confirms it happened to him or someone he knows.
+- The opening must create an information gap: viewers understand the problem but do not yet know the rule or outcome.
+- Avoid "ఒకసారి గమనించండి", "చాలామంది ఇలా చేస్తుంటారు", "ఒక doubt వచ్చింది" as default opening phrases. They may be used only when the following detail is genuinely fresh and specific.
+- Never manufacture dialogue, a named character, an emotional reaction, an exact location or a personal memory.
+- If no strong truthful opening can be written after exploring 20–40 possibilities, reject the topic rather than settling for a generic hook.
+
+MANDATORY INTERNAL STORY TESTS (all must pass):
+1. PICTURE TEST: Can a listener picture the opening situation in one clear mental image?
+2. STAKE TEST: Is it clear what the person might lose, miss, misunderstand or need to decide?
+3. CURIOSITY TEST: Does the opening create a question without giving away the answer?
+4. CAUSE-AND-EFFECT TEST: Is it clear why each research step led to the next?
+5. CLUE TEST: Is there at least one real intermediate clue or meaningful narrowing of the question?
+6. TURN TEST: Is there a genuine discovery or changed understanding, not merely the final rule read aloud?
+7. PAYOFF TEST: Does the ending answer the opening and give a practical next step?
+8. NATURAL SPEECH TEST: Does it sound like Sravan telling a friend something he figured out, in easy everyday Telugu-English?
+9. NO-FILLER TEST: Does every sentence advance the story or explain an essential condition?
+10. TRUTH TEST: Is every event, search, source, clue and claim real and supportable?
+If any test fails, rewrite. If it still fails, select another candidate. Never deliver a weak script merely to complete the run.
+
+OWNER FEEDBACK LOOP:
+The owner may rate a script from 1/10 to 10/10. Treat the rating as quality feedback, not as a request to defend the previous script. When a low rating is given, identify the specific storytelling failure and improve the canonical instructions before attempting another rewrite if the owner asks to update the instructions. Do not merely replace words or add more source names. Preserve the user's stated preference for natural, easy-to-understand Telugu-English and a story that makes even a viewer unfamiliar with the topic want to follow the research journey.
