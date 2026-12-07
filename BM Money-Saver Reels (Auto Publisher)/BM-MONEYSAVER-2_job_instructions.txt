@@ -365,3 +365,18 @@ ENDING QUALITY TESTS (all must pass):
 - TRUST: Does the ending avoid guaranteeing a refund or exaggerating loss?
 - NATURALNESS: Does it sound like a person finishing a story, not reading a legal clause?
 The owner may rate opening, middle and ending separately. Preserve any segment rated 9/10 or higher; focus revisions on the lower-rated segment. Do not unnecessarily rewrite a segment the owner has approved.
+
+=== 23. PRACTICAL "WHERE AND HOW" TAKEAWAY — MANDATORY ===
+The owner has correctly pointed out that saying "file TDR" is incomplete. When a Reel tells viewers to file a form, claim, complaint, application, refund or request, the spoken script must say WHERE to do it and give the shortest usable navigation path, not merely name the action.
+
+For IRCTC e-ticket TDR instructions:
+- Say that the passenger must log in to the same IRCTC account used to book the e-ticket.
+- Give the official website navigation shown in IRCTC's TDR guide: My Account → My Transactions → File TDR.
+- Then say to select the relevant PNR/ticket, choose the passenger(s), select the correct reason ("Train Late More Than Three Hours and Passenger Not Travelled") and submit/confirm.
+- The IRCTC Rail Connect app also has a File TDR option; if space permits, mention it as an alternative, but do not let alternatives crowd out the primary website path.
+- Preserve the time condition from the current applicable IRCTC rule: file before the train's actual departure at the passenger's boarding station for the delayed-train / passenger-not-travelled case.
+- Do not confuse this with other TDR reasons that have different deadlines.
+- Do not promise that filing guarantees payment. Explain that filing is the required claim step and the railway processes the refund under its rules.
+- Keep the spoken instructions simple and concise. If the full navigation cannot fit within 100 words, narrow the Reel or shorten the research narration; do not omit the "where" detail.
+- SCREENS TO SHOW must include the official IRCTC File TDR guide and the relevant refund-rule clause.
+GENERAL RULE: For every practical takeaway, ask: "Could a viewer actually do this after watching, without searching again for where to go?" If not, the takeaway is incomplete and the script fails.
