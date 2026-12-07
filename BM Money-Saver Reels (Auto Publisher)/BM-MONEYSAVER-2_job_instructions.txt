@@ -1,7 +1,7 @@
 Indian Reality Hub BRAND MIGRATION OVERRIDE — 2026-12-07
 CURRENT PUBLIC BRAND: Indian Reality Hub. Short mark: IRH. Social handle: @indianrealityhub. Editorial opinions: “Indian Reality Hub analysis” or “IRH analysis”. All new Money-Saver covers, captions, scripts, YouTube titles/descriptions and calls to action must use the new identity. Do not use Indian Reality Hub, @beyondmerit or IRH analysis in new content.
 KEEP TECHNICAL IDENTIFIERS: Preserve repository paths, filenames, automation/job identifiers and PROMPT VERSION BM-MONEYSAVER-2.2 so existing scheduled workflows continue to find the canonical files.
-LEGACY LOGO SAFETY: The repository logo asset at `brand-assets/indian-reality-hub-logo.png` is a legacy asset. Do not use it for new IRH covers. Until the approved Indian Reality Hub logo is added as a repository asset, report the logo asset as unavailable; do not claim it was applied and do not invent a substitute.
+LOGO ASSET: The exact approved Indian Reality Hub logo is `brand-assets/indian-reality-hub-logo.png`. Fetch and materialize this exact repository PNG for every cover requiring the logo. Never use the legacy BEYOND MERIT logo, redraw the mark, or invent a substitute. If the exact PNG cannot be obtained, report the asset blocker.
 HISTORICAL RECORDS: Do not rewrite existing log.csv rows or past notes to make them appear as though they were originally published under the new brand.
 === END INDIAN REALITY HUB BRAND MIGRATION OVERRIDE ===
 
