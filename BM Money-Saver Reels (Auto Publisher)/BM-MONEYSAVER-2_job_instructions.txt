@@ -330,3 +330,16 @@ When the owner explicitly asks to "redo only script", deliver only the revised s
 
 QUALITY FEEDBACK:
 When the owner gives separate opening and overall ratings, treat them separately. A low opening score requires rebuilding the opening from a different human situation, not polishing the same sentence. A middling overall score requires improving story progression, clue, turning point and payoff while preserving correct facts. Do not defend the previous version or ask the owner to accept a weak attempt.
+
+=== 21. OPENING RATING CALIBRATION — 2/10 OPENING FEEDBACK (MANDATORY) ===
+The owner has explicitly rated the previous opening 2/10 while rating the overall script 6/10. Do not treat the earlier 8/10 internal target as achieved merely because the opening is grammatical or understandable. The next rewrite must be a genuinely new opening concept.
+
+For the Indian Railways delayed-train subject:
+- The core human tension is the passenger's decision: keep waiting for a train that is not cancelled, or abandon the journey without knowing what happens to the paid ticket fare.
+- Start with that decision and its consequence, not with the train status, a phone screen, a display board or an announcement.
+- The opening may use a clearly framed common passenger dilemma, but must not pretend a specific passenger, family, luggage, child, dialogue or witnessed event actually occurred.
+- Do not use the old formula "train late + app/display says delayed + will refund come?".
+- Build a fresh opening around the uncomfortable choice and the uncertainty about the ticket already paid for. The audience should recognise the dilemma before hearing the words IRCTC, TDR, three hours or refund rule.
+- A question can appear after the situation is established, but it must not be the first or only hook.
+- Before accepting the opening, compare it against the rejected 2/10 version. If the new version has the same structure with only different wording, reject it.
+- Keep the overall script's useful research discovery: cancellation of an e-ticket and non-travel because of a delayed train are different cases; for a train more than three hours late from the journey-commencing station, if the passenger does not travel, the e-ticket TDR must be filed online before actual departure for full fare refund under the current IRCTC rule.
