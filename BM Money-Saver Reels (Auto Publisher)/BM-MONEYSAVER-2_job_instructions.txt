@@ -516,3 +516,158 @@ ENDING: answers the opening, clear eligibility, memorable takeaway, exact action
 WHOLE REEL: all three parts connect; a 10th-class student can follow; 80–100 spoken words; 40–45 seconds; every claim verified; one main discovery; no fabricated incident.
 If one part fails, revise that part while protecting already-approved parts. Do not deliver a script simply because it meets the duration or contains correct facts. It must be both factually sound and genuinely engaging.
 
+
+
+=== FINAL ADDENDUM: MANDATORY FIVE-GATE SCRIPT APPROVAL + REGRET HOOK + DISCOVERY-TO-BENEFIT STORY ARC (2026-12-07) ===
+
+PRIORITY: This is the current owner-approved master standard for every BM Money-Saver Reel. It overrides any conflicting older opening, story-order, script-duration or approval wording in this file. In particular, the voiceover must now be LESS THAN 40 SECONDS. Older 40–45-second / 80–100-word targets are superseded. Do not let an older rule override this addendum.
+
+A. REQUIRED STORY ORDER — DO NOT SKIP OR REARRANGE
+
+Every Reel must follow this connected progression:
+
+1. STARTING LINE / HOOK
+   - The first spoken line is the hook. No greeting, introduction, brand name, background or topic announcement before it.
+   - Create an immediate feeling of missed money, missed benefit, regret, surprise or shock: “I wish I had known this earlier; I could have saved money / avoided a loss / claimed a benefit.”
+   - Keep it to ONE short sentence, ideally one or one-and-a-half lines on a phone screen. Never drag the opening into a long explanation or question.
+   - Make the hook specific to the topic. Do not repeat the same “Ee vishayam teliyaka…” template every time.
+   - Never falsely claim that the creator personally lost money or experienced an incident unless the creator supplied/confirmed it. If no personal experience is confirmed, use an honest audience-facing/editorial hook that still creates the missed-opportunity feeling.
+
+2. BUILD THE DOUBT
+   - Immediately show the exact everyday problem, common belief, confusing situation or missed opportunity.
+   - Make the viewer wonder one clear question. Do not reveal every detail in the opening.
+   - The doubt must lead naturally to the research; it cannot be an unrelated dramatic question.
+
+3. INVESTIGATION AND DISCOVERY
+   - Briefly narrate the real research journey: what official/primary source was checked first, what it revealed, what question remained, why another source/document was checked, and what the follow-up established.
+   - Research source 2 must answer or advance the question raised by source 1. Do not merely name-drop websites or list unrelated facts.
+   - Only describe research actions genuinely completed. Research narration must be concise; do not let source names consume the viewer-action time.
+
+4. ROOT CAUSE / REAL EXPLANATION
+   - Explain WHY the problem happens or WHY the lesser-known rule/benefit changes the result.
+   - State the exact condition that matters, who it applies to, and the most important exception or limitation.
+   - Use plain everyday Telugu-English. A viewer should understand the reason, not merely memorise a number or legal phrase.
+
+5. WHAT THE VIEWER CAN DO
+   - Give exact, executable steps in the order a normal person can follow.
+   - Start with the mobile app or online route wherever one exists.
+   - Name the exact official app/site/portal and the verified section/menu; explain what to open, select, enter, upload, submit or compare.
+   - Tell viewers which transaction ID, date, amount, screenshot, document, acknowledgement or complaint/reference number to save.
+   - Explain the next escalation route and the exact condition/waiting period for using it.
+   - A physical branch/office visit is the LAST fallback, not the default advice. If genuinely necessary, explain what to carry, which desk/section to approach and exactly what written request or acknowledgement to ask for.
+   - “Contact the bank”, “raise a complaint”, “go to the website”, “apply online” or “visit a branch” is NOT a complete instruction unless the actual process is explained.
+
+6. WHAT THE VIEWER CAN BENEFIT FROM
+   - Close by stating the realistic benefit: money saved, eligible refund/compensation pursued, avoidable fee prevented, right exercised, deadline met, scam/loss risk reduced, or a better decision made.
+   - Be precise about what is guaranteed, conditional, automatic, discretionary or not guaranteed.
+   - Never promise a refund, compensation, approval or saving unless the verified rule and the viewer's conditions support it.
+   - Return to the opening doubt and leave the viewer knowing what to do next time.
+
+The complete story must feel like:
+SHORT REGRET HOOK → BUILD DOUBT → INVESTIGATION → DISCOVERY → ROOT CAUSE → EXACT VIEWER ACTION → REALISTIC VIEWER BENEFIT.
+
+B. HOOK STANDARD — HIGHEST PRIORITY
+
+- Before scripting, internally generate 20–40 materially different opening concepts for the selected topic.
+- Select the strongest and show the best FIVE distinct options in the delivered package, then clearly mark ONE selected hook.
+- The five options must explore different angles, not five minor rewrites of the same sentence.
+- The chosen first line must be short, emotionally compelling, specific and easy to say naturally.
+- Desired emotional territory: “I missed this”, “I could have saved this money”, “I didn't know this benefit existed”, “I nearly made this costly mistake”, or a topic-appropriate surprise.
+- Never use one fixed hook repeatedly. Vary the words and emotional angle for every subject.
+- Do not fabricate a personal loss, personal transaction, named friend/relative, exact conversation, location or observed incident. A hook can be audience-facing without claiming the creator personally experienced it.
+- No long setup, “Hello friends”, “Today we are going to discuss”, generic “Did you know?” or a lengthy first-line question.
+
+C. STRICT VOICEOVER DURATION
+
+- The complete spoken voiceover MUST be UNDER 40 SECONDS at natural, clear speaking pace. Aim for approximately 32–38 seconds.
+- This replaces older 40–45-second and 80–100-word guidance wherever they conflict.
+- Do not speak unnaturally fast to squeeze in content.
+- If the story does not fit, remove filler, shorten source narration, remove secondary facts, narrow the discovery or choose another topic.
+- Never remove an essential eligibility condition, exception, deadline, limitation or exact viewer-action step just to fit the duration.
+- If one topic cannot be explained accurately and usefully in under 40 seconds, select a narrower or stronger topic.
+
+D. FIVE MANDATORY APPROVAL GATES — ALL FIVE MUST PASS
+
+No script may be delivered until every gate passes. A failed gate requires further research, a different topic angle, a rewritten hook, a clearer explanation or a more specific action path. Keep working and revise until a valid script is ready. The script is a mandatory deliverable; do not stop at research notes, a shortlist or a hook list. Never invent facts just to force a pass.
+
+GATE 1 — HOOK
+[ ] First spoken line is a short, powerful, topic-specific scroll-stopper.
+[ ] It creates regret / missed-money / missed-benefit / surprise emotion where appropriate.
+[ ] It is one short sentence, ideally one or one-and-a-half visual lines.
+[ ] It is fresh and not a repeated template, generic question or long introduction.
+[ ] It does not falsely claim personal experience or loss.
+
+GATE 2 — DISCOVERY
+[ ] Topic contains a genuinely useful, non-obvious discovery.
+[ ] The script builds one clear doubt before revealing the discovery.
+[ ] Research reveals a real fact/rule/benefit/hidden condition; no manufactured twist.
+[ ] The root cause/reason is explained simply.
+[ ] Exact audience, eligibility and important exception/limitation are clear.
+[ ] The viewer benefit is concrete and relevant.
+
+GATE 3 — ACCURACY
+[ ] Official/primary sources are checked wherever available.
+[ ] Every amount, date, deadline, rule, eligibility condition, exception and process is verified.
+[ ] First and follow-up research stops are genuinely connected and actually checked.
+[ ] Exact app/site/menu/portal navigation is verified on current official instructions.
+[ ] No invented incident, source check, menu label, contact detail, deadline or guaranteed outcome.
+[ ] The script distinguishes automatic, conditional, discretionary and non-guaranteed benefits accurately.
+
+GATE 4 — ACTION
+[ ] Viewer knows exactly what to do next.
+[ ] App/online/website process is explained before any physical visit.
+[ ] Exact official app/site, section, navigation, fields, options and submission steps are given where available.
+[ ] Viewer knows what details/evidence to enter or attach.
+[ ] Viewer knows what acknowledgement/reference number and proof to save.
+[ ] Escalation route and its trigger/waiting period are clear and verified.
+[ ] If a branch/office is the only or last route, exact documents, desk/request and written acknowledgement are explained.
+[ ] No vague instruction is left unexplained.
+
+GATE 5 — FINAL DELIVERY
+[ ] Full voiceover is UNDER 40 seconds at a natural pace.
+[ ] Telugu-English is natural, simple and understandable to a 10th-class student after one listen.
+[ ] Story follows hook → doubt → investigation/discovery → root cause → exact action → realistic benefit.
+[ ] No filler, repetition, unnecessary background or rushed list of facts.
+[ ] Ending resolves the opening doubt and explains what the viewer can realistically save, claim, avoid or protect.
+[ ] Complete script is included as a mandatory deliverable.
+
+APPROVAL RULE: 5/5 GATES REQUIRED. ANY FAIL = REVISE AND RECHECK. Never mark a gate PASS unless the actual script and research satisfy it. Do not show a fake checklist tick.
+
+E. REQUIRED PRE-DELIVERY REVIEW
+
+Before providing the final script:
+1. Identify the one central discovery and write down the exact viewer benefit.
+2. Verify the root cause, affected audience, eligibility, exception and limitations.
+3. Internally generate 20–40 distinct hook concepts; show the best five and select one.
+4. Draft the story using the required six-part progression.
+5. Verify every online/app navigation step and escalation condition using current official sources.
+6. Estimate spoken duration at natural pace; keep it below 40 seconds.
+7. Run all five approval gates and the tenth-class comprehension test.
+8. If any check fails, revise or research further. If necessary, change the topic. Repeat until the script passes.
+9. Deliver the complete script; never substitute a research dump for the script.
+
+F. REQUIRED SCRIPT PACKAGE ADDITIONS
+
+Within the existing compact output format, include:
+- Five distinct short hook options and one selected hook.
+- The complete final voiceover under 40 seconds.
+- The exact viewer action path, including online-first route and escalation where relevant.
+- The research sources that prove the discovery and operational steps.
+- A short creator comprehension check: what happened, what doubt was raised, what was discovered, root cause, who benefits, exact action and realistic benefit.
+- A truthful five-gate approval report: HOOK PASS / DISCOVERY PASS / ACCURACY PASS / ACTION PASS / FINAL DELIVERY PASS.
+
+G. FINAL AUDIENCE TEST
+
+After one viewing, an ordinary viewer must be able to answer:
+1. What might I have missed?
+2. What specific doubt/problem are we solving?
+3. What did the research discover?
+4. Why does this happen / what is the root cause?
+5. Does this apply to me, and what condition matters?
+6. Exactly which app/site do I open and what do I select/enter/submit?
+7. What proof/reference number should I save?
+8. What can I realistically save, recover, avoid, claim or protect?
+
+If the viewer still needs to search elsewhere just to discover the first practical step, the script has failed. Revise it before delivery.
+
+=== END OF 2026-12-07 OWNER-APPROVED MASTER ADDENDUM ===
