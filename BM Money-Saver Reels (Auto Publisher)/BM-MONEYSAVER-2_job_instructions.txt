@@ -147,3 +147,32 @@ HOOK SHAPE EXAMPLES (illustrative patterns only; do not copy mechanically):
 Do not use these as canned templates every time. Invent fresh, natural wording for each subject. The hook is the beginning of a short story, not a headline.
 
 FINAL HOOK TEST (mandatory): If the first 7 seconds could be mistaken for an ad, news bulletin, explainer intro or generic question, FAIL and rewrite. If the viewer can guess the main answer before the research journey, FAIL and rewrite. If the hook claims an event happened to the narrator, a friend, a relative or a person the narrator saw without owner-confirmed evidence, FAIL and rewrite. If it does not sound natural when spoken aloud by the owner, FAIL and rewrite.
+
+ADDITIONAL REAL-LIFE TRIGGER IDEAS — EXPLORE AS RELEVANT, NOT AS A CHECKLIST:
+- I tried to do something but got blocked, delayed, rejected, redirected or asked to try again.
+- I paid for something and later noticed a charge, deduction, fee, missing benefit or mismatch.
+- I expected a service to work one way, but the actual experience was different.
+- Someone asked me to help understand a bill, form, message, policy, app setting or official website.
+- A person was waiting for a refund, repair, claim, delivery, approval, appointment, connection or response.
+- I noticed someone paying more than expected, missing a deadline, repeating a process or making an avoidable mistake.
+- A shop, service counter, school, office, bank, travel operator or online platform gave an explanation that raised a genuine doubt.
+- I compared two options and noticed a surprising difference in price, terms, warranty, fees, eligibility or convenience.
+- I saw a warning, small-print condition, expiry date, extra fee, checkbox, default setting or cancellation condition that could change the outcome.
+- A familiar routine failed: recharge, booking, ticket cancellation, online payment, cash withdrawal, parcel return, subscription cancellation, appliance repair or customer support.
+- Someone believed they had no choice, but there might be another official route, free option, appeal, refund path or consumer right.
+- A family discussion revealed confusion about school fees, insurance, rent, pension, documents, gold purchase, loans, taxes or household bills.
+- A trip or outing exposed an unexpected queue, charge, rule, restriction, refund condition, safety issue or booking trap.
+- A product stopped working, warranty coverage was unclear, a repair quote seemed confusing, or replacement terms were misunderstood.
+- A person received an official SMS, email, call, notice or app alert and did not know whether to act, ignore it or verify it.
+- I noticed a difference between what an advertisement or common belief suggests and what the written terms actually say.
+- A repeated everyday inconvenience made me wonder why it happens and whether there is a better way.
+- Someone was about to share an OTP, click a link, pay an advance, scan a QR code, install an app or disclose information, and a safety question arose.
+- A public facility, government service, scheme, sports facility, heritage site or transport service was being used in a way that raised a practical question.
+- A small detail in a receipt, ticket, label, warranty card, policy schedule, salary slip, bank statement or land record changed the meaning of the situation.
+
+For every researched subject, think beyond the sample list and invent fresh trigger possibilities that fit the exact subject and Indian everyday life. Prefer a specific, visual, easy-to-imagine situation over an abstract issue. The opening should sound like the owner is telling a friend what happened and why it made him curious. It must not sound like the owner is reading a prepared headline.
+
+IMPORTANT DISTINCTION:
+- A trigger scenario can be a common situation, but do not present it as something the owner personally experienced, a friend/relative reported, or the owner witnessed unless that exact event is confirmed.
+- If no real anecdote is confirmed, phrase it transparently as a general situation (for example, "ఇలా ఒక situation ఎదురైతే..." or "ఇలాంటి problem చాలామందికి వస్తుంది...") without pretending it happened to a specific person.
+- Never manufacture the story merely to make the hook emotional. Truth and naturalness are more important than drama.
