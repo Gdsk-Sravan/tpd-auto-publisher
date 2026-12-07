@@ -299,3 +299,71 @@ Keep the existing 40–50 second maximum. If the concept cannot be explained sim
 
 ### E. Delivery requirement
 Alongside the final script, add a short “What this story means” explanation in very simple language (for the creator, not part of the voiceover), covering the central issue, what the research discovered, who qualifies and the practical takeaway. Use this to confirm the creator understands the complete concept before recording.
+
+
+## 19. USER CLARIFICATION — SPECIFIC, STEP-BY-STEP VIEWER SOLUTION (2026-12-07)
+
+This section is mandatory and applies to topic selection, research, voiceover, clip plan, caption and final QA. It strengthens the existing takeaway requirements; it does not replace the research-story structure.
+
+### A. A topic must contain a real, useful discovery
+- Do not select a topic merely because it is familiar, currently discussed or easy to explain. The viewer must learn a specific fact, right, rule, hidden condition, comparison, eligibility test, warning sign or practical method they are unlikely to know already.
+- Reject ordinary explanations that add no meaningful new information. For example, saying “if a UPI payment fails, check the status” is not enough unless research reveals a less-known, verified rule or a genuinely useful next step.
+- Before approving a topic, write one sentence answering: “After watching this Reel, what will the viewer know or be able to do that they could not confidently do before?”
+- The discovery must have a tangible benefit: avoid an unnecessary payment, recover or claim an eligible amount, prevent a loss, challenge an incorrect charge, use a right, choose a better option, meet a deadline, or protect themselves. Do not force a money angle if the topic has no genuine financial consequence.
+- If the research cannot support a specific discovery and practical action, reject the topic rather than padding it with generic awareness.
+
+### B. The ending must be an executable solution, not advice
+- Every Reel must end with clear actions the viewer can actually perform. Do not end with vague phrases such as “be aware”, “know your rights”, “check properly”, “contact the bank”, “read the terms”, “stay safe” or “do your research” unless the exact steps are explained.
+- Give the viewer a numbered or clearly sequenced action path in plain spoken language:
+  1. **Where to go:** name the exact official app, website, menu, office, portal, document or department.
+  2. **What to open/check:** identify the exact screen, section, clause, transaction detail, date, status, setting, receipt or document.
+  3. **What to compare/confirm:** state the exact eligibility condition, number, date, loan type, plan term, amount, deadline or warning sign.
+  4. **What to do next:** explain the exact request, option, form, complaint, claim, cancellation, switch, payment pause or evidence to submit.
+  5. **What proof to keep / what happens next:** tell the viewer what acknowledgement, reference number, screenshot, statement or written response to save, and any verified next step or timeline.
+- Include only steps that genuinely apply to the topic. Do not invent portal menu names, phone numbers, email addresses, complaint timelines, refund periods, document requirements or guaranteed outcomes. Verify each operational detail from an official or otherwise authoritative source.
+- If the process differs by bank, provider, state, product or user eligibility, say exactly which path applies and what the viewer must verify before acting.
+- Where there is no guaranteed remedy, explain the realistic escalation route and its limits. Never promise a refund, compensation, penalty waiver or successful complaint unless the evidence supports it.
+
+### C. Research must answer the viewer's practical questions
+Before scripting, research and document:
+- Who exactly qualifies and who does not?
+- What date, amount, type, status or other condition decides eligibility?
+- What exact rule/source supports the discovery?
+- What should the viewer inspect in their own records or account?
+- What exact action should they take if they qualify / find the problem?
+- Where should they submit the request or complaint, and what proof should they retain?
+- What exceptions, risks, deadlines or common mistakes could change the outcome?
+
+Use primary sources wherever possible: regulator circulars, government portals, official terms, original product documents, official FAQs, consumer commission orders or provider grievance procedures. Corroborate important interpretations independently. Clearly separate legal requirements from a provider's optional process or the creator's practical suggestion.
+
+### D. Script structure: hook → problem → investigation → discovery → exact action
+The voiceover must make the viewer feel they are receiving something useful, not just hearing a story:
+1. **0–3 sec — Regret / money-loss curiosity:** a natural first-person or audience-facing line that creates the feeling “I may have lost money because I didn't know this.” Use different topic-specific wording; do not repeat one fixed hook. Do not claim personal loss unless the creator confirms it.
+2. **3–8 sec — Specific problem:** explain the real situation in simple everyday words and who it affects.
+3. **8–18 sec — Investigation:** narrate the first official check and the question that remained.
+4. **18–30 sec — Discovery:** explain the lesser-known rule/fact and the important eligibility condition or exception.
+5. **30–45 sec — Exact solution:** tell viewers precisely where to go, what to check, what to ask/do and what proof to save.
+6. **45–50 sec — Outcome / closing:** state what this action helps them avoid, claim or decide. A concise follow/further-information line may be added only if time allows.
+
+Keep the existing 40–50 second maximum and simple spoken Telugu-English requirements. If the steps cannot be explained clearly within the duration, narrow the topic or choose a simpler discovery; do not remove essential eligibility conditions just to fit.
+
+### E. Mandatory topic and script acceptance test
+Reject or rewrite unless all are true:
+- The topic contains a genuinely useful, non-obvious discovery supported by evidence.
+- The viewer's problem and the benefit are specific, not generic.
+- The script explains who qualifies and the key conditions/exceptions.
+- The final section gives an executable step-by-step solution, not a slogan or broad suggestion.
+- Exact apps, websites, menus, documents, departments, forms, contact routes and timelines are verified before being named.
+- The viewer knows what to check, what to do, what to submit/ask for and what proof to keep.
+- No guaranteed outcome or personal loss is invented.
+- The entire story remains understandable to a 10th-class student listening once.
+
+### F. Creator comprehension check
+After the script, include a short plain-language checklist for the creator:
+- What is the hidden discovery?
+- Who can use it?
+- What exact steps should the viewer follow?
+- What is the important exception / limitation?
+- What result can the viewer reasonably expect, and what is not guaranteed?
+
+The creator must be able to explain these points without reading legal or technical language before recording.
