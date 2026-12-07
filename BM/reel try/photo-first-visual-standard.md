@@ -1,4 +1,8 @@
-# BEYOND MERIT V3.1 — PHOTO-FIRST ADAPTIVE VISUAL STANDARD
+# CURRENT BRAND / LOGO OVERRIDE
+
+This experimental workflow also uses Indian Reality Hub. Short mark: IRH. Handle: @indianrealityhub. Use the exact repository logo at `brand-assets/indian-reality-hub-logo.png`; if unavailable locally, use saved reference sediment://file_00000000f068820b8914230d889c23fc. Opinion/endcap label: IRH ANALYSIS. Never use the old BEYOND MERIT logo/reference.
+
+# Indian Reality Hub V3.1 — PHOTO-FIRST ADAPTIVE VISUAL STANDARD
 
 **Status: Current controlling photo and visual storytelling standard.**  
 **Updated: 2026-12-05**
@@ -80,7 +84,7 @@ A poster fails if it looks like slides, repeats the same visual pattern without 
 
 - Do not use decorative horizontal rules or repeated divider lines across the middle of the poster to mark sections. They create a slide-deck rhythm. A line is allowed only when it encodes information (chart axis, timeline, scale, pointer) or belongs to a real object in the scene.
 - Never publish a story beat that is only a heading and paragraph. Each beat needs a purposeful subject-specific photo, evidence visual, chart, diagram, map, meaningful iconography or original editorial illustration. Merge/rethink any beat that cannot be given a relevant visual; never add irrelevant stock filler.
-- The final BEYOND MERIT ANALYSIS endcap must also contain a purposeful visual and feel like the natural final scene of the same continuous artwork.
+- The final IRH ANALYSIS endcap must also contain a purposeful visual and feel like the natural final scene of the same continuous artwork.
 - V3 reference is the quality benchmark for cinematic photography, visual variety, asymmetric image placement, big-number moments and meaningful charts. It is a benchmark for craft, not a fixed layout to copy.
 
 
