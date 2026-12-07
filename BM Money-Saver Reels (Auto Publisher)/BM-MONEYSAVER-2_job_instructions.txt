@@ -704,12 +704,12 @@ SERIES IDENTITY — REQUIRED FOR EVERY MONEY-SAVER REEL:
 ENDING CTA — REQUIRED FOR EVERY TELUGU MONEY-SAVER VOICEOVER:
 - End with a short, natural platform-appropriate invitation to follow the BEYOND MERIT channel for more money-saving tips.
 - Instagram wording: "మనకు తెలియని ఇలాంటి hidden money-saving tips ఇంకా తెలుసుకోవాలంటే, BEYOND MERIT ఛానల్‌ని follow అవ్వండి!"
-- YouTube wording: "మనకు తెలియని ఇలాంటి hidden money-saving tips ఇంకా తెలుసుకోవాలంటే, BEYOND MERIT ఛానల్‌ని subscribe అవ్వండి!"
-- Use the platform-appropriate version in the actual script; do not ask viewers to follow and subscribe in the same Instagram-only or YouTube-only voiceover.
+- Use the same FOLLOW wording on every platform, including YouTube. Do not change it to "subscribe". The fixed CTA for every Telugu Money-Saver script is: "మనకు తెలియని ఇలాంటి hidden money-saving tips ఇంకా తెలుసుకోవాలంటే, BEYOND MERIT ఛానల్‌ని follow అవ్వండి!"
+- Add this fixed CTA at the very end of EVERY Telugu Money-Saver voiceover script, without exception. Keep the exact wording unless the owner explicitly changes it.
 
 - Keep the CTA simple enough for a 10th-class student to understand after one listen.
 - Include the CTA within the total voiceover duration. The under-40-second limit remains mandatory; make room by tightening the story or selecting a narrower topic, never by rushing the delivery or dropping essential facts/actions.
-- Do not use "follow" for YouTube or "subscribe" for Instagram.
+- Always say "follow" on every platform. Never substitute "subscribe" in this Money-Saver series.
 
 This is an owner-approved permanent series-format rule for the main Money-Saver job. It does not authorize edits to the protected reels/ or BM/discovery reels/ folders.
 
