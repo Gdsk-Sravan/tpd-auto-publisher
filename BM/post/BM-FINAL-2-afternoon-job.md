@@ -1,7 +1,7 @@
 === INDIAN REALITY HUB BRAND MIGRATION OVERRIDE — 2026-12-07 ===
 CURRENT PUBLIC BRAND: Indian Reality Hub. Short mark: IRH. Social handle: @indianrealityhub. Editorial opinions: “Indian Reality Hub analysis” or “IRH analysis”. Signature poster feature: “IRH REALITY CHECK”. All new posters, captions, watermarks, scripts, covers, descriptions and user-facing outputs must use this identity. Do not create new content using Indian Reality Hub, @beyondmerit, IRH analysis or IRH REALITY CHECK.
 KEEP TECHNICAL IDENTIFIERS: Do not rename repository paths, folder names, filenames, automation identifiers, job IDs, or PROMPT VERSION BM-FINAL-2. These are technical references, not public branding.
-LEGACY LOGO SAFETY: The approved Indian Reality Hub logo is brand-assets/indian-reality-hub-logo.png. Use this exact repository asset for all new poster headers and watermark overlays. If the local file cannot be materialised, use the saved Indian Reality Hub Logo reference (sediment://file_00000000f068820b8914230d889c23fc) directly with ImageGen as a visual fallback; clearly disclose that it is not a byte-identical code overlay. Never use the old BEYOND MERIT logo assets or invent a substitute.
+LEGACY LOGO SAFETY: The approved Indian Reality Hub logo is brand-assets/indian-reality-hub-logo.png. Use this exact repository asset for all new poster headers and watermark overlays. If the local file cannot be materialised, stop and report the asset-access blocker. Do not use a saved legacy reference or an approximate logo. Never use the old BEYOND MERIT logo assets or invent a substitute.
 HISTORICAL RECORDS: Do not rewrite old rotation-state notes, past run records, or generated-content history to imply those items originally carried the new brand.
 === END INDIAN REALITY HUB BRAND MIGRATION OVERRIDE ===
 
@@ -45,15 +45,15 @@ This block is the highest-priority execution rule for every manual and scheduled
 A. SINGLE RENDER DECISION TREE — FOLLOW IN THIS ORDER
 1. Complete research, copy, and QA before rendering as already required. Do not start rendering with unresolved mandatory research gates.
 2. Preferred route: use a real local copy of the exact repository PNG at brand-assets/indian-reality-hub-logo.png and the deterministic compositor. Verify the file is a real PNG before use. Apply the exact approved logo asset to the final raster.
-3. If the exact PNG cannot be materialized locally, use the approved repository logo asset (sediment://file_00000000f068820b8914230d889c23fc) directly as the ImageGen reference. Do not paste Base64 into a prompt or code. This is an appearance-reference fallback, not a byte-identical logo overlay. Record this honestly in QA.
+3. If the exact PNG cannot be materialized locally, stop and report the asset-access blocker. Do not use Base64 text as an image or substitute a saved legacy reference.
 4. If ImageGen returns an error or no image, do not stop after that first failure. Retry the ImageGen route up to three total attempts, using the same approved saved reference and locked 4:5 V3 composition. Keep the same selected subject and category during these retries; do not silently change the topic.
 5. If ImageGen still fails after three total attempts, switch to the deterministic local compositor/code-rendering fallback described in section 15 F9, provided that a real render-capable toolchain is available. Build the same approved 4:5, fixed 3×3 nine-panel poster; use concise verified copy, charts/icons/illustrative visuals only where useful, and do not invent product photography. Apply the exact repository PNG if locally available. If it is not locally available, use the approved repository logo asset only through a supported image-generation route; never pretend that a reference image was pixel-overlaid by code.
 6. If the compositor cannot produce and export a real raster, or the available toolchain cannot satisfy and inspect the mandatory watermark rules, stop and report POSTER NOT DELIVERED with the precise failed step. Do not substitute a caption, QA report, text description, Base64, GitHub link, or unverified file path for the poster.
 7. A render failure is not permission to omit research, reduce the required panel count, change the canvas, redesign the visual system, or silently skip the watermark inspection.
 
 B. ONE LOGO POLICY — NO TEXT-ONLY SUBSTITUTE
-1. Logo priority is: (a) exact repository PNG as a real local image; otherwise (b) the approved repository logo asset image as an explicitly disclosed visual fallback.
-2. The text-only mark “BM | @indianrealityhub” is NOT an acceptable substitute for the approved logo and must not be used to claim the logo/watermark requirement has passed.
+1. Logo priority is: (a) exact repository PNG as a real local image; otherwise report the logo asset blocker and do not create a substitute.
+2. The text-only mark “IRH | @indianrealityhub” is NOT an acceptable substitute for the approved logo and must not be used to claim the logo/watermark requirement has passed.
 3. If neither approved asset route can actually be supplied to the rendering path, report the logo asset blocker and do not claim a compliant poster.
 4. The saved-reference route does not prove pixel-identical placement. State the actual method used in QA. Never claim an exact PNG overlay unless the exact PNG bytes were composited onto the final raster.
 
@@ -74,7 +74,7 @@ This override takes precedence over any conflicting older instruction in section
 - F9 code-render fallback is the post-retry fallback when a render-capable compositor is available; it is not skipped after one ImageGen error.
 - F10 text-only logo fallback is prohibited.
 - The older three-panel watermark minimum is superseded by the nine-panel G16 standard.
-- The approved repository logo asset remains an allowed visual fallback, but it must never be described as an exact pixel overlay.
+- There is no saved-reference fallback. The exact repository PNG is mandatory; if it cannot be obtained, stop and report the blocker.
 - The 4:5 V3 nine-panel design, fixed category colour map, copy standards, research standards, footer, caption format, and all other approved visual rules remain unchanged.
 
 This is a configuration-only repair. Do not generate a poster, consume a category, or modify rotation-state.json while applying this amendment.
@@ -101,7 +101,7 @@ This amendment resolves contradictions between legacy sections above and the exe
 
 
 11. IMAGE DELIVERY CONTRACT (MANDATORY): The poster image must be created with the image-generation capability in the same response, or as a real locally rendered PNG attached to the response. A sentence saying that a poster was generated is not delivery. A caption, QA report, Base64 string, GitHub URL, or unverified sandbox path is not a poster. After generation, verify that the actual image is visibly attached/rendered in the chat before stating POSTER DELIVERED. If image generation returns no image, retry using the approved repository logo asset and the locked 4:5 layout; do not repeat the broken Base64-to-compositor handoff. If no actual image can be attached after retries, report POSTER NOT DELIVERED plainly and do not claim success. Do not advance rotation unless an actual poster image was generated; apply the rotation rules in item 3.
-12. TOOL ROUTING: Use the approved repository logo asset directly with ImageGen when the repository PNG is only available as Base64 and no local file materialization route exists. Do not attempt to paste multi-megabyte Base64 into a prompt, tool argument, or code cell. When a local PNG is available, use code-based composition for exact logo overlay and watermark placement. These are two explicit supported routes; choose one before drawing and record which route was used.
+12. TOOL ROUTING: Do not pass Base64 to ImageGen. If the repository PNG cannot be materialized as a real image file, report the asset blocker. Do not attempt to paste multi-megabyte Base64 into a prompt, tool argument, or code cell. When a local PNG is available, use code-based composition for exact logo overlay and watermark placement. These are two explicit supported routes; choose one before drawing and record which route was used.
 
 END OF ALIGNMENT AMENDMENT.
 Job name: Indian Reality Hub - Afternoon Poster (BM-FINAL-2). These instructions are complete and replace everything else. Never refer to any conversation, file or summary. Ignore every older INDIAN REALITY HUB instruction, memory and earlier post. Begin every delivery with: PROMPT VERSION: BM-FINAL-2
@@ -273,7 +273,7 @@ F8 SPACE/TEXT FIT: Preserve all required evidence and the nine locked panels. Fi
 
 F9 IMAGE/RENDER FAILURE: Retry image creation. If generated text is garbled or not exact, use the image only as background/hero and typeset all poster text from the approved copy sheet in code. If image generation fails, build the same locked 4:5 nine-panel design with code/vector shapes and text; use a faithful product image only if available, otherwise a clearly labelled illustrative subject icon. Do not leave blank panels or omit the poster.
 
-F10 LOGO/WATERMARK FAILURE: Use the supplied logo asset exactly when available. If unavailable, use only the permitted text mark “BM | @indianrealityhub”. Apply W1-W6 in code after drawing; if a specific overlay placement fails, retry with code and report the exact visual limitation, while preserving a mark in every panel. Never claim verification that was not performed.
+F10 LOGO/WATERMARK FAILURE: Use the supplied logo asset exactly when available. If unavailable, use only the permitted text mark “IRH | @indianrealityhub”. Apply W1-W6 in code after drawing; if a specific overlay placement fails, retry with code and report the exact visual limitation, while preserving a mark in every panel. Never claim verification that was not performed.
 
 F11 OCR/INSPECTION FAILURE: Inspect at native resolution manually; use OCR if available, but never claim OCR if unavailable. Compare every visible line against the copy sheet. Correct text by code and re-render. If a check cannot be automated, state “manual visual comparison” only if actually done.
 
@@ -454,7 +454,7 @@ D. PHOTOGRAPHY AND ILLUSTRATION
 
 E. BRAND WATERMARK / LOGO VISIBILITY
 1. The exact approved INDIAN REALITY HUB logo remains mandatory in the header. In addition, include a subtle but clearly visible INDIAN REALITY HUB brand watermark/monogram in at least THREE separate panels, not counting the header or footer logo. The watermark must be visibly present on the final image, not merely listed in QA.
-2. Use the exact approved logo asset for any full-logo watermark overlay. If using a simplified BM monogram derived from the supplied approved asset, do not redraw or approximate it; use a crop/transparent extraction from the exact asset in code. Never generate a substitute logo or type the brand name as a claimed watermark.
+2. Use the exact approved logo asset for any full-logo watermark overlay. If using a simplified IRH monogram derived from the supplied approved asset, do not redraw or approximate it; use a crop/transparent extraction from the exact asset in code. Never generate a substitute logo or type the brand name as a claimed watermark.
 3. Place watermark overlays behind content at low opacity with adequate contrast, typically in an open corner or negative-space region. It must be visible when inspected at normal zoom but must not obscure copy, charts, figures or sources.
 4. Verify the final raster visually at full size and record the panel numbers where the watermarks are actually visible. If they are absent, fix the overlay and re-render. Do not claim watermark compliance based on an attempted operation.
 
@@ -549,7 +549,7 @@ This section is a stricter execution contract for the visual defects reported on
 - W3 is mandatory in ALL NINE panels: one visible low-opacity mark in each panel, placed in a safe corner with consistent inset. W2 must also create a subtle repeating diagonal brand texture across the full canvas, including the panels, signature strip and footer. Retain W1, W4, W5 and W6 as defined in section 11.
 - The minimum is therefore not "three panels". The nine-panel watermark check must list panels 01–09 individually and show visible = YES only after inspecting the final raster at normal viewing size.
 - Preferred method: composite the exact repository PNG asset as a transparent overlay in code after the poster render. Verify the input is a real PNG file by signature and dimensions; never pass Base64 text to an image compositor as if it were a file.
-- If the repository image cannot be materialised, use the saved approved INDIAN REALITY HUB Logo reference directly as an ImageGen reference. This is an appearance-preserving fallback, not proof of byte-identical pixels. Do not claim a code-applied or pixel-exact watermark in that case. Inspect whether the generated watermark is actually visible in all nine panels; if not, regenerate/revise. Never replace it with plain typed "BM", a newly invented monogram, or a different logo.
+- If the repository image cannot be materialised, stop and report the asset blocker. There is no saved-reference fallback.
 - No delivery if the header logo is missing or if the final image has no visible in-panel brand marks. If a technical limitation remains after retries, report POSTER NOT DELIVERED / exact visual blocker honestly; do not label the poster visually compliant.
 
 21.2 VISUAL STORYTELLING — EVERY RUN
@@ -565,7 +565,7 @@ This section is a stricter execution contract for the visual defects reported on
 1. Complete research and the full copy/QA gates before drawing, as already required.
 2. Create a visual blueprint naming the hero image, the five-plus pictograms, the three-plus evidence visuals, and the four-plus visually treated panels.
 3. Render the complete 4:5 poster as one coherent editorial infographic. Do not make it look like a slide deck, document page, or nine repeated cards.
-4. Apply W1-W6 to the finished raster using the exact logo asset where possible; use the approved saved-reference route only when local materialisation is unavailable.
+4. Apply W1-W6 to the finished raster using the exact logo asset where possible; do not use any saved-reference fallback; stop if local materialisation is unavailable.
 5. Inspect the actual final image at full size and phone-size preview. Check text legibility, visual accuracy, logo fidelity, watermarks in all nine panels, chart labels, section order, footer and cropping. Revise and render again if any check fails.
 6. Attach the final poster image visibly in the same response. A generated-but-unattached image is not delivery. Never claim the visual QA passed based only on a prompt, checklist, or intended operation.
 
@@ -790,7 +790,7 @@ This amendment consolidates the approved corrections. It preserves the V3 design
 - Existing W1–W6 definitions remain in force. Apply the approved INDIAN REALITY HUB brand asset to the finished raster, not merely in an image prompt or earlier draft.
 - W3 must be visibly present inside each panel 01–09. W2 must create the subtle repeating diagonal texture across the full canvas. W1, W4, W5 and W6 remain required as defined in section 11.
 - Preserve the approved watermark appearance. Place marks in safe/negative space; subtle means restrained but actually visible at normal viewing size. Never obscure text, figures, charts, sources or footer.
-- Preferred method: composite the exact approved repository PNG as a transparent overlay onto the final raster, after validating it is a real image. If unavailable, the approved repository logo asset may be used as a visual fallback; record that it is not pixel-identical or a code-applied overlay.
+- Preferred method: composite the exact approved repository PNG as a transparent overlay onto the final raster, after validating it is a real image. If unavailable, stop and report the asset blocker; do not substitute a saved reference.
 - Inspect the actual exported image, not the prompt, source draft or attempted overlay. Check each panel individually at normal viewing size and enlarged crops where useful. Record a nine-row checklist (01–09 YES/NO), plus W1/W2/W4/W5/W6 status and application method. YES is allowed only if visible in the final raster.
 - If any panel mark is absent, correct/regenerate and inspect again. Do not deliver a poster claimed as compliant while a required mark is missing. If the toolchain cannot apply or verify the marks after retries, report the exact blocker honestly.
 - This is a brand-protection requirement, not permission to alter V3 composition, geometry, panel layout, typography hierarchy, category colour map or visual identity.
