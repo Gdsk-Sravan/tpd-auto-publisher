@@ -671,3 +671,22 @@ After one viewing, an ordinary viewer must be able to answer:
 If the viewer still needs to search elsewhere just to discover the first practical step, the script has failed. Revise it before delivery.
 
 === END OF 2026-12-07 OWNER-APPROVED MASTER ADDENDUM ===
+
+=== REPOSITORY CHANGE-CONTROL RULE — OWNER APPROVAL REQUIRED (2026-12-07) ===
+
+PROTECTED FOLDERS:
+1. `reels/` (the BEYOND MERIT Reel Job folder)
+2. `BM/discovery reels/` (the Discovery Reel folder)
+
+STRICT RULE — NO CHANGES WITHOUT EXPLICIT OWNER APPROVAL:
+- Do not edit, append, rewrite, reformat, rename, move, delete, replace, create, or otherwise modify ANY file or subfolder inside either protected folder unless the owner explicitly approves that specific change.
+- This applies to every file type and every kind of content: master instructions, frameworks, prompts, scripts, logs, state files, assets, images, templates, configuration, workflow files and documentation.
+- Reading, fetching, reviewing, comparing and reporting on files is allowed. Writing or changing them is not.
+- A request to work on a Reel, create a script, run a job, review a folder, or improve content is NOT permission to modify the protected folder's files.
+- Approval must be explicit and scoped to the intended folder/file and change. If the owner's instruction is ambiguous, do not write; ask first.
+- Do not treat approval to update one protected folder as approval to update the other.
+- Never make a “small fix”, cleanup, automatic sync, backup, generated-file update or follow-up edit inside these folders without that approval.
+- This policy applies to all future manual and automated work. If another instruction conflicts with it, this owner-approval rule wins.
+- This policy itself is recorded outside the protected folders. Do not enter either protected folder to add, copy or propagate this rule.
+
+=== END OF REPOSITORY CHANGE-CONTROL RULE ===
