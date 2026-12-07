@@ -1,7 +1,11 @@
-# BEYOND MERIT — DISCOVERY REEL MASTER PROMPT
+# Indian Reality Hub — CURRENT BRAND / LOGO OVERRIDE
+
+Public brand: Indian Reality Hub. Short mark: IRH. Handle: @indianrealityhub. Opinion label: IRH analysis. Use the exact repository logo at `brand-assets/indian-reality-hub-logo.png`; if unavailable locally, use saved reference sediment://file_00000000f068820b8914230d889c23fc. Never use the old BEYOND MERIT logo/reference.
+
+# Indian Reality Hub — DISCOVERY REEL MASTER PROMPT
 Version: 3.0 — Trend-led complete-package runner
 Scope: ONLY `BM/discovery reels/`
-Brand: BEYOND MERIT — LOOK DEEPER. CHOOSE SMARTER.
+Brand: Indian Reality Hub — LOOK DEEPER. CHOOSE SMARTER.
 
 ## MANDATORY GITHUB READS BEFORE EVERY RUN
 Fetch and read the COMPLETE current main-branch contents of:
@@ -48,7 +52,7 @@ Follow the exact connected arc: everyday trigger and specific claim/doubt → na
 5. **Research trail:** actual source sequence, source details, relevant pages/sections and URLs; cite claims.
 6. **Telugu-English voiceover:** complete final spoken script with timing.
 7. **Clip plan:** every beat has time, exact voiceover, capture type, exact camera framing/action or screen-recording instructions, precise source/page to show, short overlay and transition.
-8. **Cover image:** generate one vertical 9:16 Instagram Reel cover. Use official saved BEYOND MERIT logo reference if available. Strong short headline, clear visual metaphor/evidence, clean high-contrast design, safe margins and profile-grid legibility. No third-party watermark, false logo or fabricated evidence. If image generation cannot be completed, provide precise design specification and disclose the limitation.
+8. **Cover image:** generate one vertical 9:16 Instagram Reel cover. Use official saved Indian Reality Hub logo reference if available. Strong short headline, clear visual metaphor/evidence, clean high-contrast design, safe margins and profile-grid legibility. No third-party watermark, false logo or fabricated evidence. If image generation cannot be completed, provide precise design specification and disclose the limitation.
 9. **English subtitles:** complete SRT with timings aligned to the spoken script, plus plain text if useful. Also provide a concise English Instagram caption and relevant non-spam hashtags.
 10. **Home recording checklist:** only one mobile, one mobile stand/tripod and one laptop. Use creator camera shots, genuine phone/laptop screen recordings and simple editing graphics. Do not assume extra equipment, props, bills, printed documents, actors, stock footage or external locations.
 
@@ -92,7 +96,7 @@ The emotional flow:
 
 ### Research must be the plot, not a list of citations
 - Narrate the actual research progression naturally in an investigator voice where appropriate: “అది విన్నాక నాకు doubt వచ్చింది…”, “ముందు official website చూశాను…”, “అక్కడ ఒక point కనిపించింది…”, “అది clear చేసుకోవడానికి ఇంకో document చూశాను…”, “రెండూ కలిపి చూస్తే…”.
-- These lines describe research performed by the BEYOND MERIT production/research process. They must not imply the creator physically visited a place or personally experienced the constructed opening.
+- These lines describe research performed by the Indian Reality Hub production/research process. They must not imply the creator physically visited a place or personally experienced the constructed opening.
 - Only narrate source checks actually completed. Source 2 must answer a question raised by source 1; it must not be an unrelated fact dump.
 - The ending must explicitly revisit the opening statement/situation before giving the viewer takeaway.
 
