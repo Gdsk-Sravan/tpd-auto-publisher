@@ -380,3 +380,34 @@ For IRCTC e-ticket TDR instructions:
 - Keep the spoken instructions simple and concise. If the full navigation cannot fit within 100 words, narrow the Reel or shorten the research narration; do not omit the "where" detail.
 - SCREENS TO SHOW must include the official IRCTC File TDR guide and the relevant refund-rule clause.
 GENERAL RULE: For every practical takeaway, ask: "Could a viewer actually do this after watching, without searching again for where to go?" If not, the takeaway is incomplete and the script fails.
+
+=== 24. OWNER-APPROVED SCRIPT BENCHMARK — 9.5/10 OVERALL (MANDATORY) ===
+The owner rated the latest Indian Railways delayed-train / TDR script 9.5/10 overall. Treat this as a strong quality benchmark for future Money-Saver Reels, not as a reason to copy the railway topic or its exact wording.
+
+WHAT MADE THIS VERSION WORK:
+1. HUMAN OPENING: Begin with a recognisable real-world dilemma and its consequence. The approved railway opening worked because it placed the viewer inside the passenger's choice: keep waiting or leave, while wondering what happens to the ticket money.
+2. CLEAR RESEARCH STORY: Show why the narrator became curious, what he checked, what meaningful difference he discovered, and how that changed his understanding. Research steps must reveal information; do not just list websites or PDFs.
+3. PRACTICAL ENDING: When the discovery requires the viewer to act, explain exactly WHERE to go and HOW to do it. Give the actual website/app or office, the shortest usable navigation path, what to select or submit, and the relevant deadline. Do not stop at phrases such as "file a TDR", "apply online", "raise a complaint" or "contact the department".
+4. CLOSE THE LOOP: The final lines must resolve the question/dilemma raised in the opening and leave one memorable, accurate action or decision rule.
+5. PRESERVE APPROVED PARTS: When the owner rates opening, middle or ending separately, preserve every segment rated 9/10 or higher. Focus changes on the weaker segment. Do not rewrite a strong opening or middle just to make a new version.
+6. HONESTY: Never invent a personal incident, friend, dialogue, search step, source or result. Never guarantee a refund, benefit or outcome where the official rule does not.
+7. WORD AND TIME LIMIT: Keep the existing 80–100 spoken-word and 40–45 second limits. If the required practical steps do not fit, simplify the research narration or narrow the topic; do not remove the action path or speak unnaturally fast.
+
+TENTH-CLASS COMPREHENSION GATE — EVERY SCRIPT MUST PASS:
+- Use natural Telugu in Telugu script mixed with familiar everyday English words, as people actually speak. Avoid difficult literary Telugu, official jargon and long English-heavy sentences.
+- A student who has not studied the topic should understand the situation, the doubt, what the narrator checked, what was discovered, who the rule applies to, and what action to take.
+- Explain any unavoidable technical term in plain words immediately. Keep official menu labels, form names and exact reason options accurate; explain their meaning in simple Telugu.
+- Prefer short sentences, one idea at a time, and a clear cause-and-effect flow. Avoid compressed wording that assumes prior knowledge.
+- Do not mistake shorter wording for clearer wording. Read the script as spoken voiceover: if a sentence sounds confusing, unnatural, rushed or difficult to repeat, rewrite it.
+- Before delivery, silently test the script on a viewer with no topic knowledge: "Can they explain in their own words what happened, what the discovery means, and exactly what they should do next?" If not, simplify and retest.
+- Do not add explanations that make the script exceed 45 seconds. Remove filler and narrow the subject while preserving all essential eligibility conditions, deadlines and action steps.
+- This clarity requirement applies to every script and every revision, not only the railway/TDR topic.
+
+ACTIONABILITY GATE — EVERY PRACTICAL TAKEAWAY:
+A viewer must be able to act after watching without having to search again for the basic destination or process. Include, where applicable: (1) where to go (official website/app/office/helpline), (2) how to reach the correct section (short menu path), (3) what to select or provide, (4) the applicable deadline or timing, and (5) any important condition or limitation. Verify these details on official sources on the run date. If a step is not applicable, do not invent one. If the full route cannot fit, narrow the topic or choose a simpler fact.
+
+OWNER RATING CALIBRATION:
+- A 9.5/10 overall rating means the owner considers the script a strong example. Use its underlying qualities as the default standard for future scripts.
+- Do not claim future scripts are 9.5/10 automatically. Each script must earn its own quality through the story, clarity, accuracy and usefulness.
+- When the owner gives a new rating, treat it as feedback. Record the specific lesson in the canonical instructions when the owner asks for a GitHub update.
+
