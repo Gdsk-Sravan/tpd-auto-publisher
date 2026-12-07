@@ -8,12 +8,12 @@
   },
   "rotation": {
     "last_completed_category": 0,
-    "next_category_to_select": 12,
-    "last_generated_category": 11,
-    "last_generated_subject": "Joie i-Spin Safe™ Rear-Facing Child Car Seat — Child Car Seat Review",
+    "next_category_to_select": 13,
+    "last_generated_category": 12,
+    "last_generated_subject": "Vellore Institute of Technology (VIT), Vellore — B.Tech Computer Science and Engineering — College Review",
     "last_generated_date": "2026-12-07",
     "requested_category_override": null,
-    "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5. Category 5 iQOO 15 Apex poster raster generated on 2026-12-05; category consumed despite incomplete watermark QA; next normal category is 6. Category 6 Coway AirMega 150 poster raster generated on 2026-12-05; QA incomplete and image attached with non-compliant/incomplete watermark checks; category consumed; next normal category is 7. Category 7 ASICS GEL-CONTEND 9 raster generated and attached on 2026-12-05; QA incomplete; category consumed; next normal category is 8. Category 8 Wakefit ShapeSense Queen 78×60×6 poster raster generated and attached on 2026-12-05; W1–W6 visually present, but approved logo provenance unverified, so QA remains incomplete; category consumed and next normal category is 9. Category 9 Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT poster raster generated on 2026-12-06; image delivery attempted inline, QA incomplete because W1/W4 and exact approved repository-PNG compositing are unverified; category consumed; next normal category is 10. Category 10 Lay's India's Magic Masala 90 g poster raster generated on 2026-12-06; QA incomplete because exact repository logo was not composited, W1/W4 not fully verified and full G1–G19 audit incomplete; category consumed; next normal category is 11. Category 11 Joie i-Spin Safe poster raster generated on 2026-12-07; category consumed immediately; QA incomplete because exact approved logo/saved-reference provenance was not verified, W1/W4 and full G1–G19 audit remain incomplete; next normal category is 12.",
+    "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5. Category 5 iQOO 15 Apex poster raster generated on 2026-12-05; category consumed despite incomplete watermark QA; next normal category is 6. Category 6 Coway AirMega 150 poster raster generated on 2026-12-05; QA incomplete and image attached with non-compliant/incomplete watermark checks; category consumed; next normal category is 7. Category 7 ASICS GEL-CONTEND 9 raster generated and attached on 2026-12-05; QA incomplete; category consumed; next normal category is 8. Category 8 Wakefit ShapeSense Queen 78×60×6 poster raster generated and attached on 2026-12-05; W1–W6 visually present, but approved logo provenance unverified, so QA remains incomplete; category consumed and next normal category is 9. Category 9 Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT poster raster generated on 2026-12-06; image delivery attempted inline, QA incomplete because W1/W4 and exact approved repository-PNG compositing are unverified; category consumed; next normal category is 10. Category 10 Lay's India's Magic Masala 90 g poster raster generated on 2026-12-06; QA incomplete because exact repository logo was not composited, W1/W4 not fully verified and full G1–G19 audit incomplete; category consumed; next normal category is 11. Category 11 Joie i-Spin Safe poster raster generated on 2026-12-07; category consumed immediately; QA incomplete because exact approved logo/saved-reference provenance was not verified, W1/W4 and full G1–G19 audit remain incomplete; next normal category is 12. Category 12 VIT Vellore B.Tech CSE poster raster generated on 2026-12-07; QA incomplete because output aspect ratio is not 4:5, exact logo provenance and W1/W2/W4/W5/W6 are not verified, and full fact/question/G1–G19 audit is incomplete; category consumed; next normal category is 13.",
     "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)",
     "rotation_reset": {
       "date": "2026-12-04",
@@ -25,6 +25,17 @@
     }
   },
   "recent_subjects": [
+    {
+      "review_title": "Vellore Institute of Technology (VIT), Vellore — B.Tech Computer Science and Engineering — College Review",
+      "subject": "Vellore Institute of Technology (VIT), Vellore — B.Tech Computer Science and Engineering — College Review",
+      "brand": "Vellore Institute of Technology (VIT)",
+      "category": 12,
+      "subtype": "college/university — private deemed university; four-year B.Tech Computer Science and Engineering, Vellore campus",
+      "date": "2026-12-07",
+      "cooldown_until": "2027-03-07",
+      "status": "poster_generated_attached_QA_incomplete_canvas_logo_watermark_and_full_gate_audit",
+      "note": "Category 12 selected from freshly read rotation.next_category_to_select=12. Candidate screen: (1) VIT Vellore B.Tech CSE selected; official UGC deemed-university record, VIT 2026-27 fee schedule, NIRF 2026 engineering submission, NAAC A++/3.66 and current admission information located. (2) SRM Institute of Science and Technology, Kattankulathur B.Tech CSE screened; NIRF 2025 engineering rank #14 and 2026 institutional engineering submission located. (3) Manipal Institute of Technology, Manipal B.Tech CSE screened; NIRF 2025 engineering rank #59 and official 2026-27 course fee schedule located. VIT was absent from permanent generated-subject list and recent 14-day brand cooldown; exact subject absent from 90-day cooldown. Research opened 15+ pages across VIT official admissions/fees/ranking/hostel/NIRF pages, UGC, NIRF India Rankings, SRM NIRF submission, MAHE/MIT official fees, Careers360 and independent placement analysis. Verified: VIT UGC deemed-to-be-university record; NAAC A++ CGPA 3.66/4; NIRF 2025 Engineering rank #16 (institution-level); 2026-27 B.Tech CSE is Group B; annual Group B tuition categories 1–5 ₹1.95L/₹3.04L/₹4.02L/₹4.45L/₹4.90L; four-year tuition ₹7.80L–₹19.60L plus ₹3,000 refundable caution deposit; hostel, mess, living and separately charged examination costs excluded/not fully priced. VIT NIRF 2026 engineering submission reports for all UG four-year programmes (not CSE-specific): 2023-24 5,964 graduating, 4,031 placed (67.6%), median ₹8.99L, 1,255 higher studies; 2024-25 11,913 graduating, 7,023 placed (58.95%), median ₹6.00L, 1,660 higher studies. Cohort size nearly doubled; these are institution-submitted, institution-wide UG4 engineering outcomes, not branch/campus-specific CSE outcomes and not independently audited. VIT public branch-wise CSE placement median not located. Careers360 student review snapshot 4.4/5 from 868 reviews; user-reported platform sample, not audited. Alternatives: SRMIST #14, VIT #16, MIT Manipal #59 in NIRF 2025 Engineering; MIT Manipal official 2026-27 B.Tech CSE course total ₹24.42L including tuition and other fee; not directly comparable to VIT tuition-only range. VIT hostel information says UG/PG programmes residential, day scholars only if within 65 km, room allocation first-come-first-served, hostel admission fee non-refundable after room allotment. VITEEE 2027 rank-based counselling and official fake-admission-agent warning checked. Poster raster generated and visibly attached, but QA incomplete: actual raster is 1092×1440 (0.758 aspect), not required 4:5; header logo is AI-rendered and not verified against exact repository PNG or saved-reference route; W1/W2/W4 not verified, W5 footer placement not confirmed, W6 seals not present/verified; W3 appears in each of nine panels but no crop-by-crop audit completed; full 25-fact sheet, 10 buyer questions, G1–G19 gate table and final text scan not completed. poster_generated=YES, poster_qa_passed=NO, poster_attached=YES, poster_delivered=NO under strict QA definition. Do not publish."
+    },
     {
       "review_title": "Lay's India's Magic Masala Potato Chips — 90 g pouch — Packaged Food Review",
       "subject": "Lay's India's Magic Masala Potato Chips — 90 g pouch — Packaged Food Review",
@@ -294,6 +305,12 @@
   ],
   "recent_brands": [
     {
+      "brand": "Vellore Institute of Technology (VIT)",
+      "date": "2026-12-07",
+      "status": "poster_generated_attached_QA_incomplete",
+      "cooldown_until": "2026-12-21"
+    },
+    {
       "brand": "Lay's",
       "date": "2026-12-06",
       "status": "poster_generated_attached_QA_incomplete_logo_provenance_and_full_gate_audit",
@@ -427,14 +444,14 @@
     }
   ],
   "last_attempt": {
-    "subject": "Joie i-Spin Safe™ Rear-Facing Child Car Seat — Child Car Seat Review",
-    "review_title": "Joie i-Spin Safe™ Rear-Facing Child Car Seat — Child Car Seat Review",
-    "brand": "Joie",
-    "category": 11,
-    "subtype": "child restraint gear — rear-facing i-Size rotating car seat",
+    "subject": "Vellore Institute of Technology (VIT), Vellore — B.Tech Computer Science and Engineering — College Review",
+    "review_title": "Vellore Institute of Technology (VIT), Vellore — B.Tech Computer Science and Engineering — College Review",
+    "brand": "Vellore Institute of Technology (VIT)",
+    "category": 12,
+    "subtype": "college/university — private deemed university; four-year B.Tech Computer Science and Engineering, Vellore campus",
     "date": "2026-12-07",
-    "status": "poster_generated_attached_QA_incomplete_logo_provenance_W1_W4_and_full_gate_audit",
-    "note": "Category 11 selected from freshly read next_category_to_select=11. Pre-check screened three category-11 subjects: (1) Joie i-Spin Safe — selected because exact-model ADAC/ÖAMTC test, VTI Plus Test registry and Bharat NCAP 2026 CRS use evidence were available; (2) Babyhug Fine Dine high chair — exact-model independent safety measurement evidence not located in initial screen; (3) Pampers Active Baby Pants — exact-SKU independent lab measurement dataset not located in initial screen. Cooldown/duplicate check: Joie absent from recent 14-day brand cooldown and exact i-Spin Safe subject absent from permanent generated-subject list and 90-day subject cooldown. Research opened 20+ pages across Joie India/global, ADAC, ÖAMTC, Stiftung Warentest/testberichte, Which?, VTI, Bharat NCAP, MoRTH, India Gazette, Mothercare and InfoCons. 30+ facts and 10 buyer questions mapped. Key facts: Joie India page 4.7/5 from 3 reviews; MRP ₹51,299, official India listing showed sold out; 40–105 cm, under 18.5 kg, rear-facing only, 90-degree door-facing rotation, ISOFIX, 5-point harness, support leg, 14.6 kg seat weight, 65×58×55–62 cm upright dimensions; ECE R129/03 and i-Size listed on product page, no AIS:072 proof displayed. ADAC Oct 2020: overall 1.6, safety 1.2, handling 2.1, ergonomics 1.9, pollutants 1.0; seat weight recorded 14.3 kg in the ADAC test version, while current India page lists 14.6 kg. VTI official Plus Test list includes Joie i-Spin Safe VTI-0033 up to 105 cm; Plus Test is pass/fail, not a ranking. Bharat NCAP Tata Sierra 2026 report used Joie i-Spin Safe as CRS: 18-month dummy front 7.73/8 and side 4/4; 3-year dummy front 8/8 and side 4/4; these are vehicle+CRS test-context scores, not a standalone seat score. India CMVR Rule 138(6) cites AIS:072-2009 for appropriate CRS for children up to 12 in applicable M1 vehicles; product page lists ECE R129/03 only, so written AIS:072 conformity evidence should be requested, not assumed absent. Alternatives on same manufacturer/usage basis: i-Spin 360 ₹49,399 and i-Pivot 360 ₹30,874, both official India MRP snapshots and listings sold out at check time. Illustrative 48-month cost: ₹1,068.73/month, ₹1,029.15/month, ₹643.21/month. Joie EU safety notice found for i-Level i-Size Carbon, not i-Spin Safe; clearly distinguished. Exact approved repository PNG was fetched as base64 but not materialized/composited; approved saved-reference image was not explicitly supplied to ImageGen in this run. The poster logo is therefore an AI-rendered visual approximation, not verified approved-asset provenance. W2 diagonal texture and W3 marks appear present across all nine panels; W5 handle and W6 footer seals visible. W1 centre mark and W4 hero/signature marks not reliably confirmed. Full G1–G19 gate table/final text scan was not completed; G15 quantified-gap standard and G16 logo/watermark proof remain incomplete. Poster generated and image file exists; image will be attached inline. poster_generated=YES, poster_qa_passed=NO, poster_attached=YES, poster_delivered=NO because required final-raster QA did not pass. Do not publish.",
+    "status": "poster_generated_attached_QA_incomplete_canvas_logo_watermark_and_full_gate_audit",
+    "note": "Category 12 selected from freshly read rotation.next_category_to_select=12. Candidate screen: (1) VIT Vellore B.Tech CSE selected; official UGC deemed-university record, VIT 2026-27 fee schedule, NIRF 2026 engineering submission, NAAC A++/3.66 and current admission information located. (2) SRM Institute of Science and Technology, Kattankulathur B.Tech CSE screened; NIRF 2025 engineering rank #14 and 2026 institutional engineering submission located. (3) Manipal Institute of Technology, Manipal B.Tech CSE screened; NIRF 2025 engineering rank #59 and official 2026-27 course fee schedule located. VIT was absent from permanent generated-subject list and recent 14-day brand cooldown; exact subject absent from 90-day cooldown. Research opened 15+ pages across VIT official admissions/fees/ranking/hostel/NIRF pages, UGC, NIRF India Rankings, SRM NIRF submission, MAHE/MIT official fees, Careers360 and independent placement analysis. Verified: VIT UGC deemed-to-be-university record; NAAC A++ CGPA 3.66/4; NIRF 2025 Engineering rank #16 (institution-level); 2026-27 B.Tech CSE is Group B; annual Group B tuition categories 1–5 ₹1.95L/₹3.04L/₹4.02L/₹4.45L/₹4.90L; four-year tuition ₹7.80L–₹19.60L plus ₹3,000 refundable caution deposit; hostel, mess, living and separately charged examination costs excluded/not fully priced. VIT NIRF 2026 engineering submission reports for all UG four-year programmes (not CSE-specific): 2023-24 5,964 graduating, 4,031 placed (67.6%), median ₹8.99L, 1,255 higher studies; 2024-25 11,913 graduating, 7,023 placed (58.95%), median ₹6.00L, 1,660 higher studies. Cohort size nearly doubled; these are institution-submitted, institution-wide UG4 engineering outcomes, not branch/campus-specific CSE outcomes and not independently audited. VIT public branch-wise CSE placement median not located. Careers360 student review snapshot 4.4/5 from 868 reviews; user-reported platform sample, not audited. Alternatives: SRMIST #14, VIT #16, MIT Manipal #59 in NIRF 2025 Engineering; MIT Manipal official 2026-27 B.Tech CSE course total ₹24.42L including tuition and other fee; not directly comparable to VIT tuition-only range. VIT hostel information says UG/PG programmes residential, day scholars only if within 65 km, room allocation first-come-first-served, hostel admission fee non-refundable after room allotment. VITEEE 2027 rank-based counselling and official fake-admission-agent warning checked. Poster raster generated and visibly attached, but QA incomplete: actual raster is 1092×1440 (0.758 aspect), not required 4:5; header logo is AI-rendered and not verified against exact repository PNG or saved-reference route; W1/W2/W4 not verified, W5 footer placement not confirmed, W6 seals not present/verified; W3 appears in each of nine panels but no crop-by-crop audit completed; full 25-fact sheet, 10 buyer questions, G1–G19 gate table and final text scan not completed. poster_generated=YES, poster_qa_passed=NO, poster_attached=YES, poster_delivered=NO under strict QA definition. Do not publish.",
     "poster_generated": true,
     "poster_qa_passed": false,
     "poster_attached": true,
@@ -442,9 +459,9 @@
     "qa_complete": false,
     "delivery_complete": false,
     "rotation_advanced": true,
-    "correction_needed": "Before publication, use exact approved repository PNG overlay or explicitly supply the approved saved logo reference to ImageGen; verify W1/W4 and all nine W3 panel marks on the final raster; complete G1–G19 and final text scan; strengthen BM Reality Check quantified gap if required."
+    "correction_needed": "Do not publish. Regenerate to exact 4:5 canvas; use exact approved BM/post/IMG_20261203_175755.png or explicitly supplied saved-reference route; verify W1–W6 and W3 in all nine panels; complete 25-fact sheet, 10 buyer questions, G1–G19 and final text scan."
   },
-  "state_note": "Subcategory rotation reset on 2026-12-04 at the user's request. recent_subtypes contains only the latest Banking & Credit entry (AU Small Finance Bank AU Value Savings Account — Urban variant); all other recent subcategory entries were cleared so future category turns can start with fresh subtype choices. Normal category sequence remains sequential: next category is 2 (Insurance), because category 1 was the retained latest turn. Historical subject/brand records, cooldowns and duplicate-protection safeguards are preserved; clearing subcategory history does not make previously used subjects or brands eligible again. Latest run: category 8 — Wakefit ShapeSense Orthopedic Classic Mattress generated and attached on 2026-12-05; W1–W6 visually present, but approved logo provenance is unverified, so QA remains incomplete. Category 8 consumed; next category is 9 — Automobiles & Mobility.",
+  "state_note": "Canonical afternoon-job files are directly inside BM/post/ on main. Category 12 VIT Vellore B.Tech CSE poster raster generated and attached on 2026-12-07; QA incomplete because the raster is not 4:5, exact logo provenance and W1/W2/W4/W5/W6 are not verified, and full fact/question/G1–G19 audit is incomplete. Category 12 consumed; next normal category is 13 — Companies & Careers. Preserve all prior history and cooldowns.",
   "fallback_policy_version": "1.0",
   "fallback_policy": {
     "principle": "Deliver one poster, caption and alt text where technically possible; fallback may change research route or implementation but never factual integrity, locked 4:5 layout, exact logo requirement, or QA honesty.",
@@ -718,6 +735,20 @@
       "selected_subject": "Joie i-Spin Safe™ Rear-Facing Child Car Seat — Child Car Seat Review",
       "remaining_limitation": "Logo was rendered by ImageGen without explicit saved-reference handoff or exact PNG compositing. W1/W4 and full final gate audit remain unverified.",
       "deliverable_status": "Poster generated and attached; publication delivery not complete because required logo/watermark QA did not pass; category 11 consumed; next category 12."
+    },
+    {
+      "date": "2026-12-07",
+      "failed_gate_or_tool": "4:5 canvas ratio failed (1092×1440); exact logo provenance and W1/W2/W4/W5/W6 not verified; full G1–G19 and fact/question audits incomplete.",
+      "retries_and_searches": "Read complete canonical job and live state from BM/post; opened 15+ research pages; screened three category-12 institutions; verified official UGC, VIT fee/admission/NIRF/hostel, NIRF rankings, SRM NIRF data, MAHE/MIT fees and Careers360 student review snapshot.",
+      "fallback_level": "C1 Careers360 student-review snapshot (4.4/5, 868 reviews; labelled user-reported); C2 official UGC/NAAC/NIRF submissions and institutional placement data; C3 VIT 2026-27 fee-category scenario and MIT official fee schedule; C7 SRMIST Kattankulathur and MIT Manipal comparisons.",
+      "selected_subject": "Vellore Institute of Technology (VIT), Vellore — B.Tech Computer Science and Engineering — College Review",
+      "remaining_limitation": "Image generated and attached, but the aspect ratio is not 4:5, logo is not verified against approved asset, W1/W2/W4/W5/W6 checks incomplete, and full G1–G19/fact/question audits not completed. Do not publish.",
+      "poster_generated": true,
+      "poster_qa_passed": false,
+      "poster_attached": true,
+      "poster_delivered": false,
+      "rotation_advanced": true,
+      "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE; DO NOT PUBLISH. Category 12 consumed; next category 13."
     }
   ],
   "generated_subjects": [
@@ -912,19 +943,27 @@
       "date": "2026-12-07",
       "status": "poster_generated_incomplete_QA_logo_provenance_W1_W4",
       "permanent_no_repeat": true
+    },
+    {
+      "subject": "Vellore Institute of Technology (VIT), Vellore — B.Tech Computer Science and Engineering — College Review",
+      "brand": "Vellore Institute of Technology (VIT)",
+      "category": 12,
+      "date": "2026-12-07",
+      "status": "poster_generated_incomplete_QA_canvas_logo_watermark_and_full_gate_audit",
+      "permanent_no_repeat": true
     }
   ],
   "job_execution_contract": {
     "version": "BM-FINAL-2 GitHub execution contract",
     "canonical_repository": "Gdsk-Sravan/tpd-auto-publisher",
-    "canonical_folder": "beyond-merit/",
-    "job_rules_file": "beyond-merit/BM-FINAL-2-afternoon-job.md",
-    "state_file": "beyond-merit/rotation-state.json",
-    "exact_logo_file": "beyond-merit/IMG_20261203_175755.png",
+    "canonical_folder": "BM/post/",
+    "job_rules_file": "BM/post/BM-FINAL-2-afternoon-job.md",
+    "state_file": "BM/post/rotation-state.json",
+    "exact_logo_file": "BM/post/IMG_20261203_175755.png",
     "read_all_canonical_files_before_each_run": true,
     "live_state_is_authoritative_over_prompt_placeholders": true,
     "next_category_field": "rotation.next_category_to_select",
-    "normal_next_category_current_value": 12,
+    "normal_next_category_current_value": 13,
     "poster_generation_consumes_subject_permanently": true,
     "advance_category_immediately_after_poster_generation_even_if_incomplete": true,
     "do_not_advance_if_no_poster_generated": true,
@@ -932,9 +971,19 @@
     "permanent_subject_exclusion_field": "generated_subjects",
     "subject_cooldown_days": 90,
     "brand_cooldown_days": 14,
-    "exact_logo_required_no_substitute_if_unreadable": true
+    "exact_logo_required_no_substitute_if_unreadable": true,
+    "canonical_branch": "main",
+    "path_scope": "BM/post only"
   },
   "recent_subtypes": [
+    {
+      "category": 12,
+      "subtype": "college/university — private deemed university; four-year B.Tech Computer Science and Engineering",
+      "subject": "Vellore Institute of Technology (VIT), Vellore — B.Tech Computer Science and Engineering — College Review",
+      "brand": "Vellore Institute of Technology (VIT)",
+      "date": "2026-12-07",
+      "status": "poster_generated_incomplete_QA"
+    },
     {
       "category": 11,
       "subtype": "child restraint gear — rear-facing i-Size rotating car seat",
@@ -1121,6 +1170,20 @@
       "poster_delivered": false,
       "rotation_advanced": true,
       "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE; DO NOT PUBLISH. Category 11 consumed; next category 12."
+    },
+    {
+      "date": "2026-12-07",
+      "failed_gate_or_tool": "4:5 canvas ratio failed (1092×1440); exact approved logo provenance and W1/W2/W4/W5/W6 not verified; full G1–G19, 25-fact, 10-buyer-question and final text audits incomplete.",
+      "retries_and_searches": "Read canonical job/state/logo from BM/post; screened VIT Vellore B.Tech CSE, SRMIST Kattankulathur B.Tech CSE and MIT Manipal B.Tech CSE; opened 15+ pages across official institutional/regulator sources and independent student/placement sources.",
+      "fallback_level": "C1 student-review snapshot; C2 UGC/NAAC/NIRF official records and placement datasets; C3 current VIT fee-category math and MIT fee schedule; C7 SRMIST and MIT Manipal alternatives.",
+      "selected_subject": "Vellore Institute of Technology (VIT), Vellore — B.Tech Computer Science and Engineering — College Review",
+      "remaining_limitation": "Poster is attached but not publication-ready. Logo/watermark and canvas checks failed or remain incomplete; branch-specific CSE outcomes are not available in the verified public data used. Full QA audit not completed.",
+      "poster_generated": true,
+      "poster_qa_passed": false,
+      "poster_attached": true,
+      "poster_delivered": false,
+      "rotation_advanced": true,
+      "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE; DO NOT PUBLISH. Category 12 consumed; next category 13."
     }
   ]
 }
