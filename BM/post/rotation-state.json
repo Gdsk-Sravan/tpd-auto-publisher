@@ -8,12 +8,12 @@
   },
   "rotation": {
     "last_completed_category": 0,
-    "next_category_to_select": 17,
-    "last_generated_category": 16,
-    "last_generated_subject": "PhonePe UPI Payments App — UPI Payments Review",
+    "next_category_to_select": 18,
+    "last_generated_category": 17,
+    "last_generated_subject": "Airtel Xstream Fiber — ₹799/month, 100 Mbps Bengaluru plan — Broadband Review",
     "last_generated_date": "2026-12-07",
     "requested_category_override": null,
-    "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5. Category 5 iQOO 15 Apex poster raster generated on 2026-12-05; category consumed despite incomplete watermark QA; next normal category is 6. Category 6 Coway AirMega 150 poster raster generated on 2026-12-05; QA incomplete and image attached with non-compliant/incomplete watermark checks; category consumed; next normal category is 7. Category 7 ASICS GEL-CONTEND 9 raster generated and attached on 2026-12-05; QA incomplete; category consumed; next normal category is 8. Category 8 Wakefit ShapeSense Queen 78×60×6 poster raster generated and attached on 2026-12-05; W1–W6 visually present, but approved logo provenance unverified, so QA remains incomplete; category consumed and next normal category is 9. Category 9 Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT poster raster generated on 2026-12-06; image delivery attempted inline, QA incomplete because W1/W4 and exact approved repository-PNG compositing are unverified; category consumed; next normal category is 10. Category 10 Lay's India's Magic Masala 90 g poster raster generated on 2026-12-06; QA incomplete because exact repository logo was not composited, W1/W4 not fully verified and full G1–G19 audit incomplete; category consumed; next normal category is 11. Category 11 Joie i-Spin Safe poster raster generated on 2026-12-07; category consumed immediately; QA incomplete because exact approved logo/saved-reference provenance was not verified, W1/W4 and full G1–G19 audit remain incomplete; next normal category is 12. Category 12 VIT Vellore B.Tech CSE poster raster generated on 2026-12-07; QA incomplete because output aspect ratio is not 4:5, exact logo provenance and W1/W2/W4/W5/W6 are not verified, and full fact/question/G1–G19 audit is incomplete; category consumed; next normal category is 13. Category 13 Infosys employer-review poster raster generated on 2026-12-07 at exact 1080×1350; attached in response. QA incomplete: exact logo pixel overlay and full watermark/fact/question/G1–G19 audits not verified. Category consumed; next normal category is 14. Category 14 Upwork Freelancer Platform poster raster generated on 2026-12-07; saved approved logo reference route used (not pixel-identical PNG overlay); QA incomplete because W1/W4, exact header/panel/footer text checks and final text scan remain incomplete; category consumed; next normal category is 15.",
+    "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5. Category 5 iQOO 15 Apex poster raster generated on 2026-12-05; category consumed despite incomplete watermark QA; next normal category is 6. Category 6 Coway AirMega 150 poster raster generated on 2026-12-05; QA incomplete and image attached with non-compliant/incomplete watermark checks; category consumed; next normal category is 7. Category 7 ASICS GEL-CONTEND 9 raster generated and attached on 2026-12-05; QA incomplete; category consumed; next normal category is 8. Category 8 Wakefit ShapeSense Queen 78×60×6 poster raster generated and attached on 2026-12-05; W1–W6 visually present, but approved logo provenance unverified, so QA remains incomplete; category consumed and next normal category is 9. Category 9 Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT poster raster generated on 2026-12-06; image delivery attempted inline, QA incomplete because W1/W4 and exact approved repository-PNG compositing are unverified; category consumed; next normal category is 10. Category 10 Lay's India's Magic Masala 90 g poster raster generated on 2026-12-06; QA incomplete because exact repository logo was not composited, W1/W4 not fully verified and full G1–G19 audit incomplete; category consumed; next normal category is 11. Category 11 Joie i-Spin Safe poster raster generated on 2026-12-07; category consumed immediately; QA incomplete because exact approved logo/saved-reference provenance was not verified, W1/W4 and full G1–G19 audit remain incomplete; next normal category is 12. Category 12 VIT Vellore B.Tech CSE poster raster generated on 2026-12-07; QA incomplete because output aspect ratio is not 4:5, exact logo provenance and W1/W2/W4/W5/W6 are not verified, and full fact/question/G1–G19 audit is incomplete; category consumed; next normal category is 13. Category 13 Infosys employer-review poster raster generated on 2026-12-07 at exact 1080×1350; attached in response. QA incomplete: exact logo pixel overlay and full watermark/fact/question/G1–G19 audits not verified. Category consumed; next normal category is 14. Category 14 Upwork Freelancer Platform poster raster generated on 2026-12-07; saved approved logo reference route used (not pixel-identical PNG overlay); QA incomplete because W1/W4, exact header/panel/footer text checks and final text scan remain incomplete; category consumed; next normal category is 15. Category 17 Airtel Xstream Fiber ₹799/month 100 Mbps Bengaluru plan raster generated and attached on 2026-12-07; QA incomplete because approved logo reference was not passed and exact PNG was not composited, W1/W4 unverified, and full 25-fact/10-question/panel-fit/G1–G19/text audits incomplete; installation/advance-fee wording requires checkout confirmation. Category consumed; next normal category is 18.",
     "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)",
     "rotation_reset": {
       "date": "2026-12-04",
@@ -25,6 +25,17 @@
     }
   },
   "recent_subjects": [
+    {
+      "review_title": "Airtel Xstream Fiber — ₹799/month, 100 Mbps Bengaluru plan — Broadband Review",
+      "subject": "Airtel Xstream Fiber — ₹799/month, 100 Mbps Bengaluru plan — Broadband Review",
+      "brand": "Airtel",
+      "category": 17,
+      "subtype": "broadband — fixed fibre connection, 100 Mbps monthly plan",
+      "date": "2026-12-07",
+      "cooldown_until": "2027-03-07",
+      "status": "poster_generated_attached_QA_incomplete_logo_provenance_W1_W4_full_fact_gate_audit",
+      "note": "Category 17 selected from freshly read rotation.next_category_to_select=17. Subject selected: Airtel Xstream Fiber ₹799/month 100 Mbps Bengaluru plan. Screened JioFiber ₹699/month 100 Mbps and ACT Fibernet Bengaluru Performance Pack ₹775/month 100 Mbps as like-for-like local alternatives. Airtel was absent from the live generated-subject ledger and 14-day brand cooldown. Opened 14+ pages across Airtel official Bengaluru plans, FAQ and terms, Jio official plan pages, ACT official Bengaluru plan page, TRAI July–September 2026 performance indicators/QoS data, Opensignal's India fixed broadband report as reported by independent publishers, NDTV Gadgets360, Business Standard, Voice&Data, TelecomLead, Tech Raman and others. Verified core facts: Airtel ₹799/month for up to 100 Mbps, price exclusive of GST; 18% GST gives ₹942.82/month; 12 months at this price = ₹11,313.84 before installation and any plan changes; current Airtel terms list ₹1,000 installation fee for monthly plans, with GST treatment/checkout amount to confirm, while Airtel FAQ describes a ₹1,500 advance hardware/installation payment adjusted against bills (terms presentation differs, disclose and verify at checkout); Airtel FUP 3,333 GB per billing cycle, then speed reduced to 1 Mbps under current broadband T&C; JioFiber 100 Mbps ₹699/month + GST = ₹824.82; ACT Bengaluru Performance Pack 100 Mbps ₹775/month listed on ACT's local plan page, tax/availability to verify; TRAI September 2026 fixed-wired subscriber counts: Jio 14.92m, Airtel 11.55m, ACT 2.50m; Opensignal report measurement period 1 Apr–29 Jun 2026, as reported by Tech Raman/other publishers: Airtel 38.4 Mbps download, 26.7 Mbps upload and 486 reliability points; Jio 30.5 Mbps download, 21.0 Mbps upload and 423 reliability points; these are national operator-level results, not a guarantee for this plan or a Bengaluru address. Poster raster generated at 1122×1402 (0.8003 ratio), with nine panels, five badges, teal category styling and a source/footer strip. Final-raster visual inspection: W2 diagonal texture appears across the canvas; W3 marks are visible in each of panels 01–09; W5 handle and W6 footer seals visible. W1/W4 not conclusively verified. Crucially, the approved saved logo reference was not passed to ImageGen and the exact repository PNG was not composited, so logo provenance and watermark authenticity are unverified. Full 25-fact/10-question fact sheet, panel-fit table, complete G1–G19 gate table and exact footer/text scan were not completed; do not publish. Poster is attached in the run output, but strict QA/delivery-complete status remains false."
+    },
     {
       "review_title": "PhonePe UPI Payments App — UPI Payments Review",
       "subject": "PhonePe UPI Payments App — UPI Payments Review",
@@ -349,6 +360,12 @@
   ],
   "recent_brands": [
     {
+      "brand": "Airtel",
+      "date": "2026-12-07",
+      "status": "poster_generated_attached_QA_incomplete",
+      "cooldown_until": "2026-12-21"
+    },
+    {
       "brand": "PhonePe",
       "date": "2026-12-07",
       "status": "poster_generated_attached_QA_incomplete_logo_W1_W4_G16_limit_detail_full_gate_audit",
@@ -512,14 +529,14 @@
     }
   ],
   "last_attempt": {
-    "subject": "PhonePe UPI Payments App — UPI Payments Review",
-    "review_title": "PhonePe UPI Payments App — UPI Payments Review",
-    "brand": "PhonePe",
-    "category": 16,
-    "subtype": "UPI app — bank-to-bank person-to-person and merchant payments",
+    "subject": "Airtel Xstream Fiber — ₹799/month, 100 Mbps Bengaluru plan — Broadband Review",
+    "review_title": "Airtel Xstream Fiber — ₹799/month, 100 Mbps Bengaluru plan — Broadband Review",
+    "brand": "Airtel",
+    "category": 17,
+    "subtype": "broadband — fixed fibre connection, 100 Mbps monthly plan",
     "date": "2026-12-07",
-    "status": "poster_generated_attached_QA_incomplete_logo_W1_W4_G16_limit_detail_full_gate_audit",
-    "note": "Category 16 selected from live rotation.next_category_to_select=16. Candidate subject PhonePe UPI Payments App selected; Google Pay and Paytm screened as same-use UPI alternatives. PhonePe brand and exact subject were not present in the current cooldown lists or permanent generated-subject ledger. Research opened 20+ pages across PhonePe official grievance and privacy policies, PhonePe Google Play listing, NPCI UPI statistics and transaction-limit circulars, RBI annual report and failed-transaction TAT circular, Government of India PIB UPI charges clarification, Google Pay official help, Paytm official UPI help/terms, Payments Report app-wise NPCI data, Adarsh Mohan NPCI data tracker and AppMetis listing tracker. Verified: Google Play listing 4.4/5 from 14.4M reviews and 1B+ downloads (store snapshot; rating is not a safety score); PhonePe processed 11.48bn UPI transactions in Oct 2026, 45.06% of all app transactions (Payments Report arithmetic from NPCI table); PhonePe policy version 10.1 dated 23 Nov 2026; first response target within 24 hours, standard Level 1 resolution target 15 business days, Level 2 and Level 3 target 7 business days; refund reflection can take 3–10 business days depending on payment instrument; RBI failed UPI transfer auto-reversal T+1 day with ₹100/day compensation beyond T+1; merchant payment failure auto-reversal T+5 days with ₹100/day beyond T+5; normal P2P UPI transfer ceiling generally ₹1 lakh per transaction, with higher ceilings only for eligible verified merchant categories and bank/app internal limits may be lower; standard customer UPI payments remain free per Government of India PIB clarification 8 Aug 2026; illustrative ₹1,000 bank-to-bank UPI payment user fee ₹0; cashback not guaranteed and merchant MDR is not the same as a customer fee; PhonePe privacy policy updated 15 May 2026 describes data sharing with business partners, service providers, merchants, PhonePe entities, regulators and financial institutions as applicable; policy describes encryption/security controls and says no system is impenetrable; never share UPI PIN/OTP, verify payee name/QR, save transaction ID and report fraud promptly to bank. Google Pay and Paytm compared as alternatives; Google Pay dispute option available after 2 days; Paytm support lets users raise UPI complaints in-app and escalate through PSP bank/NPCI. Poster generated at 1122×1402 (0.8003 ratio), with nine numbered panels, five numeric badges, cobalt category styling, and caption-ready source/date footer. Visible in the raster: W2 diagonal texture, W3 small BM-like marks appear in panels 01–09 (not separately crop-audited), W5 @beyondmerit handle and W6 footer save mark. Not verified: exact approved repository PNG or approved saved-reference route was not passed into the image-generation call; W1 and W4 not confirmed; W3 not crop-audited; exact master-template side-by-side comparison not performed; full 25-fact/10-question/panel-fit/G1–G19/native-resolution text audit incomplete. Panel 04 does not display the exact standard ₹1 lakh P2P ceiling, so category limit detail is incomplete. poster_generated=true, poster_qa_passed=false, poster_attached=true, poster_delivered=false under strict QA contract; do not publish. Category 16 consumed immediately after raster generation; next category 17.",
+    "status": "poster_generated_attached_QA_incomplete_logo_provenance_W1_W4_full_fact_gate_audit",
+    "note": "Category 17 selected from freshly read rotation.next_category_to_select=17. Subject selected: Airtel Xstream Fiber ₹799/month 100 Mbps Bengaluru plan. Screened JioFiber ₹699/month 100 Mbps and ACT Fibernet Bengaluru Performance Pack ₹775/month 100 Mbps as like-for-like local alternatives. Airtel was absent from the live generated-subject ledger and 14-day brand cooldown. Opened 14+ pages across Airtel official Bengaluru plans, FAQ and terms, Jio official plan pages, ACT official Bengaluru plan page, TRAI July–September 2026 performance indicators/QoS data, Opensignal's India fixed broadband report as reported by independent publishers, NDTV Gadgets360, Business Standard, Voice&Data, TelecomLead, Tech Raman and others. Verified core facts: Airtel ₹799/month for up to 100 Mbps, price exclusive of GST; 18% GST gives ₹942.82/month; 12 months at this price = ₹11,313.84 before installation and any plan changes; current Airtel terms list ₹1,000 installation fee for monthly plans, with GST treatment/checkout amount to confirm, while Airtel FAQ describes a ₹1,500 advance hardware/installation payment adjusted against bills (terms presentation differs, disclose and verify at checkout); Airtel FUP 3,333 GB per billing cycle, then speed reduced to 1 Mbps under current broadband T&C; JioFiber 100 Mbps ₹699/month + GST = ₹824.82; ACT Bengaluru Performance Pack 100 Mbps ₹775/month listed on ACT's local plan page, tax/availability to verify; TRAI September 2026 fixed-wired subscriber counts: Jio 14.92m, Airtel 11.55m, ACT 2.50m; Opensignal report measurement period 1 Apr–29 Jun 2026, as reported by Tech Raman/other publishers: Airtel 38.4 Mbps download, 26.7 Mbps upload and 486 reliability points; Jio 30.5 Mbps download, 21.0 Mbps upload and 423 reliability points; these are national operator-level results, not a guarantee for this plan or a Bengaluru address. Poster raster generated at 1122×1402 (0.8003 ratio), with nine panels, five badges, teal category styling and a source/footer strip. Final-raster visual inspection: W2 diagonal texture appears across the canvas; W3 marks are visible in each of panels 01–09; W5 handle and W6 footer seals visible. W1/W4 not conclusively verified. Crucially, the approved saved logo reference was not passed to ImageGen and the exact repository PNG was not composited, so logo provenance and watermark authenticity are unverified. Full 25-fact/10-question fact sheet, panel-fit table, complete G1–G19 gate table and exact footer/text scan were not completed; do not publish. Poster is attached in the run output, but strict QA/delivery-complete status remains false.",
     "poster_generated": true,
     "poster_qa_passed": false,
     "poster_attached": true,
@@ -527,7 +544,7 @@
     "qa_complete": false,
     "delivery_complete": false,
     "rotation_advanced": true,
-    "correction_needed": "Do not publish until approved logo provenance is established, W1/W4 are applied and verified, W3 is checked in all nine panel regions, exact P2P limit is added/verified, and full 25-fact/10-question/panel-fit/G1–G19/native-resolution text QA is completed."
+    "correction_needed": "Do not publish until approved logo provenance is established, W1/W4 are verified, complete 25-fact/10-question/panel-fit/G1–G19/text audits are done, and installation/advance-fee terms are reconciled."
   },
   "state_note": "Canonical afternoon-job files are directly inside BM/post/ on main. Category 16 PhonePe UPI Payments App poster raster generated and attached on 2026-12-07; QA incomplete because approved logo provenance, W1/W4 and W3 crop audit are not verified, exact P2P limit detail is absent from panel 04, and full 25-fact/10-question/G1–G19/native-resolution audit is incomplete. Category 16 consumed; next normal category is 17 — Telecom, Internet & Utilities. Preserve all prior history and cooldowns.",
   "fallback_policy_version": "1.0",
@@ -562,6 +579,20 @@
     ]
   },
   "fallback_log": [
+    {
+      "date": "2026-12-07",
+      "failed_gate_or_tool": "Approved logo route not supplied to ImageGen and exact repository PNG not composited; W1/W4 not conclusively verified; complete 25-fact/10-buyer-question sheet, panel-fit table, G1–G19 audit and exact final-text/footer scan not completed. Installation fee/advance-payment wording differs between current Airtel terms and FAQ and needs checkout confirmation.",
+      "retries_and_searches": "Fetched all three canonical files from BM/post/ on main; parsed and validated live rotation-state.json. Opened 14+ research pages from Airtel, Jio, ACT, TRAI, Opensignal coverage and independent publishers including NDTV Gadgets360, Business Standard, Voice&Data, TelecomLead and Tech Raman. Ran a materially different second search for fixed broadband performance, QoS and current installation terms.",
+      "fallback_level": "C1 level 4 sector-level TRAI fixed-wired subscriber counts (Sep 2026; provider denominator/market share shown, not sentiment); C2 independent Opensignal fixed broadband measurement (Apr 1–Jun 29 2026, as reported by independent publishers); C3 Airtel official plan/terms and worked ₹799 + 18% GST scenario; C7 JioFiber and ACT Bengaluru 100 Mbps alternatives on listed monthly pre-GST price basis, with ACT tax treatment explicitly to verify.",
+      "selected_subject": "Airtel Xstream Fiber — ₹799/month, 100 Mbps Bengaluru plan — Broadband Review",
+      "remaining_limitation": "Poster raster generated and attached. 1122×1402 (0.8003 ratio), nine panels. W2 visible; W3 visible in each of panels 01–09; W5 and W6 visible. W1/W4 not conclusively verified. No exact PNG compositing and no saved approved logo reference was passed into ImageGen, so logo provenance fails. Full research ledger and G1–G19 audit incomplete. Airtel terms list ₹1,000 installation for monthly plans; FAQ separately describes ₹1,500 advance hardware/installation adjustment; verify the exact checkout treatment. Do not publish.",
+      "poster_generated": true,
+      "poster_qa_passed": false,
+      "poster_attached": true,
+      "poster_delivered": false,
+      "rotation_advanced": true,
+      "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE; DO NOT PUBLISH. Category 17 consumed; next category 18."
+    },
     {
       "date": "2026-12-07",
       "failed_gate_or_tool": "Approved logo asset provenance (saved reference was not passed to image generation); W1/W4 final-raster verification; W3 nine-panel crop audit; exact ₹1 lakh P2P limit absent from panel 04; full G1–G19, 25-fact, 10-buyer-question, panel-fit and native-resolution text audit incomplete.",
@@ -849,6 +880,14 @@
   ],
   "generated_subjects": [
     {
+      "subject": "Airtel Xstream Fiber — ₹799/month, 100 Mbps Bengaluru plan — Broadband Review",
+      "brand": "Airtel",
+      "category": 17,
+      "date": "2026-12-07",
+      "status": "poster_generated_attached_QA_incomplete_logo_provenance_W1_W4_full_fact_gate_audit",
+      "permanent_no_repeat": true
+    },
+    {
       "subject": "PhonePe UPI Payments App — UPI Payments Review",
       "brand": "PhonePe",
       "category": 16,
@@ -1105,6 +1144,14 @@
   },
   "recent_subtypes": [
     {
+      "category": 17,
+      "subtype": "broadband — fixed fibre connection, 100 Mbps monthly plan",
+      "subject": "Airtel Xstream Fiber — ₹799/month, 100 Mbps Bengaluru plan — Broadband Review",
+      "brand": "Airtel",
+      "date": "2026-12-07",
+      "status": "poster_generated_incomplete_QA"
+    },
+    {
       "category": 16,
       "subtype": "UPI app — bank-to-bank person-to-person and merchant payments",
       "subject": "PhonePe UPI Payments App — UPI Payments Review",
@@ -1226,6 +1273,20 @@
     }
   ],
   "recent_logs": [
+    {
+      "date": "2026-12-07",
+      "failed_gate_or_tool": "Approved logo route not supplied to ImageGen and exact repository PNG not composited; W1/W4 not conclusively verified; complete 25-fact/10-buyer-question sheet, panel-fit table, G1–G19 audit and exact final-text/footer scan not completed. Installation fee/advance-payment wording differs between current Airtel terms and FAQ and needs checkout confirmation.",
+      "retries_and_searches": "Fetched all three canonical files from BM/post/ on main; parsed and validated live rotation-state.json. Opened 14+ research pages from Airtel, Jio, ACT, TRAI, Opensignal coverage and independent publishers including NDTV Gadgets360, Business Standard, Voice&Data, TelecomLead and Tech Raman. Ran a materially different second search for fixed broadband performance, QoS and current installation terms.",
+      "fallback_level": "C1 level 4 sector-level TRAI fixed-wired subscriber counts (Sep 2026; provider denominator/market share shown, not sentiment); C2 independent Opensignal fixed broadband measurement (Apr 1–Jun 29 2026, as reported by independent publishers); C3 Airtel official plan/terms and worked ₹799 + 18% GST scenario; C7 JioFiber and ACT Bengaluru 100 Mbps alternatives on listed monthly pre-GST price basis, with ACT tax treatment explicitly to verify.",
+      "selected_subject": "Airtel Xstream Fiber — ₹799/month, 100 Mbps Bengaluru plan — Broadband Review",
+      "remaining_limitation": "Poster raster generated and attached. 1122×1402 (0.8003 ratio), nine panels. W2 visible; W3 visible in each of panels 01–09; W5 and W6 visible. W1/W4 not conclusively verified. No exact PNG compositing and no saved approved logo reference was passed into ImageGen, so logo provenance fails. Full research ledger and G1–G19 audit incomplete. Airtel terms list ₹1,000 installation for monthly plans; FAQ separately describes ₹1,500 advance hardware/installation adjustment; verify the exact checkout treatment. Do not publish.",
+      "poster_generated": true,
+      "poster_qa_passed": false,
+      "poster_attached": true,
+      "poster_delivered": false,
+      "rotation_advanced": true,
+      "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE; DO NOT PUBLISH. Category 17 consumed; next category 18."
+    },
     {
       "date": "2026-12-07",
       "failed_gate_or_tool": "Approved logo asset provenance (saved reference was not passed to image generation); W1/W4 final-raster verification; W3 nine-panel crop audit; exact ₹1 lakh P2P limit absent from panel 04; full G1–G19, 25-fact, 10-buyer-question, panel-fit and native-resolution text audit incomplete.",
@@ -1380,8 +1441,8 @@
       "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE; DO NOT PUBLISH. Category 13 consumed; next category 14."
     }
   ],
-  "last_generated_category": 16,
-  "last_generated_subject": "PhonePe UPI Payments App — UPI Payments Review",
+  "last_generated_category": 17,
+  "last_generated_subject": "Airtel Xstream Fiber — ₹799/month, 100 Mbps Bengaluru plan — Broadband Review",
   "last_generated_date": "2026-12-07",
-  "next_category_to_select": 17
+  "next_category_to_select": 18
 }
