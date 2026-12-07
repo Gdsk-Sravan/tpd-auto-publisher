@@ -1,13 +1,17 @@
-# BEYOND MERIT — DISCOVERY REEL FRAMEWORK
+# Indian Reality Hub — CURRENT BRAND / LOGO OVERRIDE
+
+Public brand: Indian Reality Hub. Short mark: IRH. Handle: @indianrealityhub. Opinion label: IRH analysis. Use the exact repository logo at `brand-assets/indian-reality-hub-logo.png`; if unavailable locally, use saved reference sediment://file_00000000f068820b8914230d889c23fc. Never use the old BEYOND MERIT logo/reference.
+
+# Indian Reality Hub — DISCOVERY REEL FRAMEWORK
 Version: 3.0 — Trend-led research discovery and complete Reel production
 Scope: ONLY `BM/discovery reels/`
-Brand: BEYOND MERIT — LOOK DEEPER. CHOOSE SMARTER.
+Brand: Indian Reality Hub — LOOK DEEPER. CHOOSE SMARTER.
 
 This framework is the canonical authority for Discovery Reels. Each Reel opens with a believable everyday conversational situation. When the creator has not supplied a real incident, use a clearly illustrative/composite scene; never present it as an actual autobiographical memory. The genuine research journey is the story.
 
 ## CANONICAL 22-CATEGORY ROTATION
 
-The following numbered sequence is the single category-name authority for this Discovery Reel workflow. It is aligned to the approved BEYOND MERIT 22-category registry in `BM/post/BM-FINAL-2-afternoon-job.md`; category colours are not imported into this workflow.
+The following numbered sequence is the single category-name authority for this Discovery Reel workflow. It is aligned to the approved Indian Reality Hub 22-category registry in `BM/post/BM-FINAL-2-afternoon-job.md`; category colours are not imported into this workflow.
 
 - 01 Banking & Credit
 - 02 Insurance
@@ -189,7 +193,7 @@ For every beat specify:
 - Create one strong vertical 9:16 Instagram Reel cover image, not a slide or collage.
 - One central visual metaphor or evidence-led visual, high-contrast and clean.
 - Large, short Telugu or English headline (choose the clearest for the audience), small supporting phrase only if useful.
-- Include BEYOND MERIT brand identity and tagline where legible. Use the saved official logo reference when available; do not redraw or distort the logo.
+- Include Indian Reality Hub brand identity and tagline where legible. Use the saved official logo reference when available; do not redraw or distort the logo.
 - No watermark from another brand, no fake logos, no false documents, no fabricated numbers.
 - Keep headline within safe margins and legible in the profile grid crop. The cover must communicate the discovery, not merely the broad topic.
 - If image generation is unavailable, provide exact design specification and state that no image was generated; never pretend.
@@ -301,7 +305,7 @@ The emotional flow:
 
 ### Research must be the plot, not a list of citations
 - Narrate the actual research progression naturally in an investigator voice where appropriate: “అది విన్నాక నాకు doubt వచ్చింది…”, “ముందు official website చూశాను…”, “అక్కడ ఒక point కనిపించింది…”, “అది clear చేసుకోవడానికి ఇంకో document చూశాను…”, “రెండూ కలిపి చూస్తే…”.
-- These lines describe research performed by the BEYOND MERIT production/research process. They must not imply the creator physically visited a place or personally experienced the constructed opening.
+- These lines describe research performed by the Indian Reality Hub production/research process. They must not imply the creator physically visited a place or personally experienced the constructed opening.
 - Only narrate source checks actually completed. Source 2 must answer a question raised by source 1; it must not be an unrelated fact dump.
 - The ending must explicitly revisit the opening statement/situation before giving the viewer takeaway.
 
@@ -512,7 +516,7 @@ Alongside the final script, add a short “What this story means” explanation 
 
 ## ADDENDUM — SPECIFIC DISCOVERY AND ACTIONABLE VIEWER SOLUTION (2026-12-07)
 
-This is a mandatory quality gate for every BEYOND MERIT Discovery Reel.
+This is a mandatory quality gate for every Indian Reality Hub Discovery Reel.
 
 ### 1. Topic value gate
 A topic is not good enough merely because it is relatable, trending or easy to explain. It must reveal a specific, verified fact, right, rule, eligibility condition, hidden fee, exception, comparison or practical method that gives the viewer new knowledge. State exactly what the viewer will be able to do after watching. Reject generic awareness topics and ordinary explanations that have no meaningful discovery or action.
