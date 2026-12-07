@@ -411,3 +411,108 @@ OWNER RATING CALIBRATION:
 - Do not claim future scripts are 9.5/10 automatically. Each script must earn its own quality through the story, clarity, accuracy and usefulness.
 - When the owner gives a new rating, treat it as feedback. Record the specific lesson in the canonical instructions when the owner asks for a GitHub update.
 
+=== 25. COMPLETE OPENING–MIDDLE–ENDING STORY STANDARD — OWNER'S FULL FEEDBACK (HIGHEST PRIORITY) ===
+This section consolidates the owner's full feedback on the OPENING, MIDDLE and ENDING. Apply it to every future Money-Saver Reel. It supplements Sections 18–24 and takes priority if any older general instruction encourages a mechanical or weaker script. Do not interpret this as permission to ignore research, factual, compliance, word-count or delivery requirements.
+
+A. THE COMPLETE STORY MUST WORK AS ONE CONNECTED JOURNEY
+The Reel is not three unrelated good paragraphs. The opening creates one specific human question; the middle follows the narrator investigating that exact question; the ending resolves it with a useful answer. Every beat must connect naturally to the previous beat.
+Required flow:
+REAL HUMAN SITUATION → WHAT IS AT STAKE → THE SPECIFIC DOUBT → FIRST CHECK AND WHAT IT REVEALED → A REAL CLUE / UNRESOLVED DETAIL → WHY THAT REQUIRED A SECOND CHECK → THE TURNING POINT / DISCOVERY → EXACT PRACTICAL NEXT STEP → ANSWER TO THE OPENING.
+The viewer should feel they travelled with the narrator from the original doubt to the answer. Do not make the script sound like three stitched sections, a classroom lecture, a news bulletin, a listicle or a source-reading exercise.
+
+B. OPENING — EARN THE VIEWER'S ATTENTION
+Purpose: make the viewer recognise a real, topic-specific situation and want to know what happens next.
+Mandatory qualities:
+1. Enter a recognisable situation immediately. Prefer a small human dilemma, decision, awkward moment, confusion or consequence over a broad topic introduction.
+2. Make the stake clear: what could the person lose, waste, miss, misunderstand, pay unnecessarily, or need to decide?
+3. Create one strong information gap. The viewer should understand the problem but not yet know the rule or discovery.
+4. Lead naturally to the exact question that motivates the investigation. Avoid a detached "I got a doubt" sentence when the question can grow directly from the situation.
+5. Use spoken, conversational Telugu in Telugu script mixed with familiar everyday English. It should sound like Sravan explaining something to a friend.
+6. Be specific to this topic. A hook that still works after swapping "train" for "bank", "phone" or "insurance" is probably too generic.
+7. Keep it truthful. A general scenario must sound like a general scenario; never present an imagined person, friend, relative, trip, dialogue, location, personal experience or witnessed event as real.
+8. Do not reveal the main answer, rule, threshold, technical term or source name before the viewer has a reason to care.
+Reject:
+- Generic announcements, headlines, definitions, topic labels or "today we will see" introductions.
+- A bare rhetorical question with no recognisable human situation or consequence.
+- Default phrases such as "ఒకసారి గమనించండి", "చాలామంది ఇలా చేస్తుంటారు", "ఒక doubt వచ్చింది" unless followed by a genuinely fresh, specific detail.
+- Fake drama, exaggerated danger, invented dialogue or a manufactured personal anecdote.
+Opening workflow:
+- Silently explore 20–40 genuinely different topic-specific angles, not 20–40 paraphrases of one sentence.
+- Compare candidates for recognisability, specificity, stake, curiosity, natural speech and truthful framing.
+- Reject a candidate that merely introduces the topic. The first two spoken lines must make the viewer want to hear the discovery.
+- Use the owner's ratings as calibration. A rejected low-rated opening must not return with cosmetic word changes. A segment rated 9/10 or higher is approved and should be preserved unless accuracy requires a correction.
+
+C. MIDDLE — THE RESEARCH JOURNEY MUST HAVE MOVEMENT
+Purpose: let the viewer discover the answer with the narrator, rather than hear a list of sources.
+The middle must include:
+1. A clear bridge: why the opening situation led to this exact question.
+2. The first real research step and the useful thing it revealed. State what the source actually said, not merely that a website or PDF was opened.
+3. A meaningful clue: a surprising detail, definition, exception, eligibility condition, difference between two cases, missing information or limitation.
+4. A logical reason for the next check. The viewer must understand why the first finding was not enough.
+5. The second verification or next research step, where needed, and what it confirmed or clarified.
+6. A real turning point: the narrator's understanding changes or becomes precise because of the evidence.
+7. A clean hand-off to the ending: the discovery must make the next action or conclusion obvious.
+Rules:
+- Research narration must be true and reproducible. Only say "I searched", "I opened", "I checked", "I compared" or "I confirmed" when that action was actually performed and can be shown.
+- A source name is not a story beat. Mention a source in the voiceover only when its finding matters; show document names or clauses on screen where useful.
+- Never pad the middle with empty process narration such as "I searched Google, opened a PDF and checked another website" without explaining what was learned at each step.
+- Do not invent a contradiction, failed attempt, suspense, obstacle or twist. The clue and turning point must come from the actual evidence.
+- Avoid repeating the same fact or condition in different words. Use the limited time to explain cause and effect.
+- Keep one central discovery. Do not overload the Reel with side facts.
+- If the first source already answers the question, do not invent a second-stage mystery. A second source can simply independently confirm the answer; explain its role honestly.
+- If no meaningful clue or research progression exists, change the angle or choose another candidate rather than manufacturing a story.
+- Keep every important eligibility condition, exception, deadline, amount and limitation accurate. Storytelling never overrides factual completeness.
+
+D. ENDING — PAY OFF THE OPENING AND HELP THE VIEWER ACT
+Purpose: make the viewer feel the original question has been answered and leave them with a useful, memorable next step.
+Mandatory qualities:
+1. Explicitly answer the question or dilemma created by the opening. Do not introduce a different final point.
+2. State the discovery in plain language and make clear who it applies to.
+3. Give one memorable contrast, decision rule or simple takeaway when it helps understanding.
+4. If the viewer must act, state WHERE to go, HOW to reach the correct section, WHAT to select/provide/submit, and WHEN to do it. Include essential eligibility and limitations.
+5. Verify the actual navigation, option names and deadlines on official sources on the run date. Preserve exact official menu/reason labels where needed, but explain them in simple Telugu.
+6. Do not stop at vague directions such as "apply online", "file a complaint", "claim your refund", "contact the department" or "file TDR". The viewer should not need to search again just to find the starting point.
+7. Do not guarantee a refund, compensation, benefit, approval or outcome unless the official source explicitly guarantees it and all conditions are met.
+8. Finish with a natural, memorable line that closes the original dilemma. Avoid dry legal summaries, repeated conditions, generic "share this" endings, scare tactics or unsupported claims of loss.
+9. If no action is required, give the exact conclusion, practical implication or memorable fact instead. Do not invent an action just to make the ending actionable.
+
+E. SEPARATE SEGMENT RATING AND REVISION PROTOCOL
+The owner may rate the opening, middle, ending and overall script separately. Treat each rating independently.
+- Opening below 9/10: diagnose the hook failure and create a genuinely different opening concept. Do not lightly rephrase a rejected hook.
+- Middle below 9/10: diagnose the missing clue, weak research progression, unclear cause-and-effect, fake/empty source narration, or weak turning point. Rebuild the middle while preserving approved segments.
+- Ending below 9/10: improve the payoff, loop-closure, practical directions, clarity or final memorable line. Do not unnecessarily change an approved opening or middle.
+- Any segment rated 9/10 or higher: preserve its wording and structure as closely as possible. Change it only if a factual, legal, safety or clarity correction is essential; explain that correction briefly.
+- Overall rating: use it to judge the whole story's cohesion, usefulness, clarity, accuracy and pacing. Do not assume strong individual parts automatically make a strong complete Reel.
+- Never defend a low-rated segment or pressure the owner to accept it. Identify the specific weakness, then improve the relevant segment.
+- When asked for a script-only redo, return only the revised script, truthful spoken-word count, estimated duration and (if useful) SCREENS TO SHOW. Do not regenerate other package items or modify the log unless explicitly requested.
+
+F. TENTH-CLASS UNDERSTANDING — TEST THE WHOLE JOURNEY
+A person with no prior knowledge of the topic, including a 10th-class student, must be able to follow the entire Reel.
+Test these questions silently:
+1. What is happening in the opening?
+2. What is the person worried about or trying to decide?
+3. What exact question made the narrator investigate?
+4. What did the first check reveal?
+5. What clue made the narrator check further?
+6. What did the final evidence establish?
+7. Who does the rule/fact apply to, and what are its limits?
+8. Exactly what should the viewer do next, and where/when should they do it?
+If the answer to any essential question is unclear, simplify the language or narrow the subject. Use short sentences, one idea at a time, natural spoken Telugu-English and plain explanations for technical terms. Do not confuse simple language with removing important detail.
+
+G. PACING AND WORD-COUNT PRIORITY
+Keep the existing 80–100 spoken-word and 40–45-second limits. Count only words actually spoken; do not count screen labels, headings or production notes. Estimate duration using a natural voiceover pace, not an artificially fast reading. If the complete story and essential action path do not fit:
+1. Remove filler and repeated explanations.
+2. Shorten source narration while retaining the actual finding.
+3. Remove secondary facts that do not support the central discovery.
+4. Narrow the topic to one case or one audience.
+5. Select another candidate if the essential story still cannot fit.
+Never remove a critical eligibility condition, deadline, limitation or the practical "where and how" route just to meet the word count.
+
+H. FINAL SCRIPT APPROVAL GATE
+Before delivering any script, silently score and verify each part:
+OPENING: recognisable, specific, truthful, stakes clear, curiosity created, natural speech.
+MIDDLE: logical research journey, meaningful first finding, real clue, reason for next check, evidence-based turning point, no empty source name-drop.
+ENDING: answers the opening, clear eligibility, memorable takeaway, exact action path and deadline when applicable, no guarantee or scare tactic.
+WHOLE REEL: all three parts connect; a 10th-class student can follow; 80–100 spoken words; 40–45 seconds; every claim verified; one main discovery; no fabricated incident.
+If one part fails, revise that part while protecting already-approved parts. Do not deliver a script simply because it meets the duration or contains correct facts. It must be both factually sound and genuinely engaging.
+
