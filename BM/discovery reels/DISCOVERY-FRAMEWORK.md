@@ -508,3 +508,45 @@ Keep the existing 40–50 second maximum. If the concept cannot be explained sim
 
 ### E. Delivery requirement
 Alongside the final script, add a short “What this story means” explanation in very simple language (for the creator, not part of the voiceover), covering the central issue, what the research discovered, who qualifies and the practical takeaway. Use this to confirm the creator understands the complete concept before recording.
+
+
+## ADDENDUM — SPECIFIC DISCOVERY AND ACTIONABLE VIEWER SOLUTION (2026-12-07)
+
+This is a mandatory quality gate for every BEYOND MERIT Discovery Reel.
+
+### 1. Topic value gate
+A topic is not good enough merely because it is relatable, trending or easy to explain. It must reveal a specific, verified fact, right, rule, eligibility condition, hidden fee, exception, comparison or practical method that gives the viewer new knowledge. State exactly what the viewer will be able to do after watching. Reject generic awareness topics and ordinary explanations that have no meaningful discovery or action.
+
+The benefit should be concrete where applicable: avoid an unnecessary payment, recover/claim an eligible amount, prevent a loss, challenge an incorrect charge, use a consumer right, meet a deadline, compare options or protect oneself. Do not manufacture a money angle where none exists.
+
+### 2. Mandatory actionability gate
+The ending must provide a usable procedure, not “be aware”, “check properly”, “contact the bank” or “know your rights”. Explain, in simple language:
+- Where exactly to go (official app/site/menu/office/portal/document).
+- What exact screen, field, clause, status, date, amount or record to inspect.
+- What eligibility condition or value to compare.
+- What exact request, form, claim, complaint, cancellation, switch or next action to take.
+- What acknowledgement/reference number/evidence to save and what verified next step follows.
+
+Verify all operational details from authoritative sources. Never invent menu labels, contacts, deadlines, refund timelines, document requirements or guaranteed outcomes. Explain provider/state/product variations and exceptions. If no guaranteed remedy exists, state the realistic escalation route and its limits.
+
+### 3. Research questions that must be answered before scripting
+Who qualifies and who does not? Which exact date/amount/type/status decides eligibility? What official source proves the rule? What should the viewer inspect in their own account or documents? What should they do if they qualify or discover the issue? Where should they submit the request? What proof should they retain? Which exception, deadline or common mistake could change the result?
+
+Prefer primary sources: regulator directions, government portals, official terms, original product documents, official FAQs, consumer commission orders and provider grievance procedures. Corroborate important interpretations. Distinguish legal obligations from provider procedures and editorial suggestions.
+
+### 4. Script quality gate
+Use the sequence: regret/curiosity hook → specific everyday problem → connected research journey → lesser-known discovery → eligibility/exception → exact step-by-step viewer action → realistic outcome. Hooks may express “I could have saved money if I had known this” in natural topic-specific language, but never claim the creator personally lost money unless confirmed. Do not repeat one fixed hook.
+
+The final voiceover must tell the viewer exactly where to go, what to open/check, what to compare, what to ask/do, and what proof to keep. Keep the existing 40–50 second limit and simple Telugu-English for a 10th-class listener. If the full solution cannot fit, narrow the discovery rather than omitting essential steps or rushing the narration.
+
+### 5. Final pass/fail questions
+- Is the discovery genuinely non-obvious and source-backed?
+- Is the viewer's benefit concrete?
+- Are eligibility and exceptions clear?
+- Are all named operational steps verified?
+- Can the viewer act immediately after watching?
+- Are proof/evidence retention and realistic next steps explained?
+- Are limitations and non-guaranteed outcomes honest?
+- Can an ordinary 10th-class student understand the whole story after one listen?
+
+Any “no” means revise or reject the topic/script.
