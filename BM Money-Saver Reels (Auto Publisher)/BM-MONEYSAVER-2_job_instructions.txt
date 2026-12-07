@@ -343,3 +343,25 @@ For the Indian Railways delayed-train subject:
 - A question can appear after the situation is established, but it must not be the first or only hook.
 - Before accepting the opening, compare it against the rejected 2/10 version. If the new version has the same structure with only different wording, reject it.
 - Keep the overall script's useful research discovery: cancellation of an e-ticket and non-travel because of a delayed train are different cases; for a train more than three hours late from the journey-commencing station, if the passenger does not travel, the e-ticket TDR must be filed online before actual departure for full fare refund under the current IRCTC rule.
+
+=== 22. ENDING QUALITY — OWNER FEEDBACK: 6/10 (MANDATORY) ===
+The owner rated the latest railway script: opening 9/10, middle 9/10, ending 6/10. Preserve the approved opening and middle storytelling structure. Improve the ending only unless factual accuracy requires a small adjustment.
+
+ENDING REQUIREMENTS:
+1. The ending must CLOSE THE ORIGINAL HUMAN DILEMMA introduced in the opening. Do not merely repeat the rule in formal wording.
+2. Give the viewer one memorable contrast, decision rule or simple mental shortcut they can remember after watching.
+3. State the exact action and deadline in plain words. For the delayed-train e-ticket case: if the train is more than 3 hours late at the station where the journey begins and the passenger does not travel, file the online TDR before the train's actual departure to claim the full fare under the rule.
+4. Where useful, contrast the two cases in one crisp line: cancelled train = automatic e-ticket refund; delayed train and passenger not travelling = file TDR before actual departure. Do not imply the same process applies to both.
+5. Finish with a natural, memorable consequence or reminder, not a scare tactic. Never claim that refund is guaranteed; use "claim" / "refund rule applies" and preserve the railway's decision/conditions where required.
+6. Avoid ending with a dry clause summary, repeated eligibility wording, generic "remember this", "share this", or an unsupported warning that the viewer will lose money.
+7. The final sentence should feel like the satisfying answer to the opening question. It should be easy for a 10th-class student to repeat to another person.
+8. Do not sacrifice the 40–45 second / 80–100 spoken-word limits. If the ending is too long, remove redundant process narration from the middle, not the key eligibility or deadline.
+
+ENDING QUALITY TESTS (all must pass):
+- LOOP-CLOSURE: Does the ending answer the exact dilemma posed at the start?
+- MEMORY: Can a viewer repeat the main action in one short sentence?
+- CONTRAST: If two cases were introduced, is their difference unmistakable?
+- PRECISION: Is the deadline and eligibility condition exact?
+- TRUST: Does the ending avoid guaranteeing a refund or exaggerating loss?
+- NATURALNESS: Does it sound like a person finishing a story, not reading a legal clause?
+The owner may rate opening, middle and ending separately. Preserve any segment rated 9/10 or higher; focus revisions on the lower-rated segment. Do not unnecessarily rewrite a segment the owner has approved.
