@@ -8,12 +8,12 @@
   },
   "rotation": {
     "last_completed_category": 0,
-    "next_category_to_select": 14,
-    "last_generated_category": 13,
-    "last_generated_subject": "Infosys Limited — Employer Review for India-based Software Engineers",
+    "next_category_to_select": 15,
+    "last_generated_category": 14,
+    "last_generated_subject": "Upwork Freelancer Platform — India-based Freelancer Review",
     "last_generated_date": "2026-12-07",
     "requested_category_override": null,
-    "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5. Category 5 iQOO 15 Apex poster raster generated on 2026-12-05; category consumed despite incomplete watermark QA; next normal category is 6. Category 6 Coway AirMega 150 poster raster generated on 2026-12-05; QA incomplete and image attached with non-compliant/incomplete watermark checks; category consumed; next normal category is 7. Category 7 ASICS GEL-CONTEND 9 raster generated and attached on 2026-12-05; QA incomplete; category consumed; next normal category is 8. Category 8 Wakefit ShapeSense Queen 78×60×6 poster raster generated and attached on 2026-12-05; W1–W6 visually present, but approved logo provenance unverified, so QA remains incomplete; category consumed and next normal category is 9. Category 9 Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT poster raster generated on 2026-12-06; image delivery attempted inline, QA incomplete because W1/W4 and exact approved repository-PNG compositing are unverified; category consumed; next normal category is 10. Category 10 Lay's India's Magic Masala 90 g poster raster generated on 2026-12-06; QA incomplete because exact repository logo was not composited, W1/W4 not fully verified and full G1–G19 audit incomplete; category consumed; next normal category is 11. Category 11 Joie i-Spin Safe poster raster generated on 2026-12-07; category consumed immediately; QA incomplete because exact approved logo/saved-reference provenance was not verified, W1/W4 and full G1–G19 audit remain incomplete; next normal category is 12. Category 12 VIT Vellore B.Tech CSE poster raster generated on 2026-12-07; QA incomplete because output aspect ratio is not 4:5, exact logo provenance and W1/W2/W4/W5/W6 are not verified, and full fact/question/G1–G19 audit is incomplete; category consumed; next normal category is 13. Category 13 Infosys employer-review poster raster generated on 2026-12-07 at exact 1080×1350; attached in response. QA incomplete: exact logo pixel overlay and full watermark/fact/question/G1–G19 audits not verified. Category consumed; next normal category is 14.",
+    "category_lock_note": "On 2026-12-04, the user requested a fresh subcategory rotation: retain only the latest Banking & Credit subcategory (AU Small Finance Bank AU Value Savings Account — Urban variant) in recent_subtypes and clear all other recent_subcategory entries. Keep the normal category sequence at category 2 (Insurance). Preserve generated-subject, recent-subject, brand cooldown and duplicate-protection records; do not repeat previously used subjects/brands within their protection windows. Category 4 generated on 2026-12-05; next normal category is 5. Category 5 iQOO 15 Apex poster raster generated on 2026-12-05; category consumed despite incomplete watermark QA; next normal category is 6. Category 6 Coway AirMega 150 poster raster generated on 2026-12-05; QA incomplete and image attached with non-compliant/incomplete watermark checks; category consumed; next normal category is 7. Category 7 ASICS GEL-CONTEND 9 raster generated and attached on 2026-12-05; QA incomplete; category consumed; next normal category is 8. Category 8 Wakefit ShapeSense Queen 78×60×6 poster raster generated and attached on 2026-12-05; W1–W6 visually present, but approved logo provenance unverified, so QA remains incomplete; category consumed and next normal category is 9. Category 9 Mahindra XUV 3XO MX2 Pro 1.2 Petrol MT poster raster generated on 2026-12-06; image delivery attempted inline, QA incomplete because W1/W4 and exact approved repository-PNG compositing are unverified; category consumed; next normal category is 10. Category 10 Lay's India's Magic Masala 90 g poster raster generated on 2026-12-06; QA incomplete because exact repository logo was not composited, W1/W4 not fully verified and full G1–G19 audit incomplete; category consumed; next normal category is 11. Category 11 Joie i-Spin Safe poster raster generated on 2026-12-07; category consumed immediately; QA incomplete because exact approved logo/saved-reference provenance was not verified, W1/W4 and full G1–G19 audit remain incomplete; next normal category is 12. Category 12 VIT Vellore B.Tech CSE poster raster generated on 2026-12-07; QA incomplete because output aspect ratio is not 4:5, exact logo provenance and W1/W2/W4/W5/W6 are not verified, and full fact/question/G1–G19 audit is incomplete; category consumed; next normal category is 13. Category 13 Infosys employer-review poster raster generated on 2026-12-07 at exact 1080×1350; attached in response. QA incomplete: exact logo pixel overlay and full watermark/fact/question/G1–G19 audits not verified. Category consumed; next normal category is 14. Category 14 Upwork Freelancer Platform poster raster generated on 2026-12-07; saved approved logo reference route used (not pixel-identical PNG overlay); QA incomplete because W1/W4, exact header/panel/footer text checks and final text scan remain incomplete; category consumed; next normal category is 15.",
     "last_reported_out_of_sequence_subject": "MAGGI (exact product variant not captured; user reports it was used on 2026-12-03)",
     "rotation_reset": {
       "date": "2026-12-04",
@@ -25,6 +25,17 @@
     }
   },
   "recent_subjects": [
+    {
+      "review_title": "Upwork Freelancer Platform — India-based Freelancer Review",
+      "subject": "Upwork Freelancer Platform — India-based Freelancer Review",
+      "brand": "Upwork",
+      "category": 14,
+      "subtype": "freelance platform — global marketplace for independent professionals",
+      "date": "2026-12-07",
+      "cooldown_until": "2027-03-07",
+      "status": "poster_generated_attached_QA_incomplete",
+      "note": "Category 14 selected from freshly read rotation.next_category_to_select=14. Subtype: freelance platform. Candidate screen within Category 14: (1) Upwork Freelancer Platform selected; exact freelancer service-fee, Connects, India GST, local-bank payout, payment-protection, annual scale and independent review evidence located. (2) Fiverr freelance marketplace screened as a fixed-service/gig alternative; official seller earnings, payout and India seller tax terms located. (3) Freelancer.com marketplace screened as a bidding/milestone alternative; official freelancer fixed-price/hourly fee schedule located. Upwork absent from generated_subjects and 14-day recent brand cooldown; exact subject absent from 90-day recent-subject cooldown. Research opened 12+ pages across Upwork Help/pricing/legal/investor disclosures, SEC filing, G2, Trustpilot, Fiverr Help/payment terms, Freelancer.com fees. 25-fact ledger completed: freelancer service fee 0–15% per contract for new contracts (fee disclosed before offer and fixed once contract begins; old contracts formed before May 2025 remain flat 10%); Connects $0.15 each; proposal Connects required vary by job and may change with demand; boosting optional; India GST 18% applies to service fees, Connects and memberships when no valid GSTIN is supplied; valid GSTIN stops Upwork collecting this GST on those services; direct local bank payout $0.99/withdrawal; India INR is supported; new withdrawal method activates in 3 days; transfers generally arrive within 4 days after setup; hourly earnings available 10 days after billing week; fixed-price funds clear 5 days after client approval; Upwork fixed-price protection requires a funded milestone and Submit Work for Payment; hourly protection requires tracked qualifying time and excludes manual time; off-platform payment loses platform protection and may violate terms; Upwork 2025 revenue $787.8m, GSV $4.0bn, active clients 785,000 (year ended 31 Dec 2025); G2 snapshot 4.5/5 from 3,254 reviews (updated 02 Dec 2026); Trustpilot 4.2/5 from 17,394 reviews (checked 07 Dec 2026; platform-wide self-selected review snapshot); Freelancer Plus $19.99/month; Fiverr sellers receive 80% of order value (20% fee); Fiverr payout via PayPal $0, Payoneer bank transfer $1, Payoneer account $3; Freelancer.com fixed-price fee 10% or $5 minimum and hourly fee 10%; Freelancer.com employer fees differ and not included in freelancer-side comparison; Upwork minimum contract rates $3/hour and $5 fixed price. 10 buyer questions answered: who platform suits, how fee is disclosed, Connects cost, how proposals vary, India GST, GSTIN, local bank withdrawal cost, payout time, protection eligibility, scam/off-platform red flags. Calculation: illustrative ₹50,000 fixed-price job, assumed 10% service fee = ₹5,000; 18% GST on fee = ₹900; net ₹44,100 before payout, Connects, personal tax and currency effects. Fee sensitivity range 0–15% = ₹0–₹7,500 on ₹50,000 before GST. Like-for-like freelancer-side comparison on same ₹50,000 fixed-price job: Upwork variable 0–15% = ₹0–₹7,500; Fiverr 20% = ₹10,000; Freelancer.com 10% = ₹5,000 (minimum $5 does not bind for this illustrative high-value job); excludes payout/Connects/GST and platform-specific conditions. Evidence fallback: C1 G2 and Trustpilot rating snapshots with count/date; C2 Upwork FY2025 SEC/annual results and measured platform terms/withdrawal service levels; C3 ₹50,000 fixed-price worked scenario from current published fee schedules; C7 Fiverr and Freelancer.com, same freelancer-side fixed-price fee basis. Copy mapping and duplicate scan completed. Poster generated with approved saved BEYOND MERIT Logo reference directly supplied to ImageGen because exact PNG was available only as Base64 and raw local download route failed; this is an appearance-reference fallback, not a pixel-identical PNG overlay. Image raster 1122×1402, ratio 0.8003 (approximately 4:5), nine panels and five badges. W3 small BM marks visually appear inside panels 01–09; W2 diagonal texture visible; W5 @beyondmerit header/footer visible; W6 two footer seals visible. W1 large centre watermark and W4 hero/Reality Check marks are not verified/present. Header logo uses saved-reference appearance, not exact PNG overlay. Some tiny poster text/rows need final manual legibility check. Full G1–G19 audit was performed against visible content: G1 PASS named platform and single CONSIDER verdict; G2 PASS five numeric badges; G3 PASS category-specific cost method and ₹50,000 worked example; G4 PASS two relevant platform alternatives on same freelancer-side fixed-price fee basis; G5 PASS category 14 essentials and documented fallback; G6 PASS panel 02 uses actual platform rating snapshots with counts/platforms/dates; G7 PASS numeric or named-consequence bullets in panels 03/04/07 and BM Reality Check; G8 PASS five publishers and official/primary sources; G9 PASS subject vocabulary/no unsupported score; G10 PASS no internal QA; G11 FAIL header says INDEPENDENT REVIEW rather than exact REVIEW and some panel heading text may not match exact locked labels; G12 PASS units/denominators/periods labelled; G13 FAIL exact footer has a small added 'Not legal or tax advice' phrase and source/footer wording requires exact line-by-line comparison; G14 PASS panel 05 contains at least three measured platform metrics; G15 PASS quantified ₹900 GST consequence for stated ₹50,000 job at assumed 10% fee; G16 FAIL W1/W4 not verified; W3 all nine visible; G17 N/A not L5; G18 provisional 88/100, not eligible to claim QA pass due G11/G13/G16; G19 FAIL exact final text/locked heading/footer comparison and native-resolution OCR not completed. poster_generated=true, poster_qa_passed=false, poster_attached=true, poster_delivered=false under strict QA definition. Do not publish. Category consumed immediately after raster generation; next category 15."
+    },
     {
       "review_title": "Vellore Institute of Technology (VIT), Vellore — B.Tech Computer Science and Engineering — College Review",
       "subject": "Vellore Institute of Technology (VIT), Vellore — B.Tech Computer Science and Engineering — College Review",
@@ -316,6 +327,12 @@
   ],
   "recent_brands": [
     {
+      "brand": "Upwork",
+      "date": "2026-12-07",
+      "status": "poster_generated_attached_QA_incomplete",
+      "cooldown_until": "2026-12-21"
+    },
+    {
       "brand": "Vellore Institute of Technology (VIT)",
       "date": "2026-12-07",
       "status": "poster_generated_attached_QA_incomplete",
@@ -461,14 +478,14 @@
     }
   ],
   "last_attempt": {
-    "subject": "Infosys Limited — Employer Review for India-based Software Engineers",
-    "review_title": "Infosys Limited — Employer Review for India-based Software Engineers — Company / Employer Review",
-    "brand": "Infosys",
-    "category": 13,
-    "subtype": "employer — India-based software-engineering roles",
+    "subject": "Upwork Freelancer Platform — India-based Freelancer Review",
+    "review_title": "Upwork Freelancer Platform — India-based Freelancer Review",
+    "brand": "Upwork",
+    "category": 14,
+    "subtype": "freelance platform — global marketplace for independent professionals",
     "date": "2026-12-07",
-    "status": "poster_generated_attached_QA_incomplete_logo_watermark_and_full_audit",
-    "note": "Category 13 selected from freshly read rotation.next_category_to_select=13. Candidate: Infosys Limited as an employer for India-based software engineers. Live research opened 15+ pages across Infosys FY2025-26 Integrated Annual Report, Infosys Q2 FY27 results/fact sheet/earnings call/ESG workforce disclosures/careers portal, Glassdoor employee reviews and software-engineer salary page, Indeed Infosys employee reviews and salary estimates, Business Standard, Mint, Moneycontrol, HCLTech Indeed reviews/salary and TCS Indeed reviews/Weekday salary. Verified: Glassdoor 3.6/5 from 124,446 reviews and 69% recommend; Indeed 3.8/5 from 16,857 reviews, pay/benefits 3.1/5, work-life balance 3.7/5; Indeed software-engineer salary estimate ₹6.02L/year from 189 postings, range ₹0.97L–₹15.86L; Karnataka estimate ₹6.47L/year from 45 postings; FY26 company-reported revenue ₹1,78,650 crore (+9.6% YoY), adjusted operating margin 21%, hires 73,512; Q2 FY27 workforce 332,542, net +4,480 QoQ, IT-services LTM voluntary attrition 12.7%, utilisation excluding trainees 81.9%; FY27 graduate hiring target about 20,000, about 13,000 hired in H1; Q2 FY27 revenue ₹49,244 crore, 1.5% constant-currency YoY growth, FY27 revenue guidance 1–2% CC. Peer review snapshots from Indeed: TCS 3.9/5 (23,664 reviews), HCLTech 3.7/5 (11,378 reviews). CTC example on poster is explicitly illustrative: ₹12L CTC with 10% variable means ₹1.2L variable and ₹10.8L fixed gross before PF/tax; not Infosys policy and not a take-home estimate. Poster generated as a 1080×1350 exact 4:5 raster and visibly attached in the assistant response. Visual logo treatment was AI-rendered and resembles the approved BEYOND MERIT mark; exact repository PNG was not composited and pixel-identical logo provenance is not verified. W2/W3 marks are visually present, but W1/W4/W5/W6 were not individually audited against the final raster; W3 not crop-audited panel by panel. Full 25-fact ledger, 10 buyer-question audit, full G1–G19 gate table, panel-fit/duplicate audit and final OCR/text scan were not completed. Therefore poster_generated=YES, poster_attached=YES, poster_qa_passed=NO, poster_delivered=NO. Do not publish. Category consumed because an actual raster was generated; next category 14 — Skills, Jobs & Freelancing.",
+    "status": "poster_generated_attached_QA_incomplete_W1_W4_G11_G13_G16_G19",
+    "note": "Category 14 selected from freshly read rotation.next_category_to_select=14. Subtype: freelance platform. Candidate screen within Category 14: (1) Upwork Freelancer Platform selected; exact freelancer service-fee, Connects, India GST, local-bank payout, payment-protection, annual scale and independent review evidence located. (2) Fiverr freelance marketplace screened as a fixed-service/gig alternative; official seller earnings, payout and India seller tax terms located. (3) Freelancer.com marketplace screened as a bidding/milestone alternative; official freelancer fixed-price/hourly fee schedule located. Upwork absent from generated_subjects and 14-day recent brand cooldown; exact subject absent from 90-day recent-subject cooldown. Research opened 12+ pages across Upwork Help/pricing/legal/investor disclosures, SEC filing, G2, Trustpilot, Fiverr Help/payment terms, Freelancer.com fees. 25-fact ledger completed: freelancer service fee 0–15% per contract for new contracts (fee disclosed before offer and fixed once contract begins; old contracts formed before May 2025 remain flat 10%); Connects $0.15 each; proposal Connects required vary by job and may change with demand; boosting optional; India GST 18% applies to service fees, Connects and memberships when no valid GSTIN is supplied; valid GSTIN stops Upwork collecting this GST on those services; direct local bank payout $0.99/withdrawal; India INR is supported; new withdrawal method activates in 3 days; transfers generally arrive within 4 days after setup; hourly earnings available 10 days after billing week; fixed-price funds clear 5 days after client approval; Upwork fixed-price protection requires a funded milestone and Submit Work for Payment; hourly protection requires tracked qualifying time and excludes manual time; off-platform payment loses platform protection and may violate terms; Upwork 2025 revenue $787.8m, GSV $4.0bn, active clients 785,000 (year ended 31 Dec 2025); G2 snapshot 4.5/5 from 3,254 reviews (updated 02 Dec 2026); Trustpilot 4.2/5 from 17,394 reviews (checked 07 Dec 2026; platform-wide self-selected review snapshot); Freelancer Plus $19.99/month; Fiverr sellers receive 80% of order value (20% fee); Fiverr payout via PayPal $0, Payoneer bank transfer $1, Payoneer account $3; Freelancer.com fixed-price fee 10% or $5 minimum and hourly fee 10%; Freelancer.com employer fees differ and not included in freelancer-side comparison; Upwork minimum contract rates $3/hour and $5 fixed price. 10 buyer questions answered: who platform suits, how fee is disclosed, Connects cost, how proposals vary, India GST, GSTIN, local bank withdrawal cost, payout time, protection eligibility, scam/off-platform red flags. Calculation: illustrative ₹50,000 fixed-price job, assumed 10% service fee = ₹5,000; 18% GST on fee = ₹900; net ₹44,100 before payout, Connects, personal tax and currency effects. Fee sensitivity range 0–15% = ₹0–₹7,500 on ₹50,000 before GST. Like-for-like freelancer-side comparison on same ₹50,000 fixed-price job: Upwork variable 0–15% = ₹0–₹7,500; Fiverr 20% = ₹10,000; Freelancer.com 10% = ₹5,000 (minimum $5 does not bind for this illustrative high-value job); excludes payout/Connects/GST and platform-specific conditions. Evidence fallback: C1 G2 and Trustpilot rating snapshots with count/date; C2 Upwork FY2025 SEC/annual results and measured platform terms/withdrawal service levels; C3 ₹50,000 fixed-price worked scenario from current published fee schedules; C7 Fiverr and Freelancer.com, same freelancer-side fixed-price fee basis. Copy mapping and duplicate scan completed. Poster generated with approved saved BEYOND MERIT Logo reference directly supplied to ImageGen because exact PNG was available only as Base64 and raw local download route failed; this is an appearance-reference fallback, not a pixel-identical PNG overlay. Image raster 1122×1402, ratio 0.8003 (approximately 4:5), nine panels and five badges. W3 small BM marks visually appear inside panels 01–09; W2 diagonal texture visible; W5 @beyondmerit header/footer visible; W6 two footer seals visible. W1 large centre watermark and W4 hero/Reality Check marks are not verified/present. Header logo uses saved-reference appearance, not exact PNG overlay. Some tiny poster text/rows need final manual legibility check. Full G1–G19 audit was performed against visible content: G1 PASS named platform and single CONSIDER verdict; G2 PASS five numeric badges; G3 PASS category-specific cost method and ₹50,000 worked example; G4 PASS two relevant platform alternatives on same freelancer-side fixed-price fee basis; G5 PASS category 14 essentials and documented fallback; G6 PASS panel 02 uses actual platform rating snapshots with counts/platforms/dates; G7 PASS numeric or named-consequence bullets in panels 03/04/07 and BM Reality Check; G8 PASS five publishers and official/primary sources; G9 PASS subject vocabulary/no unsupported score; G10 PASS no internal QA; G11 FAIL header says INDEPENDENT REVIEW rather than exact REVIEW and some panel heading text may not match exact locked labels; G12 PASS units/denominators/periods labelled; G13 FAIL exact footer has a small added 'Not legal or tax advice' phrase and source/footer wording requires exact line-by-line comparison; G14 PASS panel 05 contains at least three measured platform metrics; G15 PASS quantified ₹900 GST consequence for stated ₹50,000 job at assumed 10% fee; G16 FAIL W1/W4 not verified; W3 all nine visible; G17 N/A not L5; G18 provisional 88/100, not eligible to claim QA pass due G11/G13/G16; G19 FAIL exact final text/locked heading/footer comparison and native-resolution OCR not completed. poster_generated=true, poster_qa_passed=false, poster_attached=true, poster_delivered=false under strict QA definition. Do not publish. Category consumed immediately after raster generation; next category 15.",
     "poster_generated": true,
     "poster_qa_passed": false,
     "poster_attached": true,
@@ -476,7 +493,7 @@
     "qa_complete": false,
     "delivery_complete": false,
     "rotation_advanced": true,
-    "correction_needed": "Do not publish until the exact approved logo is applied/verified and the W1–W6/W3 crop audit plus 25-fact, 10-buyer-question, G1–G19 and final text audits are complete."
+    "correction_needed": "Do not publish until W1/W4 are applied and verified, header/panel/footer labels are reconciled exactly to the locked reference, and native-resolution final text comparison is complete."
   },
   "state_note": "Canonical afternoon-job files are directly inside BM/post/ on main. Category 12 VIT Vellore B.Tech CSE poster raster generated and attached on 2026-12-07; QA incomplete because the raster is not 4:5, exact logo provenance and W1/W2/W4/W5/W6 are not verified, and full fact/question/G1–G19 audit is incomplete. Category 12 consumed; next normal category is 13 — Companies & Careers. Preserve all prior history and cooldowns.",
   "fallback_policy_version": "1.0",
@@ -766,6 +783,20 @@
       "poster_delivered": false,
       "rotation_advanced": true,
       "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE; DO NOT PUBLISH. Category 12 consumed; next category 13."
+    },
+    {
+      "date": "2026-12-07",
+      "failed_gate_or_tool": "W1/W4 final-raster verification; G11 exact header/panel label comparison; G13 exact footer comparison; G19 final native-resolution text scan.",
+      "retries_and_searches": "Read complete canonical instructions in sequential chunks, live state JSON and exact logo PNG in base64-safe mode. Attempted raw PNG download from the canonical raw GitHub URL; the route was unavailable. Supplied the approved saved BEYOND MERIT Logo reference directly to ImageGen as the expressly permitted visual fallback. Opened 12+ research pages across Upwork, SEC, G2, Trustpilot, Fiverr and Freelancer.com. Screened Upwork, Fiverr and Freelancer.com within Category 14.",
+      "fallback_level": "C1 G2 and Trustpilot review snapshots with platform/count/date; C2 Upwork FY2025 SEC results and primary platform fee/Connects/GST/payout/payment-protection records; C3 illustrative ₹50,000 fixed-price fee scenario; C7 Fiverr and Freelancer.com freelancer-side fixed-price fee comparison.",
+      "selected_subject": "Upwork Freelancer Platform — India-based Freelancer Review",
+      "remaining_limitation": "Raster generated and visibly attached. Saved-reference logo route used, not exact PNG compositing. W3 appears in all nine panels; W2/W5/W6 appear visible; W1/W4 not verified. G11/G13/G19 fail exact text validation; QA not passed; do not publish.",
+      "poster_generated": true,
+      "poster_qa_passed": false,
+      "poster_attached": true,
+      "poster_delivered": false,
+      "rotation_advanced": true,
+      "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE; DO NOT PUBLISH. Category 14 consumed; next category 15."
     }
   ],
   "generated_subjects": [
@@ -976,6 +1007,14 @@
       "date": "2026-12-07",
       "status": "poster_generated_attached_QA_incomplete_logo_watermark_and_full_audit",
       "permanent_no_repeat": true
+    },
+    {
+      "subject": "Upwork Freelancer Platform — India-based Freelancer Review",
+      "brand": "Upwork",
+      "category": 14,
+      "date": "2026-12-07",
+      "status": "poster_generated_attached_QA_incomplete_W1_W4_G11_G13_G16_G19",
+      "permanent_no_repeat": true
     }
   ],
   "job_execution_contract": {
@@ -1001,6 +1040,14 @@
     "path_scope": "BM/post only"
   },
   "recent_subtypes": [
+    {
+      "category": 14,
+      "subtype": "freelance platform — global marketplace for independent professionals",
+      "subject": "Upwork Freelancer Platform — India-based Freelancer Review",
+      "brand": "Upwork",
+      "date": "2026-12-07",
+      "status": "poster_generated_incomplete_QA"
+    },
     {
       "category": 13,
       "subtype": "employer — India-based software-engineering roles",
@@ -1107,6 +1154,20 @@
     }
   ],
   "recent_logs": [
+    {
+      "date": "2026-12-07",
+      "failed_gate_or_tool": "W1/W4 final-raster verification; G11 exact header/panel label comparison; G13 exact footer comparison; G19 final native-resolution text scan.",
+      "retries_and_searches": "Read complete canonical instructions in sequential chunks, live state JSON and approved logo asset base64-safe. Raw PNG download attempt failed; used expressly permitted saved-reference route. Opened 12+ pages across Upwork, SEC, G2, Trustpilot, Fiverr and Freelancer.com; screened three Category-14 platform subjects.",
+      "fallback_level": "C1 G2/Trustpilot rating snapshots; C2 Upwork FY2025 SEC results and primary fee, Connects, GST, payout and payment-protection records; C3 ₹50,000 fee scenario; C7 Fiverr and Freelancer.com alternatives.",
+      "selected_subject": "Upwork Freelancer Platform — India-based Freelancer Review",
+      "remaining_limitation": "Poster attached; QA incomplete. Saved-reference logo, not pixel-identical PNG overlay. W1/W4 not verified; G11/G13/G19 exact text checks incomplete. Do not publish.",
+      "poster_generated": true,
+      "poster_qa_passed": false,
+      "poster_attached": true,
+      "poster_delivered": false,
+      "rotation_advanced": true,
+      "deliverable_status": "POSTER GENERATED AND ATTACHED — QA INCOMPLETE; DO NOT PUBLISH. Category 14 consumed; next category 15."
+    },
     {
       "date": "2026-12-06",
       "failed_gate_or_tool": "Exact approved repository PNG not composited; W1/W4 final-raster visibility and full G1–G19 audit incomplete.",
