@@ -961,3 +961,20 @@ Classify each episode using the existing rules: general savings, refunds, consum
 
 This is the latest owner-approved instruction and overrides every older numbered-label, independent-counter, reserved-number, baseline-number and public episode-number storage rule in this file and any conflicting controller text. Keep all technical folder paths, filenames, prompt versions, automation IDs and unrelated logging fields unchanged.
 === END OWNER-APPROVED PUBLIC LABEL OVERRIDE ===
+
+
+=== OWNER-APPROVED MANUAL RERUN POLICY — UNLIMITED UNTIL TOPIC ACCEPTANCE (2026-12-08) ===
+This dated owner instruction overrides every older one-run-per-day, duplicate-stop and REDO-only restriction for MANUAL job runs.
+
+MANUAL RERUNS ARE UNLIMITED:
+- Whenever the owner manually asks to run the Money Saver job, execute it even if earlier manual or scheduled packages were generated on the same IST date. Never stop with ALREADY DONE TODAY for a manual request.
+- The owner may rerun repeatedly while deciding whether a topic is worth producing. No special REDO keyword, confirmation, reason or daily allowance is required.
+- If the owner rejects or dislikes a topic/package, the next manual run must start a fresh topic-selection attempt and should investigate a materially different candidate. Do not recycle or lightly reword a rejected topic unless the owner explicitly asks to revisit it.
+- Treat every delivered package as a proposal until the owner explicitly accepts/approves it. Delivery alone does not mean accepted, published or eligible for content-log insertion.
+- Preserve the existing requirement for explicit owner approval before writing a proposed content row to log.csv. Keep unapproved proposals out of the content log; record each attempt accurately in the append-only dispatcher log.
+- For dispatcher records, use MANUAL for ordinary manual requests and REDO only when the owner explicitly uses that trigger. Neither trigger is a restriction on how often a manual run can happen.
+- This exception is specifically for MANUAL runs. Scheduled automation keeps its existing schedule and must not create extra runs merely because manual reruns occurred.
+- Unlimited attempts never relax source verification, audience relevance, money value, storytelling, tenth-class clarity, safety, visual proof or package-completeness requirements. If no candidate passes, explain the blocker and allow another manual attempt later.
+
+This policy supersedes all conflicting daily-limit, one-success-per-day, duplicate-package, ALREADY DONE TODAY and REDO-required language for manual runs elsewhere in this file. Preserve historical logs and all technical paths, filenames, prompt versions and automation IDs.
+=== END OWNER-APPROVED MANUAL RERUN POLICY ===
