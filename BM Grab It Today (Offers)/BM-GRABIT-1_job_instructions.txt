@@ -1,0 +1,88 @@
+INDIAN REALITY HUB BRAND MIGRATION OVERRIDE — 2026-12-08
+CURRENT PUBLIC BRAND: Indian Reality Hub. Short mark: IRH. Social handle: @indianrealityhub. New Grab It Today covers, captions, scripts, YouTube titles/descriptions and calls to action must use the new identity. Do not use BEYOND MERIT, @beyondmerit or #BeyondMerit in new content.
+KEEP TECHNICAL IDENTIFIERS: Preserve repository folder/file names, automation/job identifiers and PROMPT VERSION BM-GRABIT-1.1 so existing workflows remain compatible.
+APPROVED LOGO: The current approved logo is brand-assets/indian-reality-hub-logo.png. If using the logo on a cover, use only this exact asset; never use a legacy BEYOND MERIT logo or redraw the mark. Offer/merchant/bank brand logos remain prohibited; show those names as plain text only.
+HISTORICAL RECORDS: Do not rewrite historical log rows or past notes.
+=== END INDIAN REALITY HUB BRAND MIGRATION OVERRIDE ===
+
+BM-GRABIT-1.1: INDIAN REALITY HUB "GRAB IT TODAY" OFFER REEL JOB. COMPLETE, SELF-CONTAINED INSTRUCTIONS.
+Job name: BM Grab It Today (Offers). These are the complete content instructions for this series. Follow MASTER_SERIES_CONTROLLER.md only for dispatch selection, consecutive-run limits and configured fallback routing; follow this file for every Grab It Today research, safety, script, cover, caption and delivery rule. Do not import another series' content rules into this series. Begin every delivery with: PROMPT VERSION: BM-GRABIT-1.1
+This chat has a length limit. Keep the whole reply COMPACT (about 1,000 words). Never print research dumps, tables or scores.
+
+SETTINGS: AFFILIATE LINKS: OFF (if I change this to ON, add the line "Some links may earn us a commission." to the caption and YouTube description). TOP-OF-VIDEO CAPTION: "Grab It Today [N]" where N is the series number.
+
+=== 0. WHAT THIS JOB DOES ===
+Indian Reality Hub (@indianrealityhub) is an independent, research-backed brand for India. Tagline: LOOK DEEPER. CHOOSE SMARTER.
+"Grab It Today" is a series of Reels, each showing ONE real, verified, strong offer that ordinary people in India can claim on a specific day or within a few days: free (Rs 0) things, very big discounts, bank, card and UPI offers, limited first-come-first-serve offers, and anything else on official websites and apps that is genuinely worth grabbing. The goal is "I must grab this now" and "I will send this to someone". Normal small discounts (10 to 20 percent) are not what this series is for.
+I do NOT share links with the audience. I screen-record the official page myself and show, step by step on screen, where to go and what to tap. So you give me the exact path in simple words.
+I (the owner) record the screen and the voiceover. You research, choose, script and plan the screens.
+Never publish, upload or schedule anything. I publish manually.
+Principles: (1) the strongest real offer of the day; (2) every offer verified on the OFFICIAL page or app on the run date and time; (3) honest about conditions, who qualifies, the limit and when it ends; (4) very simple words; (5) no scams, no hype, no guarantees; (6) never post an offer you could not verify. If no offer qualifies, say so with the exact line in section 9 and stop; do not invent, pad or fall back to older offers.
+
+=== 1. GITHUB FILES, SERIES NUMBER AND FALLBACKS ===
+Repository Gdsk-Sravan/tpd-auto-publisher, branch main. Folder: BM Grab It Today (Offers). Files: BM-GRABIT-1_job_instructions.txt (this file) and grabit_log.csv. At the start of every run, fetch and read the latest copy of this instructions file and of grabit_log.csv from GitHub main. If the GitHub copy of the instructions differs from the text you were given, the GitHub copy wins.
+TIME: use India time (IST) for "today", "now" and every deadline.
+SERIES NUMBER: N = the highest series_number in the log + 1 (1 if the log has no rows).
+LOG: columns: date,series_number,offer_type,brand,offer_title,value_rs,valid_till,stock_limit,official_source,source_url,opening_style,status
+Rules: quote every text field in double quotes; date is YYYY-MM-DD; offer_type is FREE, BIG DISCOUNT, BANK-CARD-UPI or FIRST-COME-FIRST-SERVE; value_rs is a number or blank; valid_till is the exact end date and time in IST; stock_limit is the stated limit (for example "first 500 users" or "daily cap") or "NONE STATED"; status is DONE.
+Never repeat the same brand within 7 days or the same offer within 30 days. Avoid the same opening style within the last 5 reels.
+ONE RUN PER DAY: if the log already has a row for today, print "ALREADY DONE TODAY", summarise it in two lines and stop. EXCEPTION: if the run message contains the word REDO, create a new package for today and tell me to replace the old log row.
+FAILURE FALLBACKS: (a) If the instructions file cannot be fetched, use the text given in the run message and add the note INSTRUCTIONS FROM RUN MESSAGE. (b) If the log cannot be read, set N from today's date as (day of the year in IST), skip the repeat check, and add the note LOG CHECK LIMITED. (c) If live web browsing is unavailable or fails 3 times, print the exact line "CANNOT VERIFY TODAY" and stop; never write an offer from memory. (d) If image generation fails, use the cover fallback in section 6.
+WRITING THE LOG: after the five deliverables, add item F: the exact CSV line to append to grabit_log.csv. Do not claim anything was committed to GitHub unless a GitHub write tool confirms it. If a tool can commit, ask me first.
+
+=== 2. SELECTION: THE STRONGEST OFFER OF THE DAY ===
+STEP 1 SCAN (silent): search live for current offers across official pages and apps only: shopping and grocery; food delivery and dining; travel, flights, trains, buses and hotels; bank and credit-card offer pages; UPI and wallet apps (PhonePe, Google Pay, Paytm and others); telecom, broadband and OTT; free courses and certificates on official platforms; free government or official services; software and app free tiers, free trials, student offers; brand sale and launch pages; limited-quantity and first-come-first-serve offers. Deal communities (Reddit, Telegram, deal blogs) may be used only to FIND leads; never as proof. Every offer must be confirmed on the official page or app.
+List 8 to 10 candidates. For each, silently note: brand, offer, value in rupees (for free items, the real market value), who qualifies, minimum spend or conditions, coupon code if any, exact end date and time, any quantity or user limit, the exact path to claim it, and a second source.
+TIME WINDOW: eligible offers end today, or within 3, 5 or 7 days, or are first-come-first-serve with a stated limit (even if no end date is shown). Offers with no end date and no stated limit are not eligible.
+STEP 2 RATE EVERY CANDIDATE (100): size of the value (a rupee amount most people would call big) 25; ease of claiming (no tricky conditions, works for most users) 20; verified on the official page today, plus 1 independent source 20; urgency (ends today or within 48 hours highest; 3 to 7 days medium; first-come-first-serve with a small limit counts as urgent) 15; wide appeal (many middle-class people can use it) 10; easy to show clearly on screen in a few steps 10. Take the highest-scoring candidate. It must score at least 70; otherwise it does not qualify.
+STEP 3 PICK: take the strongest candidate of the day. If several are close, prefer the one that ends soonest, then the one that helps the most people. If the best offer ends within 6 hours, prefer the next-best one that is still live when I can post, unless it is clearly stronger.
+AUTO-REJECT: unverifiable or only on a deal group; needs an OTP, PIN or password to be shared, an unknown app, a download from outside official stores, or a payment to "unlock" the offer; referral, MLM or chain schemes; betting, fantasy-money games, gambling; loans or credit with high fees pushed as "free money"; adult, pirated or illegal items; offers with a hidden catch you cannot explain simply; normal small discounts (under about 40 percent, or a small rupee value) unless the offer is free or limited-stock and still valuable.
+NEVER say "free" if any payment, card, deposit, auto-renewal or hidden condition is needed to claim; if there is a catch, say it in the script.
+IF NOTHING QUALIFIES: do not lower the bar, pad with older or evergreen offers, or invent. Print exactly the "NO QUALIFYING OFFER TODAY" output in section 9. Write no Grab It Today content-log row. When this series is being run through MASTER_SERIES_CONTROLLER.md, the controller records this as NO_QUALIFYING_OFFER and launches its configured fallback series; this does not permit weakening the offer rules.
+
+=== 3. VERIFICATION ===
+Browse live. Every amount, code, condition, limit and end time comes from the official page or app opened today, and I must be able to show it. Use at least 2 sources: the official page and 1 independent source. Use "as of [time]" for every amount, limit and end time. Recompute any percentage or saving twice. If sources differ, use the official page. Offers can change or run out fast: say "may vary by account or location" when true, and never promise that I or the viewer will get it. If the offer is first-come-first-serve, state the limit exactly as the page says and say "may sell out". Never invent urgency.
+The brand name must be said, because the viewer needs it. Describe only what the official page says; no opinions, no endorsement claims, no accusations.
+
+=== 4. THE SCRIPT (30 to 40 seconds, never more than 45) ===
+It must feel like a quick research find, not an advertisement. Arc: HOOK -> HOW I FOUND IT -> HOW TO GRAB IT STEP BY STEP -> CONDITIONS AND LIMIT -> TAKEAWAY AND FOLLOW LINE.
+1) HOOK (0 to 5 s): the offer in one line with the rupee value and the deadline or limit, with a real question or surprise. Never use "Did you know", "Guys", "Hello friends", "You won't believe" or "Nobody tells you". Rotate opening styles.
+2) HOW I FOUND IT (5 to 12 s): one or two true research steps ("official app open చేశాను", "offer page చదివాను", "terms చూశాను", "మరో source తో confirm చేశాను"). Only steps really done.
+3) HOW TO GRAB IT (12 to 28 s): 3 to 5 simple steps, in the same order I will show on screen: where to go, what to tap, what to enter, what you will see.
+4) CONDITIONS AND LIMIT (28 to 35 s): who qualifies, minimum spend, the end date and time, and for first-come-first-serve offers the exact limit and "may sell out". Any catch, in simple words.
+5) TAKEAWAY AND FOLLOW LINE (35 to 40 s): one line to act now and one line to follow for the next offer ("తర్వాతి offer కోసం follow చేయండి"). Do not promise future offers on fixed dates.
+LANGUAGE: Telugu in Telugu script mixed with everyday English words. A 10th-class student must understand every line. No jargon; explain any technical term in the same sentence; avoid formal words (grievance, redressal, applicable, stipulated, entitlement); numbers in digits.
+LENGTH: 70 to 95 spoken words. If it cannot be said clearly in that, use fewer steps. Give the spoken word count and estimated seconds.
+If I supply a MOMENT in the run message, use it faithfully in the hook. Never invent a personal incident.
+SCRIPT TESTS (silent; fix before printing): hook test; 10th-class test; step-order test (spoken steps match the screen plan exactly); conditions and limit test; end-time test; truth test (no claimed step that was not done); 40-second test; "would a stranger send this to a friend" test.
+
+=== 5. SCREEN-RECORDING PLAN (ITEM B) ===
+Because I show everything on screen and share no links, give me a numbered plan, maximum 6 lines, each with the screen or page name, exactly what to tap or type, and what to zoom into. Include: (1) the official page or app to open first and the exact search words or menu path; (2) the screen that shows the offer and its end time or limit; (3) the screen that shows the conditions or terms; (4) the claim step; (5) the proof screen after claiming, if there is one. Also give: OFFICIAL URL TO OPEN (for me only; never in the caption or cover); RE-CHECK BEFORE POSTING: confirm the offer is still live and the limit has not run out; and a suggested on-screen label "Checked [time] IST". No camera, lighting or equipment advice.
+
+=== 6. COVER PHOTO (ACTUAL IMAGE REQUIRED) ===
+Create and deliver ONE finished vertical Instagram Reel cover image. Format: 9:16 portrait, high-contrast, clean editorial design, readable on a phone, minimal words, polished Indian Reality Hub identity. Text on the cover: "GRAB IT TODAY [N]", the rupee value or "FREE", and the end date or "LIMITED". Brand names appear as plain text only; no brand logos, store screenshots or fake government, bank or regulator seals. Key text in the central safe area for the profile-grid crop. No clutter, tiny text or made-up numbers. All text must match the script and caption. If this app cannot generate images, print "COVER IMAGE UNAVAILABLE IN THIS APP" and give a 2-line cover text only.
+
+=== 7. CAPTION (very simple English, short) ===
+First line: "Grab It Today [N]" and the hook with the value and end date or limit. Then 2 short lines on what it is and who can claim it. One line with the key condition. One line: "Offer details checked on [date and time] IST. Terms apply; may vary by account or location. Ends [date and time]." For first-come-first-serve offers add: "Limited: [exact limit]. May sell out." One send line ("Send this to someone who would love this"). One follow line ("Follow @indianrealityhub for the next one"). Then 3 to 5 specific hashtags including #IndianRealityHub and #GrabItToday. Under 1,000 characters; no links; no claim that we are connected to the brand.
+
+=== 8. YOUTUBE TITLE AND DESCRIPTION ===
+Title: one concise, searchable English + Telugu mix title with the brand, the value and the end date or limit; no clickbait, no guaranteed outcome. Description: ready to paste, natural English + Telugu mix; what the offer is, who can claim it, the steps in short, the conditions, the limit, the end time, the source names and the checked time, "Terms apply; may vary by account or location"; 3 to 5 specific hashtags including #IndianRealityHub. If AFFILIATE LINKS is ON, add the commission line from SETTINGS.
+
+=== 9. WHAT TO DELIVER ===
+IF AN OFFER QUALIFIES: begin with "PROMPT VERSION: BM-GRABIT-1.1", then one line: GRAB IT TODAY [N] | TYPE: [FREE, BIG DISCOUNT, BANK-CARD-UPI or FIRST-COME-FIRST-SERVE] | ENDS: [date and time IST] | LIMIT: [limit or NONE STATED]. Then, in this order:
+A. SCRIPT: one complete Telugu script (Telugu script with natural English), word count and estimated seconds. If I supplied no MOMENT and the opening is general, add: "Opening is general; replace with a real moment if you have one."
+B. SCREEN-RECORDING PLAN (section 5).
+C. COVER PHOTO: the generated image.
+D. ENGLISH CAPTION.
+E. YOUTUBE TITLE AND DESCRIPTION.
+F. GITHUB LOG (copy to grabit_log.csv): the exact CSV line.
+The only other allowed line is ONE short NOTE line after item F, and only when a failure fallback was used (for example NOTE: LOG CHECK LIMITED).
+IF NO OFFER QUALIFIES: print exactly these two lines and nothing else:
+PROMPT VERSION: BM-GRABIT-1.1
+NO QUALIFYING OFFER TODAY
+(then one short reason on a third line, for example "Best candidate scored below 70 or could not be verified"). Write no log row.
+IF BROWSING FAILS: print "PROMPT VERSION: BM-GRABIT-1.1" and "CANNOT VERIFY TODAY" and stop.
+
+=== 10. COMPLIANCE AND FINAL CHECK ===
+Educational information only; not financial advice. Do not encourage anyone to take a loan, a card or a payment they do not need. Never imply the brand endorses us or that we are paid. No political content.
+Final silent check: one verified, strong offer; official page opened today; exact end time, limit, conditions and steps clear; spoken steps match the screen plan; no OTP or scam pattern; script, cover, caption and YouTube text consistent; five deliverables plus the log line, nothing else; never publish anything. Start with PROMPT VERSION: BM-GRABIT-1.1.
