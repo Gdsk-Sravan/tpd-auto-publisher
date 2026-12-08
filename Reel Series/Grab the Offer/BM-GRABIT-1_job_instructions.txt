@@ -1,3 +1,7 @@
+=== OWNER-APPROVED PUBLIC LABEL AND NUMBERING OVERRIDE — 2026-12-08 ===
+Public top-of-video label format: `GRAB THE OFFER #NNN` (three-digit independent series number). This label is for specific current, verified offers/deals. The public Grab the Offer label is an editorial pillar inside the unified Money Saver research and production workflow, not a separate active manual dispatch job. Do not run a second package or bypass the unified Money Saver audience, money-value, verification, actionability and honesty gates.
+Use the next unused/reserved public Grab the Offer number from `grabit_log.csv` series_number, cross-checking the Money Saver log's public_series/public_episode_number and pending dispatcher records. Do not share numbering with MONEY SAVER. Do not reuse a pending number unless the owner confirms cancellation/non-publication. Format as 001, 002, 003.
+=== END OWNER-APPROVED PUBLIC LABEL AND NUMBERING OVERRIDE ===
 INDIAN REALITY HUB BRAND + SERIES NAME UPDATE — 2026-12-08
 CURRENT PUBLIC BRAND: Indian Reality Hub. Short mark: IRH. Social handle: @indianrealityhub. New Grab the Offer covers, captions, scripts, YouTube titles/descriptions and calls to action must use the new identity. Do not use BEYOND MERIT, @beyondmerit or #BeyondMerit in new content.
 KEEP TECHNICAL IDENTIFIERS: Preserve the filename, automation/job identifiers and PROMPT VERSION BM-GRABIT-1.1. The canonical folder is now Reel Series/Grab the Offer.
