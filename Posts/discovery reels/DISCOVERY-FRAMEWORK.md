@@ -4,14 +4,14 @@ Public brand: Indian Reality Hub. Short mark: IRH. Handle: @indianrealityhub. Op
 
 # Indian Reality Hub — DISCOVERY REEL FRAMEWORK
 Version: 3.0 — Trend-led research discovery and complete Reel production
-Scope: ONLY `BM/discovery reels/`
+Scope: ONLY `Posts/discovery reels/`
 Brand: Indian Reality Hub — LOOK DEEPER. CHOOSE SMARTER.
 
 This framework is the canonical authority for Discovery Reels. Each Reel opens with a believable everyday conversational situation. When the creator has not supplied a real incident, use a clearly illustrative/composite scene; never present it as an actual autobiographical memory. The genuine research journey is the story.
 
 ## CANONICAL 22-CATEGORY ROTATION
 
-The following numbered sequence is the single category-name authority for this Discovery Reel workflow. It is aligned to the approved Indian Reality Hub 22-category registry in `BM/post/BM-FINAL-2-afternoon-job.md`; category colours are not imported into this workflow.
+The following numbered sequence is the single category-name authority for this Discovery Reel workflow. It is aligned to the approved Indian Reality Hub 22-category registry in `Posts/post/BM-FINAL-2-afternoon-job.md`; category colours are not imported into this workflow.
 
 - 01 Banking & Credit
 - 02 Insurance
@@ -240,11 +240,11 @@ If a gate fails, fix it or report the precise blocker. Never silently lower stan
 ## 11. GITHUB STATE AND HISTORY
 
 Mandatory reads before each run:
-1. `BM/discovery reels/DISCOVERY-FRAMEWORK.md`
-2. `BM/discovery reels/BM-DISCOVERY.md`
-3. `BM/discovery reels/DISCOVERY-LOG.md`
-4. `BM/discovery reels/rotate.json`
-5. `BM/discovery reels/discovery-log.csv`
+1. `Posts/discovery reels/DISCOVERY-FRAMEWORK.md`
+2. `Posts/discovery reels/BM-DISCOVERY.md`
+3. `Posts/discovery reels/DISCOVERY-LOG.md`
+4. `Posts/discovery reels/rotate.json`
+5. `Posts/discovery reels/discovery-log.csv`
 
 After selection, append one entry to the top of DISCOVERY-LOG.md and one row to discovery-log.csv. Preserve all historical entries. Record date, category, trend trigger, exact subject, discovery angle, weighted score, candidate score summary, key source URLs, story architecture, status and reason for selection. Rejected candidates are not added to the permanent topic log.
 

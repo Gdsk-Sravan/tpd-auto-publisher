@@ -19,8 +19,8 @@ The registry is data, not hard-coded program logic. New series must be added as 
 - display_name: Grab the Offer
 - enabled: true
 - priority: 1 (smaller number = higher priority)
-- instructions_path: BM Grab It Today (Offers)/BM-GRABIT-1_job_instructions.txt
-- content_log_path: BM Grab It Today (Offers)/grabit_log.csv
+- instructions_path: Reel Series/Grab the Offer/BM-GRABIT-1_job_instructions.txt
+- content_log_path: Reel Series/Grab the Offer/grabit_log.csv
 - daily_limit: one successful package per IST calendar date, unless the user explicitly says REDO
 - eligibility: at least one offer passes every mandatory rule in its own instructions, including official verification and minimum score
 - success_definition: complete package required by the series instructions, with an offer verified on the run date; a no-offer result, technical failure, or incomplete package is NOT a successful Grab the Offer run
@@ -34,8 +34,8 @@ The registry is data, not hard-coded program logic. New series must be added as 
 - display_name: Money Saving Tips
 - enabled: true
 - priority: 2
-- instructions_path: BM Money-Saver Reels (Auto Publisher)/BM-MONEYSAVER-2_job_instructions.txt
-- content_log_path: BM Money-Saver Reels (Auto Publisher)/log.csv
+- instructions_path: Reel Series/Money Saving Tips/BM-MONEYSAVER-2_job_instructions.txt
+- content_log_path: Reel Series/Money Saving Tips/log.csv
 - daily_limit: one successful package per IST calendar date, unless the user explicitly says REDO
 - eligibility: use the guaranteed-topic ladder and all mandatory gates in its own instructions
 - success_definition: the complete package required by its current instructions is delivered, including the mandatory script, visual/cover requirements or stated fallback, and log row
@@ -70,8 +70,8 @@ The controller log is the authoritative record of dispatch order and successful 
 ## 5. REQUIRED RUN PROCEDURE
 For every manual dispatch:
 
-A. Read the latest complete MASTER_SERIES_CONTROLLER.md from GitHub main.
-B. Read the complete dispatcher_log.csv from GitHub main.
+A. Read the latest complete Reel Series/MASTER_SERIES_CONTROLLER.md from GitHub main.
+B. Read the complete Reel Series/dispatcher_log.csv from GitHub main.
 C. Fetch the latest instructions and content log for each series that may be selected by the rules. Read the complete files, not excerpts.
 D. Determine the current date/time from an authoritative current-time source and convert to IST. Never use an assumed date.
 E. Apply the daily duplicate guard, REDO rule and consecutive-day calculation.
@@ -79,11 +79,11 @@ F. Select the eligible series using the priority rules. For Grab the Offer, fini
 G. Run the selected series strictly under its own latest instructions. The controller may decide which series runs and whether a fallback runs; it must not weaken the selected series' content standards.
 H. If a configured fallback is required, run it once. Clearly record why the first series was not successful.
 I. Determine the final outcome using the registry's success definition. Never mark a partial package as SUCCESS.
-J. Append exactly one dispatch row to dispatcher_log.csv after the dispatch outcome is known. Use the next dispatch number for that IST date. The dispatcher log records attempts and the final series. Do not invent a successful outcome if a write fails; report the logging failure.
+J. Append exactly one dispatch row to Reel Series/dispatcher_log.csv after the dispatch outcome is known. Use the next dispatch number for that IST date. The dispatcher log records attempts and the final series. Do not invent a successful outcome if a write fails; report the logging failure.
 K. Provide the final series package in the exact order and format required by that series. Add only a short dispatch note identifying the selection reason and any fallback. Do not dump the controller's internal research or scoring.
 
 ## 6. CONTENT LOGS AND DISPATCH LOGS
-- dispatcher_log.csv is the central, append-only source of truth for dispatch attempts, selection reasons, outcomes, and consecutive Grab-day tracking. Update it after each dispatch; never rewrite historical rows.
+- Reel Series/dispatcher_log.csv is the central, append-only source of truth for dispatch attempts, selection reasons, outcomes, and consecutive Grab-day tracking. Update it after each dispatch; never rewrite historical rows.
 - Each series' own content log remains the source of truth for its episode/offer number, topic/offer repetition, opening-style rotation and other series-specific checks.
 - Follow the selected series' own permission rules for writing its content log. If its instructions require owner approval before a GitHub write, show the exact proposed CSV row and ask before appending. Never claim it was committed unless the GitHub tool confirms it.
 - To prevent loss of history while a content-log row is awaiting approval, store the exact proposed content-log row in the dispatch log's content_log_row field and mark content_log_status as PENDING_APPROVAL. On later runs, use pending rows as supplementary duplicate/numbering evidence; do not ignore them. Once the owner approves and the content log is updated, change the corresponding dispatch row only if the controller's log policy allows an explicit status update; otherwise append a separate reconciliation event (never erase the original dispatch event).
@@ -91,8 +91,8 @@ K. Provide the final series package in the exact order and format required by th
 - If a series log cannot be fetched, follow that series' own fallback rules and record the limitation. Do not fabricate a log or overwrite an existing file with a blank template.
 
 ## 7. FAILURE, FALLBACK AND SAFETY
-- If dispatcher_log.csv cannot be fetched, parsed or reconciled, the Grab consecutive-day cap cannot be safely evaluated. Do not select Grab the Offer on an uncertain streak. If Money Saving Tips is available and has not already completed today, run it as the safe fallback and record LOG_CHECK_LIMITED; otherwise stop and ask the owner to restore/reconcile the dispatch log.
-- If dispatcher_log.csv cannot be appended after a dispatch, report the exact logging failure. Do not claim the dispatch was fully recorded. On the next run, if the streak cannot be reconstructed from reliable records, use the safe Money Saving Tips fallback until the log is repaired.
+- If Reel Series/dispatcher_log.csv cannot be fetched, parsed or reconciled, the Grab consecutive-day cap cannot be safely evaluated. Do not select Grab the Offer on an uncertain streak. If Money Saving Tips is available and has not already completed today, run it as the safe fallback and record LOG_CHECK_LIMITED; otherwise stop and ask the owner to restore/reconcile the dispatch log.
+- If Reel Series/dispatcher_log.csv cannot be appended after a dispatch, report the exact logging failure. Do not claim the dispatch was fully recorded. On the next run, if the streak cannot be reconstructed from reliable records, use the safe Money Saving Tips fallback until the log is repaired.
 - A fallback is permitted only when the registry explicitly names it. Attempt each series at most once per dispatch.
 - A content result such as NO QUALIFYING OFFER is not a technical error, but it still activates the configured fallback.
 - Never relax official verification, minimum scores, audience-value standards, safety checks, language rules, length limits, visual requirements or other series gates to force a package.
@@ -120,7 +120,7 @@ Copy and complete this entry when the owner approves a new series:
 Also define how it interacts with existing priority rules, whether it can interrupt the Grab/Money-Saver cycle, and what happens when its own daily limit is reached. Until those details are approved, keep it disabled.
 
 ## 9. DISPATCH LOG SCHEMA
-File: dispatcher_log.csv
+File: Reel Series/dispatcher_log.csv
 Columns (fixed order):
 dispatch_id,date_ist,timestamp_ist,trigger_type,requested_series,primary_candidate,attempted_series,final_series,selection_reason,outcome,package_complete,content_log_path,content_log_status,content_log_row,grab_streak_after,notes
 

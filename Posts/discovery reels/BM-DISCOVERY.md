@@ -4,16 +4,16 @@ Public brand: Indian Reality Hub. Short mark: IRH. Handle: @indianrealityhub. Op
 
 # Indian Reality Hub — DISCOVERY REEL MASTER PROMPT
 Version: 3.0 — Trend-led complete-package runner
-Scope: ONLY `BM/discovery reels/`
+Scope: ONLY `Posts/discovery reels/`
 Brand: Indian Reality Hub — LOOK DEEPER. CHOOSE SMARTER.
 
 ## MANDATORY GITHUB READS BEFORE EVERY RUN
 Fetch and read the COMPLETE current main-branch contents of:
-1. `BM/discovery reels/DISCOVERY-FRAMEWORK.md`
-2. `BM/discovery reels/BM-DISCOVERY.md`
-3. `BM/discovery reels/DISCOVERY-LOG.md`
-4. `BM/discovery reels/rotate.json`
-5. `BM/discovery reels/discovery-log.csv`
+1. `Posts/discovery reels/DISCOVERY-FRAMEWORK.md`
+2. `Posts/discovery reels/BM-DISCOVERY.md`
+3. `Posts/discovery reels/DISCOVERY-LOG.md`
+4. `Posts/discovery reels/rotate.json`
+5. `Posts/discovery reels/discovery-log.csv`
 
 Repository: `Gdsk-Sravan/tpd-auto-publisher`, branch `main`.
 Do not rely on memory, summaries, prior runs or cached copies. The framework is authoritative. If any mandatory file cannot be read, report the blocker and do not claim checks passed. Scope is ONLY Discovery Reels; do not change poster jobs or other workflows.
