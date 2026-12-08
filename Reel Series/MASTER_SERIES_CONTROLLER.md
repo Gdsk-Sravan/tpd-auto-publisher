@@ -1,13 +1,13 @@
 # MASTER SERIES CONTROLLER
-Version: IRH-MASTER-CONTROLLER-1.4
+Version: IRH-MASTER-CONTROLLER-1.5
 Repository: Gdsk-Sravan/tpd-auto-publisher
 Branch: main
 Timezone: Asia/Kolkata (IST)
 
 ## 1. PURPOSE
-This is the single entry point for MANUAL Indian Reality Hub content dispatches. There is one active daily series: MONEY_SAVER. Grab the Offer is no longer a separate dispatch series; offers are one of four content pillars inside Money Saver. The canonical instructions and content log remain in the Money Saving Tips folder.
+This is the single entry point for ALL Indian Reality Hub Money Value Reels dispatches, whether initiated manually in ChatGPT or by a scheduled ChatGPT automation. The canonical job name is INDIAN REALITY HUB — MONEY VALUE REELS (IRH MONEY VALUE REELS). There is one active daily series: MONEY_SAVER. Grab the Offer is no longer a separate dispatch series; offers are one of four content pillars inside Money Saver. The canonical instructions and content log remain in the Money Saving Tips folder.
 Do not run from memory. At every manual dispatch, fetch this controller, dispatcher_log.csv, the complete Money Saver instructions, log.csv and moments.md from GitHub main. The GitHub copy is the source of truth. Use an authoritative current-time source and IST.
-This controller governs manual requests only. Scheduled automations are separate and must not be assumed to use this controller unless their own prompt explicitly says so. This update does not itself change automation schedules or IDs.
+This controller governs both manual and scheduled ChatGPT executions. Every scheduled prompt must fetch and obey this controller and the complete canonical job instructions; it may not introduce conflicting rules.
 
 ## 2. ACTIVE SERIES REGISTRY
 ### Money Saver — the only active series
@@ -97,3 +97,11 @@ Use the exact top-of-video label from the opening frame and repeat it consistent
 Maintain independent three-digit counters. Use the new `public_series` and `public_episode_number` fields in Money Saving Tips/log.csv, the legacy Grab log only as supporting history, and pending dispatcher proposals. Never infer a historical number from row order alone. Do not reuse a number reserved by a pending dispatcher row unless the owner confirms it was cancelled/not published.
 Current baseline: restaurant service-charge package is reserved as MONEY SAVER #003 pending owner approval/publication confirmation; next Money Saver number is #004 unless owner confirms #003 was cancelled/not published. Legacy Grab log is header-only, so next Grab the Offer number is #001.
 Do not change the one-series dispatch registry, research workflow or automation identity.
+
+## 10. CANONICAL JOB NAME AND SHARED MANUAL/SCHEDULED RULES
+- Canonical job name: INDIAN REALITY HUB — MONEY VALUE REELS (short: IRH MONEY VALUE REELS).
+- This controller and the complete current Money Saver instructions are the single source of truth for BOTH manual ChatGPT runs and scheduled ChatGPT automation runs.
+- Every execution mode must fetch and read this complete controller, dispatcher_log.csv, complete Money Saver instructions, log.csv and moments.md from GitHub main before work. Apply identical IST duplicate/REDO checks, four-pillar research, relevance/value scoring, verification, candidate stopping rule, scripts, language allocation, public labels/counters, safety, package completeness, owner log approval and final audit.
+- Scheduled automation prompts are launchers only. They must not add competing content rules, separate fallback ladders, alternate research quotas or override the canonical GitHub instructions. If any prompt conflicts, this controller and latest dated owner-approved instructions win.
+- Manual and scheduled runs share one daily duplicate check. No duplicate package on the same IST date unless the owner explicitly requests REDO.
+- Preserve the technical folder/file names and legacy identifiers for compatibility. The human-facing job name is IRH MONEY VALUE REELS; the viewer-facing episode labels remain MONEY SAVER #NNN and GRAB THE OFFER #NNN.
