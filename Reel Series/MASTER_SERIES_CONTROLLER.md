@@ -116,3 +116,14 @@ SAME RULES FOR MANUAL AND SCHEDULED CHATGPT RUNS:
 - Both execution paths must use identical topic-selection gates, research/verification standards, audience relevance, money-value criteria, four pillars, language/script standard, tenth-class comprehension test, visuals, captions, YouTube deliverables, public series labels and independent numbering, safety rules, output order and approval/logging requirements.
 - The only differences allowed are operational trigger/schedule mechanics. Do not create different editorial standards or separate fallback rules for manual versus scheduled execution.
 - If a run cannot fetch or fully read the canonical files, stop and report the exact blocker; do not proceed from memory or a partial copy.
+
+## OWNER-APPROVED PUBLIC LABEL OVERRIDE — NO EPISODE NUMBERS (2026-12-08)
+The only public-facing series labels are:
+- MONEY SAVING TIPS
+- GRAB THE OFFER
+
+Use the selected plain label exactly as written. Never append an episode number, sequence number, hashtag-number or counter. Do not maintain, increment, reserve, infer, check or announce public episode counters. Do not store public episode numbers in logs, dispatcher proposals, captions, cover text, scripts, filenames or other state. If an existing content-log schema has a public_episode_number column, leave it blank for all new rows; preserve historical rows unchanged. The public_series field may store only MONEY_SAVING_TIPS or GRAB_THE_OFFER.
+
+Classification remains unchanged: general savings/refunds/consumer rights/fee avoidance/benefits use MONEY SAVING TIPS; a specific live offer/deal whose redemption is the central viewer action uses GRAB THE OFFER. Both are part of one unified workflow.
+
+This dated owner-approved override supersedes every older numbered-label, independent-counter, reserved-number, baseline-number and public episode-number storage instruction in this controller and the canonical Money Saver instructions. Preserve technical paths, filenames, automation IDs and all unrelated workflow/logging rules.
