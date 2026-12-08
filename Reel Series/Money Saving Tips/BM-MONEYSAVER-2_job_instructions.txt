@@ -947,3 +947,17 @@ If the answer to the final question is no, do not polish the same dull script en
 PRIORITY AND COMPATIBILITY
 This is the latest owner-approved creative direction. It supersedes older wording anywhere in this file that requires every episode to be framed primarily as a hidden-fact reveal, a generic awareness explainer, a routine rule-first explanation or a checklist-style information delivery. It does NOT remove the Money Saver viewer promise, four content pillars, value-first topic selection, research standards, evidence scoring, official verification, audience relevance gate, exact action/eligibility requirements, honest limitations, Telugu-English 10th-class clarity standard, duration rule, five approval gates, current brand, public series labels/counters, log schema, owner approval for content-log writes or manual publishing rule. All technical paths, filenames, prompt version identifiers and automation IDs remain unchanged.
 === END OWNER-APPROVED CREATIVE GENRE OVERRIDE ===
+
+=== OWNER-APPROVED PUBLIC LABEL OVERRIDE — NO EPISODE NUMBERS (2026-12-08) ===
+PUBLIC DISPLAY MUST BE ONLY ONE OF THESE PLAIN SERIES LABELS:
+- MONEY SAVING TIPS
+- GRAB THE OFFER
+
+Do not append an episode number, sequence number, hashtag-number, counter or other numeric identifier to either public label. Examples: use "MONEY SAVING TIPS" and "GRAB THE OFFER"; never "MONEY SAVER #004", "MONEY SAVING TIPS #004" or "GRAB THE OFFER #001".
+
+Do not create, maintain, increment, reserve, infer, check or announce public episode counters for either label. Do not store public episode numbers in new content-log rows, dispatcher proposals, moments files, captions, cover text, scripts, filenames or any other state. If the existing log schema contains a public_episode_number column, leave it blank for all new rows; do not change historical rows or rewrite past records. The public_series field may identify only the applicable plain label/category (MONEY_SAVING_TIPS or GRAB_THE_OFFER) without a number.
+
+Classify each episode using the existing rules: general savings, refunds, consumer rights, avoiding unnecessary costs and benefits use MONEY SAVING TIPS; a specific currently available offer/deal whose redemption is the central viewer action uses GRAB THE OFFER. Both remain within the same unified Money Saver workflow and research process.
+
+This is the latest owner-approved instruction and overrides every older numbered-label, independent-counter, reserved-number, baseline-number and public episode-number storage rule in this file and any conflicting controller text. Keep all technical folder paths, filenames, prompt versions, automation IDs and unrelated logging fields unchanged.
+=== END OWNER-APPROVED PUBLIC LABEL OVERRIDE ===
