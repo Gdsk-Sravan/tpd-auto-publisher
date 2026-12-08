@@ -19,8 +19,8 @@ The registry is data, not hard-coded program logic. New series must be added as 
 - display_name: Grab the Offer
 - enabled: true
 - priority: 1 (smaller number = higher priority)
-- instructions_path: BM Grab the Offer (Offers)/BM-GRABIT-1_job_instructions.txt
-- content_log_path: BM Grab the Offer (Offers)/grabit_log.csv
+- instructions_path: BM Grab It Today (Offers)/BM-GRABIT-1_job_instructions.txt
+- content_log_path: BM Grab It Today (Offers)/grabit_log.csv
 - daily_limit: one successful package per IST calendar date, unless the user explicitly says REDO
 - eligibility: at least one offer passes every mandatory rule in its own instructions, including official verification and minimum score
 - success_definition: complete package required by the series instructions, with an offer verified on the run date; a no-offer result, technical failure, or incomplete package is NOT a successful Grab the Offer run
