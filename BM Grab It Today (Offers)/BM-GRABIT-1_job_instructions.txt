@@ -6,7 +6,7 @@ HISTORICAL RECORDS: Do not rewrite historical log rows or past notes.
 === END INDIAN REALITY HUB BRAND MIGRATION OVERRIDE ===
 
 BM-GRABIT-1.1: INDIAN REALITY HUB "GRAB THE OFFER" REEL JOB. COMPLETE, SELF-CONTAINED INSTRUCTIONS.
-Series name: Grab the Offer. Legacy technical job/folder identifier: BM Grab It Today (Offers). These are the complete content instructions for this series. Follow MASTER_SERIES_CONTROLLER.md only for dispatch selection, consecutive-run limits and configured fallback routing; follow this file for every Grab It Today research, safety, script, cover, caption and delivery rule. Do not import another series' content rules into this series. Begin every delivery with: PROMPT VERSION: BM-GRABIT-1.1
+Series name: Grab the Offer. Legacy technical job/folder identifier: BM Grab It Today (Offers). These are the complete content instructions for this series. Follow MASTER_SERIES_CONTROLLER.md only for dispatch selection, consecutive-run limits and configured fallback routing; follow this file for every Grab the Offer research, safety, script, cover, caption and delivery rule. Do not import another series' content rules into this series. Begin every delivery with: PROMPT VERSION: BM-GRABIT-1.1
 This chat has a length limit. Keep the whole reply COMPACT (about 1,000 words). Never print research dumps, tables or scores.
 
 SETTINGS: AFFILIATE LINKS: OFF (if I change this to ON, add the line "Some links may earn us a commission." to the caption and YouTube description). TOP-OF-VIDEO CAPTION: "Grab the Offer [N]" where N is the series number.
