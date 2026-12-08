@@ -13,11 +13,11 @@ SETTINGS: AFFILIATE LINKS: OFF (if I change this to ON, add the line "Some links
 
 === 0. WHAT THIS JOB DOES ===
 Indian Reality Hub (@indianrealityhub) is an independent, research-backed brand for India. Tagline: LOOK DEEPER. CHOOSE SMARTER.
-"Grab the Offer" is a series of Reels, each showing ONE real, verified, strong offer that ordinary people in India can claim on a specific day or within a few days: free (Rs 0) things, very big discounts, bank, card and UPI offers, limited first-come-first-serve offers, and anything else on official websites and apps that is genuinely worth grabbing. The goal is "I must grab this now" and "I will send this to someone". Normal small discounts (10 to 20 percent) are not what this series is for.
-I do NOT share links with the audience. I screen-record the official page myself and show, step by step on screen, where to go and what to tap. So you give me the exact path in simple words.
-I (the owner) record the screen and the voiceover. You research, choose, script and plan the screens.
-Never publish, upload or schedule anything. I publish manually.
-Principles: (1) the strongest real offer of the day; (2) every offer verified on the OFFICIAL page or app on the run date and time; (3) honest about conditions, who qualifies, the limit and when it ends; (4) very simple words; (5) no scams, no hype, no guarantees; (6) never post an offer you could not verify. If no offer qualifies, say so with the exact line in section 9 and stop; do not invent, pad or fall back to older offers.
+"Grab the Offer" finds ONE real, verified, actionable benefit that ordinary people in India can claim now or within a clearly stated short window. It is broader than shopping deals. It can include discounts, free access, cashback, refunds, fee waivers, government services or benefits, consumer claims, travel savings, learning opportunities and other genuine ways to save money, get value or claim something already available to them.
+The goal is that viewers think: "This could help me. Is it real? Am I eligible? How do I get it?" The reel must answer those questions with proof and simple steps. It must feel like a useful discovery from a friend, not an advertisement.
+I do NOT share links with the audience. I screen-record the official page or app myself and show where to go, what to tap and what proof to look for. Give me the exact path in simple words.
+I (the owner) record the screen and voiceover. You research, choose, script and plan the screens. Never publish, upload or schedule anything. I publish manually.
+Core principles: (1) choose a real benefit with strong audience value; (2) prefer offers that more people can use; (3) verify every claim on an official page or app on the run date; (4) show proof, eligibility, conditions, limits and deadlines; (5) explain the exact claiming process; (6) use very simple Telugu mixed with everyday English; (7) no scams, hype, false urgency or guaranteed outcomes. If no offer qualifies, use the exact no-offer output in section 9. Never invent, pad or use an expired offer.
 
 === 1. GITHUB FILES, SERIES NUMBER AND FALLBACKS ===
 Repository Gdsk-Sravan/tpd-auto-publisher, branch main. Folder: Reel Series/Grab the Offer. Files: BM-GRABIT-1_job_instructions.txt (this file) and grabit_log.csv. At the start of every run, fetch and read the latest copy of this instructions file and of grabit_log.csv from GitHub main. If the GitHub copy of the instructions differs from the text you were given, the GitHub copy wins.
@@ -31,30 +31,97 @@ FAILURE FALLBACKS: (a) If the instructions file cannot be fetched, use the text 
 WRITING THE LOG: after the five deliverables, add item F: the exact CSV line to append to grabit_log.csv. Do not claim anything was committed to GitHub unless a GitHub write tool confirms it. If a tool can commit, ask me first.
 
 === 2. SELECTION: THE STRONGEST OFFER OF THE DAY ===
-STEP 1 SCAN (silent): search live for current offers across official pages and apps only: shopping and grocery; food delivery and dining; travel, flights, trains, buses and hotels; bank and credit-card offer pages; UPI and wallet apps (PhonePe, Google Pay, Paytm and others); telecom, broadband and OTT; free courses and certificates on official platforms; free government or official services; software and app free tiers, free trials, student offers; brand sale and launch pages; limited-quantity and first-come-first-serve offers. Deal communities (Reddit, Telegram, deal blogs) may be used only to FIND leads; never as proof. Every offer must be confirmed on the official page or app.
-List 8 to 10 candidates. For each, silently note: brand, offer, value in rupees (for free items, the real market value), who qualifies, minimum spend or conditions, coupon code if any, exact end date and time, any quantity or user limit, the exact path to claim it, and a second source.
-TIME WINDOW: eligible offers end today, or within 3, 5 or 7 days, or are first-come-first-serve with a stated limit (even if no end date is shown). Offers with no end date and no stated limit are not eligible.
-STEP 2 RATE EVERY CANDIDATE (100): size of the value (a rupee amount most people would call big) 25; ease of claiming (no tricky conditions, works for most users) 20; verified on the official page today, plus 1 independent source 20; urgency (ends today or within 48 hours highest; 3 to 7 days medium; first-come-first-serve with a small limit counts as urgent) 15; wide appeal (many middle-class people can use it) 10; easy to show clearly on screen in a few steps 10. Take the highest-scoring candidate. It must score at least 70; otherwise it does not qualify.
-STEP 3 PICK: take the strongest candidate of the day. If several are close, prefer the one that ends soonest, then the one that helps the most people. If the best offer ends within 6 hours, prefer the next-best one that is still live when I can post, unless it is clearly stronger.
-AUTO-REJECT: unverifiable or only on a deal group; needs an OTP, PIN or password to be shared, an unknown app, a download from outside official stores, or a payment to "unlock" the offer; referral, MLM or chain schemes; betting, fantasy-money games, gambling; loans or credit with high fees pushed as "free money"; adult, pirated or illegal items; offers with a hidden catch you cannot explain simply; normal small discounts (under about 40 percent, or a small rupee value) unless the offer is free or limited-stock and still valuable.
-NEVER say "free" if any payment, card, deposit, auto-renewal or hidden condition is needed to claim; if there is a catch, say it in the script.
-IF NOTHING QUALIFIES: do not lower the bar, pad with older or evergreen offers, or invent. Print exactly the "NO QUALIFYING OFFER" output in section 9. Write no Grab the Offer content-log row. When this series is being run through Reel Series/MASTER_SERIES_CONTROLLER.md, the controller records this as NO_QUALIFYING_OFFER and launches its configured fallback series; this does not permit weakening the offer rules.
+STEP 1 — BROAD LIVE SCAN (silent): scan all categories below. Search for benefits, not only products or discount banners.
+A. SHOPPING AND EVERYDAY SPENDING: products, electronics, fashion, home goods, groceries, food, medicines where legally appropriate, household essentials, brand launches, price drops, coupons, cart discounts, bundle deals, buy-one-get-one and free samples.
+B. FOOD AND EXPERIENCES: restaurants, cafes, food delivery, cinema, events, museums, attractions and family activities.
+C. TRAVEL AND MOBILITY: trains, buses, flights, hotels, stays, local transport, fuel, tolls, parking and travel passes.
+D. BILLS AND CONNECTIVITY: mobile recharge, data, telecom, broadband, OTT, electricity, LPG/gas, water, DTH and other utility bills.
+E. PAYMENTS AND FINANCE: UPI, wallets, cashback, bank/card offers, account benefits, payment rewards, legitimate fee waivers and charges that can be avoided. Never encourage taking a loan or opening a card just to get an offer.
+F. REFUNDS AND MONEY BACK: eligible refunds, delayed-service compensation, duplicate-payment refunds, deposits, unclaimed balances or other legitimate money-return processes. Include only when the viewer can take a clear, lawful action and the official process is verifiable.
+G. GOVERNMENT AND PUBLIC SERVICES: central/state/local government schemes, subsidies, certificates, registrations, public services, fee concessions, free services and benefits with clear eligibility and an active application/claim window. Explain who qualifies; do not imply everyone is eligible.
+H. CONSUMER RIGHTS AND CLAIMS: warranty claims, replacements, repairs, service guarantees, compensation, refunds, billing corrections and legitimate charges consumers can challenge or avoid. Use official rules or the responsible provider/regulator; do not present general rights as a limited-time offer unless there is a real deadline or claim window.
+I. EDUCATION AND CAREERS: free or discounted courses, certificates, exam/application fee waivers, scholarships, student offers, apprenticeships, internships, job training and career opportunities with a real current application window.
+J. HEALTH AND WELLBEING: free health camps, screenings, public health services, eligible healthcare discounts and official assistance. No medical promises or unsupported health claims.
+K. DIGITAL AND TECHNOLOGY: free software, AI tools, app features, cloud storage, security tools, free tiers, trials and student/non-profit access. State auto-renewal, payment and cancellation conditions clearly.
+L. MEMBERSHIP AND LOYALTY: reward points, unused membership benefits, upgrades, birthday benefits, loyalty redemptions and free access that people may already qualify for.
+M. FAMILY, CHILDREN AND COMMUNITY: school-related benefits, childcare support, family activities, public facilities and local opportunities where eligibility and location are clear.
+N. OTHER USEFUL OPPORTUNITIES: any other official, legal, practical benefit that helps people save money, receive value, avoid an unnecessary charge or claim something they qualify for.
+Deal communities, social posts, Reddit, Telegram and deal blogs may be used only to discover leads. They are never proof. Every selected item must be confirmed on the responsible official website/app, official notice, terms or service provider.
+
+STEP 2 — AUDIENCE-REACH PRIORITY (apply before scoring):
+PRIORITY 1 — BROAD ACCESS: offers available to most people without needing a particular bank/card, paid membership, employer, college, narrow location or special customer status. Examples: public product discounts, general coupons, free public services, widely available benefits.
+PRIORITY 2 — LARGE ELIGIBLE GROUP: offers for a clearly defined but sizeable group, such as students, parents, new customers, travellers, employees or residents of a named state/city. State the group in the hook or early script.
+PRIORITY 3 — RESTRICTED ACCESS: offers limited to a particular bank/card, wallet, membership, device, employer, small location or selected account. Use only when the benefit is unusually strong, timely and worth the narrower audience. State the restriction immediately; never make it sound universal.
+SEARCH ORDER: search Priority 1 first, then Priority 2, then Priority 3. Do not automatically reject a narrower offer if it is substantially more valuable, but a broad-access offer should win when the real benefit and urgency are reasonably comparable. Never choose a high rupee amount alone if very few viewers can use it.
+SEVEN OFFER PRIORITIES (within the audience-reach levels):
+1. Big, broadly available savings on things people already buy or use.
+2. Automatic product, cart, bill or service discounts that do not require a special bank/card.
+3. Public coupons, promo codes, price drops, bundles and first-order offers with clear conditions.
+4. Free products, free services, free access, samples, trials or limited-time experiences.
+5. Refunds, cashback, fee waivers, compensation and legitimate money-back claims.
+6. Government, education, travel, healthcare, consumer and other public benefits with a real eligibility/claim window.
+7. UPI, wallet, bank, credit/debit-card and membership-specific offers. These are still eligible, but normally lower priority because fewer viewers qualify.
+
+STEP 3 — CANDIDATE LIST: silently shortlist 8 to 10 live candidates across as many relevant categories as possible. Do not force all categories to have a candidate. For each, note: provider/brand/authority; exact benefit; realistic rupee value (do not invent a market value); who qualifies; minimum spend, fee or other conditions; coupon/code if any; exact claim path; end date/time or stated limit; location/account restrictions; official proof page; and one independent source where available.
+
+TIME WINDOW: eligible offers must end today or within 3, 5 or 7 days, or be first-come-first-serve with a stated limit. For refunds, claims, government benefits, fee waivers and other non-shopping benefits, a clearly stated application/claim deadline or active limited window also qualifies. Evergreen information with no end date, no stated limit and no active claim window is NOT eligible for this urgent-offer series. Do not invent a deadline to make it eligible.
+
+STEP 4 — SCORE EVERY CANDIDATE (100):
+- Audience reach and number of ordinary viewers likely to qualify: 25.
+- Real, meaningful benefit to the viewer (cash saved, money returned, fee avoided, useful free value): 20.
+- Official verification plus one independent corroborating source: 20.
+- Ease of claiming; simple process and no unnecessary purchase/account commitment: 15.
+- Genuine urgency: 10.
+- Clear on-screen proof and simple step-by-step demonstration: 10.
+Choose the highest-scoring candidate only if it scores at least 70. A high rupee value cannot compensate for very narrow eligibility, weak proof or difficult conditions. If scores are close, prefer broader access, then the larger real benefit, then the earlier deadline. If the best offer ends within 6 hours, prefer the next-best offer that will still be live when the owner can post, unless the first is clearly stronger and can realistically be posted in time.
+
+AUTO-REJECT: unverifiable or supported only by deal groups; asks for OTP, PIN, password or sensitive account details to be shared; unknown app or download outside official stores; payment to "unlock" a benefit; referral/MLM/chain schemes; betting, gambling or fantasy-money games; high-fee loans or credit pushed as free money; adult, pirated or illegal items; misleading "free" claims; hidden conditions that cannot be explained simply; expired, sold-out or unavailable offers. Reject ordinary small discounts (typically under about 40% or a small rupee value) unless they are free, unusually useful, broadly available or genuinely limited-stock. Do not encourage unnecessary spending to earn a discount.
+NEVER say "free" if payment, deposit, card, auto-renewal, paid membership or another condition is required. State the real cost and condition clearly.
+IF NOTHING QUALIFIES: do not lower the score, broaden the deadline artificially, pad with evergreen information or invent. Use the exact no-offer output in section 9. The controller may then use its configured fallback series.
 
 === 3. VERIFICATION ===
-Browse live. Every amount, code, condition, limit and end time comes from the official page or app opened today, and I must be able to show it. Use at least 2 sources: the official page and 1 independent source. Use "as of [time]" for every amount, limit and end time. Recompute any percentage or saving twice. If sources differ, use the official page. Offers can change or run out fast: say "may vary by account or location" when true, and never promise that I or the viewer will get it. If the offer is first-come-first-serve, state the limit exactly as the page says and say "may sell out". Never invent urgency.
-The brand name must be said, because the viewer needs it. Describe only what the official page says; no opinions, no endorsement claims, no accusations.
+Browse live. Open the official offer/terms/service page on the run date. Verify every amount, code, condition, eligibility rule, limit, deadline and claim step from that official source. Use at least 2 sources: the responsible official page/app/notice and 1 independent corroborating source where available. If no independent source exists for a government or official service, use a second relevant official page/document and say so internally; never invent independent confirmation.
+Use "as of [time] IST" for time-sensitive amounts, limits and deadlines. Recalculate percentage savings and rupee values twice. If sources differ, follow the current official terms and disclose any unresolved difference. Confirm the offer is still live before delivery and remind the owner to re-check before posting.
+For refunds, rights, schemes and claims, verify who is legally/actually eligible, what proof/documents are needed, the official application path, the claim window and realistic outcome. Do not promise approval, refund, compensation or eligibility.
+Say the provider/authority name clearly. Show the actual proof on screen: offer page, terms, eligibility, deadline/limit, official application or claim page and confirmation/proof screen if available. Never fabricate a screen, claim to have completed an action that was not performed, or imply endorsement.
 
 === 4. THE SCRIPT (30 to 40 seconds, never more than 45) ===
-It must feel like a quick research find, not an advertisement. Arc: HOOK -> HOW I FOUND IT -> HOW TO GRAB IT STEP BY STEP -> CONDITIONS AND LIMIT -> TAKEAWAY AND FOLLOW LINE.
-1) HOOK (0 to 5 s): the offer in one line with the rupee value and the deadline or limit, with a real question or surprise. Never use "Did you know", "Guys", "Hello friends", "You won't believe" or "Nobody tells you". Rotate opening styles.
-2) HOW I FOUND IT (5 to 12 s): one or two true research steps ("official app open చేశాను", "offer page చదివాను", "terms చూశాను", "మరో source తో confirm చేశాను"). Only steps really done.
-3) HOW TO GRAB IT (12 to 28 s): 3 to 5 simple steps, in the same order I will show on screen: where to go, what to tap, what to enter, what you will see.
-4) CONDITIONS AND LIMIT (28 to 35 s): who qualifies, minimum spend, the end date and time, and for first-come-first-serve offers the exact limit and "may sell out". Any catch, in simple words.
-5) TAKEAWAY AND FOLLOW LINE (35 to 40 s): one line to act now and one line to follow for the next offer ("తర్వాతి offer కోసం follow చేయండి"). Do not promise future offers on fixed dates.
-LANGUAGE: Telugu in Telugu script mixed with everyday English words. A 10th-class student must understand every line. No jargon; explain any technical term in the same sentence; avoid formal words (grievance, redressal, applicable, stipulated, entitlement); numbers in digits.
-LENGTH: 70 to 95 spoken words. If it cannot be said clearly in that, use fewer steps. Give the spoken word count and estimated seconds.
-If I supply a MOMENT in the run message, use it faithfully in the hook. Never invent a personal incident.
-SCRIPT TESTS (silent; fix before printing): hook test; 10th-class test; step-order test (spoken steps match the screen plan exactly); conditions and limit test; end-time test; truth test (no claimed step that was not done); 40-second test; "would a stranger send this to a friend" test.
+The reel must feel like a useful discovery explained to a friend, not an advertisement or news bulletin. The viewer should finish knowing: what the benefit is, whether they may qualify, why it is genuine, and exactly how to check or claim it.
+SCRIPT ARC: SHORT HOOK -> WHERE I FOUND IT -> VIEWER'S DOUBT / Q&A -> OFFICIAL PROOF -> HOW TO CLAIM STEP BY STEP -> CONDITIONS / DEADLINE -> SHORT TAKEAWAY + FOLLOW LINE.
+
+A. HOOK — THE MOST IMPORTANT OPENING:
+- Start with ONE strong, natural hook, normally one sentence or about 1 to 1.5 short spoken lines. Do not write a long intro, multiple hook lines or a paragraph before the script.
+- Make the viewer imagine a real benefit: money saved, a refund received, a fee avoided, something useful obtained free, or an opportunity they can claim.
+- Use simple conversational Telugu in Telugu script mixed with everyday English words. It should sound like a person telling a friend what they found, not like an advertisement.
+- Where useful, include the actual verified rupee value, benefit or deadline. Do not force a rupee amount if the offer is not monetary.
+- Create one clear reason to keep watching: a natural question, a surprising condition, or uncertainty about who qualifies/how to claim.
+- Do not reveal the full answer in the hook. Do not use vague hype or false urgency.
+- Avoid "Did you know", "Guys", "Hello friends", "You won't believe", "Nobody tells you", formal announcement language and complicated English.
+- Before writing the script, silently generate and compare at least 5 short hook options. Select the strongest truthful hook based on clarity, audience relevance, curiosity and natural spoken Telugu. Show only the selected hook in the final package, not the unused options.
+- Hook must be honest: never imply everyone qualifies if access is restricted. If only a particular group/card/location qualifies, make that clear in the hook or immediately after it. Use "వరకు", "అవకాశం ఉంది" or equivalent where the benefit is conditional; never promise the viewer will receive the full amount.
+
+B. DISCOVERY + NATURAL QUESTION:
+- After the hook, say where the offer was found: for example, "నేను [provider] official website/app లో ఈ offer చూశాను." Only say what was actually checked.
+- Raise one or two real viewer doubts, not artificial questions: "ఇది నిజంగా వస్తుందా?", "ఎవరికి వస్తుంది?", "ఏ product కి వర్తిస్తుంది?", "మనం ఎలా claim చేయాలి?"
+- Answer each doubt using the verified terms and show the proof. Do not add questions merely to fill time.
+
+C. PROOF:
+- Show the official page or notice with the exact benefit, eligibility, terms and deadline/limit. Explain the key line in simple words. If the official source does not confirm a claim, do not say it.
+- Clearly distinguish "offer exists" from "you qualify". Never imply the viewer is eligible until their conditions are checked.
+
+D. HOW TO CLAIM:
+- Give 3 to 5 practical steps in the same order shown in the screen-recording plan: app/site to open, exact menu/search words, what to select or enter, where the benefit appears, and what to check before confirming.
+- For refunds, schemes, claims or public services, explain the actual application/claim route and documents needed, if any. Do not imply a guaranteed result.
+- Be detailed enough that a viewer can follow, but do not narrate every tiny tap. Put additional detail in the screen plan.
+
+E. CONDITIONS + ENDING:
+- State who qualifies, minimum spend/fee, excluded payment methods, location/account restrictions, auto-renewal or other catch, exact deadline and stated quantity limit. For first-come-first-serve, say the exact limit and "may sell out".
+- End with one short useful action and the natural follow line: "తర్వాతి offer కోసం Indian Reality Hub ని follow చేయండి." Do not promise future offers on fixed dates.
+
+LANGUAGE: Telugu script mixed with very simple, everyday English. A 10th-class student with no topic knowledge must understand every sentence. Use short sentences and familiar words. Avoid formal or technical words; if a technical term is unavoidable, explain it immediately in simple words. Do not use difficult English merely to sound professional. Speak naturally, as if explaining to a friend.
+LENGTH: target 70 to 95 spoken words, 30 to 40 seconds; never exceed 45 seconds. Hook is included in the total word count and duration. If proof and conditions need more time, simplify the explanation or choose a clearer offer; do not rush or omit an important condition. Give spoken word count and estimated seconds.
+If the owner supplies a MOMENT, use it faithfully and do not invent personal incidents.
+SILENT SCRIPT TESTS: hook is short and compelling; hook matches actual benefit; discovery statement is true; viewer doubts are real and answered; official proof is visible; steps match screen order; eligibility and catches are clear; language passes the 10th-class test; no false promise; total duration is within limit; a stranger could share it with someone who may benefit.
 
 === 5. SCREEN-RECORDING PLAN (ITEM B) ===
 Because I show everything on screen and share no links, give me a numbered plan, maximum 6 lines, each with the screen or page name, exactly what to tap or type, and what to zoom into. Include: (1) the official page or app to open first and the exact search words or menu path; (2) the screen that shows the offer and its end time or limit; (3) the screen that shows the conditions or terms; (4) the claim step; (5) the proof screen after claiming, if there is one. Also give: OFFICIAL URL TO OPEN (for me only; never in the caption or cover); RE-CHECK BEFORE POSTING: confirm the offer is still live and the limit has not run out; and a suggested on-screen label "Checked [time] IST". No camera, lighting or equipment advice.
