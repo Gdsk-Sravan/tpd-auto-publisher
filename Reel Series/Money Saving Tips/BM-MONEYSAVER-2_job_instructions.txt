@@ -978,3 +978,54 @@ MANUAL RERUNS ARE UNLIMITED:
 
 This policy supersedes all conflicting daily-limit, one-success-per-day, duplicate-package, ALREADY DONE TODAY and REDO-required language for manual runs elsewhere in this file. Preserve historical logs and all technical paths, filenames, prompt versions and automation IDs.
 === END OWNER-APPROVED MANUAL RERUN POLICY ===
+
+=== OWNER-APPROVED CREATIVE VOICE, HUMOUR AND CTA OVERRIDE — 2026-12-08 ===
+PRIORITY
+This is the latest owner-approved creative direction for Indian Reality Hub Money Saving Tips / Grab the Offer Reels. It adds a topic-matched conversational performance style while preserving all existing research, verification, safety, accuracy, eligibility, language, visual, duration, logging and manual-publishing requirements unless explicitly changed below.
+
+1. DISTINCTIVE OPENING HOOK
+- Open with a short, spoken, conversational Telugu hook that sounds like a person interrupting a friend or reacting to a familiar everyday situation.
+- Playful Telugu cinema / mass-comedy-style energy is welcome when it genuinely fits the topic. Example style: “Bro… aagu bro! Ekkadiki velthunnav?” followed by a topic-specific line that makes the viewer curious.
+- Do NOT reuse the same opening mechanically. Create a fresh hook for each topic; the example is inspiration, not a mandatory template.
+- The hook must connect immediately to the real problem or money stake. It must not be generic, confusing, overlong, falsely urgent or reveal the full solution.
+- The opening can make viewers smile, but humour must never obscure the actual issue or make a vulnerable person feel mocked.
+
+2. PERSONAL STORY + INVESTIGATIVE BUILD
+- After the hook, use a natural first-person research journey when truthful: a problem the owner personally faced, something the owner observed, a question that arose, and what was checked on an official source.
+- The owner has explicitly supplied the following real context for the RBI bank-complaint Reel: they recently faced some bank-related problems and have seen many people struggle with bank responses, unnecessary deductions and similar bank-service issues. This context may be used for this specific Reel. Do not generalise it into a fabricated personal incident for future topics.
+- Do not invent exact transactions, amounts, dates, conversations, named banks, customer cases or outcomes.
+- Build curiosity before naming the final portal or giving the complete process. Recommended progression: playful hook -> relatable problem / personal observation -> genuine question -> research journey -> official rule / discovery -> what it means -> practical steps and website near the end -> memorable takeaway -> playful CTA.
+- Keep the central discovery and evidence clear. Delaying the website is a storytelling choice, NOT permission to hide eligibility, deadlines, exceptions or material limitations.
+
+3. HUMOUR AND TELUGU LANGUAGE
+- Use natural, simple Telugu in Telugu script mixed with familiar everyday English. The script must be understandable to a 10th-class student after one listen.
+- Avoid unnecessary Hindi words or Hindi-style phrasing. Use Telugu or familiar English where appropriate.
+- Original movie-dialogue-style humour, friendly banter and playful punchlines may be used at the beginning or end when they fit the topic.
+- All film-style lines must be original. Do not reproduce famous copyrighted movie dialogue, lyrics, catchphrases or imitate a specific actor/character.
+- Keep the middle focused on useful information. Do not turn the whole Reel into comedy or add jokes that lengthen the script without adding value.
+
+4. MEMORABLE ENDING AND PLATFORM-SPECIFIC CTA
+- End with a short, topic-matched, original, memorable Telugu-English punchline and a clear reason to stay connected to Indian Reality Hub for useful money-saving information.
+- A playful line in the spirit of “Kotti bro… em avuthundhi? Maha aithe oka click eh kadha!” is approved as a creative reference, not a compulsory fixed line. Vary wording naturally; do not repeat it in every Reel.
+- Match the CTA to the platform: say “follow” for Instagram / Facebook / Threads; say “subscribe” for YouTube. If a single master voiceover is used across platforms, use a platform-neutral “mana Indian Reality Hub tho connect avvandi” only if it sounds natural, and provide platform-specific on-screen CTA text separately.
+- Never beg, guilt viewers, promise a fixed posting schedule or guarantee future savings.
+
+5. PACING AND RETENTION
+- Prefer a compact, clean story. Remove repeated examples, repeated explanations and filler.
+- Keep one central discovery and normally 30–45 seconds; use up to 60 seconds only when essential for factual clarity. A slightly longer script is acceptable only when every line adds a new beat or necessary condition.
+- Do not reveal the website or full action path in the middle if the story can naturally build to it; put the practical steps and portal toward the ending.
+- The ending must still provide a usable next step. Do not make viewers wait only for a website name; explain the valuable rule/discovery before the final action reveal.
+
+6. RBI / BANK COMPLAINT TOPIC ACCURACY GUARDRAILS
+- Do not say that every bank-related issue is automatically covered. State that the complaint must concern a deficiency in service by an RBI-regulated entity covered by the Reserve Bank – Integrated Ombudsman Scheme, 2026, and must satisfy maintainability conditions.
+- The customer must first complain to the concerned regulated entity and retain proof / acknowledgement.
+- Under RB-IOS 2026, an RBI Ombudsman complaint may generally be filed if the regulated entity has not replied within 30 days of receiving the complaint, or within the longer timeline specified by RBI / NPCI / card-network guidelines where applicable; OR if the customer is dissatisfied with the reply / resolution already received.
+- The RBI Ombudsman complaint must generally be filed within 90 days from expiry of the applicable response timeline or from the date of the last communication from the regulated entity, whichever is later. Check current official RBI guidance before every publication.
+- Filing / resolution under the Scheme is free. Do not imply a third-party agent is needed.
+- Do not promise that RBI automatically sends a warning, guarantees a refund, or guarantees compensation. Explain that RBI examines eligible complaints and uses the applicable resolution process; an Award / compensation is possible only where the Scheme and facts permit.
+- Verify covered entity scope, complaint grounds, exclusions, current portal labels and required documents against current RBI sources before publication.
+
+7. APPROVAL STATUS
+This addendum changes creative style and CTA handling only. It does not change the public labels (MONEY SAVING TIPS / GRAB THE OFFER), does not create episode numbers or counters, does not authorize a log entry for an unapproved/unpublished draft, and does not authorize publishing or scheduling. Owner approval remains required for any content-log write or publication action.
+
+=== END OWNER-APPROVED CREATIVE VOICE, HUMOUR AND CTA OVERRIDE ===
