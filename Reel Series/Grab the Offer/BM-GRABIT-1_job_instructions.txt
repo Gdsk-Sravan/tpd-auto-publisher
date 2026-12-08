@@ -40,7 +40,7 @@ RECURRING EDITORIAL LABELS (labels only; NOT new series or separate automation j
 Use a label only when it accurately describes the selected discovery. Do not create artificial urgency or force a topic into a label.
 
 RETENTION WITHOUT CLICKBAIT:
-- The hook must create one truthful curiosity gap: what is the benefit, who can get it, what condition matters, or how to claim it.
+- The hook must create one truthful curiosity gap about the benefit or how to claim it. Do not use a discouraging restriction or condition as the opening curiosity device.
 - After the hook, quickly establish where the discovery was found and why it is worth checking.
 - Raise a real viewer doubt, then answer it with visible official proof.
 - Move from proof to the exact claim steps. Do not repeat the same information or add filler.
@@ -133,7 +133,7 @@ A. HOOK — THE MOST IMPORTANT OPENING:
 - Do not reveal the full answer in the hook. Do not use vague hype or false urgency.
 - Avoid "Did you know", "Guys", "Hello friends", "You won't believe", "Nobody tells you", formal announcement language and complicated English.
 - Before writing the script, silently generate and compare at least 5 short hook options. Select the strongest truthful hook based on clarity, audience relevance, curiosity and natural spoken Telugu. Show only the selected hook in the final package, not the unused options.
-- Hook must be honest: never imply everyone qualifies if access is restricted. If only a particular group/card/location qualifies, make that clear in the hook or immediately after it. Use "వరకు", "అవకాశం ఉంది" or equivalent where the benefit is conditional; never promise the viewer will receive the full amount.
+- Hook must be honest: never imply everyone qualifies if access is restricted. Do not lead with the restriction in the hook; state the eligible group clearly immediately after the hook, before explaining the offer in detail. Use "వరకు", "అవకాశం ఉంది" or equivalent where the benefit is conditional; never promise the viewer will receive the full amount.
 
 B. DISCOVERY + NATURAL QUESTION:
 - After the hook, say where the offer was found: for example, "నేను [provider] official website/app లో ఈ offer చూశాను." Only say what was actually checked.
