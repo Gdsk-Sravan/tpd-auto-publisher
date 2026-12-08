@@ -1,5 +1,5 @@
 # MASTER SERIES CONTROLLER
-Version: IRH-MASTER-CONTROLLER-1.1
+Version: IRH-MASTER-CONTROLLER-1.2
 Repository: Gdsk-Sravan/tpd-auto-publisher
 Branch: main
 Timezone: Asia/Kolkata (IST)
@@ -14,16 +14,16 @@ Scope is manual triggers only (for example: "run today's job", "trigger the job"
 ## 2. REGISTERED SERIES
 The registry is data, not hard-coded program logic. New series must be added as a registry entry with the fields below; the controller must continue to work with any number of registered series.
 
-### Series A — Grab It Today
+### Series A — Grab the Offer
 - series_id: GRAB_IT_TODAY
-- display_name: Grab It Today
+- display_name: Grab the Offer
 - enabled: true
 - priority: 1 (smaller number = higher priority)
-- instructions_path: BM Grab It Today (Offers)/BM-GRABIT-1_job_instructions.txt
-- content_log_path: BM Grab It Today (Offers)/grabit_log.csv
+- instructions_path: BM Grab the Offer (Offers)/BM-GRABIT-1_job_instructions.txt
+- content_log_path: BM Grab the Offer (Offers)/grabit_log.csv
 - daily_limit: one successful package per IST calendar date, unless the user explicitly says REDO
 - eligibility: at least one offer passes every mandatory rule in its own instructions, including official verification and minimum score
-- success_definition: complete package required by the series instructions, with an offer verified on the run date; a no-offer result, technical failure, or incomplete package is NOT a successful Grab It Today run
+- success_definition: complete package required by the series instructions, with an offer verified on the run date; a no-offer result, technical failure, or incomplete package is NOT a successful Grab the Offer run
 - consecutive_successful_day_cap: 2
 - after_cap_fallback_series: MONEY_SAVER
 - no_eligible_content_fallback_series: MONEY_SAVER
@@ -50,11 +50,11 @@ Apply these rules in order. Higher rules override lower rules.
 0. **Explicit series request:** If the user clearly names an enabled registered series (for example, "run Money Saving Tips"), honor that choice instead of AUTO priority, provided it does not violate the hard two-day Grab cap, a series daily limit, or the daily duplicate guard. A user must say "OVERRIDE CAP" explicitly to bypass the two-day cap; never infer an override. A named series that is disabled or not registered must not be run.
 1. **REDO override:** If the user's trigger explicitly contains the standalone word REDO, rerun the series that produced the latest successful package for the current IST date, if its own instructions permit REDO. Do not treat a same-day REDO as an additional consecutive calendar day. If no successful package exists today, continue with the normal selection rules. Do not silently redo a different series.
 2. **Daily duplicate guard:** If a complete package has already been successfully dispatched today and the user did not say REDO, return ALREADY DONE TODAY with a brief summary and stop. Do not create a second normal package by switching series.
-3. **Two-day Grab cap:** If Grab It Today completed successfully on each of the two immediately preceding consecutive IST calendar dates, Money Saving Tips is mandatory today, even if a strong offer is available. A missed calendar date or a successful non-Grab dispatch breaks the consecutive Grab streak. Multiple runs on one date count as one day only.
-4. **Grab priority:** If the two-day cap does not apply, evaluate Grab It Today first because it has the highest registered priority. Read its latest instructions and log, then conduct its required live scan and verification.
-5. **No qualifying offer:** If Grab It Today reports NO QUALIFYING OFFER TODAY, do not lower its standard, use an old offer, or fabricate one. Record that result as a non-successful Grab attempt, then immediately run Money Saving Tips in the same dispatch. The Grab result is an internal selection outcome; the user-facing dispatch should clearly state that Money Saving Tips was selected because no offer qualified.
+3. **Two-day Grab cap:** If Grab the Offer completed successfully on each of the two immediately preceding consecutive IST calendar dates, Money Saving Tips is mandatory today, even if a strong offer is available. A missed calendar date or a successful non-Grab dispatch breaks the consecutive Grab streak. Multiple runs on one date count as one day only.
+4. **Grab priority:** If the two-day cap does not apply, evaluate Grab the Offer first because it has the highest registered priority. Read its latest instructions and log, then conduct its required live scan and verification.
+5. **No qualifying offer:** If Grab the Offer reports NO QUALIFYING OFFER TODAY, do not lower its standard, use an old offer, or fabricate one. Record that result as a non-successful Grab attempt, then immediately run Money Saving Tips in the same dispatch. The Grab result is an internal selection outcome; the user-facing dispatch should clearly state that Money Saving Tips was selected because no offer qualified.
 6. **Grab technical failure or incomplete package:** Treat it as a non-success. Attempt its configured fallback, Money Saving Tips, once in the same dispatch. Do not loop back to Grab or repeatedly retry a failed series within the same dispatch.
-7. **After Money Saving Tips:** A successful Money Saving Tips dispatch resets the Grab consecutive-success streak. At the next manual dispatch, evaluate Grab It Today first again, unless a future owner-approved registry rule takes precedence.
+7. **After Money Saving Tips:** A successful Money Saving Tips dispatch resets the Grab consecutive-success streak. At the next manual dispatch, evaluate Grab the Offer first again, unless a future owner-approved registry rule takes precedence.
 8. **Future series:** Among enabled eligible series, use the registered priority and per-series cap/fallback rules. Do not let an unconfigured future series override the two current owner-approved rules. If two registry rules conflict or a required field is missing, stop and ask the owner rather than guessing.
 
 ## 4. WHAT COUNTS AS A CONSECUTIVE GRAB DAY
@@ -75,7 +75,7 @@ B. Read the complete dispatcher_log.csv from GitHub main.
 C. Fetch the latest instructions and content log for each series that may be selected by the rules. Read the complete files, not excerpts.
 D. Determine the current date/time from an authoritative current-time source and convert to IST. Never use an assumed date.
 E. Apply the daily duplicate guard, REDO rule and consecutive-day calculation.
-F. Select the eligible series using the priority rules. For Grab It Today, finish its live offer verification before deciding whether it qualifies.
+F. Select the eligible series using the priority rules. For Grab the Offer, finish its live offer verification before deciding whether it qualifies.
 G. Run the selected series strictly under its own latest instructions. The controller may decide which series runs and whether a fallback runs; it must not weaken the selected series' content standards.
 H. If a configured fallback is required, run it once. Clearly record why the first series was not successful.
 I. Determine the final outcome using the registry's success definition. Never mark a partial package as SUCCESS.
@@ -91,7 +91,7 @@ K. Provide the final series package in the exact order and format required by th
 - If a series log cannot be fetched, follow that series' own fallback rules and record the limitation. Do not fabricate a log or overwrite an existing file with a blank template.
 
 ## 7. FAILURE, FALLBACK AND SAFETY
-- If dispatcher_log.csv cannot be fetched, parsed or reconciled, the Grab consecutive-day cap cannot be safely evaluated. Do not select Grab It Today on an uncertain streak. If Money Saving Tips is available and has not already completed today, run it as the safe fallback and record LOG_CHECK_LIMITED; otherwise stop and ask the owner to restore/reconcile the dispatch log.
+- If dispatcher_log.csv cannot be fetched, parsed or reconciled, the Grab consecutive-day cap cannot be safely evaluated. Do not select Grab the Offer on an uncertain streak. If Money Saving Tips is available and has not already completed today, run it as the safe fallback and record LOG_CHECK_LIMITED; otherwise stop and ask the owner to restore/reconcile the dispatch log.
 - If dispatcher_log.csv cannot be appended after a dispatch, report the exact logging failure. Do not claim the dispatch was fully recorded. On the next run, if the streak cannot be reconstructed from reliable records, use the safe Money Saving Tips fallback until the log is repaired.
 - A fallback is permitted only when the registry explicitly names it. Attempt each series at most once per dispatch.
 - A content result such as NO QUALIFYING OFFER is not a technical error, but it still activates the configured fallback.
@@ -142,10 +142,10 @@ dispatch_id,date_ist,timestamp_ist,trigger_type,requested_series,primary_candida
 Quote text fields with double quotes and escape embedded double quotes by doubling them. Never delete or reorder historical rows.
 
 ## 10. CURRENT OWNER-APPROVED POLICY SUMMARY
-- Grab It Today is first priority.
+- Grab the Offer is first priority.
 - It can run successfully for at most two consecutive calendar days.
 - On the next day/dispatch after two consecutive successful Grab days, Money Saving Tips is mandatory.
 - If no valid offer qualifies, run Money Saving Tips immediately.
-- After Money Saving Tips succeeds, check Grab It Today again on the next manual trigger.
+- After Money Saving Tips succeeds, check Grab the Offer again on the next manual trigger.
 - This registry is extensible; future series require explicit registration and activation.
 - Do not change existing scheduled automations as a side effect of a manual-controller change.
