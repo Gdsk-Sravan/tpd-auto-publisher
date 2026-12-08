@@ -1,6 +1,6 @@
 # CURRENT BRAND / LOGO OVERRIDE
 
-This experimental workflow also uses Indian Reality Hub. Short mark: IRH. Handle: @indianrealityhub. Use the exact repository logo at `brand-assets/indian-reality-hub-logo.png`; if the file is not available locally, stop and report the asset blocker; do not use a legacy saved reference or redraw the logo Opinion/endcap label: IRH ANALYSIS. Never use the old Indian Reality Hub logo/reference.
+This experimental workflow also uses Indian Reality Hub. Short mark: IRH. Handle: @indianrealityhub. Use the exact repository logo at `Posts/brand-assets/indian-reality-hub-logo.png`; if the file is not available locally, stop and report the asset blocker; do not use a legacy saved reference or redraw the logo Opinion/endcap label: IRH ANALYSIS. Never use the old Indian Reality Hub logo/reference.
 
 # REEL TRY — CHATGPT EXECUTION PROMPT (V3.1)
 

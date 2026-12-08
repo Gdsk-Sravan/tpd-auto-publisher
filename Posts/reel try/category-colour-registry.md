@@ -1,6 +1,6 @@
 # CURRENT BRAND / LOGO OVERRIDE
 
-This experimental workflow also uses Indian Reality Hub. Short mark: IRH. Handle: @indianrealityhub. Use the exact repository logo at `brand-assets/indian-reality-hub-logo.png`; if unavailable locally, use saved reference sediment://file_00000000f068820b8914230d889c23fc. Opinion/endcap label: IRH ANALYSIS. Never use the old BEYOND MERIT logo/reference.
+This experimental workflow also uses Indian Reality Hub. Short mark: IRH. Handle: @indianrealityhub. Use the exact repository logo at `Posts/brand-assets/indian-reality-hub-logo.png`; if unavailable locally, use saved reference sediment://file_00000000f068820b8914230d889c23fc. Opinion/endcap label: IRH ANALYSIS. Never use the old BEYOND MERIT logo/reference.
 
 # FIXED 22-CATEGORY COLOUR REGISTRY — Indian Reality Hub
 

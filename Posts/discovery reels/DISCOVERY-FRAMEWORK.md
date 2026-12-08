@@ -1,6 +1,6 @@
 # Indian Reality Hub — CURRENT BRAND / LOGO OVERRIDE
 
-Public brand: Indian Reality Hub. Short mark: IRH. Handle: @indianrealityhub. Opinion label: IRH analysis. Use the exact repository logo at `brand-assets/indian-reality-hub-logo.png`; if the file is not available locally, stop and report the asset blocker; do not use a legacy saved reference or redraw the logo Never use the old Indian Reality Hub logo/reference.
+Public brand: Indian Reality Hub. Short mark: IRH. Handle: @indianrealityhub. Opinion label: IRH analysis. Use the exact repository logo at `Posts/brand-assets/indian-reality-hub-logo.png`; if the file is not available locally, stop and report the asset blocker; do not use a legacy saved reference or redraw the logo Never use the old Indian Reality Hub logo/reference.
 
 # Indian Reality Hub — DISCOVERY REEL FRAMEWORK
 Version: 3.0 — Trend-led research discovery and complete Reel production
@@ -193,7 +193,7 @@ For every beat specify:
 - Create one strong vertical 9:16 Instagram Reel cover image, not a slide or collage.
 - One central visual metaphor or evidence-led visual, high-contrast and clean.
 - Large, short Telugu or English headline (choose the clearest for the audience), small supporting phrase only if useful.
-- Include Indian Reality Hub brand identity and tagline where legible. Use the exact repository logo at `brand-assets/indian-reality-hub-logo.png`; do not redraw or distort the logo.
+- Include Indian Reality Hub brand identity and tagline where legible. Use the exact repository logo at `Posts/brand-assets/indian-reality-hub-logo.png`; do not redraw or distort the logo.
 - No watermark from another brand, no fake logos, no false documents, no fabricated numbers.
 - Keep headline within safe margins and legible in the profile grid crop. The cover must communicate the discovery, not merely the broad topic.
 - If image generation is unavailable, provide exact design specification and state that no image was generated; never pretend.

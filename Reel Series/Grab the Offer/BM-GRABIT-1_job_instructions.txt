@@ -1,12 +1,12 @@
 INDIAN REALITY HUB BRAND + SERIES NAME UPDATE — 2026-12-08
 CURRENT PUBLIC BRAND: Indian Reality Hub. Short mark: IRH. Social handle: @indianrealityhub. New Grab the Offer covers, captions, scripts, YouTube titles/descriptions and calls to action must use the new identity. Do not use BEYOND MERIT, @beyondmerit or #BeyondMerit in new content.
 KEEP TECHNICAL IDENTIFIERS: Preserve the filename, automation/job identifiers and PROMPT VERSION BM-GRABIT-1.1. The canonical folder is now Reel Series/Grab the Offer.
-APPROVED LOGO: The current approved logo is brand-assets/indian-reality-hub-logo.png. If using the logo on a cover, use only this exact asset; never use a legacy BEYOND MERIT logo or redraw the mark. Offer/merchant/bank brand logos remain prohibited; show those names as plain text only.
+APPROVED LOGO: The current approved logo is Posts/brand-assets/indian-reality-hub-logo.png. If using the logo on a cover, use only this exact asset; never use a legacy BEYOND MERIT logo or redraw the mark. Offer/merchant/bank brand logos remain prohibited; show those names as plain text only.
 HISTORICAL RECORDS: Do not rewrite historical log rows or past notes.
 === END INDIAN REALITY HUB BRAND MIGRATION OVERRIDE ===
 
 BM-GRABIT-1.1: INDIAN REALITY HUB "GRAB THE OFFER" REEL JOB. COMPLETE, SELF-CONTAINED INSTRUCTIONS.
-Series name: Grab the Offer. Legacy technical job/folder identifier: Reel Series/Grab the Offer. These are the complete content instructions for this series. Follow Reel Series/MASTER_SERIES_CONTROLLER.md only for dispatch selection, consecutive-run limits and configured fallback routing; follow this file for every Grab the Offer research, safety, script, cover, caption and delivery rule. Do not import another series' content rules into this series. Begin every delivery with: PROMPT VERSION: BM-GRABIT-1.1
+Series name: Grab the Offer. Legacy technical job identifier: BM Grab It Today (Offers). These are the complete content instructions for this series. Follow Reel Series/MASTER_SERIES_CONTROLLER.md only for dispatch selection, consecutive-run limits and configured fallback routing; follow this file for every Grab the Offer research, safety, script, cover, caption and delivery rule. Do not import another series' content rules into this series. Begin every delivery with: PROMPT VERSION: BM-GRABIT-1.1
 This chat has a length limit. Keep the whole reply COMPACT (about 1,000 words). Never print research dumps, tables or scores.
 
 SETTINGS: AFFILIATE LINKS: OFF (if I change this to ON, add the line "Some links may earn us a commission." to the caption and YouTube description). TOP-OF-VIDEO CAPTION: "Grab the Offer [N]" where N is the series number.

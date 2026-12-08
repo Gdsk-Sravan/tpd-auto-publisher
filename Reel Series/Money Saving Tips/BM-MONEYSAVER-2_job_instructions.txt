@@ -1,7 +1,7 @@
 Indian Reality Hub BRAND MIGRATION OVERRIDE — 2026-12-07
 CURRENT PUBLIC BRAND: Indian Reality Hub. Short mark: IRH. Social handle: @indianrealityhub. Editorial opinions: “Indian Reality Hub analysis” or “IRH analysis”. All new Money-Saver covers, captions, scripts, YouTube titles/descriptions and calls to action must use the new identity. Do not use BEYOND MERIT, @beyondmerit or BEYOND MERIT analysis in new content.
-KEEP TECHNICAL IDENTIFIERS: Preserve repository paths, filenames, automation/job identifiers and PROMPT VERSION BM-MONEYSAVER-2.2 so existing scheduled workflows continue to find the canonical files.
-LOGO ASSET: The exact approved Indian Reality Hub logo is `brand-assets/indian-reality-hub-logo.png`. Fetch and materialize this exact repository PNG for every cover requiring the logo. Never use the legacy BEYOND MERIT logo, redraw the mark, or invent a substitute. If the exact PNG cannot be obtained, report the asset blocker.
+KEEP TECHNICAL IDENTIFIERS: Preserve filenames, automation/job identifiers and PROMPT VERSION BM-MONEYSAVER-2.2. The canonical folder is now Reel Series/Money Saving Tips.
+LOGO ASSET: The exact approved Indian Reality Hub logo is `Posts/brand-assets/indian-reality-hub-logo.png`. Fetch and materialize this exact repository PNG for every cover requiring the logo. Never use the legacy BEYOND MERIT logo, redraw the mark, or invent a substitute. If the exact PNG cannot be obtained, report the asset blocker.
 HISTORICAL RECORDS: Do not rewrite existing log.csv rows or past notes to make them appear as though they were originally published under the new brand.
 === END INDIAN REALITY HUB BRAND MIGRATION OVERRIDE ===
 
@@ -103,7 +103,7 @@ Before writing, note internally the exact search query, the official website or 
 Before delivery check: official or primary source opened on the run date; one independent source; exact eligibility and exclusions (where relevant); amounts and calculations; deadlines and dates; the takeaway; consistency across script, cover, caption and YouTube text; simple natural Telugu understandable to a 10th-class viewer; no unexplained jargon; no fabricated anecdote; no guarantee; respectful treatment of religion and culture. Never publish anything.
 
 === 7. COVER PHOTO (ACTUAL IMAGE REQUIRED) ===
-Create and deliver ONE finished vertical Instagram Reel cover image for the subject; do not merely describe a concept. ENGLISH ONLY: all text visible on the cover must be in English; do not use Telugu script or Telugu words. Use the image-generation capability. Format: 9:16 portrait, high-contrast, clean editorial design, readable on a phone, minimal words, strong hierarchy, polished Indian Reality Hub identity. Use the exact repository logo asset at `brand-assets/indian-reality-hub-logo.png` only if available and appropriate; never invent or imitate government or regulator seals, official logos or endorsements. Use only verified facts and amounts. Keep the headline and essential text in the central safe area so it stays legible in the Instagram profile-grid crop. Avoid clutter, tiny text, repeated information, watermarks and made-up statistics. Cover wording must match the script and caption. If this app cannot generate images, print "COVER IMAGE UNAVAILABLE IN THIS APP" and give only a 2-line cover text (headline and a short second line); do not describe layouts.
+Create and deliver ONE finished vertical Instagram Reel cover image for the subject; do not merely describe a concept. ENGLISH ONLY: all text visible on the cover must be in English; do not use Telugu script or Telugu words. Use the image-generation capability. Format: 9:16 portrait, high-contrast, clean editorial design, readable on a phone, minimal words, strong hierarchy, polished Indian Reality Hub identity. Use the exact repository logo asset at `Posts/brand-assets/indian-reality-hub-logo.png` only if available and appropriate; never invent or imitate government or regulator seals, official logos or endorsements. Use only verified facts and amounts. Keep the headline and essential text in the central safe area so it stays legible in the Instagram profile-grid crop. Avoid clutter, tiny text, repeated information, watermarks and made-up statistics. Cover wording must match the script and caption. If this app cannot generate images, print "COVER IMAGE UNAVAILABLE IN THIS APP" and give only a 2-line cover text (headline and a short second line); do not describe layouts.
 
 === 8. CAPTION (ENGLISH ONLY; very simple English, short) ===
 MANDATORY: Write the entire Instagram caption in English only. Do not include Telugu words or Telugu script.
@@ -706,7 +706,7 @@ If the viewer still needs to search elsewhere just to discover the first practic
 
 PROTECTED FOLDERS:
 1. `reels/` (the Indian Reality Hub Reel Job folder)
-2. `BM/discovery reels/` (the Discovery Reel folder)
+2. `Posts/discovery reels/` (the Discovery Reel folder)
 
 STRICT RULE — NO CHANGES WITHOUT EXPLICIT OWNER APPROVAL:
 - Do not edit, append, rewrite, reformat, rename, move, delete, replace, create, or otherwise modify ANY file or subfolder inside either protected folder unless the owner explicitly approves that specific change.
@@ -741,6 +741,6 @@ ENDING CTA — REQUIRED FOR EVERY TELUGU MONEY-SAVER VOICEOVER:
 - Include the CTA within the total voiceover duration. The under-40-second limit remains mandatory; make room by tightening the story or selecting a narrower topic, never by rushing the delivery or dropping essential facts/actions.
 - Always say "follow" on every platform. Never substitute "subscribe" in this Money-Saver series.
 
-This is an owner-approved permanent series-format rule for the main Money-Saver job. It does not authorize edits to the protected reels/ or BM/discovery reels/ folders.
+This is an owner-approved permanent series-format rule for the main Money-Saver job. It does not authorize edits to the protected reels/ or Posts/discovery reels/ folders.
 
 === END OF MONEY SAVING TIPS SERIES LABEL + FOLLOW CTA ===

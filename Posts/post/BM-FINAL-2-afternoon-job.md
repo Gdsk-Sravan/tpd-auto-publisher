@@ -1,7 +1,7 @@
 === INDIAN REALITY HUB BRAND MIGRATION OVERRIDE — 2026-12-07 ===
 CURRENT PUBLIC BRAND: Indian Reality Hub. Short mark: IRH. Social handle: @indianrealityhub. Editorial opinions: “Indian Reality Hub analysis” or “IRH analysis”. Signature poster feature: “IRH REALITY CHECK”. All new posters, captions, watermarks, scripts, covers, descriptions and user-facing outputs must use this identity. Do not create new content using BEYOND MERIT, @beyondmerit, BM analysis or BM REALITY CHECK.
 KEEP TECHNICAL IDENTIFIERS: Do not rename repository paths, folder names, filenames, automation identifiers, job IDs, or PROMPT VERSION BM-FINAL-2. These are technical references, not public branding.
-LEGACY LOGO SAFETY: The approved Indian Reality Hub logo is brand-assets/indian-reality-hub-logo.png. Use this exact repository asset for all new poster headers and watermark overlays. If the local file cannot be materialised, stop and report the asset-access blocker. Do not use a saved legacy reference or an approximate logo. Never use the old BEYOND MERIT logo assets or invent a substitute.
+LEGACY LOGO SAFETY: The approved Indian Reality Hub logo is Posts/brand-assets/indian-reality-hub-logo.png. Use this exact repository asset for all new poster headers and watermark overlays. If the local file cannot be materialised, stop and report the asset-access blocker. Do not use a saved legacy reference or an approximate logo. Never use the old BEYOND MERIT logo assets or invent a substitute.
 HISTORICAL RECORDS: Do not rewrite old rotation-state notes, past run records, or generated-content history to imply those items originally carried the new brand.
 === END INDIAN REALITY HUB BRAND MIGRATION OVERRIDE ===
 
@@ -11,7 +11,7 @@ This block supersedes every older repository path or chat-history assumption in 
 1. CANONICAL SOURCE PATHS (branch main only):
    - Job instructions: Posts/post/BM-FINAL-2-afternoon-job.md
    - Live state: Posts/post/rotation-state.json
-   - Exact approved logo PNG: brand-assets/indian-reality-hub-logo.png
+   - Exact approved logo PNG: Posts/brand-assets/indian-reality-hub-logo.png
    - Repository: Gdsk-Sravan/tpd-auto-publisher
    Older references in this document to beyond-merit/ or other legacy folders are historical references only. NEVER fetch those legacy paths when reading the live job or state.
 
@@ -44,7 +44,7 @@ This block is the highest-priority execution rule for every manual and scheduled
 
 A. SINGLE RENDER DECISION TREE — FOLLOW IN THIS ORDER
 1. Complete research, copy, and QA before rendering as already required. Do not start rendering with unresolved mandatory research gates.
-2. Preferred route: use a real local copy of the exact repository PNG at brand-assets/indian-reality-hub-logo.png and the deterministic compositor. Verify the file is a real PNG before use. Apply the exact approved logo asset to the final raster.
+2. Preferred route: use a real local copy of the exact repository PNG at Posts/brand-assets/indian-reality-hub-logo.png and the deterministic compositor. Verify the file is a real PNG before use. Apply the exact approved logo asset to the final raster.
 3. If the exact PNG cannot be materialized locally, stop and report the asset-access blocker. Do not use Base64 text as an image or substitute a saved legacy reference.
 4. If ImageGen returns an error or no image, do not stop after that first failure. Retry the ImageGen route up to three total attempts, using the same approved saved reference and locked 4:5 V3 composition. Keep the same selected subject and category during these retries; do not silently change the topic.
 5. If ImageGen still fails after three total attempts, switch to the deterministic local compositor/code-rendering fallback described in section 15 F9, provided that a real render-capable toolchain is available. Build the same approved 4:5, fixed 3×3 nine-panel poster; use concise verified copy, charts/icons/illustrative visuals only where useful, and do not invent product photography. Apply the exact repository PNG if locally available. If it is not locally available, use the approved repository logo asset only through a supported image-generation route; never pretend that a reference image was pixel-overlaid by code.
@@ -87,7 +87,7 @@ BM-FINAL-2: INDIAN REALITY HUB AFTERNOON POSTER JOB. COMPLETE, SELF-CONTAINED IN
 === AUTHORITATIVE ALIGNMENT AMENDMENT — 2026-12-04 ===
 This amendment resolves contradictions between legacy sections above and the execution contract below. It is binding on every manual trigger and scheduled run. If any earlier paragraph conflicts with this amendment or the final authoritative execution contract, follow this amendment and the final contract.
 
-1. CANONICAL INPUTS AND LOGO HANDOFF: Before every run, read the complete current versions of (a) this BM-FINAL-2 instruction file, (b) Posts/post/rotation-state.json, and (c) brand-assets/indian-reality-hub-logo.png. The PNG is the exact approved brand asset. IMPORTANT: GitHub fetch_file may return the PNG as Base64 text, which is NOT a local image file and cannot be passed to a pixel compositor as-is. Never treat a Base64 string as a materialized image. First try a real local-file handoff (download the raw repository PNG to the compositor's working directory, verify PNG signature and dimensions, then use that exact file for overlay). If this runtime cannot materialize the bytes, use the already-approved INDIAN REALITY HUB Logo saved reference image as a direct ImageGen reference (sediment://file_00000000f068820b8914230d889c23fc); do not ask ImageGen to redraw the logo separately or invent a replacement. The direct-reference route is an appearance-preserving fallback, NOT proof of byte-identical pixels: disclose that distinction in QA. Do not stop merely because Base64 cannot be handed to the compositor. Stop only if neither the exact local PNG nor the approved repository logo asset can be supplied to the image-generation path. Never use a random crop, newly redrawn mark, or unrelated logo.
+1. CANONICAL INPUTS AND LOGO HANDOFF: Before every run, read the complete current versions of (a) this BM-FINAL-2 instruction file, (b) Posts/post/rotation-state.json, and (c) Posts/brand-assets/indian-reality-hub-logo.png. The PNG is the exact approved brand asset. IMPORTANT: GitHub fetch_file may return the PNG as Base64 text, which is NOT a local image file and cannot be passed to a pixel compositor as-is. Never treat a Base64 string as a materialized image. First try a real local-file handoff (download the raw repository PNG to the compositor's working directory, verify PNG signature and dimensions, then use that exact file for overlay). If this runtime cannot materialize the bytes, use the already-approved INDIAN REALITY HUB Logo saved reference image as a direct ImageGen reference (sediment://file_00000000f068820b8914230d889c23fc); do not ask ImageGen to redraw the logo separately or invent a replacement. The direct-reference route is an appearance-preserving fallback, NOT proof of byte-identical pixels: disclose that distinction in QA. Do not stop merely because Base64 cannot be handed to the compositor. Stop only if neither the exact local PNG nor the approved repository logo asset can be supplied to the image-generation path. Never use a random crop, newly redrawn mark, or unrelated logo.
 2. CATEGORY ROTATION: rotation-state.json is the sole live authority for the next normal category. Use rotation.next_category_to_select, not last_completed_category, last_generated_category, a prior chat, a recent subject, or a trend. A user-requested category/subject is the only override; record it explicitly. Do not change the live rotation merely because the user asks to inspect or update these instructions.
 3. ROTATION CONSUMPTION: A category turn is consumed immediately when its poster image is successfully generated. Immediately set next_category_to_select to the next category (1–22, wrapping after 22), even if the caption, QA, or other delivery pieces remain incomplete. Add that subject to generated_subjects permanently. If no poster image is generated, do not advance the category. Keep attempted, poster-generated, QA-complete, and delivered statuses separate. last_completed_category is informational/completion tracking only and never controls selection.
 4. DUPLICATE PROTECTION: Never reuse a subject already in generated_subjects. Also apply the 90-day recent-subject and 14-day brand cooldowns. For a user-reported prior subject with unknown variant, conservatively block the known brand/product family during the brand cooldown. Do not erase or downgrade an earlier generated-subject record to make a candidate eligible.
@@ -335,7 +335,7 @@ Maintain separate fields for content/QA completion and rotation consumption. las
 
 - The user identified the exact logo asset filename as `IMG_20261203_175755.png`. Locate and use this exact file from the repository on every run; do not substitute another logo. If the file cannot be found/read, stop and report the asset access issue rather than generating a text-only or approximate watermark.
 
-- Canonical repository path for the exact logo asset: `brand-assets/indian-reality-hub-logo.png`. Keep this path as the source of truth; no rename is needed unless a future repository change explicitly moves the file. Always use this exact asset.
+- Canonical repository path for the exact logo asset: `Posts/brand-assets/indian-reality-hub-logo.png`. Keep this path as the source of truth; no rename is needed unless a future repository change explicitly moves the file. Always use this exact asset.
 
 
 === 19. AUTHORITATIVE GITHUB EXECUTION CONTRACT — FINAL OVERRIDE ===
@@ -346,7 +346,7 @@ Repository: Gdsk-Sravan/tpd-auto-publisher
 Canonical folder: Posts/post/
 1. Job rules: Posts/post/BM-FINAL-2-afternoon-job.md (this file).
 2. Persistent state: Posts/post/rotation-state.json.
-3. Exact logo asset: brand-assets/indian-reality-hub-logo.png.
+3. Exact logo asset: Posts/brand-assets/indian-reality-hub-logo.png.
 Read the current versions from the connected GitHub repository at the start of every run. Do not search for a similarly named repository, use a stale conversation copy, rely on memory, or infer file contents. The job rules define the workflow; rotation-state.json defines live rotation, used subjects, cooldowns, and run history; the PNG is the only approved logo source. If a required read fails, retry using the GitHub repository/path, disclose the access failure, and do not claim the file was read.
 
 B. LIVE STATE OVERRIDES EMBEDDED PLACEHOLDERS
@@ -862,7 +862,7 @@ Branch: main
 Canonical folder: Posts/post/
 - Job instructions: Posts/post/BM-FINAL-2-afternoon-job.md
 - Persistent rotation state: Posts/post/rotation-state.json
-- Exact approved logo asset: brand-assets/indian-reality-hub-logo.png
+- Exact approved logo asset: Posts/brand-assets/indian-reality-hub-logo.png
 
 All three files are directly inside Posts/post/. There is no nested "beyond merit" subfolder in this repository path. Do not use, construct, search, or fall back to any other folder/path for these files. Any older instructions naming another directory are superseded and must be interpreted using the three canonical Posts/post paths above. This applies to research setup, logo retrieval, state reads/writes, QA, scheduled runs, manual runs, retries, and history recovery.
 
