@@ -105,3 +105,14 @@ Do not change the one-series dispatch registry, research workflow or automation 
 - Scheduled automation prompts are launchers only. They must not add competing content rules, separate fallback ladders, alternate research quotas or override the canonical GitHub instructions. If any prompt conflicts, this controller and latest dated owner-approved instructions win.
 - Manual and scheduled runs share one daily duplicate check. No duplicate package on the same IST date unless the owner explicitly requests REDO.
 - Preserve the technical folder/file names and legacy identifiers for compatibility. The human-facing job name is IRH MONEY VALUE REELS; the viewer-facing episode labels remain MONEY SAVER #NNN and GRAB THE OFFER #NNN.
+
+## 10. CANONICAL JOB NAME AND SHARED EXECUTION RULES
+Canonical job display name: **IRH Money Saver & Offers**.
+Use this name in ChatGPT task/automation titles, manual run references and internal package headings where a job name is requested. The legacy technical folder and filename remain unchanged to avoid breaking existing paths.
+
+SAME RULES FOR MANUAL AND SCHEDULED CHATGPT RUNS:
+- Every manual ChatGPT-triggered run and every scheduled ChatGPT run must fetch and follow the same complete current canonical Money Saver instruction file from GitHub main, plus this controller, dispatcher log, Money Saver content log and moments bank.
+- The complete GitHub instruction files are the source of truth on every run. Never let an automation's saved prompt, prior chat, memory, summary or cached instructions override newer GitHub rules.
+- Both execution paths must use identical topic-selection gates, research/verification standards, audience relevance, money-value criteria, four pillars, language/script standard, tenth-class comprehension test, visuals, captions, YouTube deliverables, public series labels and independent numbering, safety rules, output order and approval/logging requirements.
+- The only differences allowed are operational trigger/schedule mechanics. Do not create different editorial standards or separate fallback rules for manual versus scheduled execution.
+- If a run cannot fetch or fully read the canonical files, stop and report the exact blocker; do not proceed from memory or a partial copy.
