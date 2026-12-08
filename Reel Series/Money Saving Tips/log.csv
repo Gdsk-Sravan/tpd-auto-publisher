@@ -1,3 +1,3 @@
 date,nominal_category,actual_category,subject,money_value_rs,official_source,opening_style,status,source_url,moment_used
 "2026-12-07","1","16","UPI failed payment reversal (previous run closed by user after cover only)",,,"visual cover only","SWAP","","NONE"
-"2026-12-07","17","18","Indian Railways full fare refund when train is more than 3 hours late and passenger does not travel",,"IRCTC Refund Rules; Railway Passengers (Cancellation of Ticket and Refund of Fare) Rules 2015","platform-delay dilemma","SWAP","https://contents.irctc.co.in/en/RefundCancellationRules.pdf","NONE"
+"2026-12-07","17","18","Indian Railways full fare refund when train is more than 3 hours late and passenger does not travel",,"IRCTC Refund Rules; Railway Passengers (Cancellation of Ticket and Refund of Fare) Rules 2015","platform-delay dilemma","SWAP","https://contents.irctc.co.in/en/RefundCancellationRules.pdf","NONE",public_series,public_episode_number
