@@ -883,3 +883,67 @@ SHORT BENEFIT/REGRET/CURIOSITY HOOK -> RELATABLE SITUATION + ONE CLEAR DOUBT -> 
 Before delivery, read the entire script aloud in your head as if explaining it to a 10th-class student who knows nothing about the topic. Confirm: the opening is clear; the doubt grows naturally from it; each research step leads to the next; the official evidence is understandable; the affected audience is clear before action steps; every step is executable; each important condition appears before it can mislead; the benefit is realistic; and the CTA sounds natural. If any sentence is confusing, disconnected or unnecessary, rewrite it. Do not show a PASS unless the complete script satisfies every gate.
 
 === END OWNER-APPROVED SCRIPT, RESEARCH AND CLARITY OVERRIDE ===
+
+=== OWNER-APPROVED CREATIVE GENRE OVERRIDE — INVESTIGATIVE MONEY STORYTELLING (2026-12-08) ===
+PURPOSE
+Keep Money Saver as a core Indian Reality Hub series. Do NOT stop, rename or replace the series. The change is in the creative treatment: stop presenting useful money information as a routine government-awareness announcement, bank explainer or dry list of instructions. Make each episode feel like an engaging, evidence-led discovery that happens to deliver a practical money benefit.
+
+CORE CREATIVE IDENTITY
+Use investigative storytelling for money-related subjects: a real-life money question, an unexpected but truthful discovery, evidence that explains what is happening, and a clear action or takeaway for the viewer. The viewer should feel they are uncovering something useful with the narrator, not sitting through a lecture.
+Possible editorial treatments include:
+1. MONEY MYSTERY: An everyday bill, payment, purchase or offer raises a question. Investigate why the amount or outcome is different from what the viewer expected.
+2. HIDDEN MONEY TRAP: Reveal a charge, condition, misleading presentation, avoidable fee or common mistake that can cost people money. Explain the evidence and how to avoid it.
+3. REAL CASE / CONSUMER STORY: Start with a documented case, official action, complaint or verified outcome. Explain what happened, what the evidence showed, and what ordinary viewers can learn or do.
+4. MONEY DISCOVERY: Reveal a lesser-known but verified refund route, entitlement, offer condition, benefit or saving opportunity through a clear research journey.
+5. SMART MONEY COMPARISON: Compare realistic choices using transparent calculations so viewers can see which option actually saves money and under what conditions.
+These are creative formats, not new series labels or mandatory rotations. Choose the format that best fits the strongest verified topic.
+
+STORY FIRST — NOT RULE FIRST
+- Begin with a specific everyday situation, a surprising bill detail, a documented real case, a contradiction, or a money-related question that makes a viewer want the explanation.
+- Build one clear curiosity gap: what seems to be happening, what does not add up, and what the research needs to establish.
+- Reveal the discovery only after giving enough context for the viewer to understand why it matters.
+- Explain the root cause in plain language, then connect it to who may be affected and what the viewer can realistically do.
+- Keep one central discovery per Reel. Do not cram several unrelated tips, rules, schemes or examples into one script.
+- The research journey must be real and traceable. Show what was checked and what the official/primary evidence actually establishes. Do not invent a dramatic investigation, personal experience, customer quote, case, company action or twist.
+- A real case may be used only when its original reliable evidence is checked. Clearly distinguish an individual case, regulator action, allegation, order, penalty, refund facilitated and general consumer rule. Never imply one case proves that every consumer will receive the same result.
+- A mystery format must resolve honestly. If research finds no hidden trick or wrongdoing, say what the evidence actually shows; do not manufacture a villain or twist.
+- A hook may use surprise, curiosity, regret or a missed-money angle, but must be accurate, specific and understandable immediately. No generic “Did you know?”, long introduction or sensational claim unsupported by evidence.
+
+MAKE THE VIEWER CARE
+- Prefer subjects with a visible stake in ordinary life: money on a restaurant bill, a shopping order, a mobile recharge, a bank transaction, a household expense, a travel booking, a subscription or a real benefit.
+- Show why the discovery matters in rupees, a practical consequence, a risk avoided or a useful next step whenever evidence allows. Do not invent a rupee amount just to make the story feel valuable.
+- Explain unfamiliar terms in everyday language. Assume the viewer has no prior knowledge and may be watching casually.
+- The script must be enjoyable and clear even to a person who did not open Instagram looking for financial or government information. Relevance and storytelling should earn attention; the topic must still deliver the Money Saver promise.
+- Keep the tone like a sharp, helpful elder sibling uncovering something important: curious, natural, clear and grounded. Avoid official circular language, lecture tone, robotic narration, promotional language and a disconnected checklist.
+- Do not add drama, jokes, movie references or slang unless they genuinely improve this specific story.
+
+SCRIPT FLOW
+Use this default narrative progression, adapting naturally to the subject:
+1. Scroll-stopping opening: a concrete money stake, strange detail, real case or question.
+2. Relatable setup: explain the everyday situation and the one thing that does not make sense.
+3. Investigation: identify the key thing checked and why.
+4. Evidence-led reveal: show the verified discovery and explain the root cause in simple words.
+5. Who it affects: state eligibility, scope and important exclusions clearly.
+6. Viewer response: give the exact practical action, proof to keep, or choice to make.
+7. Honest ending: state the realistic money benefit/limit and a fresh, natural follow CTA.
+Do not force these beats into separate spoken sentences if a smoother connected story works better. Keep the existing duration, language, source-verification, eligibility, safety, actionability, caption, visual-proof and delivery requirements unless this addendum explicitly changes the creative treatment.
+
+VISUAL STORYTELLING
+- Use visuals to make the discovery understandable: an actual bill line, official order/advisory, terms page, comparison, calculation, documented case detail or verified app/site process.
+- Reveal evidence at the moment it matters in the story rather than showing a generic list of rules.
+- Use genuine, legible source material. Clearly label illustrative examples. Never fabricate bills, screenshots, app screens, messages, official seals, penalties, customer stories or confirmations.
+- The cover and first seconds should communicate the real money question/discovery, not look like a generic government-awareness poster.
+
+EDITORIAL REJECTION TEST
+Before accepting a topic/script, ask:
+- Would an ordinary viewer who was not searching for this information still find the opening interesting?
+- Is there one clear question, tension or discovery that naturally leads to the answer?
+- Does the evidence reveal something genuinely useful, not merely repeat a familiar rule?
+- Can the story be followed in one listen by a 10th-class student with no prior knowledge?
+- Is the practical money value clear and honest?
+- Would the creator genuinely want to read this script aloud without forcing themselves?
+If the answer to the final question is no, do not polish the same dull script endlessly. Reconsider the topic, find a stronger documented case or a more compelling truthful angle, or reject the candidate and continue research. Never sacrifice accuracy or manufacture drama to make a topic entertaining.
+
+PRIORITY AND COMPATIBILITY
+This is the latest owner-approved creative direction. It supersedes older wording anywhere in this file that requires every episode to be framed primarily as a hidden-fact reveal, a generic awareness explainer, a routine rule-first explanation or a checklist-style information delivery. It does NOT remove the Money Saver viewer promise, four content pillars, value-first topic selection, research standards, evidence scoring, official verification, audience relevance gate, exact action/eligibility requirements, honest limitations, Telugu-English 10th-class clarity standard, duration rule, five approval gates, current brand, public series labels/counters, log schema, owner approval for content-log writes or manual publishing rule. All technical paths, filenames, prompt version identifiers and automation IDs remain unchanged.
+=== END OWNER-APPROVED CREATIVE GENRE OVERRIDE ===
