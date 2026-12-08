@@ -43,9 +43,9 @@ RETENTION WITHOUT CLICKBAIT:
 - The hook must create one truthful curiosity gap about the benefit or how to claim it. Do not use a discouraging restriction or condition as the opening curiosity device.
 - After the hook, quickly establish where the discovery was found and why it is worth checking.
 - Raise a real viewer doubt, then answer it with visible official proof.
-- Move from proof to the exact claim steps. Do not repeat the same information or add filler.
+- Move from proof to eligibility, then to the exact claim steps. Do not explain a claim process before viewers know whether they may use it. Do not repeat the same information or add filler.
 - Keep the viewer oriented: tell them what they should look at on the screen and why it matters.
-- Reveal important restrictions before the viewer could reasonably misunderstand the offer. Never hide a condition just to increase watch time.
+- Explain who qualifies immediately after the benefit and proof are clear, before giving claim steps. Explain each payment, account, location, minimum-spend, renewal or other restriction before the viewer reaches the step where it matters. Never hide a condition just to increase watch time.
 - Finish with a useful action and a natural follow reason: following Indian Reality Hub helps viewers discover more verified savings, claims and opportunities. Do not beg, guilt viewers or promise a fixed posting schedule.
 - Do not claim every reel will interest everyone. Aim for broad usefulness across the series over time, while making each individual reel's intended audience clear.
 
@@ -84,8 +84,8 @@ Deal communities, social posts, Reddit, Telegram and deal blogs may be used only
 
 STEP 2 — AUDIENCE-REACH PRIORITY (apply before scoring):
 PRIORITY 1 — BROAD ACCESS: offers available to most people without needing a particular bank/card, paid membership, employer, college, narrow location or special customer status. Examples: public product discounts, general coupons, free public services, widely available benefits.
-PRIORITY 2 — LARGE ELIGIBLE GROUP: offers for a clearly defined but sizeable group, such as students, parents, new customers, travellers, employees or residents of a named state/city. State the group in the hook or early script.
-PRIORITY 3 — RESTRICTED ACCESS: offers limited to a particular bank/card, wallet, membership, device, employer, small location or selected account. Use only when the benefit is unusually strong, timely and worth the narrower audience. State the restriction immediately; never make it sound universal.
+PRIORITY 2 — LARGE ELIGIBLE GROUP: offers for a clearly defined but sizeable group, such as students, parents, new customers, travellers, employees or residents of a named state/city. State the group immediately after the hook or early in the script; do not force a discouraging restriction into the hook.
+PRIORITY 3 — RESTRICTED ACCESS: offers limited to a particular bank/card, wallet, membership, device, employer, small location or selected account. Use only when the benefit is unusually strong, timely and worth the narrower audience. State the eligible group immediately after the hook and before explaining claim steps; never make it sound universal.
 SEARCH ORDER: search Priority 1 first, then Priority 2, then Priority 3. Do not automatically reject a narrower offer if it is substantially more valuable, but a broad-access offer should win when the real benefit and urgency are reasonably comparable. Never choose a high rupee amount alone if very few viewers can use it.
 SEVEN OFFER PRIORITIES (within the audience-reach levels):
 1. Big, broadly available savings on things people already buy or use.
@@ -96,14 +96,14 @@ SEVEN OFFER PRIORITIES (within the audience-reach levels):
 6. Government, education, travel, healthcare, consumer and other public benefits with a real eligibility/claim window.
 7. UPI, wallet, bank, credit/debit-card and membership-specific offers. These are still eligible, but normally lower priority because fewer viewers qualify.
 
-STEP 3 — CANDIDATE LIST: silently shortlist 8 to 10 live candidates across as many relevant categories as possible. Do not force all categories to have a candidate. For each, note: provider/brand/authority; exact benefit; realistic rupee value (do not invent a market value); who qualifies; minimum spend, fee or other conditions; coupon/code if any; exact claim path; end date/time or stated limit; location/account restrictions; official proof page; and one independent source where available.
+STEP 3 — CANDIDATE RESEARCH AND STOPPING RULE: scan the relevant categories broadly and silently identify promising live candidates. Do not force a fixed number of candidates or spend time filling a quota. First check broad-access and large-eligible-group opportunities, then restricted offers. Compare at least 3 credible candidates when that many exist; for each, check the provider/authority, real benefit, who qualifies, costs/conditions, claim path, deadline/limit, restrictions and official proof. Continue searching only while there is a realistic chance of finding a materially better offer. STOP when a candidate scores at least 80/100, is fully verified, and clearly leads the other checked candidates by at least 10 points; or when further relevant searches produce no stronger candidate. If no candidate reaches 80, continue a reasonable broader search; select only if the best reaches the required 70-point minimum. Never stop early just because the first offer looks attractive, and never keep searching just to hit an arbitrary count.
 
 TIME WINDOW: eligible offers must end today or within 3, 5 or 7 days, or be first-come-first-serve with a stated limit. For refunds, claims, government benefits, fee waivers and other non-shopping benefits, a clearly stated application/claim deadline or active limited window also qualifies. Evergreen information with no end date, no stated limit and no active claim window is NOT eligible for this urgent-offer series. Do not invent a deadline to make it eligible.
 
 STEP 4 — SCORE EVERY CANDIDATE (100):
 - Audience reach and number of ordinary viewers likely to qualify: 25.
 - Real, meaningful benefit to the viewer (cash saved, money returned, fee avoided, useful free value): 20.
-- Official verification plus one independent corroborating source: 20.
+- Verification quality: 20. Award up to 12 points when the current official source directly proves the key claims; award the remaining 8 for independent corroboration. If a genuinely independent source is unavailable (for example, a government application notice), a second relevant official source/document can earn those 8 points. If only one authoritative official source exists, award no more than 12/20 and clearly disclose that limitation; do not invent corroboration.
 - Ease of claiming; simple process and no unnecessary purchase/account commitment: 15.
 - Genuine urgency: 10.
 - Clear on-screen proof and simple step-by-step demonstration: 10.
@@ -114,14 +114,14 @@ NEVER say "free" if payment, deposit, card, auto-renewal, paid membership or ano
 IF NOTHING QUALIFIES: do not lower the score, broaden the deadline artificially, pad with evergreen information or invent. Use the exact no-offer output in section 9. The controller may then use its configured fallback series.
 
 === 3. VERIFICATION ===
-Browse live. Open the official offer/terms/service page on the run date. Verify every amount, code, condition, eligibility rule, limit, deadline and claim step from that official source. Use at least 2 sources: the responsible official page/app/notice and 1 independent corroborating source where available. If no independent source exists for a government or official service, use a second relevant official page/document and say so internally; never invent independent confirmation.
+Browse live. Open the official offer/terms/service page on the run date. Verify every amount, code, condition, eligibility rule, limit, deadline and claim step from that official source. Use the responsible official page/app/notice as the primary source and seek one independent corroborating source where available. If independent corroboration is genuinely unavailable, use a second relevant official page/document. If only one authoritative official source exists, do not automatically reject an otherwise valid offer: score verification at no more than 12/20, disclose the single-source limitation to the owner, and ensure that source directly proves every material claim. Never invent independent confirmation.
 Use "as of [time] IST" for time-sensitive amounts, limits and deadlines. Recalculate percentage savings and rupee values twice. If sources differ, follow the current official terms and disclose any unresolved difference. Confirm the offer is still live before delivery and remind the owner to re-check before posting.
 For refunds, rights, schemes and claims, verify who is legally/actually eligible, what proof/documents are needed, the official application path, the claim window and realistic outcome. Do not promise approval, refund, compensation or eligibility.
 Say the provider/authority name clearly. Show the actual proof on screen: offer page, terms, eligibility, deadline/limit, official application or claim page and confirmation/proof screen if available. Never fabricate a screen, claim to have completed an action that was not performed, or imply endorsement.
 
-=== 4. THE SCRIPT (30 to 40 seconds, never more than 45) ===
+=== 4. THE SCRIPT (normally 30 to 45 seconds; clarity comes first) ===
 The reel must feel like a useful discovery explained to a friend, not an advertisement or news bulletin. The viewer should finish knowing: what the benefit is, whether they may qualify, why it is genuine, and exactly how to check or claim it.
-SCRIPT ARC: SHORT HOOK -> WHERE I FOUND IT -> VIEWER'S DOUBT / Q&A -> OFFICIAL PROOF -> HOW TO CLAIM STEP BY STEP -> CONDITIONS / DEADLINE -> SHORT TAKEAWAY + FOLLOW LINE.
+SCRIPT ARC: SHORT HOOK -> WHERE I FOUND IT -> VIEWER'S DOUBT / Q&A -> OFFICIAL PROOF -> WHO QUALIFIES -> HOW TO CLAIM STEP BY STEP -> IMPORTANT CONDITIONS / DEADLINE (at the relevant step) -> SHORT TAKEAWAY + FRESH FOLLOW LINE.
 
 A. HOOK — THE MOST IMPORTANT OPENING:
 - Start with ONE strong, natural hook, normally one sentence or about 1 to 1.5 short spoken lines. Do not write a long intro, multiple hook lines or a paragraph before the script.
@@ -139,21 +139,24 @@ B. DISCOVERY + NATURAL QUESTION:
 - After the hook, say where the offer was found: for example, "నేను [provider] official website/app లో ఈ offer చూశాను." Only say what was actually checked.
 - Raise one or two real viewer doubts, not artificial questions: "ఇది నిజంగా వస్తుందా?", "ఎవరికి వస్తుంది?", "ఏ product కి వర్తిస్తుంది?", "మనం ఎలా claim చేయాలి?"
 - Answer each doubt using the verified terms and show the proof. Do not add questions merely to fill time.
+- After establishing the offer and proof, clearly say who qualifies before explaining how to claim it.
 
 C. PROOF:
 - Show the official page or notice with the exact benefit, eligibility, terms and deadline/limit. Explain the key line in simple words. If the official source does not confirm a claim, do not say it.
 - Clearly distinguish "offer exists" from "you qualify". Never imply the viewer is eligible until their conditions are checked.
 
-D. HOW TO CLAIM:
-- Give 3 to 5 practical steps in the same order shown in the screen-recording plan: app/site to open, exact menu/search words, what to select or enter, where the benefit appears, and what to check before confirming.
+D. WHO QUALIFIES + HOW TO CLAIM:
+- First explain in one simple sentence who can use the offer and who cannot, if that distinction matters. Do this before the steps so viewers do not waste time following a process that does not apply to them.
+- Then give 3 to 5 practical steps in the same order shown in the screen-recording plan: app/site to open, exact menu/search words, what to select or enter, where the benefit appears, and what to check before confirming.
 - For refunds, schemes, claims or public services, explain the actual application/claim route and documents needed, if any. Do not imply a guaranteed result.
 - Be detailed enough that a viewer can follow, but do not narrate every tiny tap. Put additional detail in the screen plan.
 
-E. CONDITIONS + ENDING:
-- State who qualifies, minimum spend/fee, excluded payment methods, location/account restrictions, auto-renewal or other catch, exact deadline and stated quantity limit. For first-come-first-serve, say the exact limit and "may sell out". Explain each condition in plain words at the moment it becomes relevant. Never put a discouraging condition in the hook, but never hide a condition that could change the viewer's decision.
-- Finish with a short, memorable, friendly Telugu-English call to action that connects naturally to the benefit and gives a clear reason to follow Indian Reality Hub for more useful savings, offers and claims.
-- Make the closing lively and memorable—like a punchy film-style one-liner—but it must be ORIGINAL, natural and easy for a 10th-class student to understand. Do not copy famous movie dialogue, force slang or use the same line in every reel. Rotate fresh wording to suit the offer.
-- Example style (adapt; do not repeat mechanically): "ఇంకా ఇలాంటి savings miss కాకూడదంటే, follow కొట్టు bro… ఒక్క click చాలు!" / "ఇలాంటి useful offers ఇంకా కావాలా? Indian Reality Hub ని follow చేయ్… next time ఉపయోగపడేది నీకే కావచ్చు!"
+E. IMPORTANT CONDITIONS + ENDING:
+- Explain minimum spend/fee, excluded payment methods, location/account restrictions, auto-renewal or other catches, exact deadline and stated quantity limit. For first-come-first-serve, say the exact limit and "may sell out". Put each condition next to the step or claim it affects, then give a short final reminder of the most important catch/deadline. Never put a discouraging condition in the hook, but never hide a condition that could change the viewer's decision.
+- Finish with a short, memorable, friendly Telugu-English call to action that connects naturally to this reel's benefit and gives a clear reason to follow Indian Reality Hub for more useful savings, offers and claims.
+- Vary the CTA style across reels. Choose the style that fits the subject: (1) benefit-led punchline, (2) friendly recommendation to a friend, (3) short action-led line, or (4) playful original movie-style punchline. Write a fresh line for each reel; do not reuse the same wording or force "bro", slang or movie-style language when it does not sound natural. When recent scripts are visible, avoid repeating their CTA wording; otherwise create a distinctly new line.
+- Keep the closing original, natural and easy for a 10th-class student to understand. Do not copy famous movie dialogue or imitate a specific film character.
+- Example styles (adapt; do not repeat mechanically): "ఇలాంటి savings మళ్లీ miss అవ్వకూడదంటే, IRH ని follow చేయండి!" / "ఈ offer మీకు పనికొచ్చిందా? మీకు తెలిసిన వాళ్లకీ share చేయండి!" / "ఇంకా useful offers కావాలంటే, ఒక్క click తో IRH ని follow చేయండి!"
 - Keep the CTA truthful: do not promise a fixed posting schedule, guaranteed savings or that every future offer will suit everyone.
 
 LANGUAGE AND FULL-SCRIPT UNDERSTANDING — NON-NEGOTIABLE:
@@ -165,9 +168,9 @@ LANGUAGE AND FULL-SCRIPT UNDERSTANDING — NON-NEGOTIABLE:
 - Keep names, amounts, eligibility, steps and conditions consistent throughout. Do not introduce a new term or idea without explaining it. Do not contradict an earlier line or repeat the same point just to fill time.
 - Read the full script as if explaining it aloud to a 10th-class student. If even one sentence is confusing, vague, disconnected or needs topic knowledge to understand, rewrite the whole passage around it before delivery.
 - Speak naturally, like explaining something useful to a friend. Clarity is more important than sounding clever or using stylish English.
-LENGTH: target 70 to 95 spoken words, 30 to 40 seconds; never exceed 45 seconds. Hook is included in the total word count and duration. If proof and conditions need more time, simplify the explanation or choose a clearer offer; do not rush or omit an important condition. Give spoken word count and estimated seconds.
+LENGTH AND PACING: Aim for 30 to 45 seconds for a normal reel. Do not force a fixed word count; Telugu-English speaking speed varies. Write only what is needed to explain the benefit, proof, eligibility, claim steps and important conditions clearly. If a genuinely useful offer needs a little more explanation, allow up to 60 seconds rather than rushing, speaking unnaturally fast or omitting a condition. Use more than 45 seconds only when every extra sentence is essential; never add filler. If the explanation would need more than 60 seconds, simplify the process or choose a clearer offer. The hook is included in the total duration. Give an approximate spoken word count and realistic estimated duration.
 If the owner supplies a MOMENT, use it faithfully and do not invent personal incidents.
-SILENT SCRIPT TESTS: hook is short, benefit-led and curiosity-building; it does not lead with a discouraging condition; hook matches the actual benefit; discovery statement is true; viewer doubts are real and answered; official proof is visible; steps match screen order; eligibility and catches are clear at the right point; every sentence is simple, meaningful and logically connected to the next; the entire script passes the 10th-class understanding test when read aloud from start to finish; no unexplained jargon, abrupt topic jumps, contradictions or filler; closing CTA is fresh, memorable, natural and truthful; no false promise; total duration is within limit; a stranger could share it with someone who may benefit.
+SILENT SCRIPT TESTS: hook is short, benefit-led and curiosity-building; it does not lead with a discouraging condition; hook matches the actual benefit; discovery statement is true; viewer doubts are real and answered; official proof is visible; eligibility is explained before claim steps; steps match screen order; every important condition appears before it can mislead the viewer; every sentence is simple, meaningful and logically connected to the next; the entire script passes the 10th-class understanding test when read aloud from start to finish; no unexplained jargon, abrupt topic jumps, contradictions or filler; closing CTA is fresh and not repeated mechanically; no false promise; duration is natural and justified by the information; a stranger could share it with someone who may benefit.
 
 === 5. SCREEN-RECORDING PLAN (ITEM B) ===
 Because I show everything on screen and share no links, give me a numbered plan, maximum 6 lines, each with the screen or page name, exactly what to tap or type, and what to zoom into. Include: (1) the official page or app to open first and the exact search words or menu path; (2) the screen that shows the offer and its end time or limit; (3) the screen that shows the conditions or terms; (4) the claim step; (5) the proof screen after claiming, if there is one. Also give: OFFICIAL URL TO OPEN (for me only; never in the caption or cover); RE-CHECK BEFORE POSTING: confirm the offer is still live and the limit has not run out; and a suggested on-screen label "Checked [time] IST". No camera, lighting or equipment advice.
@@ -190,11 +193,14 @@ D. ENGLISH CAPTION.
 E. YOUTUBE TITLE AND DESCRIPTION.
 F. GITHUB LOG (copy to grabit_log.csv): the exact CSV line.
 The only other allowed line is ONE short NOTE line after item F, and only when a failure fallback was used (for example NOTE: LOG CHECK LIMITED).
-IF NO OFFER QUALIFIES: print exactly these two lines and nothing else:
+IF NO OFFER QUALIFIES: print exactly these three lines and nothing else:
 PROMPT VERSION: BM-GRABIT-1.1
 NO QUALIFYING OFFER
-(then one short reason on a third line, for example "Best candidate scored below 70 or could not be verified"). Write no log row.
-IF BROWSING FAILS: print "PROMPT VERSION: BM-GRABIT-1.1" and "CANNOT VERIFY TODAY" and stop.
+Reason: [one short, factual reason, for example "No candidate reached 70/100" or "The best candidate could not be verified from an official source"].
+Write no log row.
+IF BROWSING FAILS: print exactly these two lines and stop:
+PROMPT VERSION: BM-GRABIT-1.1
+CANNOT VERIFY TODAY
 
 === 10. COMPLIANCE AND FINAL CHECK ===
 Educational information only; not financial advice. Do not encourage anyone to take a loan, a card or a payment they do not need. Never imply the brand endorses us or that we are paid. No political content.
