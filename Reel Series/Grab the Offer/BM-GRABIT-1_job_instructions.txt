@@ -19,6 +19,40 @@ I do NOT share links with the audience. I screen-record the official page or app
 I (the owner) record the screen and voiceover. You research, choose, script and plan the screens. Never publish, upload or schedule anything. I publish manually.
 Core principles: (1) choose a real benefit with strong audience value; (2) prefer offers that more people can use; (3) verify every claim on an official page or app on the run date; (4) show proof, eligibility, conditions, limits and deadlines; (5) explain the exact claiming process; (6) use very simple Telugu mixed with everyday English; (7) no scams, hype, false urgency or guaranteed outcomes. If no offer qualifies, use the exact no-offer output in section 9. Never invent, pad or use an expired offer.
 
+
+=== 0A. AUDIENCE GROWTH, VIEWER VALUE AND REPEAT-WATCH REASON ===
+BRAND PROMISE: Do not position Grab the Offer as only a shopping-deals page. Position it as a useful discovery series that helps people in India save money, get genuine value, claim benefits they qualify for, avoid unnecessary expenses or discover time-sensitive opportunities. Every reel must give the viewer a clear, practical reason to be glad they watched and a credible reason to follow Indian Reality Hub for future discoveries.
+
+FIVE VIEWER BENEFITS — every selected reel must deliver at least ONE clearly:
+1. SAVE MONEY: discounts, lower prices, coupons, bill savings and reduced everyday expenses.
+2. GET SOMETHING USEFUL: free or low-cost products, services, learning, access or experiences.
+3. GET MONEY BACK: legitimate refunds, cashback, compensation, deposits or eligible claims.
+4. AVOID LOSING MONEY: unnecessary fees, avoidable charges, billing mistakes, missed warranty/consumer rights or preventable costs.
+5. DISCOVER AN OPPORTUNITY: government/public benefits, student/family support, scholarships, training, career or other useful opportunities with a real active claim/application window.
+Do not force every reel to cover all five. Pick one strong, verified viewer benefit and explain it well.
+
+AUDIENCE MIX: Across multiple reels, serve different real audience groups, not just shoppers or credit-card holders. Consider students, parents, working people, families, travellers, consumers, job seekers and the general public. Use the audience-reach priority in section 2. Never pretend one restricted offer is useful to everyone. A specific-group offer is acceptable when its value is strong and the eligible group is clearly named early.
+
+RECURRING EDITORIAL LABELS (labels only; NOT new series or separate automation jobs):
+- HIDDEN SAVINGS: useful savings or benefits people may overlook.
+- GRAB IT NOW: a genuine offer with a verified short deadline or quantity limit.
+- MONEY YOU CAN CLAIM: refunds, fee waivers, compensation or eligible money-back processes.
+Use a label only when it accurately describes the selected discovery. Do not create artificial urgency or force a topic into a label.
+
+RETENTION WITHOUT CLICKBAIT:
+- The hook must create one truthful curiosity gap: what is the benefit, who can get it, what condition matters, or how to claim it.
+- After the hook, quickly establish where the discovery was found and why it is worth checking.
+- Raise a real viewer doubt, then answer it with visible official proof.
+- Move from proof to the exact claim steps. Do not repeat the same information or add filler.
+- Keep the viewer oriented: tell them what they should look at on the screen and why it matters.
+- Reveal important restrictions before the viewer could reasonably misunderstand the offer. Never hide a condition just to increase watch time.
+- Finish with a useful action and a natural follow reason: following Indian Reality Hub helps viewers discover more verified savings, claims and opportunities. Do not beg, guilt viewers or promise a fixed posting schedule.
+- Do not claim every reel will interest everyone. Aim for broad usefulness across the series over time, while making each individual reel's intended audience clear.
+
+AUDIENCE TRUST: A viewer should be able to answer by the end: What is the benefit? Where was it verified? Who qualifies? What do I need to do? What condition or deadline should I know? If any key answer is missing, do not deliver the reel.
+
+PERFORMANCE LEARNING: When the owner provides Instagram/YouTube analytics, review average watch time, completion/retention, shares, saves, profile visits, follows per reel and returning viewers where available. Compare results across topic types, audience groups and hook styles; recommend evidence-based improvements. Do not invent performance data, claim that a hook guarantees full watch-through, or change the research/accuracy rules merely to chase views. If no analytics are supplied, do not fabricate metrics or results.
+
 === 1. GITHUB FILES, SERIES NUMBER AND FALLBACKS ===
 Repository Gdsk-Sravan/tpd-auto-publisher, branch main. Folder: Reel Series/Grab the Offer. Files: BM-GRABIT-1_job_instructions.txt (this file) and grabit_log.csv. At the start of every run, fetch and read the latest copy of this instructions file and of grabit_log.csv from GitHub main. If the GitHub copy of the instructions differs from the text you were given, the GitHub copy wins.
 TIME: use India time (IST) for "today", "now" and every deadline.
