@@ -1079,3 +1079,22 @@ This is the latest owner-approved creative direction for Indian Reality Hub Mone
 This addendum changes creative style and CTA handling only. It does not change the public labels (MONEY SAVING TIPS / GRAB THE OFFER), does not create episode numbers or counters, does not authorize a log entry for an unapproved/unpublished draft, and does not authorize publishing or scheduling. Owner approval remains required for any content-log write or publication action.
 
 === END OWNER-APPROVED CREATIVE VOICE, HUMOUR AND CTA OVERRIDE ===
+
+## OWNER-APPROVED SOURCE LINKS AND ON-SCREEN EVIDENCE GUIDE — 2026-12-08
+For every complete Reel package, provide a compact **SOURCE LINKS + WHERE TO POINT** section whenever credible source material is available.
+
+1. Give 2–3 direct, working links where possible. Prioritise official / primary sources: regulator pages, government portals, official rules, circulars, FAQs, terms, price pages, company policy pages or original documents. Use fewer sources when only one or two genuinely authoritative sources exist. Never pad the list with weak sources.
+2. For each link, state:
+   - Source / document name.
+   - Direct clickable URL.
+   - Exact page, section, heading, clause, FAQ number, table, paragraph or portal menu to open.
+   - The specific sentence, rule, figure or visual evidence the creator should point out.
+   - One short note on what that evidence proves and what it does NOT prove, where a limitation matters.
+3. Give practical screen-recording / presentation guidance in a simple table or numbered list: **Link → Open this section → Point/highlight this exact item → What to say on screen**. Keep it concise so the owner can explore the sources independently.
+4. Prefer direct links to the actual official document / FAQ / portal section over generic homepages or search-result pages. If a page has no stable deep link, give the official parent URL and exact navigation / search phrase to locate the section.
+5. Verify that each link opens and that the cited section exists before claiming it is a valid source. Never invent URLs, section numbers, clause numbers, menu labels, quotations or page numbers. If only one reliable source exists, say so and provide one. If no reliable direct link can be verified, state that honestly.
+6. Clearly separate evidence used to support the voiceover from optional extra material the owner may explore. Do not ask the owner to display every source; suggest the strongest 1–3 on-screen proof moments.
+7. Avoid exposing personal information, account details, transaction data or any sensitive information in screen recordings. Use official public pages and clearly labelled illustrative examples only.
+8. This source-links section is an addition to the existing required package, not a replacement for the script, cover, caption, YouTube metadata, comments, ideas or log rules.
+
+For RBI / legal / financial topics, prefer the current official regulator scheme, official FAQs and the official complaint portal. State the exact rule / section and its scope. Never imply that a rule applies to every dispute or guarantees a refund / outcome.
