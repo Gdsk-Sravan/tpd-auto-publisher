@@ -1,5 +1,5 @@
 # MASTER SERIES CONTROLLER
-Version: IRH-MASTER-CONTROLLER-1.0
+Version: IRH-MASTER-CONTROLLER-1.1
 Repository: Gdsk-Sravan/tpd-auto-publisher
 Branch: main
 Timezone: Asia/Kolkata (IST)
@@ -47,6 +47,7 @@ A new series is NOT eligible merely because its folder exists. The owner must ad
 ## 3. PRIORITY AND DAILY SELECTION POLICY
 Apply these rules in order. Higher rules override lower rules.
 
+0. **Explicit series request:** If the user clearly names an enabled registered series (for example, "run Money Saving Tips"), honor that choice instead of AUTO priority, provided it does not violate the hard two-day Grab cap, a series daily limit, or the daily duplicate guard. A user must say "OVERRIDE CAP" explicitly to bypass the two-day cap; never infer an override. A named series that is disabled or not registered must not be run.
 1. **REDO override:** If the user's trigger explicitly contains the standalone word REDO, rerun the series that produced the latest successful package for the current IST date, if its own instructions permit REDO. Do not treat a same-day REDO as an additional consecutive calendar day. If no successful package exists today, continue with the normal selection rules. Do not silently redo a different series.
 2. **Daily duplicate guard:** If a complete package has already been successfully dispatched today and the user did not say REDO, return ALREADY DONE TODAY with a brief summary and stop. Do not create a second normal package by switching series.
 3. **Two-day Grab cap:** If Grab It Today completed successfully on each of the two immediately preceding consecutive IST calendar dates, Money Saving Tips is mandatory today, even if a strong offer is available. A missed calendar date or a successful non-Grab dispatch breaks the consecutive Grab streak. Multiple runs on one date count as one day only.
@@ -90,6 +91,8 @@ K. Provide the final series package in the exact order and format required by th
 - If a series log cannot be fetched, follow that series' own fallback rules and record the limitation. Do not fabricate a log or overwrite an existing file with a blank template.
 
 ## 7. FAILURE, FALLBACK AND SAFETY
+- If dispatcher_log.csv cannot be fetched, parsed or reconciled, the Grab consecutive-day cap cannot be safely evaluated. Do not select Grab It Today on an uncertain streak. If Money Saving Tips is available and has not already completed today, run it as the safe fallback and record LOG_CHECK_LIMITED; otherwise stop and ask the owner to restore/reconcile the dispatch log.
+- If dispatcher_log.csv cannot be appended after a dispatch, report the exact logging failure. Do not claim the dispatch was fully recorded. On the next run, if the streak cannot be reconstructed from reliable records, use the safe Money Saving Tips fallback until the log is repaired.
 - A fallback is permitted only when the registry explicitly names it. Attempt each series at most once per dispatch.
 - A content result such as NO QUALIFYING OFFER is not a technical error, but it still activates the configured fallback.
 - Never relax official verification, minimum scores, audience-value standards, safety checks, language rules, length limits, visual requirements or other series gates to force a package.
