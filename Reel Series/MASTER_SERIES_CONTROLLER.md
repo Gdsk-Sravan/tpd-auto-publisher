@@ -127,3 +127,15 @@ Use the selected plain label exactly as written. Never append an episode number,
 Classification remains unchanged: general savings/refunds/consumer rights/fee avoidance/benefits use MONEY SAVING TIPS; a specific live offer/deal whose redemption is the central viewer action uses GRAB THE OFFER. Both are part of one unified workflow.
 
 This dated owner-approved override supersedes every older numbered-label, independent-counter, reserved-number, baseline-number and public episode-number storage instruction in this controller and the canonical Money Saver instructions. Preserve technical paths, filenames, automation IDs and all unrelated workflow/logging rules.
+
+
+## OWNER-APPROVED MANUAL RERUN POLICY — UNLIMITED UNTIL TOPIC ACCEPTANCE (2026-12-08)
+This dated rule overrides every daily-limit, duplicate-stop and REDO-only restriction above for MANUAL runs.
+- A manual request to run the job is always allowed, even if one or more packages were generated earlier on the same IST date.
+- The owner may rerun the manual job as many times as needed while reviewing topics. Do not require the word REDO, a special phrase, or a reason.
+- If the owner dislikes/rejects a proposed topic or package, treat the next manual run as a fresh topic-selection attempt. Do not block it as ALREADY DONE TODAY.
+- Continue selecting and researching a materially different promising topic; do not recycle the rejected topic or merely rephrase its hook unless the owner explicitly asks to revisit it.
+- A generated package is a proposal, not owner acceptance. Do not treat a topic as accepted/published merely because the package was delivered. Only record content in the content log after the existing explicit owner-approval requirement is satisfied.
+- Keep dispatcher logging append-only and record each manual attempt accurately. Use trigger_type MANUAL for an ordinary manual request and REDO only when the owner explicitly says REDO; neither trigger type limits further manual runs.
+- This unlimited rerun permission applies to MANUAL runs only. It does not change the scheduled automation's normal daily execution cadence or authorize duplicate scheduled runs.
+- All research, verification, safety, quality, visual and package-completeness gates remain mandatory. Unlimited reruns do not mean lowering standards or forcing a weak topic.
