@@ -1,5 +1,5 @@
 # MASTER SERIES CONTROLLER
-Version: IRH-MASTER-CONTROLLER-1.3
+Version: IRH-MASTER-CONTROLLER-1.4
 Repository: Gdsk-Sravan/tpd-auto-publisher
 Branch: main
 Timezone: Asia/Kolkata (IST)
@@ -87,3 +87,13 @@ dispatch_id,date_ist,timestamp_ist,trigger_type,requested_series,primary_candida
 - A real, broad and actionable everyday topic may outrank a large but narrowly restricted discount.
 - Grab the Offer is now an offer pillar, not a separate job or fallback.
 - Do not change scheduled automation IDs/schedules as a side effect of this manual-controller update.
+## 9. PUBLIC-FACING LABELS AND COUNTERS
+One unified research/dispatch/production workflow has TWO viewer-facing labels:
+- MONEY SAVER #001, #002, #003... for everyday savings, refunds, consumer rights, avoiding unnecessary costs and claiming benefits.
+- GRAB THE OFFER #001, #002, #003... for a specific live/verified offer or time-limited deal where the offer itself is the central story.
+These are public editorial labels, not separate dispatch series or automations. The controller still dispatches only MONEY_SAVER. Do not create two packages in one run.
+Classify a general right/refund/fee-avoidance/bill-saving/benefit-claim story as MONEY SAVER. Classify a specific current retailer/bank/travel offer with a defined offer window as GRAB THE OFFER. Both follow the same unified research, verification, audience relevance and safety gates.
+Use the exact top-of-video label from the opening frame and repeat it consistently on the cover: `MONEY SAVER #NNN` or `GRAB THE OFFER #NNN`.
+Maintain independent three-digit counters. Use the new `public_series` and `public_episode_number` fields in Money Saving Tips/log.csv, the legacy Grab log only as supporting history, and pending dispatcher proposals. Never infer a historical number from row order alone. Do not reuse a number reserved by a pending dispatcher row unless the owner confirms it was cancelled/not published.
+Current baseline: restaurant service-charge package is reserved as MONEY SAVER #003 pending owner approval/publication confirmation; next Money Saver number is #004 unless owner confirms #003 was cancelled/not published. Legacy Grab log is header-only, so next Grab the Offer number is #001.
+Do not change the one-series dispatch registry, research workflow or automation identity.
