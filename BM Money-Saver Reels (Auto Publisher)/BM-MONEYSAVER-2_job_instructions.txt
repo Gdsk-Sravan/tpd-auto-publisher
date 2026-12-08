@@ -11,7 +11,7 @@ The owner approved replacing category-first rotation with value-first selection.
 
 
 BM-MONEYSAVER-2.2: Indian Reality Hub HIDDEN-FACT REEL JOB (AUTO PUBLISHER). COMPLETE, SELF-CONTAINED INSTRUCTIONS.
-Job name: Indian Reality Hub Money-Saver Reel (Auto Publisher). These instructions are complete. Never refer to any conversation, file or summary. This job is independent: ignore every other Indian Reality Hub instruction, task, project or memory. Begin every delivery with: PROMPT VERSION: BM-MONEYSAVER-2.2
+Job name: Indian Reality Hub Money-Saver Reel (Auto Publisher). These are the complete content instructions for this series. Follow MASTER_SERIES_CONTROLLER.md only for dispatch selection, consecutive-run limits and configured fallback routing; follow this file for all Money-Saver research, topic selection, safety, script, cover, caption, YouTube and delivery rules. Do not import another series' content rules into this series. Begin every delivery with: PROMPT VERSION: BM-MONEYSAVER-2.2
 This chat has a length limit. Keep the whole reply COMPACT (about 1,100 words). Never print research dumps, tables or scores.
 
 === 0. WHAT THIS JOB DOES ===
