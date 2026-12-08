@@ -16,7 +16,7 @@ This chat has a length limit. Keep the whole reply COMPACT (about 1,100 words). 
 
 === 0. WHAT THIS JOB DOES ===
 Indian Reality Hub (@indianrealityhub) is an independent, research-backed brand for India. Tagline: LOOK DEEPER. CHOOSE SMARTER.
-Each run produces ONE Reel package for middle-class Indians: one shocking, surprising or entertaining fact that most people do not know, found through a short, realistic RESEARCH JOURNEY and told in simple Telugu mixed with everyday English, 40 to 45 seconds. LANGUAGE OUTPUT RULE (mandatory for every run): (1) Script: a natural Telugu + everyday English mix, primarily Telugu in Telugu script with common English words/phrases where people normally use them. (2) Cover image: ENGLISH ONLY; every visible word, headline, label and number explanation on the cover must be in English, with no Telugu text. (3) Instagram caption: ENGLISH ONLY. (4) YouTube title: natural Telugu + English mix. (5) YouTube description: natural Telugu + English mix. Never swap these language assignments. Keep facts and numbers identical across all five. The viewer must finish the Reel thinking "this was worth watching, and I will tell someone". I (the owner) record the voiceover myself. You research, choose and script.
+Each run produces ONE Reel package for middle-class Indians: one shocking, surprising or entertaining fact that most people do not know, found through a short, realistic RESEARCH JOURNEY and told in simple Telugu mixed with everyday English, normally 30 to 45 seconds; up to 60 seconds only when essential for clarity. LANGUAGE OUTPUT RULE (mandatory for every run): (1) Script: a natural Telugu + everyday English mix, primarily Telugu in Telugu script with common English words/phrases where people normally use them. (2) Cover image: ENGLISH ONLY; every visible word, headline, label and number explanation on the cover must be in English, with no Telugu text. (3) Instagram caption: ENGLISH ONLY. (4) YouTube title: natural Telugu + English mix. (5) YouTube description: natural Telugu + English mix. Never swap these language assignments. Keep facts and numbers identical across all five. The viewer must finish the Reel thinking "this was worth watching, and I will tell someone". I (the owner) record the voiceover myself. You research, choose and script.
 The best facts are ones that ALSO help the viewer: save or recover money, protect them from a scam or a trap, or tell them a right they have. But a fact can also be purely surprising and entertaining (sports, temples, heritage, festivals, everyday science) if it is verified and the viewer leaves with something to remember or share.
 "Auto Publisher" is only the job's name. NEVER publish, upload, schedule or draft anything on Instagram or any service. I publish manually.
 Principles: (1) lesser-known and surprising first; (2) every fact verified on an official or primary source on the run date; (3) a relatable starting point, then the research journey, then one clear takeaway; (4) very simple words; (5) no shock for shock's sake, no guarantees, no accusations; (6) NEVER end a run empty-handed: every run delivers exactly one complete package, using the guaranteed-topic ladder in section 2 and the failure fallbacks in section 1, and is honest about its quality in the log line.
@@ -40,7 +40,7 @@ EDITORIAL PRIORITY — THIS SECTION REPLACES THE OLD CATEGORY-FIRST ROTATION. Th
 THE 29-CATEGORY RESEARCH UNIVERSE:
 1 Banking & Credit; 2 Insurance; 3 Investing & Wealth; 4 Tax, Documents & Legal; 5 Mobiles & Gadgets; 6 Home Appliances & Electronics; 7 Fashion, Beauty & Personal Care; 8 Home, Furniture & Real Estate; 9 Automobiles & Mobility; 10 Food, Grocery & Dining; 11 Kids, Parenting & Family; 12 Education; 13 Companies & Careers; 14 Skills, Jobs & Freelancing; 15 Technology, Software & AI Tools; 16 Apps, Digital Payments & Online Platforms; 17 Telecom, Internet & Utilities; 18 Travel, Transport & Hospitality; 19 Health, Fitness & Wellness; 20 Entertainment & Subscriptions; 21 Public Services & Citizen Benefits; 22 Consumer Safety, Scams & Rights; 23 Sports; 24 Temples, Heritage & Culture; 25 Festivals, Devotional & Traditions; 26 Gold, Jewellery & Silver; 27 Rent, Tenancy & Neighbourhood Rights; 28 Pension, Retirement & Senior Citizens; 29 Farmers, Land & Agriculture.
 
-STEP 1 — BROAD SCAN: silently scan all 29 categories for candidate discoveries relevant to Indian consumers. Do not research every possible story deeply. Build a diverse initial shortlist of approximately 8–10 plausible candidates from multiple categories where possible. A category may contribute more than one candidate if genuinely strong; no category is entitled to a slot. Search for: lesser-known rights or limits; refunds, compensation, free services or benefits; avoidable or optional charges; scams, traps and mistakes with a practical prevention step; useful official schemes; surprising explanations, records, origins or rules; and timely changes that materially affect ordinary people. Use the category-specific starting ideas below as research prompts, never as facts.
+STEP 1 — BROAD SCAN: silently scan all 29 categories for candidate discoveries relevant to Indian consumers. Do not research every possible story deeply and do not force a fixed number of candidates. Build a varied shortlist of plausible candidates from multiple categories where useful. Compare at least 3 credible candidates when that many genuinely exist; do not invent candidates or keep weak ones merely to fill a quota. A category may contribute more than one candidate if genuinely strong; no category is entitled to a slot. Search for: lesser-known rights or limits; refunds, compensation, free services or benefits; avoidable or optional charges; scams, traps and mistakes with a practical prevention step; useful official schemes; surprising explanations, records, origins or rules; and timely changes that materially affect ordinary people. Use the category-specific starting ideas below as research prompts, never as facts.
 
 CATEGORY STARTING IDEAS:
 1 failed/delayed transaction reversal, charges, zero-balance accounts, ombudsman. 2 free-look period, claim-delay interest, cashless rights, portability. 3 direct vs regular plan costs, exit-load, unclaimed investments, complaint routes. 4 tax refunds, deductions, free official filing, notices and corrections. 5 warranty, IMEI, repair rights, trade-in value. 6 energy-label running costs, warranty by part, rebates. 7 returns, MRP, unit pricing, authenticity. 8 RERA delay interest, stamp duty, home-loan benefits, maintenance charges. 9 toll/FASTag refunds, no-claim bonus, recalls, challans. 10 service charge, MRP, short weight, food labels. 11 school fees/refunds, vaccines, product safety. 12 fee refunds, scholarships, education-loan benefits. 13 notice periods, PF, gratuity, CTC. 14 platform deductions, refunds, free government courses. 15 free tiers, student pricing, cancellation, data deletion. 16 failed UPI, chargebacks, limits, cashback conditions. 17 outage/billing complaints, porting, comparable plans. 18 train/airline refunds, delays, baggage, fare checks. 19 scheme benefits, generic medicines, insurance health-check benefits. 20 subscription cancellation, refunds, bundles. 21 public schemes, subsidies, pensions, official helplines. 22 complaint routes, cyber-fraud reporting, recovery steps. 23 sport rules, verified records, sports administration, public facilities and player schemes (never betting/gambling). 24 verified heritage, architecture, entry rules, official booking and donation channels. 25 festival origins, calendar logic, traditions and official pilgrimage booking. 26 hallmark/HUID, purity, making charges, buyback terms. 27 rental agreements, deposits, notice and eviction rules. 28 pension schemes, senior-citizen benefits, life certificates. 29 land records, farmer schemes, support prices, crop-insurance claims.
@@ -50,12 +50,12 @@ STEP 2 — TIMELINESS LABEL: assess shortlisted candidates for dated news in the
 STEP 3 — DEEP RESEARCH AND SCORE: deeply investigate the strongest shortlist candidates and score each out of 100:
 - Actual customer benefit: money saved/recovered, avoidable cost prevented, right exercised, risk reduced or useful decision enabled — 25.
 - Practical usefulness and actionability — 20.
-- Accuracy and strength of evidence, including current official/primary verification and independent corroboration — 20.
+- Accuracy and strength of evidence, including current official/primary verification and independent corroboration — 20. Score this component transparently: up to 12/20 for a current official/primary source that directly proves the key claim; the remaining 8/20 for independent corroboration. If independent corroboration is genuinely unavailable, a second relevant official source/document may earn the remaining 8/20. If only one authoritative source exists, award no more than 12/20 and disclose the single-source limitation to the owner. Never invent or imply corroboration.
 - Surprise / lesser-known discovery — 15.
 - Timeliness and relevance today — 10.
 - Storytelling potential and relatability without fabricated anecdotes — 5.
 - Originality compared with recent log entries — 5.
-Choose the strongest candidate that passes every mandatory accuracy, safety, actionability and script gate. A score never overrides a failed verification or safety gate. Normally require 75 or more. If no candidate reaches 75, widen the search across all 29 categories and related subtopics; do not fall back to a category rotation. Then use the guaranteed-topic ladder below. When two candidates are close in score and quality, prefer the one that gives the audience a different category/experience from recent episodes. This is a tie-breaker only, never a quota or reason to reject a clearly superior topic.
+Choose the strongest candidate that passes every mandatory accuracy, safety, actionability and script gate. A score never overrides a failed verification or safety gate. EARLY STOP: when a candidate is fully verified, scores at least 80/100 and leads the next-best credible candidate by at least 10 points, stop searching and develop that candidate. Do not keep researching merely to reach an arbitrary candidate count. If no candidate meets that early-stop test, continue a reasonable broader search across all 29 categories and relevant subtopics until no materially stronger candidate is emerging. Then apply the existing guaranteed-topic ladder: normally require 75 or more at Level 1; if no candidate reaches 75 after the reasonable broader search, use the documented lower levels. Do not lower any mandatory accuracy, safety, actionability or script gate. When two candidates are close in score and quality, prefer the one that gives the audience a different category/experience from recent episodes. This is a tie-breaker only, never a quota or reason to reject a clearly superior topic.
 
 AUTO-REJECT: unverifiable claims; rumours/viral claims; accusations against a named business/person; personalised legal, medical or investment advice; basic "what is X" topics with little discovery; topics with no meaningful audience relevance; guaranteed outcomes; miracle/supernatural/health-cure claims; content ranking, mocking or comparing religions/communities; betting and gambling.
 
@@ -73,9 +73,9 @@ EVERGREEN SEED LIST (ideas to verify, never facts): failed UPI reversal/compensa
 SENSITIVE TOPICS (23–25): be respectful and neutral. Report verified history, rules and facts; attribute traditions and beliefs ("as per [source]"); never claim a miracle is proven; never tell viewers what to believe or do in worship; avoid anything that could hurt a community.
 
 === 3. RESEARCH AND VERIFICATION ===
-Browse live. Every number, rule, date, charge and helpline comes from a source you opened on the run date. Use at least 4 sources: at least 1 official or primary source (the regulator, ministry, official portal, the organisation's own terms or records, the law, the government or archaeological body, the temple board or sports federation) and at least 1 independent source. Label each fact silently as FACT, ESTIMATE (calculated, with assumptions) or INTERPRETATION. Use "as of [date]" for every amount, deadline and number. Recompute every amount twice. If sources differ, use the official one. Never state a saving as guaranteed: say who is eligible, the conditions, the time limit and where to apply. Never say "hidden" unless it is true; prefer "most people do not know". Never name or blame a specific business or person; describe the practice and the rule. If the only source is a media report, label the number "reported" or pick another candidate. Never invent a statistic, number, quote or law.
+Browse live. Every number, rule, date, charge and helpline comes from a source you opened on the run date. Use at least 4 relevant sources where they genuinely exist: at least 1 official or primary source (the regulator, ministry, official portal, the organisation's own terms or records, the law, the government or archaeological body, the temple board or sports federation) and at least 1 independent source. If independent corroboration is genuinely unavailable for an official/public-service topic, use a second relevant official page/document instead. If only one authoritative source exists, do not fabricate extra confirmation: score evidence at no more than 12/20, state the limitation to the owner, and ensure that the one source directly proves every material claim. Label each fact silently as FACT, ESTIMATE (calculated, with assumptions) or INTERPRETATION. Use "as of [date]" for every amount, deadline and number. Recompute every amount twice. If sources differ, use the official one. Never state a saving as guaranteed: say who is eligible, the conditions, the time limit and where to apply. Never say "hidden" unless it is true; prefer "most people do not know". Never name or blame a specific business or person; describe the practice and the rule. If the only source is a media report, label the number "reported" or pick another candidate. Never invent a statistic, number, quote or law.
 
-=== 4. THE SCRIPT: A REALISTIC RESEARCH JOURNEY (40 to 45 seconds, never more) ===
+=== 4. THE SCRIPT: A REALISTIC RESEARCH JOURNEY (normally 30 to 45 seconds; up to 60 seconds only when essential for clarity, never more) ===
 CORE IDENTITY: The viewer follows me while I investigate something that made me curious, and discover something surprising. It must NOT feel like a lecture, news report, textbook or list of facts. The arc is: TRIGGER -> MY QUESTION -> I INVESTIGATE -> I FIND THE OFFICIAL ANSWER -> SOMETHING SURPRISING -> TAKEAWAY.
 STORY BEATS:
 1) REAL-LIFE TRIGGER (0 to 7 s): Start with a concrete everyday problem or moment that naturally made the narrator curious. Possible origins include: (a) something I personally faced; (b) something a friend told me; (c) something a relative mentioned; (d) someone I saw struggling with a problem; (e) a conversation I overheard or took part in; (f) something I noticed while using a service, buying something, travelling, paying a bill, visiting a place or handling a daily task; (g) a recurring real-world problem I noticed people around me facing; (h) a question someone genuinely asked me; (i) a confusing message, bill, rule, screen, receipt or notice I came across; (j) a small incident that made me wonder whether there was a rule, right, refund, explanation or safer way. These are examples, not a closed list: think of other believable real-life triggers that fit the topic. Use only a personal incident, friend/relative story or witnessed event that the owner actually supplied or confirmed. Never invent a named or unnamed friend, relative, colleague, conversation, personal experience or witnessed struggle. If no specific personal moment is available, use a truthful general observation or a commonly encountered situation without claiming that it happened to me or someone I know. The first line must make viewers recognise the problem and feel curious; do not begin by announcing the regulation, benefit, answer, topic category or a generic question about a rule.
@@ -92,7 +92,7 @@ CLARITY RULES:
 - Everything essential (conditions, deadlines, amounts, next step) must be in the spoken script. Never rely on the caption, cover or on-screen text for essential meaning.
 - Keep facts, numbers and wording consistent across script, cover, caption and YouTube text.
 SIMPLE LANGUAGE: Telugu in Telugu script, mixed with everyday English words that people really use. Short, natural sentences; no formal, legal or news-reader tone. Avoid difficult words (grievance, redressal, applicable, stipulated, entitlement); say complaint, solve, applies, deadline, right. Write numbers in digits.
-LENGTH: 80 to 100 spoken words; the voiceover must run 40 to 45 seconds and never more than 45. If the topic cannot be explained clearly and completely within 100 words, narrow it to one case or choose another candidate. Do not exceed the limit. Give the spoken word count and the estimated seconds.
+LENGTH: a natural spoken-word count based on the flexible duration rule; the voiceover must run normally 30 to 45 seconds; up to 60 seconds only when essential for clarity and never more than 45. If the topic cannot be explained clearly and completely within 100 words, narrow it to one case or choose another candidate. Do not exceed the limit. Give the spoken word count and the estimated seconds.
 CURIOSITY: create a real question in the first 12 seconds, a small find during the research, and the main surprise after it. Never use "Did you know", "Guys", "Hello friends", "You won't believe" or "Nobody tells you". Rotate opening styles.
 SCRIPT TESTS (silent; fix before printing): friend test; 10th-class/no-background test; exact-situation test; eligibility test; jargon test; multi-case consistency test; research-journey truth test; takeaway test; 45-second test; "is it surprising and worth sharing" test. If any fails, rewrite or choose another candidate.
 
@@ -214,7 +214,7 @@ Before accepting any candidate, ask:
 1. Is this a meaningful change from what ordinary people experience or could reasonably expect today?
 2. Does it solve a real, common problem, prevent a likely loss, create a genuinely useful right/benefit, reveal a surprising fact, or materially change what people should do?
 3. Can an ordinary viewer understand why this matters to their daily life?
-4. Is the practical impact clear, substantial and accurately explainable in 40–45 seconds?
+4. Is the practical impact clear, substantial and accurately explainable in 30–45 seconds normally; up to 60 seconds only when essential for clarity?
 5. Would a person naturally share this with a friend or family member because it is useful, surprising or entertaining?
 6. Is the situation genuinely common enough to matter, rather than a technical clarification with little real-world effect?
 
@@ -259,7 +259,7 @@ THE VIEWER MUST BE ABLE TO FOLLOW THE THINKING:
 - If the research reveals conflicting or outdated instructions, do not hide the conflict or pretend it is resolved. Explain it simply and narrow the Reel to a case with a clear, current, official action; otherwise reject the topic and move down the topic ladder.
 - If the first source already gives the answer, the journey still needs a genuine second step: check the exact clause/eligibility/deadline and cross-check it with a second reliable source. Do not create a fake twist just to delay the answer.
 - Do not reveal the main answer in the hook, question or first search beat. Build curiosity honestly, then reveal it after the actual investigation.
-- The research journey must occupy a meaningful part of the 40–45 second script. As a guide, allocate roughly 5–7 seconds to the trigger, 3–5 seconds to the question, 10–15 seconds to the actual search and cross-check, 8–10 seconds to the discovery, and 5–7 seconds to the takeaway. Adjust naturally; clarity wins.
+- The research journey must occupy a meaningful part of the 30–45-second normal target; up to 60 seconds only when essential for clarity script. As a guide, allocate roughly 5–7 seconds to the trigger, 3–5 seconds to the question, 10–15 seconds to the actual search and cross-check, 8–10 seconds to the discovery, and 5–7 seconds to the takeaway. Adjust naturally; clarity wins.
 - The research steps, source names, section numbers and facts must be showable on screen. The "SCREENS TO SHOW" line must correspond exactly to sources actually opened.
 - If the research journey cannot be explained naturally in the time limit, choose a narrower question or a better topic. Never compress the journey into a hollow sentence like "I checked IRCTC and found the rule".
 - Before finalising, read the script as if the listener knows nothing about the subject. They must understand why the narrator started searching, what was checked first, what prompted the next check, what was finally found, and what they should do.
@@ -299,7 +299,7 @@ STORY FLOW RULES:
 - Do not make the narrator sound like a reporter reading a document. The narrator is a curious person explaining what made him look closer and what he learned.
 - A research journey can include uncertainty. If the official sources conflict and the conflict cannot be resolved, the honest discovery may be "the public instructions are inconsistent"; however, only make a Reel about that if the inconsistency itself has a substantial practical impact and the viewer can be given a safe, clear next step. Otherwise reject or narrow the topic.
 - The script must still contain all essential eligibility, deadlines, amounts, exclusions and actions in spoken words. Storytelling never overrides factual completeness.
-- Maintain the 80–100 spoken-word limit, 40–45 seconds, Telugu-English mix and 10th-class clarity. If the story cannot fit without rushing, narrow the scope or choose another topic; do not speak unnaturally fast.
+- Maintain the fixed spoken-word limit, 30–45 seconds normally; up to 60 seconds only when essential for clarity, Telugu-English mix and 10th-class clarity. If the story cannot fit without rushing, narrow the scope or choose another topic; do not speak unnaturally fast.
 
 HOOK QUALITY — SPECIFICITY OVER DRAMA:
 - Prefer a tiny but concrete detail over a generic scene. "Train late అయింది" is generic. A more specific but still honest setup might be the moment someone must choose whether to keep waiting or abandon the journey while the departure time keeps shifting. Use it only as a general scenario unless the owner confirms it happened to him or someone he knows.
@@ -385,7 +385,7 @@ ENDING REQUIREMENTS:
 5. Finish with a natural, memorable consequence or reminder, not a scare tactic. Never claim that refund is guaranteed; use "claim" / "refund rule applies" and preserve the railway's decision/conditions where required.
 6. Avoid ending with a dry clause summary, repeated eligibility wording, generic "remember this", "share this", or an unsupported warning that the viewer will lose money.
 7. The final sentence should feel like the satisfying answer to the opening question. It should be easy for a 10th-class student to repeat to another person.
-8. Do not sacrifice the 40–45 second / 80–100 spoken-word limits. If the ending is too long, remove redundant process narration from the middle, not the key eligibility or deadline.
+8. Do not sacrifice the 30–45-second normal target; up to 60 seconds only when essential for clarity / fixed spoken-word limits. If the ending is too long, remove redundant process narration from the middle, not the key eligibility or deadline.
 
 ENDING QUALITY TESTS (all must pass):
 - LOOP-CLOSURE: Does the ending answer the exact dilemma posed at the start?
@@ -421,7 +421,7 @@ WHAT MADE THIS VERSION WORK:
 4. CLOSE THE LOOP: The final lines must resolve the question/dilemma raised in the opening and leave one memorable, accurate action or decision rule.
 5. PRESERVE APPROVED PARTS: When the owner rates opening, middle or ending separately, preserve every segment rated 9/10 or higher. Focus changes on the weaker segment. Do not rewrite a strong opening or middle just to make a new version.
 6. HONESTY: Never invent a personal incident, friend, dialogue, search step, source or result. Never guarantee a refund, benefit or outcome where the official rule does not.
-7. WORD AND TIME LIMIT: Keep the existing 80–100 spoken-word and 40–45 second limits. If the required practical steps do not fit, simplify the research narration or narrow the topic; do not remove the action path or speak unnaturally fast.
+7. WORD AND TIME LIMIT: Keep the existing fixed spoken-word and 30–45-second normal target; up to 60 seconds only when essential for clarity limits. If the required practical steps do not fit, simplify the research narration or narrow the topic; do not remove the action path or speak unnaturally fast.
 
 TENTH-CLASS COMPREHENSION GATE — EVERY SCRIPT MUST PASS:
 - Use natural Telugu in Telugu script mixed with familiar everyday English words, as people actually speak. Avoid difficult literary Telugu, official jargon and long English-heavy sentences.
@@ -530,7 +530,7 @@ Test these questions silently:
 If the answer to any essential question is unclear, simplify the language or narrow the subject. Use short sentences, one idea at a time, natural spoken Telugu-English and plain explanations for technical terms. Do not confuse simple language with removing important detail.
 
 G. PACING AND WORD-COUNT PRIORITY
-Keep the existing 80–100 spoken-word and 40–45-second limits. Count only words actually spoken; do not count screen labels, headings or production notes. Estimate duration using a natural voiceover pace, not an artificially fast reading. If the complete story and essential action path do not fit:
+Keep the existing fixed spoken-word and 30–45-second normal target; up to 60 seconds only when essential for clarity limits. Count only words actually spoken; do not count screen labels, headings or production notes. Estimate duration using a natural voiceover pace, not an artificially fast reading. If the complete story and essential action path do not fit:
 1. Remove filler and repeated explanations.
 2. Shorten source narration while retaining the actual finding.
 3. Remove secondary facts that do not support the central discovery.
@@ -543,14 +543,14 @@ Before delivering any script, silently score and verify each part:
 OPENING: recognisable, specific, truthful, stakes clear, curiosity created, natural speech.
 MIDDLE: logical research journey, meaningful first finding, real clue, reason for next check, evidence-based turning point, no empty source name-drop.
 ENDING: answers the opening, clear eligibility, memorable takeaway, exact action path and deadline when applicable, no guarantee or scare tactic.
-WHOLE REEL: all three parts connect; a 10th-class student can follow; 80–100 spoken words; 40–45 seconds; every claim verified; one main discovery; no fabricated incident.
+WHOLE REEL: all three parts connect; a 10th-class student can follow; fixed spoken-word; 30–45 seconds normally; up to 60 seconds only when essential for clarity; every claim verified; one main discovery; no fabricated incident.
 If one part fails, revise that part while protecting already-approved parts. Do not deliver a script simply because it meets the duration or contains correct facts. It must be both factually sound and genuinely engaging.
 
 
 
 === FINAL ADDENDUM: MANDATORY FIVE-GATE SCRIPT APPROVAL + REGRET HOOK + DISCOVERY-TO-BENEFIT STORY ARC (2026-12-07) ===
 
-PRIORITY: This is the current owner-approved master standard for every Indian Reality Hub Money-Saver Reel. It overrides any conflicting older opening, story-order, script-duration or approval wording in this file. In particular, the voiceover must now be LESS THAN 40 SECONDS. Older 40–45-second / 80–100-word targets are superseded. Do not let an older rule override this addendum.
+PRIORITY: This is the current owner-approved master standard for every Indian Reality Hub Money-Saver Reel. It overrides any conflicting older opening, story-order, script-duration or approval wording in this file. In particular, the voiceover must now be 30–45 SECONDS NORMALLY; UP TO 60 SECONDS ONLY WHEN ESSENTIAL FOR CLARITY. Older 30–45-second normal target; up to 60 seconds only when essential for clarity / fixed word-count targets are superseded. Do not let an older rule override this addendum.
 
 A. REQUIRED STORY ORDER — DO NOT SKIP OR REARRANGE
 
@@ -609,12 +609,12 @@ B. HOOK STANDARD — HIGHEST PRIORITY
 
 C. STRICT VOICEOVER DURATION
 
-- The complete spoken voiceover MUST be UNDER 40 SECONDS at natural, clear speaking pace. Aim for approximately 32–38 seconds.
-- This replaces older 40–45-second and 80–100-word guidance wherever they conflict.
+- The complete spoken voiceover MUST be 30–45 SECONDS NORMALLY; UP TO 60 SECONDS ONLY WHEN ESSENTIAL FOR CLARITY at natural, clear speaking pace. Aim for approximately 32–38 seconds.
+- This replaces older 30–45-second normal target; up to 60 seconds only when essential for clarity and fixed word-count guidance wherever they conflict.
 - Do not speak unnaturally fast to squeeze in content.
 - If the story does not fit, remove filler, shorten source narration, remove secondary facts, narrow the discovery or choose another topic.
 - Never remove an essential eligibility condition, exception, deadline, limitation or exact viewer-action step just to fit the duration.
-- If one topic cannot be explained accurately and usefully in under 40 seconds, select a narrower or stronger topic.
+- If one topic cannot be explained accurately and usefully in normally 30–45 seconds, up to 60 seconds only when essential for clarity, select a narrower or stronger topic.
 
 D. FIVE MANDATORY APPROVAL GATES — ALL FIVE MUST PASS
 
@@ -671,7 +671,7 @@ Before providing the final script:
 3. Internally generate 20–40 distinct hook concepts; show the best five and select one.
 4. Draft the story using the required six-part progression.
 5. Verify every online/app navigation step and escalation condition using current official sources.
-6. Estimate spoken duration at natural pace; keep it below 40 seconds.
+6. Estimate spoken duration at natural pace; keep it normally 30–45 seconds, up to 60 seconds only when essential for clarity.
 7. Run all five approval gates and the tenth-class comprehension test.
 8. If any check fails, revise or research further. If necessary, change the topic. Repeat until the script passes.
 9. Deliver the complete script; never substitute a research dump for the script.
@@ -680,7 +680,7 @@ F. REQUIRED SCRIPT PACKAGE ADDITIONS
 
 Within the existing compact output format, include:
 - Five distinct short hook options and one selected hook.
-- The complete final voiceover under 40 seconds.
+- The complete final voiceover normally 30–45 seconds, up to 60 seconds only when essential for clarity.
 - The exact viewer action path, including online-first route and escalation where relevant.
 - The research sources that prove the discovery and operational steps.
 - A short creator comprehension check: what happened, what doubt was raised, what was discovered, root cause, who benefits, exact action and realistic benefit.
@@ -721,26 +721,82 @@ STRICT RULE — NO CHANGES WITHOUT EXPLICIT OWNER APPROVAL:
 
 === END OF REPOSITORY CHANGE-CONTROL RULE ===
 
-=== MONEY SAVING TIPS SERIES LABEL + FOLLOW CTA (OWNER-APPROVED 2026-12-07) ===
+=== MONEY SAVING TIPS SERIES LABEL + FOLLOW CTA (UPDATED 2026-12-08) ===
 
 SERIES IDENTITY — REQUIRED FOR EVERY MONEY-SAVER REEL:
 - Use the exact series name: MONEY SAVING TIPS.
 - Number every episode in sequence using three digits: MONEY SAVING TIPS #001, MONEY SAVING TIPS #002, MONEY SAVING TIPS #003, and so on.
-- The next episode to produce is MONEY SAVING TIPS #003. Continue sequentially from #003; do not restart at #001.
+- Continue the sequence from the latest verified log/state. Do not restart at #001 or assume the next number if the log shows otherwise.
 - Display the series name and episode number as a small, consistent on-screen label at the top of the video.
 - The label is on-screen text, not a spoken introduction. Never let it delay, replace or weaken the first spoken hook.
 - Keep the episode number consistent across the cover/visual package and any script delivery where the series label is shown. Do not invent a different series name or numbering style.
 
-ENDING CTA — REQUIRED FOR EVERY TELUGU MONEY-SAVER VOICEOVER:
-- End with a short, natural platform-appropriate invitation to follow the Indian Reality Hub channel for more money-saving tips.
-- Instagram wording: "మనకు తెలియని ఇలాంటి hidden money-saving tips ఇంకా తెలుసుకోవాలంటే, Indian Reality Hub ఛానల్‌ని follow అవ్వండి!"
-- Use the same FOLLOW wording on every platform, including YouTube. Do not change it to "subscribe". The fixed CTA for every Telugu Money-Saver script is: "మనకు తెలియని ఇలాంటి hidden money-saving tips ఇంకా తెలుసుకోవాలంటే, Indian Reality Hub ఛానల్‌ని follow అవ్వండి!"
-- Add this fixed CTA at the very end of EVERY Telugu Money-Saver voiceover script, without exception. Keep the exact wording unless the owner explicitly changes it.
+ENDING CTA — FRESH FOLLOW LINE FOR EVERY TELUGU MONEY-SAVER VOICEOVER:
+- End with a short, natural Telugu-English invitation to follow Indian Reality Hub for more useful discoveries, money-saving tips, rights and practical information.
+- Create a fresh CTA for each reel. Do not repeat one fixed sentence mechanically.
+- Rotate naturally among: (1) benefit-led punchline; (2) friendly recommendation/share prompt; (3) short action-led follow line; (4) playful, original movie-style one-liner.
+- Choose the style that fits the actual subject and ending. Do not force slang, "bro", exaggerated drama or movie-style language when it sounds unnatural.
+- A film-style line must be original, easy for a 10th-class student to understand, and must not copy famous movie dialogue or imitate a specific character.
+- Keep the CTA short, memorable and connected to the reel's real benefit. Give a genuine reason to follow; do not beg, guilt viewers, promise a fixed posting schedule or guarantee future savings.
+- Always say "follow" on every platform, including YouTube. Never substitute "subscribe" in this Money-Saver series.
+- Keep the CTA in the spoken Telugu-English mix and include it in the estimated duration. Do not rush the voiceover or remove essential facts/actions just to fit the CTA.
+- When recent scripts or log entries contain CTA wording, avoid repeating that wording; otherwise deliberately write a distinct line.
 
-- Keep the CTA simple enough for a 10th-class student to understand after one listen.
-- Include the CTA within the total voiceover duration. The under-40-second limit remains mandatory; make room by tightening the story or selecting a narrower topic, never by rushing the delivery or dropping essential facts/actions.
-- Always say "follow" on every platform. Never substitute "subscribe" in this Money-Saver series.
-
-This is an owner-approved permanent series-format rule for the main Money-Saver job. It does not authorize edits to the protected reels/ or Posts/discovery reels/ folders.
+This update replaces the former fixed Money-Saver CTA sentence. It does not change the series name, numbering format, language allocation, or the rule that the owner publishes manually. It does not authorize edits to the protected reels/ or Posts/discovery reels/ folders.
 
 === END OF MONEY SAVING TIPS SERIES LABEL + FOLLOW CTA ===
+
+
+=== OWNER-APPROVED SCRIPT, RESEARCH AND CLARITY OVERRIDE (2026-12-08) ===
+PRIORITY: This addendum is the latest controlling standard for Money-Saver scripts, research stopping, evidence scoring, duration and CTA. It supersedes conflicting earlier wording anywhere in this file, including the 2026-12-07 under-40-second rule, fixed CTA rule, candidate-count language and older story-order/duration references. Preserve all other Money-Saver-specific rules, research categories, safety rules, language assignments, five-hook delivery, research-journey identity, log format and fallback ladder unless explicitly changed below.
+
+1. REQUIRED CONNECTED SCRIPT ORDER
+Every script must follow this understandable progression:
+SHORT BENEFIT/REGRET/CURIOSITY HOOK -> RELATABLE SITUATION + ONE CLEAR DOUBT -> REAL RESEARCH JOURNEY -> OFFICIAL PROOF + DISCOVERY/ROOT CAUSE -> WHO IT APPLIES TO / WHO QUALIFIES -> EXACT VIEWER ACTION STEPS -> IMPORTANT CONDITIONS/EXCEPTIONS/DEADLINE AT THE POINT THEY MATTER -> REALISTIC BENEFIT / TAKEAWAY -> FRESH FOLLOW CTA.
+- Preserve the Money-Saver identity: a truthful, relatable mini-story in which the viewer follows how the question was investigated and what the evidence revealed. Do not turn it into a generic offer advertisement or a disconnected checklist.
+- Show the discovery and its official proof before giving action steps. Explain who the rule, benefit or risk applies to BEFORE asking viewers to follow the action process.
+- Put a restriction, exception, cost, waiting period or deadline beside the step or claim it affects. Repeat only the single most important condition in the final reminder if necessary.
+- Never hide a condition, exception or limitation to retain viewers. But do not lead the hook with a discouraging restriction that makes viewers scroll away. Lead with the real benefit, relatable stake or truthful curiosity; explain the affected group immediately after the hook or before detailed steps.
+- The hook remains ONE short, natural, topic-specific spoken sentence, normally one to one-and-a-half lines. It may create regret, missed-benefit awareness, surprise or curiosity. Do not reveal the complete answer in the hook, use false urgency, or imply a personal event that the owner did not confirm.
+- Keep every sentence meaningful and logically connected to the one before and after it. Use simple connecting logic so a 10th-class student with no topic knowledge can follow the whole story on one listen. No abrupt topic jumps, unexplained jargon, empty source name-drops, contradictions, filler or repeated points.
+- The final viewer benefit must be realistic: what can be saved, recovered, avoided, claimed, protected or understood. Clearly distinguish guaranteed, automatic, conditional, discretionary and uncertain outcomes.
+
+2. FLEXIBLE DURATION — CLARITY FIRST
+- Normal target: 30–45 seconds at natural, clear speaking pace.
+- Allow up to 60 seconds only when the extra time is genuinely necessary to explain the proof, affected audience, exact action, important condition or deadline clearly.
+- Never rush speech, cram too many facts, or omit an essential condition/action to meet a time target. Do not add filler to reach a duration.
+- If the story needs more than 60 seconds, narrow it to one clear case/audience or choose a more suitable topic.
+- Do not impose a fixed spoken-word count. Report the actual spoken-word count and a realistic duration estimate. Count only spoken words, including the hook and CTA; exclude on-screen labels and production notes.
+- Update every internal approval gate and final check to use this flexible duration rule. Older 80–100-word, 40–45-second and under-40-second limits are superseded.
+
+3. BROAD RESEARCH WITH A CLEAR STOPPING RULE
+- Continue scanning the full 29-category universe every run; this is not a category rotation.
+- Do not force an 8–10 candidate quota. Build a varied shortlist naturally and compare at least 3 credible candidates when at least 3 genuinely exist.
+- Deeply verify the most promising candidates. Stop early only when a candidate is fully verified, scores at least 80/100 and leads the next-best credible candidate by at least 10 points.
+- If no candidate meets that early-stop test, continue a reasonable broader search across the 29 categories and related subtopics until no materially stronger candidate is emerging. Do not keep searching only to fill a candidate count.
+- Selection still follows the existing Money-Saver score thresholds and guaranteed-topic ladder: Level 1 normally requires 75+, then use the existing 65/60/55 levels and evergreen/failure fallbacks exactly as written. The new 80/10 rule is an efficient early-stop rule, NOT a replacement for the existing ladder.
+- Every candidate must still pass mandatory verification, safety, actionability and storytelling gates. A high score never excuses a failed gate.
+
+4. TRANSPARENT VERIFICATION SCORING
+- The existing 20-point evidence component is scored as: up to 12 points for a current official/primary source that directly proves the key claim; up to 8 points for independent corroboration.
+- If independent corroboration is genuinely unavailable for an official/public-service subject, a second relevant official page/document may earn the remaining 8 points.
+- If only one authoritative source exists, award no more than 12/20, disclose the single-source limitation to the owner and ensure that source directly supports every material claim. Never fabricate a second source or imply corroboration that was not checked.
+- Preserve the existing requirement to use at least 4 relevant sources where they genuinely exist, including at least one official/primary and one independent source where available. For official-only subjects, use a second official document and independent sources for context where possible. Never lower factual accuracy to satisfy a numeric source count.
+
+5. NO-RESULT / FALLBACK CONSISTENCY — MONEY-SAVER-SPECIFIC
+- Money-Saver is different from Grab the Offer. Do NOT import the Grab the Offer output "NO QUALIFYING OFFER" or stop merely because no candidate meets the first score threshold.
+- This job's existing guaranteed-topic ladder remains mandatory: broaden the search, then use the documented lower score levels and evergreen seed list. If live browsing fails, use the existing level-6 clearly labelled unverified fallback.
+- Deliver one complete package as required by the existing job instructions, with truthful status and fallback note. Never invent facts, sources, incidents, amounts, dates, contact details or guaranteed outcomes to avoid an empty run.
+- The existing one-run-per-day check, REDO exception, log schema and all other log rules remain unchanged.
+
+6. FRESH, ORIGINAL CTA
+- Replace the former fixed CTA sentence with a fresh, topic-matched Telugu-English follow line on every reel.
+- Use "follow" on every platform, including YouTube; do not say "subscribe".
+- Rotate naturally among benefit-led, friendly/share-led, action-led and playful original movie-style lines. Do not force slang or "bro".
+- Keep the CTA short, memorable, truthful and understandable to a 10th-class student. Do not copy famous film dialogue, imitate a character, beg, guilt viewers, or promise a fixed schedule/guaranteed future savings.
+- Avoid repeating CTA wording from recent scripts/logs. The CTA must give a natural reason to follow Indian Reality Hub for more useful discoveries and money-saving information.
+
+7. FINAL COMPREHENSION TEST
+Before delivery, read the entire script aloud in your head as if explaining it to a 10th-class student who knows nothing about the topic. Confirm: the opening is clear; the doubt grows naturally from it; each research step leads to the next; the official evidence is understandable; the affected audience is clear before action steps; every step is executable; each important condition appears before it can mislead; the benefit is realistic; and the CTA sounds natural. If any sentence is confusing, disconnected or unnecessary, rewrite it. Do not show a PASS unless the complete script satisfies every gate.
+
+=== END OWNER-APPROVED SCRIPT, RESEARCH AND CLARITY OVERRIDE ===
