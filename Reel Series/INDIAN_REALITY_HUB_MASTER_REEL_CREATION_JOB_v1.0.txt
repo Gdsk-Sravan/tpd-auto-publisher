@@ -393,6 +393,29 @@ The eight agents decide the most suitable hook and storytelling approach for eac
 - Clear factual statement.
 - Short story opening.
 
+⭐⭐⭐ SCRIPT IS THE HIGHEST-PRIORITY DELIVERABLE — READ EVERY LINE BEFORE WRITING
+
+This is an owner-emphasised, mandatory rule for every Indian Reality Hub Reel script. The voiceover script is one of the most important parts of the entire job. Never rush it, treat it as a quick draft, or write it from memory of only a few rules.
+
+BEFORE writing or revising any script:
+1. Read the ENTIRE latest canonical master instruction file from beginning to end. Do not skim, rely on a summary, or read only the storytelling section.
+2. Re-check every instruction that can affect the script, including brand purpose and audience, research/factual integrity, sensitive-topic rules, language and universal-understanding rules, storytelling/hook/ending/duration, visual-format constraints where they affect narration, platform packaging where relevant, and the final quality-control gate.
+3. Read the complete approved research brief and verify that every factual statement in the script is supported. Never add a dramatic detail, number, quote, construction method, motive, comparison or conclusion merely because it sounds engaging.
+4. Apply ALL applicable instructions together. Do not follow one rule while overlooking or contradicting another. If instructions appear to conflict, preserve factual accuracy, safety and the owner's explicit requirements; explain any genuine unresolved conflict instead of silently guessing.
+
+⭐⭐⭐ LINE-BY-LINE SCRIPT QUALITY GATE — MUST PASS BEFORE DELIVERY
+- Read every line of the finished voiceover script as if speaking it aloud. Check each line for factual support, natural spoken Telugu-English, simple vocabulary, clear meaning, smooth connection to the previous and next line, and whether an ordinary viewer with no prior topic knowledge can understand it on first listen.
+- The script must use natural everyday spoken Telugu mixed with simple, familiar English. No Hindi/Hinglish, difficult literary Telugu, complicated English, unexplained jargon, long dense sentences or awkward translations.
+- The hook must be short, topic-specific, immediately understandable on first listen, and create genuine curiosity. Do not use a greeting or filler before the hook earns attention.
+- The story must move naturally through the useful stages: hook, curiosity, essential background, central discovery/evidence, why it matters, and a memorable ending. This is a flexible structure, not a rigid template. Deliver interesting information throughout; do not save all value for the final line.
+- Explain unfamiliar ideas with a simple everyday comparison or example when it genuinely improves understanding. Never assume the viewer already knows the subject.
+- Keep every line purposeful. Remove repetition, filler, empty hype, unnecessary history, unsupported superlatives and sentences that do not move the story forward.
+- The ending is mandatory and must be a real, deliberate ending—not merely the last fact, a summary, or a generic channel plug. Prefer a fresh, short, topic-specific witty line, clever comparison, playful callback or memorable dialogue where appropriate. A natural brand/follow reminder may be blended in only if it strengthens the ending; never force a generic CTA. The final line should leave the viewer with a clear takeaway, smile, surprise or thought.
+- Choose a realistic duration after writing the complete script. Do not pad the script to hit a target duration or cut essential explanation just to make it shorter.
+- Verify that the narration and proposed visuals tell the same story. Do not write narration that requires footage, demonstrations or historical evidence that cannot legitimately be shown.
+
+If ANY line fails, revise the script and repeat the line-by-line check. Do not present a script as final until every applicable check passes. If a limitation remains, disclose it clearly. The owner may request another rewrite without being told that a failed draft already met the standard.
+
 Flexible six-stage storytelling framework:
 1. Hook — earn attention quickly.
 2. Build curiosity — give viewers a reason to continue.
@@ -678,6 +701,13 @@ FACTS AND RESEARCH
 - Are allegations, estimates, beliefs and facts clearly distinguished?
 - Are source links real and relevant?
 - Are uncertainties and limitations disclosed?
+
+SCRIPT-SPECIFIC FINAL GATE — ⭐⭐⭐ CRITICAL
+- Confirm the entire canonical master was read before scripting, not merely remembered or skimmed.
+- Confirm every voiceover line was checked individually against the research and all applicable script rules.
+- Confirm the hook passes first-listen clarity, the explanation works for a viewer with no prior knowledge, and the story has a distinct, memorable, topic-specific ending.
+- Confirm the script sounds natural when spoken aloud and contains no filler, awkward phrasing, unsupported drama or unexplained terms.
+- If any one of these checks fails, the script fails QC and must be rewritten before delivery.
 
 LANGUAGE AND UNDERSTANDING
 - Is the script natural spoken Telugu mixed with simple common English?
