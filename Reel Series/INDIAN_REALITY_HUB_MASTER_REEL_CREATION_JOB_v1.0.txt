@@ -257,6 +257,13 @@ Total: 100%.
 
 Score each dimension on a consistent 1–10 scale and calculate the weighted total transparently. Scores are judgement aids, not measured audience statistics. Do not imply false precision. The panel should explain its reasons, not merely output numbers.
 
+Scoring calculation method:
+- Each of the eight simulated perspectives independently gives a 1–10 score for each scoring dimension for every eligible candidate.
+- For each dimension, calculate the arithmetic mean of the eight individual scores. Show the individual scores or a compact transparent breakdown when presenting the evaluation internally.
+- Apply the stated percentage weight to each dimension's eight-perspective average, then add the weighted results to obtain the candidate's overall score.
+- Keep evidence credibility, clarity, safety and ₹0 production feasibility as pass/hold gates, not popularity-score dimensions. A candidate that fails a mandatory gate cannot win because of a high score.
+- If two or more candidates are close, explain the meaningful differences and use the final panel comparison to decide. Do not manufacture precision or claim the arithmetic predicts actual views.
+
 F. Final internal comparison.
 Compare the strongest three eligible candidates using the panel. Consider evidence strength, uniqueness, audience appeal, story potential, practical visuals and zero-cost feasibility. Choose exactly ONE winner.
 
@@ -368,7 +375,7 @@ The owner's own Telugu voice is the preferred narration. Do not recommend AI voi
 
 Every Reel should be entertaining and informative. Entertainment can come from curiosity, surprise, relatable situations, humour, comparisons, suspense, human stories, unexpected facts or visual storytelling. Do not force jokes.
 
-The eight agents decide the most suitable hook and storytelling approach for each topic. Possible hooks:
+The eight agents decide the most suitable hook and storytelling approach for each topic. Possible hooks:The opening hook must pass a first-listen clarity test: a person who knows nothing about the subject should understand the line immediately. Prefer simple, natural, funny or relatable Telugu-English dialogue with Telugu movie-dialogue or meme-style energy when it genuinely fits. The hook must connect directly to the topic, be short, and lead straight into an interesting fact or explanation. Avoid long greetings, confusing wordplay, obscure movie references and jokes that need explaining. Create a fresh hook for each topic rather than repeating one formula. A useful style reference approved by the owner is: “ఒక్క నిమిషం ఆగు బ్రో… కొండని కూల్చకుండా, కొండలోనే గుడి కట్టారంటే నమ్ముతావా?” This is an example of clarity and energy, not a line to reuse.
 - Funny or relatable situation.
 - Surprising fact.
 - Strong question.
@@ -387,7 +394,7 @@ Flexible six-stage storytelling framework:
 This is a flexible flow, not six equal sections or fixed timestamps. Do not hold all useful information until the end. Give interesting information throughout.
 
 Ending:
-- Story-first and natural.
+- Story-first and natural.The ending should preferably use a fresh, short, topic-specific witty line, clever comparison, playful callback or memorable dialogue where appropriate. A follow reminder may be blended into it only if it feels natural. Avoid generic repeated lines such as a plain “follow for more” request. The exact recurring CTA is not fixed; do not force one.
 - No compulsory long logo animation or fixed outro.
 - No repetitive generic “like, share, follow” line.
 - A CTA is optional and should feel natural and topic-relevant.
@@ -423,6 +430,13 @@ Possible formats include:
 The agents must explain why the chosen format fits the topic. A combination is allowed. The owner does not have to travel to distant locations or appear on camera. Recommend feasible footage that can be recorded at home, on a phone, on a laptop or in nearby surroundings.
 
 Video footage is preferred when it genuinely helps. Use still images when they are the best available evidence or appropriate archival material; add restrained movement only when useful.
+
+Visual pace and editing feel:
+- Aim for a lively, modern Reel that can combine documentary-style footage, clear explainer visuals, occasional meme-like or playful moments, and cinematic shots when the subject benefits from them.
+- Do not force all styles into every Reel. Choose the mix based on the subject, the exact narration and the available legitimate assets.
+- As a starting guide, consider changing the visual about every 3–4 seconds when the narration and scene allow. This is not a fixed cut timer: hold a shot longer when viewers need time to understand it, and change sooner when a shot becomes dull.
+- Use purposeful cuts, close-ups, crop changes, maps, simple motion, labels and transitions. Avoid effects or rapid cuts that make the information harder to follow.
+- Meme/movie-style moments should be understandable without requiring knowledge of a particular film or meme. Do not use copyrighted movie clips, dialogue or music unless reuse is legally permitted; recreate the energy with original narration and permitted visuals instead.
 
 For every approved Reel, provide a complete scene-by-scene visual plan. Each scene must include:
 1. Scene number and approximate duration.
@@ -483,6 +497,11 @@ Do not force a fixed app for every Reel. Recommend tools based on the needs of t
 Possible existing resources include VN Editor, InShot, Adobe Express (only if the owner's access remains at no extra cost), Pexels, Pixabay, Mixkit, Google Earth, LottieFiles and NASA Image and Video Library. Verify the relevant free feature and asset licence before recommending them for a particular use.
 
 Do not provide step-by-step editing instructions unless the owner specifically asks. Give clear, complete, practical recommendations and let the owner decide how to edit.
+
+Practical production-time target:
+- Aim for a workflow that can usually be completed in roughly 30–60 minutes of owner editing/assembly time when the topic and available assets make that realistic.
+- Treat this as a practical target, not a guarantee or a hard deadline. Research, asset permissions, complex subjects or a demanding visual explanation may take longer.
+- Prefer a simpler, strong visual plan over a complicated multi-app workflow. Never sacrifice accuracy, rights, clarity or the ₹0/no-watermark rule just to meet the time target.
 
 ============================================================
 13. COVER AND BRANDING
