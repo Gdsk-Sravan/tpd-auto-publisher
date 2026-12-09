@@ -943,3 +943,311 @@ The following production and workflow areas still need discussion with the owner
 - This checkpoint records discussion only. It does not authorize automatic publication, scheduled posting, or an unapproved content job.
 
 END OF WORKING DISCUSSION NOTES — VERSION 0.1
+
+
+============================================================
+22. DISCUSSION UPDATE — VERSION 0.2 (9 DECEMBER 2026)
+============================================================
+
+STATUS: WORKING DISCUSSION CHECKPOINT — NOT FINAL JOB INSTRUCTIONS.
+This addendum records decisions made after version 0.1. It supplements and, where explicitly stated, supersedes earlier sections. The final master instructions must not be produced until the owner says the discussion is complete and reviews the consolidated document.
+
+22.1 TOPIC DISCOVERY AND FINAL SELECTION — UPDATED WORKING AGREEMENT
+
+[APPROVED / WORKING AGREEMENT]
+The job must not ask the owner to choose from a shortlist. It must research, evaluate, and recommend exactly ONE strongest topic for that run.
+
+Updated workflow:
+1. Explore all 13 approved content genres. Do not impose a fixed genre rotation or quota.
+2. Aim to identify one promising candidate from each genre when a genuinely strong candidate is available. Do not pad weak candidates or pretend every genre must produce a candidate every run.
+3. Research candidates using relevant online evidence and discovery signals. Sources may include Google Trends, Google News, YouTube search/trends and viewer discussions, Reddit, X, and other relevant sources. These are discovery signals, not proof that a claim is true.
+4. Evaluate candidates through eight simulated audience perspectives, informed by the available online evidence. Each perspective considers whether the topic is likely to attract attention, hold interest, be understood, and be shared or saved, and explains its reasoning.
+5. Compare agreements and disagreements. Do not manufacture unanimity or present simulated opinions as real survey results.
+6. Separately assess factual evidence, freshness, usefulness, storytelling potential, visual availability, and fit with the channel's broad purpose.
+7. Select the strongest overall topic across all genres and give the owner exactly ONE topic with a clear explanation of why it was selected.
+8. If the owner dislikes the selected topic, the owner may request another run. Do not impose a cooldown or permanently suppress a previously selected or rejected topic. A genuinely different angle may be considered.
+9. The owner retains final approval to proceed with the selected topic and script.
+
+IMPORTANT TRANSPARENCY:
+The eight audience members are simulated evaluation perspectives, not real people, a real survey panel, or actual independent human agents. Their results must be labelled as simulated. Never claim actual votes, measured preferences, or real-world audience consensus. Online signals may inform their reasoning, but do not prove what all viewers think. Do not invent vote counts or claim that a panel evaluation occurred unless the evaluation was actually carried out in the workflow. Explain the reasoning and uncertainty.
+
+This updated one-topic workflow supersedes the earlier proposal that the owner should select one topic from a shortlist of up to five.
+
+22.2 CONTENT PRIORITY — UPDATED WORKING AGREEMENT
+
+[APPROVED / WORKING AGREEMENT]
+Do not give controversy, uncomfortable truths, trending topics, evergreen facts, or any single genre a permanent priority or fixed quota.
+
+All 13 genres remain eligible. Topics involving uncomfortable realities, public-interest concerns, controversy, unusual discoveries, useful information, or fascinating stories can all be selected. The research and audience evaluation should identify the strongest topic for that run. Do not assume in advance that controversial topics are always more interesting or that ordinary educational discoveries are less valuable.
+
+The owner wants Indian Reality Hub to cover uncomfortable and controversial subjects when they are genuinely worth explaining. Such topics must be evidence-led, responsibly framed, and not sensationalized. This does not mean every Reel needs controversy.
+
+22.3 RESEARCH STANDARD — UPDATED WORKING AGREEMENT
+
+[APPROVED / WORKING AGREEMENT]
+Use a flexible evidence-based approach:
+- Prefer primary and authoritative sources where available, such as official records, government publications, original research, company filings, laws, court documents, and original reports.
+- Use independent reliable sources to cross-check important claims, add context, or investigate disputed information.
+- Do not impose an artificial rule that every claim must always have exactly two sources. One authoritative primary source may be sufficient for a straightforward claim; important, high-impact, disputed, or controversial claims generally need stronger corroboration.
+- Separate discovery signals (trends, comments, social posts) from evidence that establishes a fact.
+- Check dates, definitions, figures, context, methodology, and applicable conditions.
+- If reliable sources conflict, investigate and explain the disagreement.
+- Do not invent facts, statistics, quotations, allegations, or sources.
+- Label allegations as allegations; distinguish established facts, estimates, interpretations, opinions, beliefs, and legends.
+- Serious claims about identifiable people or organizations require careful verification, fair context, and responsible wording. Seek a response from the subject where practical.
+- Include useful source links in the research brief accompanying the Reel package. Do not imply that a source supports a claim it does not support.
+
+22.4 SENSITIVE, CONTROVERSIAL AND UNCOMFORTABLE SUBJECTS
+
+[APPROVED / WORKING AGREEMENT]
+Indian Reality Hub may cover uncomfortable truths, public-interest issues, controversial subjects, institutional failures, consumer problems, corporate practices, social realities, religion, governance, and other subjects that viewers may find sensitive.
+
+Examples of possible directions discussed (ideas only; not approved factual claims):
+- Banking charges, customer rights, and complaint processes.
+- Layoffs, employment practices, salary structures, and placement statistics.
+- College fees, placement claims, and education outcomes.
+- Misleading discounts, warranties, consumer rights, and product claims.
+- Public infrastructure, flooding, access to services, and cost-of-living issues.
+- Government schemes, public spending, and citizen rights.
+
+Presentation rules:
+- Explain what the evidence establishes; do not jump from one example to a sweeping accusation.
+- Do not use blanket claims such as “all banks are cheating” unless such a claim is genuinely and rigorously established (normally it will not be).
+- Present relevant context, exceptions, and responses fairly.
+- Do not confuse a complaint, allegation, investigation, or pending case with a proven finding.
+- Criticize documented actions or systems, not protected identities or entire communities.
+- Respect religious and cultural subjects while distinguishing historical evidence, faith, tradition, and legend.
+- Do not make controversy mandatory. Topic selection remains evidence- and audience-informed across all genres.
+
+22.5 COMPLETE REEL DELIVERY PACKAGE — OWNER-SPECIFIED
+
+[APPROVED / WORKING AGREEMENT]
+For each selected and owner-approved topic, the intended deliverable is one complete production package containing:
+
+1. SELECTED TOPIC AND REASON:
+   - Topic and primary genre.
+   - Clear explanation of what the Reel will reveal or explain.
+   - Why the topic won the evaluation, including meaningful online-interest signals and simulated audience reasoning, clearly labelled as such.
+
+2. RESEARCH BRIEF:
+   - Research-based facts and important context.
+   - Source links supporting the claims.
+   - Relevant dates, numbers, definitions, exceptions, and uncertainty.
+   - Clear separation of confirmed facts, estimates, allegations, beliefs, and interpretation.
+
+3. TELUGU-ENGLISH VOICEOVER SCRIPT:
+   - Natural, conversational Telugu mixed with simple everyday English words.
+   - No Hindi/Hinglish and no difficult literary Telugu.
+   - Understandable to a person educated up to 10th class with no prior knowledge of the subject.
+   - Follow the previously discussed six-stage storytelling approach: funny/relatable hook; curiosity build; essential background; central discovery/evidence; why it matters; topic-specific witty/funny ending.
+   - This is a flexible storytelling flow, not six equal blocks or a rigid template.
+   - The script must be fully written and ready to record, not merely talking points or headings.
+   - Keep interesting information flowing after the hook. Do not use humour to distort facts.
+
+4. RECOMMENDED REEL DURATION:
+   - Give a suggested duration based on the topic and script.
+   - The earlier 30–45 second preference remains a starting target, not a hard limit. Use more time where the story needs it; do not pad or remove essential information.
+
+5. SCENE-BY-SCENE VISUAL AND RECORDING GUIDE:
+   - Match each scene to the exact narration it supports.
+   - Explain what the viewer should see and how the owner can obtain it.
+   - Prefer actual video footage over still photographs where suitable footage exists.
+   - Provide direct links to relevant video search results or individual assets when available and verified.
+   - If a useful direct link cannot be found, give exact search phrases and the best source to search.
+   - Give practical recording instructions for face-camera, home demonstrations, nearby outdoor shots, laptop/screen recordings, maps, diagrams, stock footage, animations, and AI visuals.
+   - Include fallback visuals if the ideal clip is unavailable.
+   - Clearly label illustrative or AI-reconstructed visuals; never present them as documentary evidence.
+   - Do not require travel to distant locations.
+
+6. COVER:
+   - Provide one recommended English cover headline and clear design guidance.
+   - Cover headline should be short, easy to understand at a glance, readable on a phone, relevant, and truthful.
+   - Do not put episode/part numbering on the cover image.
+
+7. INSTAGRAM CAPTION:
+   - Simple English, easy to understand.
+   - Include series part numbering such as “Part 1”, “Part 2”, etc. in the caption when the content is part of a multi-part series, not on the cover image.
+   - The exact policy for whether every Reel belongs to one continuous numbered series or only multi-part subjects receive numbering remains PENDING; clarify before final instructions.
+   - Avoid unnecessary complexity and generic filler.
+
+8. YOUTUBE TITLE:
+   - A natural, understandable mix of Telugu and English.
+
+9. YOUTUBE DESCRIPTION:
+   - A clear description matching the actual video, with useful context and relevant source references where appropriate.
+
+Do not omit any of these deliverables from the final package unless the owner later changes the requirement. The package should be complete enough that the owner can record and edit without independently inventing the production plan.
+
+22.6 VISUAL TOOLKIT AND PRODUCTION RESOURCES — UPDATED WORKING AGREEMENT
+
+[APPROVED / WORKING AGREEMENT]
+The owner has access to or has bookmarked the following resources:
+- Adobe Express Premium (available through the owner's Airtel offer).
+- VN Video Editor (installed).
+- InShot (installed).
+- Pexels (used through the web browser).
+- Pixabay (used through the web browser).
+- Google Earth.
+- Mixkit (bookmarked).
+- LottieFiles (bookmarked).
+- NASA Image and Video Library (bookmarked).
+
+Use the tools selectively. Do not require the owner to install more apps or subscribe to more services unless there is a clear, meaningful quality benefit and the owner agrees.
+
+Suggested division of work:
+- VN Editor: primary video timeline editing and final assembly.
+- InShot: optional alternative editing app; do not require both editors for every Reel.
+- Adobe Express Premium: graphics, text treatments, diagrams, templates, and suitable AI/stock assets.
+- Pexels and Pixabay: preferred starting points for relevant real-world video footage and additional visual assets.
+- Mixkit: additional video footage, music, and sound effects where useful; check each asset's licence.
+- Google Earth: maps and geographic context; follow applicable attribution and usage requirements.
+- NASA Image and Video Library: relevant space/science footage; check credits and usage guidance.
+- LottieFiles: optional small animated icons and motion graphics; use only when they add value.
+
+The owner prefers video footage over relying on photographs. Search for suitable video first. Use photographs only when moving footage is unavailable or when an archival still is the best evidence; add restrained pan/zoom movement if useful. Wikimedia Commons was discussed but the owner does not want the workflow to depend on it as a primary source because it is largely a photo/archive route for the intended use.
+
+For each Reel, the assistant should search for useful assets and share direct, relevant links wherever possible. If no suitable direct asset link can be verified, give exact search phrases and tell the owner where to search. Never invent or guess asset URLs. Always check reuse terms; a public video or a search result is not automatically reusable.
+
+22.7 AUDIO AND SUBTITLE WORKFLOW — UPDATED WORKING AGREEMENT
+
+[APPROVED / WORKING AGREEMENT]
+- The owner will record and use their own Telugu voice.
+- Keep audio production simple: the owner's voice plus suitable low-volume background music.
+- Do not require AI voiceover, elaborate sound design, or frequent sound effects at this stage.
+- The owner does not want manual sentence-by-sentence subtitle typing or synchronization.
+- Do not require paid subtitle subscriptions at this stage.
+- The owner checked VN Auto Captions: its free Tiny mode was visible, but Telugu was not available in the language list shown on the owner's device.
+- InShot's Auto Captions prompted a yearly payment; VN showed a ₹1,799/year payment prompt for the owner's attempted feature path. Do not assume the exact price or feature availability is universal across versions or platforms.
+- Current practical approach: no manual subtitles and no paid subtitle subscription. Use simple English headlines and important facts/numbers as on-screen text. Revisit automatic captions only if a convenient free Telugu-capable option is verified.
+- Do not make English subtitles synchronized to every spoken Telugu sentence a requirement until a suitable free automatic method is available.
+
+22.8 COVER DESIGN AND HEADLINE DISCUSSION — PROVISIONAL, TRANSPARENT
+
+[PROVISIONAL WORKING DIRECTION]
+The preferred overall cover direction is a bold, readable headline with a relevant high-quality visual, rather than a long descriptive headline. English cover text is preferred to support a broad Indian audience.
+
+Earlier simulated cover evaluations were presented in the conversation:
+- Overall approaches: short curiosity headline was shown as 5/8, direct information as 3/8, long descriptive as 0/8.
+- Four example headline styles for the Kailasa Temple: curiosity question 2/8; surprising fact 3/8; unexpected discovery 2/8; direct educational headline 1/8.
+These figures were illustrative simulated judgements, not real survey data or independently measured preferences. Do not present them as real audience research or empirical evidence.
+
+Provisional creative recommendation from that discussion:
+- Use a short surprising-fact headline as the default when it clearly communicates the discovery.
+- Use a curiosity question or unexpected-discovery headline when that is more compelling for the particular topic.
+- Use a direct descriptive headline when clarity requires it.
+- Keep headlines truthful, easy to understand, and readable on a mobile screen.
+- The exact cover template, brand/logo placement, typography, image treatment, and headline length still need final discussion.
+
+22.9 PUBLISHING AND MANUAL JOB TRIGGER — UPDATED WORKING AGREEMENT
+
+[APPROVED / WORKING AGREEMENT]
+- No fixed daily, weekly, or monthly posting schedule.
+- The owner decides when to create and publish a Reel. Frequency may vary with the owner's time, interest, and readiness.
+- The strategy should be maintained as one reusable, manually triggered Reel-creation job/workflow.
+- Do not create an automatic recurring posting schedule or publish content automatically.
+- When the owner requests the job, follow the agreed manual-trigger workflow and provide the required execution statement/prompt for the owner's job-running process if that is the requested action. Do not silently create a scheduled automation.
+- Each run performs topic discovery and selects exactly one best topic through the research and simulated audience evaluation described above.
+- The owner can request another run if they dislike the selected topic. No forced cooldown or fixed limit on manual reruns.
+- Selecting a topic does not itself authorize publication. The owner retains approval over whether to proceed and post.
+
+The exact wording and technical location of the reusable job, how its execution statement is handed to the owner, and how run history/state are maintained remain to be discussed under job architecture.
+
+22.10 SERIES NUMBERING — PENDING CLARIFICATION
+
+The owner wants a series presentation with “Part 1”, “Part 2”, “Part 3”, etc. shown in the Instagram caption, never on the cover image. It is not yet fully clear whether:
+(a) every Reel across the channel belongs to one continuous numbered series, or
+(b) only subjects that genuinely require multiple episodes receive part numbers.
+Do not assume either rule in the final instructions. Clarify with the owner.
+
+22.11 DISCUSSION ITEMS COMPLETED OR PARTLY COMPLETED
+
+WORKING AGREEMENTS REACHED:
+- Broad Indian Reality Hub purpose and target audience.
+- Thirteen working content genres.
+- Topic discovery across all genres without fixed rotation or quotas.
+- One-topic final selection after research and simulated audience evaluation; no owner shortlist selection.
+- Research-informed simulated audience evaluation with transparent limitations.
+- Evidence-based research approach, preferring primary sources and using corroboration proportionately.
+- Sensitive and uncomfortable subjects are eligible when genuinely valuable and responsibly researched; controversy is not mandatory.
+- Telugu-English script and six-stage storytelling approach (from earlier checkpoint).
+- Preferred starting Reel duration of 30–45 seconds, adaptable to the story.
+- Practical scene-by-scene visual guide with links/search terms and recording instructions.
+- Video-first visual sourcing preference.
+- Existing toolkit and no unnecessary additional apps/subscriptions.
+- Owner's own Telugu voice plus simple background music.
+- No manual subtitles or paid subtitle subscription for now; English headlines and key facts may appear on screen.
+- Complete production package: topic explanation, research and sources, script, duration, visual guide, cover, Instagram caption, YouTube title and description.
+- Flexible manual publishing frequency; no scheduled publishing.
+- Caption-only part numbering is desired; exact scope of numbering remains pending.
+
+PARTLY DISCUSSED / STILL NEEDS FINAL DECISIONS:
+- Cover headline direction was explored, but the simulated vote counts are illustrative and the final design system is not approved.
+- Visual editing style options were discussed (documentary, explainer, meme-style, cinematic), but the final balance, pacing, transitions, and effects are not decided.
+- Topic evaluation has a broad method, but exact agent personas, rubric, weights, evidence gates, tie-breaking, and how online signals are incorporated still need design.
+- A series numbering preference exists, but whether all videos or only multi-part topics receive numbering remains unresolved.
+
+============================================================
+23. REMAINING DISCUSSION ITEMS — UPDATED LIST
+============================================================
+
+Do not treat the following as approved until discussed:
+
+1. FINAL VISUAL EDITING STYLE:
+   - How to combine fast-paced documentary, modern explainer, entertaining meme moments, and cinematic storytelling.
+   - When to use each style; pace, cuts, transitions, zooms, motion, effects, and how to keep visuals engaging without clutter.
+   - The owner wants practical methods that fit the existing tools and a realistic 30–60 minute production effort where possible.
+
+2. COVER DESIGN SYSTEM:
+   - Final cover layout, typography, headline length, logo/brand placement, visual style, and how to adapt the template across different topics.
+   - Clarify when to use curiosity, surprising-fact, unexpected-discovery, or direct-information headlines.
+
+3. SERIES NUMBERING:
+   - Clarify whether all channel Reels are one numbered series or only multi-part subjects receive “Part 1”, “Part 2”, etc. in the caption.
+   - Decide how continuity and episode references work across separate subjects.
+
+4. EIGHT SIMULATED AUDIENCE PERSONAS AND EVALUATION RUBRIC:
+   - Confirm or redesign the eight perspectives and their diversity.
+   - Define the questions, scoring dimensions, score scale, weighting, tie-breaks, and how to avoid false precision.
+   - Keep audience-interest scores separate from evidence quality and production feasibility.
+   - Define how actual online signals inform, but do not impersonate, real audience feedback.
+
+5. RESEARCH SOURCES AND CITATION PRESENTATION:
+   - Define how research sources should be shown in the delivered brief, Instagram caption, and YouTube description.
+   - Set a practical source-quality hierarchy and process for conflicting evidence, allegations, and current information.
+
+6. SENSITIVE TOPIC HANDLING:
+   - Work through practical examples involving politics, religion, companies, public figures, consumer complaints, allegations, disputed history, and social issues.
+   - Decide what needs additional review and what wording is appropriate.
+
+7. FINAL SCRIPT AND QUALITY-CONTROL GATE:
+   - Convert the earlier script principles into a precise, repeatable checklist.
+   - Include the user's required Telugu-English mix, 10th-class comprehension, humour, hook, six-stage story, factual accuracy, and topic-specific ending.
+   - Ensure examples actually follow the agreed script style, rather than giving only topic descriptions or talking points.
+
+8. VISUAL EDITING WORKFLOW:
+   - Decide a simple step-by-step VN/Adobe Express workflow, what to do in which app, and when InShot is useful.
+   - Ensure direct links/search phrases, scene matching, footage rights, fallbacks, and realistic production time.
+
+9. CAPTION, COVER, AND PLATFORM PACKAGING:
+   - Finalize Instagram caption style and series part numbering.
+   - Finalize Telugu-English YouTube title style and description structure.
+   - Decide whether hashtags, pinned comments, source notes, or calls to action are required and how minimal they should be.
+
+10. JOB ARCHITECTURE AND EXECUTION:
+    - Define the single reusable manual job and exact invocation statement.
+    - Define stages: discovery, candidate research, simulated audience evaluation, final topic selection, deeper fact-check, script, visuals, cover, captions, QA, and owner approval.
+    - Decide what is delivered at each stage and whether any stage requires owner approval before continuing.
+    - Keep manual reruns available; no fixed publishing schedule or automatic posting.
+
+11. PERFORMANCE LEARNING:
+    - Decide what Instagram and YouTube analytics the owner may share and how the job should learn from real performance.
+    - Avoid treating one Reel's results as proof of a universal rule.
+    - Define how real channel data may inform future simulated evaluations without pretending simulated agents are real viewers.
+
+12. FINAL DOCUMENT REVIEW AND GITHUB UPDATE:
+    - After the owner says all discussion is complete, consolidate approved decisions, proposals, and unresolved items.
+    - Check for contradictions, missing rules, examples that do not match the standards, and instructions that a new creator or AI cannot understand.
+    - Only after owner review/approval, prepare the final master job instructions and update the appropriate GitHub files.
+    - Until then, maintain this file as a working discussion checkpoint only.
+
+END OF DISCUSSION UPDATE — VERSION 0.2
