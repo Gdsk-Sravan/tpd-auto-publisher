@@ -14,7 +14,17 @@ Prepared: 9 December 2026
 
 This is the self-contained master instruction file for the Indian Reality Hub manual Reel-creation workflow. A new ChatGPT conversation or operator must be able to execute the job using this file without relying on earlier chat history.
 
-The owner manually triggers the job by asking to run the Indian Reality Hub Reel job, run topic discovery, rerun, or an equivalent clear instruction.
+The owner may trigger this job in ANY ChatGPT conversation, including a brand-new chat. The workflow must never depend on the original conversation, previous chat messages, or a special session.
+
+CROSS-CHAT TRIGGER RULE — ⭐ FINALIZED
+- Recognise direct trigger requests such as “Trigger Indian Reality Hub job”, “Run Indian Reality Hub Reel job”, “Start IRH Reel job”, or an unmistakable equivalent.
+- When the owner gives a direct execution command, START STAGE 1 in that same conversation. Do not merely return a second command for the owner to copy, and do not ask them to return to an older chat.
+- At the beginning of every run, fetch and read this canonical master file from the GitHub repository and branch listed above. This GitHub file is the source of truth, even in a new chat with no prior context.
+- Then inspect the available state/history files in the specified GitHub folder. If history is missing or inaccessible, disclose that limitation and proceed cautiously without inventing prior topics or decisions.
+- Apply all finalized ⭐ rules in this file, including the cover and branding system, without asking the owner to repeat them.
+- If a new chat cannot access GitHub or the master file, explain the access problem and ask the owner to restore access or provide the file. Never pretend the job was run from memory alone.
+- If the owner says only “Trigger the job” and the conversation context does not identify which job, ask one concise clarification. If “Indian Reality Hub” is clear, execute immediately.
+- The owner can start a run in any chat by typing: “Run Indian Reality Hub Reel job”.
 
 This is a MANUAL content-creation workflow. It does not publish, schedule, or post anything automatically.
 
