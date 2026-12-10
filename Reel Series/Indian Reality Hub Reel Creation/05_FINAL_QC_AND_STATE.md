@@ -67,7 +67,7 @@ Reel Series/Indian Reality Hub Reel Creation/INDIAN_REALITY_HUB_MASTER_REEL_CREA
 This master file is the source of truth for job rules. Do not treat an old chat message or an obsolete draft as more authoritative than this file.
 
 Persistent state should be maintained in a simple, human-readable structure under:
-Reel Series/Indian Reality Hub Reel Creation/Indian Reality Hub Reel Creation/state/
+Reel Series/Indian Reality Hub Reel Creation/state/
 
 Recommended state files:
 - `state/topic_history.csv` — canonical date/topic/genre/exact-angle/series/part/status/notes log; append only after final metadata when the owner says “Log it”.
@@ -143,12 +143,12 @@ END OF INDIAN REALITY HUB MASTER REEL CREATION JOB v1.0
 TOPIC LOGGING — OWNER COMMAND “LOG IT”
 - Do not write a topic-history entry merely because a topic was proposed, approved, scripted or had its cover created.
 - Only after Checkpoint 4 has delivered the final Instagram caption, YouTube Shorts title and YouTube description, wait for the owner's explicit “Log it” instruction.
-- On “Log it”, update `Reel Series/Indian Reality Hub Reel Creation/Indian Reality Hub Reel Creation/state/topic_history.csv` with the topic and the current date, primary genre, exact angle, series name/part number when applicable, and status `packaged`. Include a concise note when useful. Do not mark `published` unless the owner separately confirms publication.
+- On “Log it”, update `Reel Series/Indian Reality Hub Reel Creation/state/topic_history.csv` with the topic and the current date, primary genre, exact angle, series name/part number when applicable, and status `packaged`. Include a concise note when useful. Do not mark `published` unless the owner separately confirms publication.
 - Before every future topic-selection run, read this log and avoid repeating an already logged topic/angle. Do not permanently blacklist a broad subject: a genuinely different angle, new evidence or material development may be considered, but explain the distinction and check the history first.
 - “Log it” is the explicit authorization to update this file. Do not ask the owner to repeat the topic details; use the approved and packaged content from the current run.
 
 CANONICAL TOPIC HISTORY CSV
-Path: `Reel Series/Indian Reality Hub Reel Creation/Indian Reality Hub Reel Creation/state/topic_history.csv`
+Path: `Reel Series/Indian Reality Hub Reel Creation/state/topic_history.csv`
 Header fields: `date,topic,primary_genre,angle,series_name,part_number,status,notes`.
 Use ISO date format (YYYY-MM-DD). Leave series_name/part_number blank for standalone Reels. Use status `packaged` when final metadata is complete and logged; change to `published` only after explicit owner confirmation. Check existing rows before appending; do not create duplicate entries for the same topic and angle.
 
@@ -162,7 +162,7 @@ ENTRY: Begin after the owner has approved the Instagram caption, YouTube title a
 
 Wait for the owner’s explicit “Log it” command. On that command:
 1. Confirm the exact approved topic, primary genre and angle from the current run. Use the current logging date in ISO format (YYYY-MM-DD), unless the owner specifies another date.
-2. Fetch the latest `Reel Series/Indian Reality Hub Reel Creation/Indian Reality Hub Reel Creation/state/topic_history.csv` from GitHub and use its latest SHA.
+2. Fetch the latest `Reel Series/Indian Reality Hub Reel Creation/state/topic_history.csv` from GitHub and use its latest SHA.
 3. Check for an existing identical topic/angle. If already present, do not append a duplicate; report and verify the existing row.
 4. Append one row with fields `date,topic,primary_genre,angle,series_name,part_number,status,notes`. Set status to `packaged`. Leave series/part blank for a standalone Reel.
 5. Update GitHub, then fetch the CSV again and verify the row is present. Report the recorded date and topic.
