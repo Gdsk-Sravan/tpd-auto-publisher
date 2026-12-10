@@ -1,6 +1,6 @@
 INDIAN REALITY HUB — STAGE 2: COVER AND BRANDING
 
-Read only after the owner says “Script approved and locked”. Preserve the locked Stage 1 script. Read with CRITICAL_RULES.md and use the official logo asset.
+Read only after the owner says “Script approved and locked” at Checkpoint 2. Preserve the exact locked script and Reel plan. This is Checkpoint 3; do not create captions or metadata here. Read with CRITICAL_RULES.md and use the official logo asset.
 
 ============================================================
 13. COVER AND BRANDING
