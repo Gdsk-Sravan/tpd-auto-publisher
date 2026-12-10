@@ -70,7 +70,7 @@ Persistent state should be maintained in a simple, human-readable structure unde
 Reel Series/state/
 
 Recommended state files:
-- topic_history.csv — date, topic, genre, angle, status (selected/rejected/approved/completed/published), and reason.
+- `state/topic_history.csv` — canonical date/topic/genre/exact-angle/series/part/status/notes log; append only after final metadata when the owner says “Log it”.
 - production_log.csv — approved topics, script status, visual plan status, cover/caption status and completion date.
 - series_tracker.csv — series name, subject, part number, planned parts and status; use only when a multi-part series exists.
 - decisions.md — owner-approved changes to the master rules, with date and concise rationale.
