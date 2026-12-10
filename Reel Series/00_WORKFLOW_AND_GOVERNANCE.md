@@ -3,7 +3,7 @@ Version 3.0 | Effective 10 December 2026
 Repository: Gdsk-Sravan/tpd-auto-publisher | Branch: main
 
 PURPOSE
-Five distinct checkpoints and five distinct owner approvals/actions. The five numbered modules 01–05 are the operational files. Never merge approvals or skip a module. The canonical master preserves all detailed creative and production rules.
+Five distinct checkpoints: four owner approval gates and one separate owner logging authorization. The five numbered modules 01–05 are the operational files. The five numbered modules 01–05 are the operational files. Never merge approvals or skip a module. The canonical master preserves all detailed creative and production rules.
 
 MANDATORY STARTUP
 1. Read CRITICAL_RULES.md and DAILY_IMPROVEMENTS.md.
@@ -14,7 +14,7 @@ MANDATORY STARTUP
 
 CHECKPOINT 1 — PANEL FINALIZES TOPIC; OWNER APPROVES
 Module: 01_TOPIC_DISCOVERY_AND_RESEARCH.md
-Explore all 13 genres and the topic log. Apply the master’s candidate discovery, weighted rubric and evidence/credibility/₹0 feasibility gates. All eight simulated perspectives individually evaluate, score, reason and vote. Compare strongest candidates internally and finalize exactly ONE panel-recommended topic before showing it. Present only that topic with primary genre, short plain-language background, central angle, why it is interesting and concise panel result. No unreviewed shortlist. Stop for owner topic approval. If rejected, repeat panel selection for the next strongest candidate.
+Explore all 13 genres and the topic log. Apply the master’s candidate discovery, weighted rubric and evidence/credibility/₹0 feasibility gates. All eight simulated perspectives give an initial interest reaction; interested/potentially interested personas evaluate category-specific appeal in depth, while uninterested personas abstain from lowering that appeal score but may flag clarity or wider-audience issues. Apply the two-stage scoring and 100th rule in module 01. Compare strongest candidates internally and finalize exactly ONE panel-recommended topic before showing it. Present only that topic with primary genre, short plain-language background, central angle, why it is interesting and concise panel result. No unreviewed shortlist. Stop for owner topic approval. If rejected, repeat panel selection for the next strongest candidate.
 Gate: explicit topic approval. This does not approve a script.
 
 CHECKPOINT 2 — DEEP RESEARCH, SCRIPT AND REAL REEL SUGGESTIONS
