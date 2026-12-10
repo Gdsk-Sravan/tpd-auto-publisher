@@ -8,7 +8,7 @@ Version 2.0 | Stage 3
 4. Do not rewrite or alter the locked script during cover creation.
 
 ## Required work
-Create the actual Reel cover, not merely a textual concept. Follow the master requirements for vertical 9:16 composition, headline, focal visual, brand identity, safe areas and official logo. Use only the latest owner-provided/approved logo asset; never redraw, approximate or invent it. Keep the cover topic-first, legible and visually coherent. Do not add a part number unless the approved series rules and owner-approved metadata require it.
+Create the actual Reel cover, not merely a textual concept. Follow the master requirements for vertical 9:16 composition, headline, focal visual, brand identity, safe areas and official logo. Use only the latest owner-provided/approved logo asset; never redraw, approximate or invent it. Keep the cover topic-first, legible and visually coherent. Never put an episode or part number on the cover, including for a genuine multi-part series. Part numbering belongs in the approved platform metadata only.
 
 Before delivery, check dimensions/aspect ratio, spelling, headline accuracy, logo fidelity, safe areas, visual honesty and consistency with the locked script.
 
