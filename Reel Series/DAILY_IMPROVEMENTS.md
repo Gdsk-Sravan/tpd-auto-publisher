@@ -1,6 +1,13 @@
 # INDIAN REALITY HUB — DAILY IMPROVEMENTS
 
-Purpose: A living record of owner-approved feedback from completed Reel discussions. Read this file at the start of every future Indian Reality Hub Reel job, before reading and applying the canonical master instructions. Apply all relevant approved preferences unless the owner changes them.
+Purpose: A living, dated record of owner-approved feedback. Read this file at the start of every future Indian Reality Hub Reel job. It preserves historical decisions and their evolution.
+
+PRECEDENCE / HISTORICAL-ENTRY RULE
+- Entries are chronological. A later explicit owner-approved clarification supersedes an earlier conflicting entry; do not try to execute both.
+- The current executable workflow is FIVE checkpoints, as defined in the latest five-checkpoint entry below, the canonical master Section 16, 00_WORKFLOW_AND_GOVERNANCE.md and modules 01–05.
+- Earlier three-stage and four-checkpoint descriptions below are historical records only. They must not be executed.
+- The latest 10 December 2026 eight-persona/two-stage panel update and 100th rule govern all current panel work. Earlier age-only or equal-scoring assumptions are superseded.
+- Preserve every non-conflicting owner-approved preference from earlier entries.
 
 ## 9 December 2026 — Kailasa Temple Reel feedback
 
