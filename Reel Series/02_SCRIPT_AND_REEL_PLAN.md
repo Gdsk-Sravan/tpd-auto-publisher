@@ -201,3 +201,16 @@ Do not produce the actual cover, Instagram caption, YouTube title/description or
 
 END-OF-FILE HANDOFF — STAGE 2
 If the owner says “Script approved and locked”: freeze the exact script and approved real scene/asset suggestions, then proceed to `03_COVER_AND_BRANDING.md` (Stage 3). If not locked or revisions are requested: remain in this file. Do not create the cover or metadata.
+
+
+============================================================
+OWNER-APPROVED AUDIENCE PANEL GOVERNANCE — 10 DECEMBER 2026
+============================================================
+
+The 100th rule applies throughout this module. Before making or recommending any creative, script, hook, joke, CTA wording, storytelling, duration, pacing, visual, footage, scene, edit, app, resource, subtitle, music or production choice, consult all eight simulated audience personas. Ask the exact question, collect independent opinions and votes with reasons, count accurately, retain minority objections and revote ties. Only after panel input may the assistant synthesize and recommend. Do not silently make even a small creative choice. The owner remains the final authority.
+
+For each topic, all eight first see the proposed story/creative decision and give an initial reaction. Personas interested or potentially interested in that topic/angle evaluate its audience appeal in depth. Personas not personally interested abstain from lowering category-specific appeal, but may still identify clarity problems, confusing language or a possible wider-audience angle. Interest is topic-specific and may overlap across categories.
+
+For script and Reel planning, the panel must consider both sides of the IRH promise: the Reel must be genuinely interesting, curiosity-provoking and watchable, while also delivering meaningful information, discovery or practical value. A merely useful but boring treatment is not enough; entertaining filler without meaningful value is not enough. Select the hook, story flow, duration, format and visual approach for the individual subject rather than forcing one style across every Reel.
+
+This panel rule never overrides factual verification, source integrity, safety, law, platform restrictions, asset licences or the absolute ₹0/no-watermark policy. Do not invent facts or pretend simulated opinions are real audience feedback.
