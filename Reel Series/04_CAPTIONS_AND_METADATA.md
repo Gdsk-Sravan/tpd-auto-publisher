@@ -1,6 +1,6 @@
 INDIAN REALITY HUB — STAGE 3: CAPTIONS AND PLATFORM METADATA
 
-Read only after the owner says “Cover approved and locked”. Preserve the locked Stage 1 script and Stage 2 cover. Read with CRITICAL_RULES.md and check the series tracker before numbering.
+Read only after the owner says “Cover approved and locked” at Checkpoint 3. Preserve the locked script and cover exactly. This is Checkpoint 4; do not silently alter either locked deliverable. Read with CRITICAL_RULES.md and check the series tracker before numbering.
 
 ============================================================
 14. SERIES STRATEGY
