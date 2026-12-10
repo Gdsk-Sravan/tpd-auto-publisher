@@ -1,41 +1,29 @@
-INDIAN REALITY HUB — REEL SERIES INSTRUCTION INDEX
-Version 3.0 | Effective 10 December 2026
+# INDIAN REALITY HUB — REEL CREATION
+Version 2.0 | Start here
 
-STARTUP
-Read CRITICAL_RULES.md, DAILY_IMPROVEMENTS.md and 00_WORKFLOW_AND_GOVERNANCE.md. Before every new topic run, read state/topic_history.csv.
+## Mandatory entry point
+For every run, continuation, revision or approval, read **`00_APPROVALS_AND_WORKFLOW_CONTROL.md` first**, then read `state/current_run.md`. The controller decides which single stage file is allowed next.
 
-FIVE CHECKPOINTS — ONE NUMBERED FILE EACH
-1. 01_TOPIC_DISCOVERY_AND_RESEARCH.md — eight simulated perspectives evaluate and finalize ONE topic internally; only then present it for owner approval. If rejected, repeat panel selection.
-2. 02_SCRIPT_AND_REEL_PLAN.md — after topic approval: deep research, full Telugu-English script and real scene/footage/production suggestions. Wait for “Script approved and locked”.
-3. 03_COVER_AND_BRANDING.md — after script lock: create the actual 9:16 cover. Wait for “Cover approved and locked”.
-4. 04_CAPTIONS_AND_METADATA.md — after cover lock: Instagram caption, YouTube title and description. Wait for approval of all three.
-5. 05_FINAL_QC_AND_STATE.md — after metadata approval: wait for “Log it”; only then update and verify the topic-history CSV.
+## Canonical execution files
+1. `00_APPROVALS_AND_WORKFLOW_CONTROL.md` — approval gates, state checks and routing. Always read first.
+2. `01_TOPIC_SELECTION.md` — topic discovery and selection only. Stop for explicit topic approval.
+3. `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` — one consolidated workspace for all post-topic-approval research, script, scene plan and production suggestions. Stop for “Script approved and locked”.
+4. `03_COVER_AND_BRANDING.md` — actual cover only. Stop for “Cover approved and locked”.
+5. `04_CAPTIONS_AND_METADATA.md` — Instagram caption, YouTube title and description. Stop for approval of all three.
+6. `05_FINAL_QC_AND_STATE.md` — final QC and logging. Wait for exact “Log it”.
 
-MANDATORY HANDOFFS
-Every numbered module 01–05 ends with an explicit handoff naming the next file. Approval advances to that file; rejection/revision stays in the current file. After Stage 5 logging is verified, the run ends. Never merge or skip approvals.
+## State
+- `state/current_run.md` — current run and verified approval status.
+- `state/topic_history.csv` — completed topic/angle history and duplicate prevention.
 
-CANONICAL SOURCES
-- INDIAN_REALITY_HUB_MASTER_REEL_CREATION_JOB_v1.0.txt — complete detailed rules and canonical five-checkpoint workflow.
-- INDIAN_REALITY_HUB_CONTENT_STRATEGY_DISCUSSION_v0.1.txt — detailed historical discussion; preserve distinctions between approved agreements, proposals, examples and pending items.
-- state/topic_history.csv — duplicate-prevention log.
+## Permanent rule sources
+- `INDIAN_REALITY_HUB_MASTER_REEL_CREATION_JOB_v1.0.txt` — complete detailed canonical requirements. It retains all approved content; stage files route to relevant sections rather than copying the entire master.
+- `CRITICAL_RULES.md` — cross-stage non-negotiable rules.
+- `DAILY_IMPROVEMENTS.md` — dated owner feedback. Apply current approved instructions; older conflicting workflow notes are historical.
+- `INDIAN_REALITY_HUB_CONTENT_STRATEGY_DISCUSSION_v0.1.txt` — historical discussion, not a live workflow controller.
 
-RULE OWNERSHIP
-01: topic discovery, genres, panel. 02: research, script, hook, real visual/production suggestions. 03: cover/logo/branding. 04: platform metadata and series details. 05: final QC, “Log it”, CSV and state. CRITICAL_RULES: cross-stage constraints. DAILY_IMPROVEMENTS: owner feedback.
+## Legacy files
+The former `00_WORKFLOW_AND_GOVERNANCE.md`, `01_TOPIC_DISCOVERY_AND_RESEARCH.md` and `02_SCRIPT_AND_REEL_PLAN.md` are retained unchanged for audit/history. They are not active routing files. Use the new version 2.0 files above. Do not delete legacy material.
 
-PRESERVATION
-Do not shorten or replace detailed instructions when updating. Preserve all approved research, factual, safety, language, storytelling, visual, zero-cost, branding, series, packaging and QC requirements. Fetch changed files after writes and verify them.
-
-
-OWNER-APPROVED PANEL UPDATE — 10 DECEMBER 2026
-The eight personas are: Young Explorer (16–20); Digital Native (21–25); Career Builder (26–30); Practical Decision-Maker (31–35); Family & Society Viewer (36–45); Experienced Viewer (46–55); Heritage & Knowledge Explorer (25–60); Curious General Viewer (18–60). They are simulated audience roles, not real agents or audience research.
-
-Six approved design decisions:
-1. Eight permanent personas with varied ages, interests and mindsets.
-2. Two-stage evaluation: all eight react first; interested/potentially interested personas evaluate category-specific appeal; uninterested personas abstain from penalizing appeal but may flag clarity or wider reach.
-3. Hybrid winner selection: balanced scoring shortlist followed by panel debate; exactly one recommendation.
-4. Flexible candidate discovery across all 13 genres; no fixed count or quota; 15–20 is only a practical target when useful.
-5. Prefer category diversity without rigid rotation; exceptional same-category topics are allowed; prevent exact topic/angle repetition.
-6. Every Reel needs both genuine curiosity/watchability and meaningful value; useful-but-boring and entertaining-but-empty are insufficient.
-
-THE 100TH RULE: no unilateral assistant decisions, even small creative choices. Obtain independent opinions/votes/reasons from all eight before recommending; count accurately, preserve dissent, revote ties, and ask the owner if still tied. Owner remains final authority. Mandatory factual, safety, legal, platform, licensing and zero-cost constraints cannot be voted away. See CRITICAL_RULES.md and the canonical master addendum.
-
+## Separation
+Money Saver and Grab the Offer are separate jobs and must remain outside this Reel Creation folder.
