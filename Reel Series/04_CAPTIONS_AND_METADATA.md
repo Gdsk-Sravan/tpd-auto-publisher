@@ -1,7 +1,8 @@
 INDIAN REALITY HUB — STAGE 3: CAPTIONS AND PLATFORM METADATA
 
-Read only after the owner says “Cover approved and locked”. Preserve the locked script and cover. Read with CRITICAL_RULES.md and check the series tracker before numbering.
+Read only after the owner says “Cover approved and locked”. Preserve the locked Stage 1 script and Stage 2 cover. Read with CRITICAL_RULES.md and check the series tracker before numbering.
 
+============================================================
 14. SERIES STRATEGY
 ============================================================
 
@@ -21,8 +22,6 @@ Working numbering rule: only a genuinely multi-part subject receives a series na
 The owner previously indicated that the series approach can be revisited after approximately 10 days of initial content work. Do not automatically introduce series before the owner decides to do so.
 
 ============================================================
-
-
 15. INSTAGRAM AND YOUTUBE PACKAGING
 ============================================================
 
@@ -49,5 +48,3 @@ YOUTUBE DESCRIPTION
 - Do not add unsupported claims or generic filler.
 
 Provide all three platform deliverables for every approved Reel package.
-
-============================================================
