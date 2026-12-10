@@ -178,3 +178,10 @@ If the owner does not say “Log it”, do not edit the CSV. Do not ask them to 
 
 END-OF-FILE HANDOFF — STAGE 5
 After a successful log write and read-back verification, this run is complete. Do not advance further. The next new run starts at `01_TOPIC_DISCOVERY_AND_RESEARCH.md` after reading the latest topic log and mandatory startup instructions.
+
+
+============================================================
+OWNER-APPROVED PANEL GOVERNANCE — 10 DECEMBER 2026
+============================================================
+
+Apply the 100th rule to every creative or editorial QC judgement and every proposed improvement: consult all eight simulated personas for independent input and votes before recommending a change. Do not silently alter a locked deliverable. Any change to approved/locked content requires the owner's authorization under the existing lock rules. Mechanical state operations must follow the exact CSV schema, latest GitHub SHA, duplicate checks and read-back verification; the panel cannot vote to bypass data integrity, explicit “Log it” authorization or owner approval.
