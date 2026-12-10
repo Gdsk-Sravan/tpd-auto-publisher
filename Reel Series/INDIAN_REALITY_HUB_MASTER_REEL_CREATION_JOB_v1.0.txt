@@ -19,10 +19,12 @@ The owner may trigger this job in ANY ChatGPT conversation, including a brand-ne
 CROSS-CHAT TRIGGER RULE — ⭐ FINALIZED
 - Recognise direct trigger requests such as “Trigger Indian Reality Hub job”, “Run Indian Reality Hub Reel job”, “Start IRH Reel job”, or an unmistakable equivalent.
 - When the owner gives a direct execution command, START STAGE 1 in that same conversation. Do not merely return a second command for the owner to copy, and do not ask them to return to an older chat.
-- At the beginning of every run, first fetch and read `Reel Series/DAILY_IMPROVEMENTS.md`. Apply all relevant owner-approved feedback recorded there.
-- Next, fetch and read this entire canonical master file from the GitHub repository and branch listed above. This GitHub file remains the source of truth for the workflow and rules, even in a new chat with no prior context.
-- Then inspect and read the available state/history files in the specified GitHub folder, including topic history and the series tracker when present. If history is missing or inaccessible, disclose that limitation and proceed cautiously without inventing prior topics or decisions.
-- Apply all finalized ⭐ rules in this file, including the cover and branding system, without asking the owner to repeat them.
+- At the beginning of every run, first fetch and read `Reel Series/CRITICAL_RULES.md`, then `Reel Series/DAILY_IMPROVEMENTS.md`. Apply all relevant owner-approved feedback.
+- Read `Reel Series/00_WORKFLOW_AND_GOVERNANCE.md` to identify the current stage and its approval gate.
+- Fetch and read only the dedicated module(s) for the current stage, plus relevant history/state files when needed. Do not read unrelated future-stage modules prematurely.
+- The complete canonical master remains the source of truth for detailed rules and historical decisions. Use the relevant master sections if clarification is required; do not require a full-master reread at every stage.
+- If a required module, history file or asset is missing or inaccessible, disclose that limitation. Never invent prior topics, decisions or state.
+- Apply all finalized ⭐ rules relevant to the current stage without asking the owner to repeat them.
 - If a new chat cannot access GitHub or the master file, explain the access problem and ask the owner to restore access or provide the file. Never pretend the job was run from memory alone.
 - If the owner says only “Trigger the job” and the conversation context does not identify which job, ask one concise clarification. If “Indian Reality Hub” is clear, execute immediately.
 - The owner can start a run in any chat by typing: “Run Indian Reality Hub Reel job”.
@@ -712,7 +714,7 @@ FACTS AND RESEARCH
 - Are uncertainties and limitations disclosed?
 
 SCRIPT-SPECIFIC FINAL GATE — ⭐⭐⭐ CRITICAL
-- Confirm the entire canonical master was read before scripting, not merely remembered or skimmed.
+- Confirm the critical rules, DAILY_IMPROVEMENTS.md and all applicable current-stage modules were read in full before scripting; consult relevant canonical-master sections where needed.
 - Confirm every voiceover line was checked individually against the research and all applicable script rules.
 - Confirm the hook passes first-listen clarity, the explanation works for a viewer with no prior knowledge, and the story has a distinct, memorable, topic-specific ending.
 - Confirm the script sounds natural when spoken aloud and contains no filler, awkward phrasing, unsupported drama or unexplained terms.
@@ -772,10 +774,12 @@ Recommended state files:
 - decisions.md — owner-approved changes to the master rules, with date and concise rationale.
 
 Before every run, follow this exact reading order:
-1. Read `Reel Series/DAILY_IMPROVEMENTS.md` first.
-2. Read the complete canonical master instructions.
-3. Read the available state/history files, especially `topic_history.csv` and `series_tracker.csv`, if present.
-4. Apply the improvements together with the master rules; where an improvement note is a style preference, it supplements rather than silently overrides factual, safety, legal or other mandatory master rules.
+1. Read `Reel Series/CRITICAL_RULES.md` and `Reel Series/DAILY_IMPROVEMENTS.md`.
+2. Read `Reel Series/00_WORKFLOW_AND_GOVERNANCE.md` and identify the current approval-gated stage.
+3. Read only the relevant stage module(s) in full.
+4. Read available state/history files, especially `topic_history.csv` and `series_tracker.csv`, when the current task depends on them.
+5. Consult relevant canonical-master sections when needed. A full-master reread is not required at every stage.
+6. Apply improvements together with the master rules; style preferences never override factual, safety, legal or other mandatory constraints.
 - Avoid selecting an exact duplicate topic and angle.
 - Do not permanently blacklist a broad subject. A subject may return with genuinely new evidence, developments or a distinct useful angle.
 - Do not invent missing history. If state files are absent or inaccessible, say so and proceed cautiously using available information.
