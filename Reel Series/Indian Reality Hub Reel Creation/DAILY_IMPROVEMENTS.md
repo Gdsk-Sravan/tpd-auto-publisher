@@ -4,7 +4,7 @@ Purpose: A living, dated record of owner-approved feedback. Read this file at th
 
 PRECEDENCE / HISTORICAL-ENTRY RULE
 - Entries are chronological. A later explicit owner-approved clarification supersedes an earlier conflicting entry; do not try to execute both.
-- The current executable workflow is FIVE checkpoints, as defined in the latest five-checkpoint entry below, the canonical master Section 16, 00_WORKFLOW_AND_GOVERNANCE.md and modules 01–05.
+- The current executable workflow is FIVE checkpoints, as defined in the latest five-checkpoint entry below, the canonical master Section 16 and `00_APPROVALS_AND_WORKFLOW_CONTROL.md`. The active stage files are `01_TOPIC_SELECTION.md`, `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md`, `03_COVER_AND_BRANDING.md`, `04_CAPTIONS_AND_METADATA.md` and `05_FINAL_QC_AND_STATE.md`. The former `00_WORKFLOW_AND_GOVERNANCE.md` and earlier three-/four-stage descriptions are historical only.
 - Earlier three-stage and four-checkpoint descriptions below are historical records only. They must not be executed.
 - The latest 10 December 2026 eight-persona/two-stage panel update and 100th rule govern all current panel work. Earlier age-only or equal-scoring assumptions are superseded.
 - Preserve every non-conflicting owner-approved preference from earlier entries.
