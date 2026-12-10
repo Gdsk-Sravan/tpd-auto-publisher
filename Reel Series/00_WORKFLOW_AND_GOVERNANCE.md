@@ -21,7 +21,7 @@ Read:
 - DAILY_IMPROVEMENTS.md
 - Relevant topic history only when available/needed.
 
-Explore all 13 genres and use the eight simulated audience perspectives to evaluate candidate topics. Select the strongest candidate and present ONE topic at a time.
+Explore all 13 genres and use the eight simulated audience perspectives. Before showing any topic to the owner, the panel must complete its individual opinions, votes, brief reasoning, accurate tally and majority recommendation. Select the strongest candidate only after this panel gate. If rejected, repeat panel evaluation for the next strongest candidate. The panel is simulated, not actual people or audience research. to evaluate candidate topics. Select the strongest candidate and present ONE topic at a time.
 
 Deliver only a concise topic proposal:
 1. Topic and primary genre.
