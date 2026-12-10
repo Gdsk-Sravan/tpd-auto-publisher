@@ -6,11 +6,11 @@ Read this short file at the start of every job. These are cross-stage non-negoti
 - Use five separate checkpoints: (1) eight-perspective panel finalizes one topic, then owner approves/rejects; (2) deep research, script and real Reel suggestions, then script lock; (3) actual cover, then cover lock; (4) Instagram caption, YouTube title and description, then metadata approval; (5) owner says “Log it”, then update and verify the topic-history CSV.
 - Topic approval is not script approval. Metadata approval is not permission to log. Only “Log it” authorises the CSV update. Do not write a script until the owner approves the topic.
 - Stop after every checkpoint. Topic approval advances to script work; script and cover advance only on explicit “approved and locked” approval.
-- Stop after each stage. Advance only when the owner explicitly says “approved and locked”.
+- Use the exact gate for each checkpoint: topic requires explicit topic approval (not “locked” wording); script requires “Script approved and locked”; cover requires “Cover approved and locked”; metadata requires approval of all three items; logging requires the separate “Log it” command. Do not apply the script/cover lock phrase to topic or metadata approval.
 - Never deliver later-stage assets early.
 - Never publish or schedule automatically. “Log it” is not proof of publication.
 
-- Before presenting any topic proposal, complete the eight-perspective simulated panel evaluation and vote; only show the strongest panel-recommended topic. If rejected, re-evaluate remaining candidates through the panel.
+- Before presenting any topic proposal, complete the current two-stage, interest-aware evaluation in module 01. All eight give initial reactions; only interested/potentially interested personas score category-specific appeal. If rejected, repeat the complete panel process.
 
 2. FACTS AND SOURCES
 - Research before scripting. Every material factual claim must be supported by a real, relevant, reliable source.
