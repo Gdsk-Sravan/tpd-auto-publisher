@@ -1,7 +1,7 @@
 INDIAN REALITY HUB
 MASTER REEL CREATION JOB
 Version: 1.0
-Status: MASTER WORKING INSTRUCTIONS — OWNER REVIEW REQUIRED BEFORE ANY FUTURE CHANGE
+Status: CANONICAL MASTER — owner-approved dated addenda govern where they explicitly supersede earlier text
 Brand: INDIAN REALITY HUB
 Instagram: @indian.realityhub
 Repository: Gdsk-Sravan/tpd-auto-publisher
@@ -13,6 +13,12 @@ Prepared: 9 December 2026
 ============================================================
 
 This is the self-contained master instruction file for the Indian Reality Hub manual Reel-creation workflow. A new ChatGPT conversation or operator must be able to execute the job using this file without relying on earlier chat history.
+
+DOCUMENT PRECEDENCE — READ THIS FIRST
+- This master contains the complete detailed rules. The five numbered modules are the stage-specific execution copies, while CRITICAL_RULES.md contains cross-stage non-negotiable rules and DAILY_IMPROVEMENTS.md preserves dated owner feedback.
+- Later, explicitly owner-approved dated addenda supersede earlier conflicting wording. In particular, the 10 December 2026 addendum near the end of this master controls the eight personas, two-stage interest evaluation, six panel-design decisions and the 100th rule. Do not execute the earlier age-only persona list or the earlier instruction that all eight score every topic's category-specific appeal equally.
+- The five-checkpoint workflow in Section 16 and modules 01–05 controls execution and approval. Earlier three-stage/four-checkpoint notes in DAILY_IMPROVEMENTS.md and the historical discussion are historical records only.
+- Preserve all non-conflicting original requirements. If a genuine conflict remains after applying these precedence rules, stop and ask the owner rather than silently choosing.
 
 The owner may trigger this job in ANY ChatGPT conversation, including a brand-new chat. The workflow must never depend on the original conversation, previous chat messages, or a special session.
 
@@ -119,15 +125,8 @@ A topic may fit multiple genres. Select one primary genre and mention secondary 
 
 The eight simulated audience perspectives are the job's decision-making panel for creative, audience and production choices.
 
-Use these eight consistent perspectives:
-1. Age 18
-2. Age 20
-3. Age 22
-4. Age 24
-5. Age 26
-6. Age 30
-7. Age 34
-8. Age 35
+LEGACY PERSONA LIST — SUPERSEDED BY THE OWNER-APPROVED PERSONAS IN THE DATED ADDENDUM AT THE END OF THIS MASTER.
+The former age-only list is retained here for historical traceability only. Do not use it for execution. Use the eight named personas in the latest dated addendum and CRITICAL_RULES.md.
 
 They are simulated perspectives, not actual people, independent human reviewers, surveys, platform analytics or statistically representative audience research. Never claim otherwise. Do not invent real-world feedback or say that actual viewers voted.
 
@@ -270,10 +269,8 @@ Total: 100%.
 
 Score each dimension on a consistent 1–10 scale and calculate the weighted total transparently. Scores are judgement aids, not measured audience statistics. Do not imply false precision. The panel should explain its reasons, not merely output numbers.
 
-Scoring calculation method:
-- Each of the eight simulated perspectives independently gives a 1–10 score for each scoring dimension for every eligible candidate.
-- For each dimension, calculate the arithmetic mean of the eight individual scores. Show the individual scores or a compact transparent breakdown when presenting the evaluation internally.
-- Apply the stated percentage weight to each dimension's eight-perspective average, then add the weighted results to obtain the candidate's overall score.
+Scoring calculation method — LEGACY BASELINE, PARTLY SUPERSEDED:
+The weighted dimensions and weights below remain the baseline. The former requirement that all eight score every category-specific dimension equally is superseded by the two-stage, interest-aware scoring method in the latest owner-approved addendum at the end of this master. Use that later method: all eight give an initial reaction; only interested/potentially interested personas contribute to category-specific audience-interest scoring; uninterested personas may still flag clarity or wider appeal. For other dimensions, distinguish general story-quality judgement from category-specific audience judgement, state who participated/abstained, and do not dilute specialist-topic appeal with unrelated preferences. The later addendum governs any conflict.
 - Keep evidence credibility, clarity, safety and ₹0 production feasibility as pass/hold gates, not popularity-score dimensions. A candidate that fails a mandatory gate cannot win because of a high score.
 - If two or more candidates are close, explain the meaningful differences and use the final panel comparison to decide. Do not manufacture precision or claim the arithmetic predicts actual views.
 
@@ -837,7 +834,7 @@ The following are the governing principles of Indian Reality Hub:
 14. Do not invent data, audience feedback, sources, links or tool capabilities.
 15. Improve the job using verified evidence and actual channel analytics, not unsupported assumptions.
 
-END OF INDIAN REALITY HUB MASTER REEL CREATION JOB v1.0
+END OF CORE MASTER CONTENT — OPERATIONAL ADDENDA AND OWNER-APPROVED UPDATES FOLLOW
 
 
 ============================================================
