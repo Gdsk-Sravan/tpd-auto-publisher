@@ -2,6 +2,7 @@ INDIAN REALITY HUB — FINAL QUALITY CONTROL AND STATE MANAGEMENT
 
 Use the relevant checklist after Stage 3; use state rules when logging is authorised. This file does not authorise changes to locked content.
 
+============================================================
 17. FINAL QUALITY-CONTROL GATE
 ============================================================
 
@@ -55,8 +56,6 @@ PACKAGING
 If any critical item fails, fix it before delivery. Do not hide failures behind an overall score. State any unavoidable limitation clearly.
 
 ============================================================
-
-
 18. PERSISTENT STATE AND GITHUB ORGANISATION
 ============================================================
 
@@ -96,8 +95,6 @@ Reel Series/INDIAN_REALITY_HUB_CONTENT_STRATEGY_DISCUSSION_v0.1.txt
 It is historical discussion material, not the canonical job specification. If it contains old pending labels or earlier proposals that conflict with this approved master, this master governs.
 
 ============================================================
-
-
 19. ANALYTICS AND CONTINUOUS IMPROVEMENT
 ============================================================
 
@@ -123,8 +120,6 @@ Rules:
 - Do not chase views at the cost of accuracy, trust or the zero-cost policy.
 
 ============================================================
-
-
 20. GOVERNANCE, CHANGE CONTROL AND FINAL PRINCIPLES
 ============================================================
 
@@ -140,7 +135,7 @@ The following are the governing principles of Indian Reality Hub:
 8. Prefer genuine footage and simple production.
 9. AI only when genuinely necessary and easy.
 10. Every tool and asset must satisfy the zero-cost/no-watermark rule and have appropriate usage rights.
-11. No forced face-camera, outro, CTA, series or publishing schedule.
+11. No forced face-camera, long outro, series or publishing schedule. The owner's later explicit script instruction makes a brief Like + Subscribe CTA mandatory after the topic-specific witty ending.
 12. Owner approval is required before full production and publication remains entirely under owner control.
 13. Keep the workflow reusable, clear and executable by a new operator.
 14. Do not invent data, audience feedback, sources, links or tool capabilities.
