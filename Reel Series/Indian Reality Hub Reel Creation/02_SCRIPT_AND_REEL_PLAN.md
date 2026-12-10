@@ -1,3 +1,6 @@
+# LEGACY FILE — NOT THE ACTIVE SCRIPT WORKSPACE
+Retained unchanged below for audit/history. Use `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` for the current consolidated post-approval workspace. Do not execute this legacy copy.
+
 INDIAN REALITY HUB — CHECKPOINT 2: DEEP RESEARCH, SCRIPT AND REEL PLAN
 
 Read only after the owner explicitly approves a topic in Checkpoint 1. Read with CRITICAL_RULES.md, DAILY_IMPROVEMENTS.md, the approved topic proposal and relevant source material. This is Checkpoint 2: perform the deep research, script and Reel plan here. Topic approval does not approve the script. Stop after delivery and wait for “Script approved and locked” before any cover work.
