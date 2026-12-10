@@ -1,6 +1,6 @@
 INDIAN REALITY HUB — STAGE 1B: SCRIPT AND REEL PLAN
 
-Read with CRITICAL_RULES.md, DAILY_IMPROVEMENTS.md and the approved research brief. This module is used in Stage 1 only.
+Read only after the owner explicitly approves a topic in Checkpoint 1. Read with CRITICAL_RULES.md, DAILY_IMPROVEMENTS.md, the approved topic proposal and relevant source material. This is Checkpoint 2: perform the deep research, script and Reel plan here. Topic approval does not approve the script. Stop after delivery and wait for “Script approved and locked” before any cover work.
 
 ============================================================
 9. LANGUAGE AND SCRIPT RULES
