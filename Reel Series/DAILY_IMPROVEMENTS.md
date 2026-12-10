@@ -178,3 +178,33 @@ This five-checkpoint sequence supersedes the earlier three-stage and four-checkp
 5. After metadata approval, wait for “Log it”; then update and verify the topic-history CSV with date, topic, genre, exact angle, series/part details and status packaged. Do not mark published without confirmation.
 
 Every module 01–05 must finish with an explicit handoff naming the next file. Revisions/rejections stay in the current module. After verified Stage 5 logging, end the run; the next run starts at module 01 after reading history.
+
+
+## 10 December 2026 — Owner-approved eight-persona panel and the 100th rule
+
+The owner approved six panel-design decisions after six rounds of questions to the eight simulated audience personas. These decisions are now governing instructions for future Indian Reality Hub work.
+
+### Eight permanent audience personas
+1. Young Explorer (16–20): student/young learner; education, colleges, entertainment, discoveries, unusual facts and opportunities.
+2. Digital Native (21–25): technology, trends, entertainment, money, digital life and opportunities.
+3. Career Builder (26–30): jobs, companies, salaries, skills, professional growth and financial decisions.
+4. Practical Decision-Maker (31–35): finance, consumer issues, family decisions and practical information.
+5. Family & Society Viewer (36–45): education, safety, social realities, history and family-relevant subjects.
+6. Experienced Viewer (46–55): finance, consumer rights, culture, history and public awareness.
+7. Heritage & Knowledge Explorer (25–60): temples, heritage, history, architecture, traditions and unexplored places.
+8. Curious General Viewer (18–60): broad curiosity, surprising facts, mysteries and unusual discoveries.
+
+Age ranges overlap intentionally. Personas are not stereotypes and are not restricted to their listed interests.
+
+### Six panel decisions
+1. Persona structure: eight permanent personas with different ages, interests and mindsets.
+2. Topic evaluation: two-stage. All eight see every topic and give an initial independent reaction. Interested/potentially interested personas evaluate category-specific appeal in depth. Uninterested personas abstain from lowering that appeal score, but may flag clarity barriers or wider appeal.
+3. Winner selection: balanced evaluation followed by panel debate; recommend exactly one topic.
+4. Discovery: explore all 13 genres and as many candidates as useful. Approximately 15–20 is a working target only, never a quota or reason to pad weak ideas.
+5. Diversity: prefer category variety, but no rigid rotation. An exceptional same-category topic is allowed. Track exact topic/angle repetition.
+6. Brand promise: genuine curiosity and watchability together with meaningful information, discovery or practical value. Useful-but-boring does not automatically win; entertaining-but-empty does not fit IRH.
+
+### THE 100TH RULE — AGENT-LED DECISIONS
+The owner explicitly instructed: never make an IRH decision unilaterally, even a very small decision. Before the assistant recommends any creative, editorial, strategic, production, wording, visual, tool, resource or workflow choice, all eight simulated personas must first provide independent opinions, votes and brief reasons. Count accurately, preserve dissent, and revote ties; if still tied, ask the owner. The assistant synthesizes only after agent input. The owner remains final authority. Mandatory facts, evidence, safety, legal, platform, licence and zero-cost constraints cannot be voted away. Do not claim these simulated personas are real agents, real people or audience research.
+
+This update supplements earlier approved feedback; it does not delete any script, cover, visual, metadata, zero-cost, research or five-checkpoint rule.
