@@ -155,3 +155,26 @@ CANONICAL TOPIC HISTORY CSV
 Path: `Reel Series/state/topic_history.csv`
 Header fields: `date,topic,primary_genre,angle,series_name,part_number,status,notes`.
 Use ISO date format (YYYY-MM-DD). Leave series_name/part_number blank for standalone Reels. Use status `packaged` when final metadata is complete and logged; change to `published` only after explicit owner confirmation. Check existing rows before appending; do not create duplicate entries for the same topic and angle.
+
+
+
+============================================================
+STAGE 5 — FINAL QC, EXPLICIT “LOG IT” AND DUPLICATE PREVENTION
+============================================================
+
+ENTRY: Begin after the owner has approved the Instagram caption, YouTube title and YouTube description in Stage 4. Approval alone does not authorise logging.
+
+Wait for the owner’s explicit “Log it” command. On that command:
+1. Confirm the exact approved topic, primary genre and angle from the current run. Use the current logging date in ISO format (YYYY-MM-DD), unless the owner specifies another date.
+2. Fetch the latest `Reel Series/state/topic_history.csv` from GitHub and use its latest SHA.
+3. Check for an existing identical topic/angle. If already present, do not append a duplicate; report and verify the existing row.
+4. Append one row with fields `date,topic,primary_genre,angle,series_name,part_number,status,notes`. Set status to `packaged`. Leave series/part blank for a standalone Reel.
+5. Update GitHub, then fetch the CSV again and verify the row is present. Report the recorded date and topic.
+6. Never mark `published` unless the owner separately confirms publication. Never publish or schedule automatically.
+
+Before every future Stage 1, read this CSV and avoid repeating logged topic/angle pairs. A broad subject may return only for a genuinely distinct angle, new evidence or material development; explain the distinction. Do not blacklist an entire genre or broad subject.
+
+If the owner does not say “Log it”, do not edit the CSV. Do not ask them to repeat details already in the approved package.
+
+END-OF-FILE HANDOFF — STAGE 5
+After a successful log write and read-back verification, this run is complete. Do not advance further. The next new run starts at `01_TOPIC_DISCOVERY_AND_RESEARCH.md` after reading the latest topic log and mandatory startup instructions.
