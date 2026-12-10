@@ -378,6 +378,7 @@ UPDATED SCORING APPLICATION
 Retain the existing dimensions and weights: Curiosity 20%, Entertainment potential 15%, Audience interest 15%, Shareability 15%, Information value 15%, Freshness 10%, Storytelling potential 10%. Use a consistent 1–10 scale as a judgement aid, not measured audience data.
 - All eight provide the initial reaction.
 - Only interested/potentially interested personas contribute to category-specific audience-interest scoring.
+- This later owner-approved method supersedes any earlier sentence requiring all eight personas to score every dimension of every candidate equally. Do not count an uninterested persona as a negative score or dilute a specialist topic's audience-interest average with unrelated preferences. State the number and identities of relevant evaluators; do not imply statistical significance.
 - For other dimensions, explain whether the dimension is a general story-quality judgement or a category-specific audience judgement; do not let personal disinterest silently lower a specialist topic's score.
 - Show which personas participated and which abstained. Never present the number as a statistically representative sample.
 - Evidence credibility, factual support, responsible framing, clarity and ₹0/no-watermark feasibility remain mandatory pass/hold gates, never popularity scores.
