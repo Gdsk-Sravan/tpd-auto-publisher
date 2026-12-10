@@ -3,7 +3,7 @@ Version 3.0 | Effective 10 December 2026
 Repository: Gdsk-Sravan/tpd-auto-publisher | Branch: main
 
 PURPOSE
-Five distinct checkpoints: four owner approval gates and one separate owner logging authorization. The five numbered modules 01–05 are the operational files. The five numbered modules 01–05 are the operational files. Never merge approvals or skip a module. The canonical master preserves all detailed creative and production rules.
+Five distinct checkpoints: four owner approval gates and one separate owner logging authorization. The five numbered modules 01–05 are the operational files. Never merge approvals or skip a module. The canonical master preserves all detailed creative and production rules.
 
 MANDATORY STARTUP
 1. Read CRITICAL_RULES.md and DAILY_IMPROVEMENTS.md.
