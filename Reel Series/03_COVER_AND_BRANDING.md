@@ -84,3 +84,10 @@ Stop for “Cover approved and locked”. Revisions remain in this file.
 
 END-OF-FILE HANDOFF — STAGE 3
 If the owner says “Cover approved and locked”: freeze the exact cover and proceed to `04_CAPTIONS_AND_METADATA.md` (Stage 4). If not locked or revisions are requested: remain in this file. Do not prepare metadata or log the topic.
+
+
+============================================================
+OWNER-APPROVED PANEL GOVERNANCE — 10 DECEMBER 2026
+============================================================
+
+Before choosing or recommending any cover headline, wording, visual concept, composition, crop, logo placement, colour treatment or other cover detail, consult all eight simulated audience personas under the 100th rule. Obtain independent opinions and votes, explain disagreements and recommend only after the panel responds. Do not silently choose even a small design detail. Existing official-logo, readability, factual representation, format and brand restrictions remain mandatory.
