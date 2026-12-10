@@ -1,6 +1,6 @@
 INDIAN REALITY HUB — FINAL QUALITY CONTROL AND STATE MANAGEMENT
 
-Use the matching quality-control checklist before delivering each of the four approval checkpoints, then run final packaging QC after Checkpoint 4. Use state rules when logging is authorised. This file does not authorise changes to locked content.
+Use the matching quality-control checklist before delivering each of the five checkpoints, then run final packaging QC before the Stage 5 log action. Use state rules when logging is authorised. This file does not authorise changes to locked content.
 
 ============================================================
 17. FINAL QUALITY-CONTROL GATE
