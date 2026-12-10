@@ -1,0 +1,74 @@
+# INDIAN REALITY HUB — APPROVALS AND WORKFLOW CONTROL
+Version 2.0 | Mandatory entry point for every run
+
+## Absolute rule
+**Always read this file first whenever the owner asks to run, continue, resume, revise or advance the Reel Creation job.** Then read the current-run state. Do not begin work until the current stage and required approval are verified.
+
+## Source-of-truth hierarchy
+1. This file controls routing, stage permissions and approval gates.
+2. `INDIAN_REALITY_HUB_MASTER_REEL_CREATION_JOB_v1.0.txt` is the complete canonical source for detailed content, research, creative, production, safety, brand and QC requirements. Do not delete or weaken its requirements.
+3. `CRITICAL_RULES.md` contains cross-stage non-negotiable rules.
+4. `DAILY_IMPROVEMENTS.md` contains dated owner feedback. Apply the latest applicable owner-approved instruction; historical workflow proposals superseded by later approvals are not active.
+5. The numbered stage files are focused execution guides. They must not duplicate the entire master.
+6. `INDIAN_REALITY_HUB_CONTENT_STRATEGY_DISCUSSION_v0.1.txt` is historical context, not a live instruction source where it conflicts with approved current rules.
+
+## Mandatory startup sequence
+1. Read this controller in full.
+2. Read `state/current_run.md`. If absent or empty, treat the run as NEW only when no unfinished owner-approved work is found; never invent prior approval.
+3. Read `CRITICAL_RULES.md` and relevant latest entries in `DAILY_IMPROVEMENTS.md`.
+4. For a NEW run only, read `state/topic_history.csv` and check duplicate topic/angle history.
+5. Open only the file assigned to the current stage below. Consult the canonical master sections that apply; do not reread every stage file or the whole master on every turn.
+6. Before every transition, return to this controller, verify the explicit approval, update current-run state, and only then open the next stage file.
+
+## Stage routing and permissions
+
+| State | Only permitted work | Required owner gate | Next file |
+|---|---|---|---|
+| NEW / TOPIC_SELECTION | Discover and propose exactly one topic | Explicit topic approval | `01_TOPIC_SELECTION.md` |
+| TOPIC_APPROVED | Deep research, script, scene plan and practical production suggestions in one workspace | “Script approved and locked” | `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` |
+| SCRIPT_LOCKED | Create actual 9:16 cover using approved script | “Cover approved and locked” | `03_COVER_AND_BRANDING.md` |
+| COVER_LOCKED | Instagram caption, YouTube title and description | Approval of all three | `04_CAPTIONS_AND_METADATA.md` |
+| METADATA_APPROVED | Final package QC; prepare to log | Exact “Log it” | `05_FINAL_QC_AND_STATE.md` |
+| LOG_PENDING | Append/verify topic-history row only after “Log it” | Verified GitHub readback | Run complete |
+| LOGGED | No further production in this run | New explicit run request | Start NEW run |
+
+## Gate definitions — never confuse them
+- Topic approval authorizes research and script preparation only.
+- “Script approved and locked” authorizes cover creation only.
+- “Cover approved and locked” authorizes platform metadata only.
+- Approval of Instagram caption, YouTube title and description authorizes final QC and waiting for “Log it”; it does not authorize logging.
+- “Log it” authorizes one topic-history update. It does not confirm publication.
+- Never mark a Reel published unless the owner separately confirms it. Never publish or schedule automatically.
+
+## Rejection and revision
+- Topic rejected: remain in TOPIC_SELECTION and repeat the full panel selection process for the next candidate. Do not show an unreviewed runner-up.
+- Script revisions: remain in APPROVED_TOPIC_WORKSPACE and edit the same working artifact.
+- Cover revisions: remain in COVER stage.
+- Metadata revisions: remain in metadata stage.
+- Ambiguous approval: ask one concise clarification; never infer approval.
+- A locked artifact must not be silently changed by later stages.
+
+## Current-run state discipline
+Maintain `state/current_run.md` after each owner-approved transition. Record only verified facts: run identifier/date, selected topic, genre, exact angle, current state, exact approval phrase and date, links/paths to locked artifacts, and outstanding action. Do not store invented approval or publication status. Keep `topic_history.csv` for completed packaged-topic duplicate prevention; do not use it as a substitute for current-run state.
+
+## No-loss change control
+Before editing any instruction:
+1. Fetch the latest GitHub version and SHA.
+2. Preserve the previous detailed content or retain it in the canonical master/history.
+3. Make the smallest coherent change.
+4. Fetch the changed file again and verify content, links, handoffs and required rules.
+5. Never delete an old source or historical decision merely to make the folder look tidy.
+
+## File map
+- `01_TOPIC_SELECTION.md` — topic selection only.
+- `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` — one consolidated post-topic-approval workspace.
+- `03_COVER_AND_BRANDING.md` — cover only.
+- `04_CAPTIONS_AND_METADATA.md` — platform text only.
+- `05_FINAL_QC_AND_STATE.md` — final checks and authorized logging only.
+- `state/current_run.md` — live run status and approvals.
+- `state/topic_history.csv` — completed topic/angle history.
+- `INDIAN_REALITY_HUB_MASTER_REEL_CREATION_JOB_v1.0.txt` — complete detailed canonical rules.
+- `CRITICAL_RULES.md` and `DAILY_IMPROVEMENTS.md` — cross-stage rules and dated owner feedback.
+
+## Legacy-file notice
+The former files `00_WORKFLOW_AND_GOVERNANCE.md`, `01_TOPIC_DISCOVERY_AND_RESEARCH.md` and `02_SCRIPT_AND_REEL_PLAN.md` are retained for audit/history and are no longer the active routing files. Do not execute them when the new canonical files above are available. Their detailed requirements are preserved in the master and the new focused files. The cover, metadata and final-QC files remain active stage files, subject to this controller.
