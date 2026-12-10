@@ -69,3 +69,18 @@ The eight simulated perspectives favoured:
 - Consistent bottom-corner logo placement.
 - A flexible headline style selected according to the topic.
 These are simulated creative judgements, not measured audience behaviour. Factual accuracy, readability and the owner's final authority remain controlling.
+
+
+
+============================================================
+STAGE 3 — ACTUAL REEL COVER
+============================================================
+
+ENTRY: Begin only after “Script approved and locked” in Stage 2. Use the exact locked topic, script and scene plan.
+
+Create and deliver one actual vertical 9:16 Reel cover, not merely vague design suggestions. Follow every existing cover rule in this file and the canonical master: topic-first readable headline, strong topic-specific focal visual, professional composition, official compact IRH logo and readable brand name, original logo colours, phone-safe placement, no part number. Use the actual official logo asset. If it is unavailable, disclose the limitation and do not invent, redraw or approximate the logo from memory. Do not silently change locked script content.
+
+Stop for “Cover approved and locked”. Revisions remain in this file.
+
+END-OF-FILE HANDOFF — STAGE 3
+If the owner says “Cover approved and locked”: freeze the exact cover and proceed to `04_CAPTIONS_AND_METADATA.md` (Stage 4). If not locked or revisions are requested: remain in this file. Do not prepare metadata or log the topic.
