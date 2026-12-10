@@ -55,6 +55,8 @@ Read this short file at the start of every job. These are cross-stage non-negoti
 - Once a stage is approved and locked, do not silently alter it in later stages.
 - If a material factual, safety or legal problem is found, stop, explain and request permission to revise the locked stage.
 
+- After final captions/title/description are delivered, update the topic-history log only if the owner says “Log it”. Record the date and topic details so future topic selection avoids repeating the same topic/angle. Never mark published without explicit confirmation.
+
 10. GITHUB DISCIPLINE
 - Preserve existing rules and owner feedback. Update only the relevant file/module.
 - Do not invent missing history or state. Do not mark content published without owner confirmation.
