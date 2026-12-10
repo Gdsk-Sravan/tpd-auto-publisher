@@ -322,3 +322,18 @@ Rules:
 - Humour must never mock victims or trivialise serious harm.
 
 The panel can assess whether the framing is understandable and engaging, but evidence and responsible editorial judgement govern factual claims.
+
+
+
+============================================================
+STAGE 1 — PANEL-FINALIZED TOPIC, THEN OWNER APPROVAL
+============================================================
+
+Before showing a topic to the owner, read the latest `state/topic_history.csv`, explore all 13 genres, build a meaningful internal candidate pool, apply the master’s weighted topic rubric and mandatory evidence/credibility/zero-cost gates, and have all eight simulated perspectives individually evaluate, score, explain and vote. Compare the strongest three internally and finalize exactly ONE panel-recommended winner. These are simulated perspectives, not real agents, people, surveys or analytics.
+
+Present only that winner: topic, primary genre, short plain-language background explaining what it is, exact central discovery/angle, why it is interesting, concise panel recommendation/vote summary, and only a few preliminary references if useful. Do not show an unreviewed candidate or owner shortlist. Do not provide a full research dossier, script, scene plan, cover or platform metadata here.
+
+STOP for the owner’s topic approval. If rejected, repeat the entire panel-selection process for the next strongest eligible candidate; do not merely move down an unreviewed list. Unlimited manual reruns are allowed. Do not begin script work before approval.
+
+END-OF-FILE HANDOFF — STAGE 1
+If approved: preserve the exact topic/angle and proceed to `02_SCRIPT_AND_REEL_PLAN.md` (Stage 2). If rejected or another topic is requested: stay in this file and rerun panel selection. Never skip to later stages.
