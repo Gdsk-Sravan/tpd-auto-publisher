@@ -38,3 +38,7 @@ Six approved design decisions:
 6. Every Reel needs both genuine curiosity/watchability and meaningful value; useful-but-boring and entertaining-but-empty are insufficient.
 
 THE 100TH RULE: no unilateral assistant decisions, even small creative choices. Obtain independent opinions/votes/reasons from all eight before recommending; count accurately, preserve dissent, revote ties, and ask the owner if still tied. Owner remains final authority. Mandatory factual, safety, legal, platform, licensing and zero-cost constraints cannot be voted away. See CRITICAL_RULES.md and the canonical master addendum.
+
+
+## Money Saver & Offers
+All Money Saver and Grab the Offer related job files are now grouped under [`Money Saver & Offers/`](Money%20Saver%20%26%20Offers/). Always start with that folder's `README.md` and `MASTER_SERIES_CONTROLLER.md`; do not use the former top-level job-folder paths.
