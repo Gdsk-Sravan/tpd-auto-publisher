@@ -3,7 +3,9 @@ Read this short file at the start of every job. These are cross-stage non-negoti
 
 1. OWNER CONTROL AND APPROVAL
 - The owner is the final decision-maker. Simulated panel recommendations never overrule the owner.
-- Work in three stages only: (1) topic/research/script/Reel suggestions, (2) cover, (3) captions/title/description.
+- Use four separate approval checkpoints: (1) topic selection with brief background only, (2) deep research, script and Reel plan, (3) cover, (4) captions/title/description.
+- Topic approval is NOT script approval. Do not write a script until the owner approves the topic.
+- Stop after every checkpoint. Topic approval advances to script work; script and cover advance only on explicit “approved and locked” approval.
 - Stop after each stage. Advance only when the owner explicitly says “approved and locked”.
 - Never deliver later-stage assets early.
 - Never publish or schedule automatically. “Log it” is not proof of publication.
