@@ -65,3 +65,36 @@ Use these as quality references for future work. Do not copy the Kailasa-specifi
 - Preserve previous entries. Do not silently delete or rewrite earlier owner feedback.
 - Distinguish owner-approved preferences from assistant suggestions and simulated-panel opinions.
 - Do not modify the canonical master or other state files unless the owner explicitly authorises that change.
+
+
+## 10 December 2026 — Clarification: opening hook and funny CTA ending
+
+The owner clarified that the script preference is stronger and more specific than the previous note captured. Apply this to every future Reel unless the owner changes it.
+
+### Opening — make the first line engaging
+- Do not begin with a plain introduction, greeting, channel name, generic “wait/stop” filler, or background explanation.
+- Start with a fresh, topic-specific hook that immediately gives the viewer a reason to listen.
+- Prefer a funny or relatable setup, a surprising comparison, a clear curiosity question, or a Telugu movie-dialogue/meme-style energy when it genuinely suits the topic.
+- The opening must be understandable on first hearing even to someone who knows nothing about the subject.
+- Keep it short and natural in spoken Telugu mixed with simple everyday English.
+- Lead directly from the hook into the subject and its first interesting fact. Do not let the hook become an empty joke or misleading clickbait.
+- Create a new hook for each topic. Do not mechanically reuse the Kailasa example or one fixed catchphrase.
+
+### Ending — funny line PLUS a short CTA
+- The owner explicitly wants the script to end with a funny, witty or playful line related to that specific topic, where appropriate.
+- After that punchline, finish with a short, natural Like and Subscribe request. The CTA is expected in the script; do not omit it by treating CTA as merely optional.
+- Keep the punchline and CTA together concise. Do not add a long outro, repeated requests, or generic “like, share, follow” list.
+- Make the joke understandable without specialist knowledge and ensure it does not distort the facts.
+- Avoid repeating the exact same joke or CTA wording on every Reel. Tailor the punchline and transition to the topic, while keeping the Like + Subscribe request brief.
+- A typical structure is: topic-specific witty final line → “నచ్చితే Like కొట్టు… ఇలాంటి videos కోసం Subscribe అవ్వు బ్రో!” Adapt the wording naturally to the subject and channel voice; this is a style example, not a compulsory exact sentence.
+
+### Required script flow
+1. Fresh, clear, engaging hook.
+2. Build curiosity with a direct follow-up.
+3. Introduce the subject and essential background simply.
+4. Deliver multiple specific, verified and interesting details throughout.
+5. Explain the main discovery or why it matters.
+6. Finish with a topic-specific funny/witty line.
+7. Add a brief Like + Subscribe CTA immediately after the punchline.
+
+The flow is flexible, not a rigid seven-part template or fixed duration. Keep it conversational, factually accurate, understandable to a 10th-class student, and free of filler.
