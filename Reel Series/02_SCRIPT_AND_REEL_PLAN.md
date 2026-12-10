@@ -186,3 +186,18 @@ Practical production-time target:
 - Aim for a workflow that can usually be completed in roughly 30–60 minutes of owner editing/assembly time when the topic and available assets make that realistic.
 - Treat this as a practical target, not a guarantee or a hard deadline. Research, asset permissions, complex subjects or a demanding visual explanation may take longer.
 - Prefer a simpler, strong visual plan over a complicated multi-app workflow. Never sacrifice accuracy, rights, clarity or the ₹0/no-watermark rule just to meet the time target.
+
+
+
+============================================================
+STAGE 2 — DEEP RESEARCH, COMPLETE SCRIPT AND REAL REEL SUGGESTIONS
+============================================================
+
+ENTRY: Begin only after explicit Stage 1 topic approval. Topic approval is not script approval.
+
+Deliver the complete research-backed, record-ready Telugu-English script and practical Reel suggestions. Preserve every existing rule in this module and the master: claim-mapped reliable sources, caveats and uncertainty; 10th-class clarity; fresh topic-specific hook; flexible six-stage storytelling; useful verified details; topic-specific witty/funny ending immediately followed by a brief Like + Subscribe CTA; realistic duration; exact scene-by-scene voiceover/visual matching; verified real footage/asset links where available or exact search phrases and source sites; owner-recorded footage suggestions; on-screen text; editing/movement guidance; fallbacks; presentation format; genuinely zero-cost/no-watermark tools and licences; simulated panel assessment of creative choices. Prefer genuine video footage over stills where suitable. Do not invent links or reuse rights. Owner’s own Telugu voice is preferred; do not default to AI voice.
+
+Do not produce the actual cover, Instagram caption, YouTube title/description or topic log in this stage. Stop for “Script approved and locked”. Revisions and reruns remain here.
+
+END-OF-FILE HANDOFF — STAGE 2
+If the owner says “Script approved and locked”: freeze the exact script and approved real scene/asset suggestions, then proceed to `03_COVER_AND_BRANDING.md` (Stage 3). If not locked or revisions are requested: remain in this file. Do not create the cover or metadata.
