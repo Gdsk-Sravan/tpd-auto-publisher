@@ -98,3 +98,39 @@ The owner clarified that the script preference is stronger and more specific tha
 7. Add a brief Like + Subscribe CTA immediately after the punchline.
 
 The flow is flexible, not a rigid seven-part template or fixed duration. Keep it conversational, factually accurate, understandable to a 10th-class student, and free of filler.
+
+
+## 10 December 2026 — Three-stage workflow and modular instruction structure
+
+The owner approved reorganising the Reel job into three separate approval-gated stages. This changes execution order and instruction organisation; it does not discard prior owner-approved creative, research, factual, safety, budget, branding or production rules.
+
+### Stage 1 — topic, research, Telugu script and Reel suggestions
+- At job start, read the critical rules, this improvements file and only the topic/research and script/Reel modules needed for Stage 1.
+- Deliver the selected topic, why it matters, source links tied to claims, caveats, complete Telugu-English voiceover script, realistic duration and practical scene-by-scene visual/footage suggestions.
+- Do not produce a cover, Instagram caption, YouTube title or YouTube description at this stage.
+- Stop and wait for the owner's explicit “Script approved and locked”. Revisions remain in Stage 1.
+
+### Stage 2 — cover only
+- Begin only after the script is explicitly approved and locked.
+- Read the cover/branding module and use the approved Stage 1 content plus official brand assets.
+- Deliver the 9:16 cover only. Do not produce captions or YouTube metadata.
+- Stop and wait for “Cover approved and locked”. Revisions remain in Stage 2.
+
+### Stage 3 — captions and platform metadata
+- Begin only after the cover is explicitly approved and locked.
+- Read the captions/metadata module and relevant series tracker/history.
+- Deliver Instagram caption, YouTube Shorts title and YouTube description. Keep series name and part number consistent across platforms only when the Reel belongs to a genuine series.
+- Run final QC without silently changing locked script or cover.
+
+### Locking and status
+- “Approved” alone is not a lock; the owner must say “approved and locked” or an unmistakable equivalent.
+- Each approval advances exactly one stage. A revision request keeps the job in the current stage.
+- Locked content cannot be silently rewritten in later stages. If a material factual, safety or legal issue is discovered, stop and ask permission before changing it.
+- “Log it” permits recording approved details but does not confirm publication. Mark published only after the owner confirms.
+
+### Modular GitHub organisation
+- Keep the complete canonical master and preserve its detailed rules.
+- Use a workflow index, a short critical-rules file, and separate stage modules for topic/research, script/Reel plan, cover, captions/metadata, and final QC/state.
+- Each rule should have one primary home. Avoid duplicate versions that can drift; cross-reference where needed.
+- For each run, read the current stage's module rather than reading unrelated future-stage design and packaging instructions prematurely.
+- Existing rules are preserved; modularisation is an organisational change, not permission to weaken or delete them.
