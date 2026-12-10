@@ -1,6 +1,6 @@
 INDIAN REALITY HUB — FINAL QUALITY CONTROL AND STATE MANAGEMENT
 
-Use the matching quality-control checklist before delivering each of the five checkpoints, then run final packaging QC before the Stage 5 log action. Use state rules when logging is authorised. This file does not authorise changes to locked content.
+Use the matching quality-control checklist before delivering each checkpoint, then run final packaging QC before the Checkpoint 5 log action. Use state rules when logging is authorised. This file does not authorise changes to locked content.
 
 ============================================================
 17. FINAL QUALITY-CONTROL GATE
@@ -75,11 +75,7 @@ Recommended state files:
 - series_tracker.csv — series name, subject, part number, planned parts and status; use only when a multi-part series exists.
 - decisions.md — owner-approved changes to the master rules, with date and concise rationale.
 
-Before every run, follow this exact reading order:
-1. Read `Reel Series/DAILY_IMPROVEMENTS.md` first.
-2. Read the complete canonical master instructions.
-3. Read the available state/history files, especially `topic_history.csv` and `series_tracker.csv`, if present.
-4. Apply the improvements together with the master rules; where an improvement note is a style preference, it supplements rather than silently overrides factual, safety, legal or other mandatory master rules.
+At the beginning of every run, follow the canonical startup sequence in `00_WORKFLOW_AND_GOVERNANCE.md`: read `CRITICAL_RULES.md`, `DAILY_IMPROVEMENTS.md`, this workflow file, and the current stage module in full. Before every new topic-selection run, read `state/topic_history.csv`. Read any relevant series tracker when a genuine multi-part series is being considered. Consult the relevant canonical-master section when clarification is needed; a full-master reread is not required at every stage. Apply later owner-approved addenda over conflicting historical wording, while preserving all non-conflicting instructions.
 - Avoid selecting an exact duplicate topic and angle.
 - Do not permanently blacklist a broad subject. A subject may return with genuinely new evidence, developments or a distinct useful angle.
 - Do not invent missing history. If state files are absent or inaccessible, say so and proceed cautiously using available information.
@@ -125,8 +121,8 @@ Rules:
 
 The following are the governing principles of Indian Reality Hub:
 
-1. Eight simulated audience perspectives provide opinions and votes for creative and strategic decisions.
-2. The majority recommendation guides the working decision; the owner retains final authority.
+1. The eight named permanent simulated audience personas provide independent opinions, reasons and votes before the assistant recommends any creative, editorial, strategic, production or workflow choice, including small decisions (the 100th rule).
+2. The two-stage, interest-aware method governs topic evaluation: all eight give initial reactions; only interested/potentially interested personas contribute to category-specific appeal scoring. The majority/panel recommendation guides the working decision; the owner retains final authority.
 3. Factual accuracy, safety, legal constraints and the ₹0/no-watermark policy cannot be voted away.
 4. Research before scripting.
 5. Universal understanding before complicated language.
