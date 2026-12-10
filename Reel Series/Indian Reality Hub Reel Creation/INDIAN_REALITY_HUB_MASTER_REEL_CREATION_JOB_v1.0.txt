@@ -28,9 +28,10 @@ The owner may trigger this job in ANY ChatGPT conversation, including a brand-ne
 CROSS-CHAT TRIGGER RULE — ⭐ FINALIZED
 - Recognise direct trigger requests such as “Trigger Indian Reality Hub job”, “Run Indian Reality Hub Reel job”, “Start IRH Reel job”, or an unmistakable equivalent.
 - When the owner gives a direct execution command, START STAGE 1 in that same conversation. Do not merely return a second command for the owner to copy, and do not ask them to return to an older chat.
-- At the beginning of every run, first fetch and read `Reel Series/Indian Reality Hub Reel Creation/CRITICAL_RULES.md`, then `Reel Series/Indian Reality Hub Reel Creation/DAILY_IMPROVEMENTS.md`. Apply all relevant owner-approved feedback.
-- Read `Reel Series/Indian Reality Hub Reel Creation/00_WORKFLOW_AND_GOVERNANCE.md` to identify the current stage and its approval gate.
-- Fetch and read only the dedicated module(s) for the current stage, plus relevant history/state files when needed. Do not read unrelated future-stage modules prematurely.
+- At the beginning of every run, first fetch and read `00_APPROVALS_AND_WORKFLOW_CONTROL.md` in full, then `state/current_run.md`. The controller determines the single permitted stage.
+- Read `CRITICAL_RULES.md` and the relevant latest owner-approved entries in `DAILY_IMPROVEMENTS.md`; preserve all non-conflicting feedback and apply the latest approved clarification where entries conflict.
+- For a NEW run, read `state/topic_history.csv` and check exact topic/angle history. For an existing run, inspect only the verified current state and artifacts needed for that stage.
+- Open only the active stage file named by the controller. Consult the relevant canonical-master sections and applicable source material; do not open unrelated future-stage files or perform their work.
 - The complete canonical master remains the source of truth for detailed rules and historical decisions. Use the relevant master sections if clarification is required; do not require a full-master reread at every stage.
 - If a required module, history file or asset is missing or inaccessible, disclose that limitation. Never invent prior topics, decisions or state.
 - Apply all finalized ⭐ rules relevant to the current stage without asking the owner to repeat them.
