@@ -1,37 +1,26 @@
 INDIAN REALITY HUB — REEL SERIES INSTRUCTION INDEX
-Version 2.1 | Effective 10 December 2026
+Version 3.0 | Effective 10 December 2026
 
-START HERE
-1. 00_WORKFLOW_AND_GOVERNANCE.md — four sequential approval checkpoints.
-2. CRITICAL_RULES.md — short non-negotiable rules.
-3. DAILY_IMPROVEMENTS.md — owner-approved accumulated feedback.
+STARTUP
+Read CRITICAL_RULES.md, DAILY_IMPROVEMENTS.md and 00_WORKFLOW_AND_GOVERNANCE.md. Before every new topic run, read state/topic_history.csv.
 
-FOUR APPROVAL CHECKPOINTS — READ ONLY THE CURRENT MODULE
-1. Topic proposal: 01_TOPIC_DISCOVERY_AND_RESEARCH.md
-   Present one suitable topic with brief background only. Stop for topic approval.
-2. Script and Reel plan: 02_SCRIPT_AND_REEL_PLAN.md
-   Begin only after topic approval. Research deeply, create the full script and production plan. Stop for script approval and lock.
-3. Cover: 03_COVER_AND_BRANDING.md
-   Begin only after script approval and lock. Stop for cover approval and lock.
-4. Captions and metadata: 04_CAPTIONS_AND_METADATA.md
-   Begin only after cover approval and lock.
+FIVE CHECKPOINTS — ONE NUMBERED FILE EACH
+1. 01_TOPIC_DISCOVERY_AND_RESEARCH.md — eight simulated perspectives evaluate and finalize ONE topic internally; only then present it for owner approval. If rejected, repeat panel selection.
+2. 02_SCRIPT_AND_REEL_PLAN.md — after topic approval: deep research, full Telugu-English script and real scene/footage/production suggestions. Wait for “Script approved and locked”.
+3. 03_COVER_AND_BRANDING.md — after script lock: create the actual 9:16 cover. Wait for “Cover approved and locked”.
+4. 04_CAPTIONS_AND_METADATA.md — after cover lock: Instagram caption, YouTube title and description. Wait for approval of all three.
+5. 05_FINAL_QC_AND_STATE.md — after metadata approval: wait for “Log it”; only then update and verify the topic-history CSV.
 
-Final QC/state: 05_FINAL_QC_AND_STATE.md — apply the relevant checklist at each checkpoint and final packaging.
+MANDATORY HANDOFFS
+Every numbered module 01–05 ends with an explicit handoff naming the next file. Approval advances to that file; rejection/revision stays in the current file. After Stage 5 logging is verified, the run ends. Never merge or skip approvals.
 
-CANONICAL MASTER
-INDIAN_REALITY_HUB_MASTER_REEL_CREATION_JOB_v1.0.txt remains the complete canonical record of the detailed rules and original decisions. The modules reorganise those rules for efficient staged execution; they do not delete or relax them. The four-checkpoint approval workflow in 00_WORKFLOW_AND_GOVERNANCE.md is the current execution order.
+CANONICAL SOURCES
+- INDIAN_REALITY_HUB_MASTER_REEL_CREATION_JOB_v1.0.txt — complete detailed rules and canonical five-checkpoint workflow.
+- INDIAN_REALITY_HUB_CONTENT_STRATEGY_DISCUSSION_v0.1.txt — detailed historical discussion; preserve distinctions between approved agreements, proposals, examples and pending items.
+- state/topic_history.csv — duplicate-prevention log.
 
-RULE OWNERSHIP — KEEP ONE PRIMARY HOME
-- Topic selection, brief topic background, 13 genres, panel: 01.
-- Deep research, script language, hook, storytelling, duration, visual plan, production resources: 02.
-- Cover/logo/branding: 03.
-- Series strategy, Instagram caption, YouTube title/description: 04.
-- Stage-specific QC, analytics, persistent state and governance: 05.
-- Cross-stage hard constraints: CRITICAL_RULES.
-- New dated owner feedback: DAILY_IMPROVEMENTS.
+RULE OWNERSHIP
+01: topic discovery, genres, panel. 02: research, script, hook, real visual/production suggestions. 03: cover/logo/branding. 04: platform metadata and series details. 05: final QC, “Log it”, CSV and state. CRITICAL_RULES: cross-stage constraints. DAILY_IMPROVEMENTS: owner feedback.
 
-CHANGE RULE
-When a new correction arrives, record it in DAILY_IMPROVEMENTS.md if the owner asks to preserve it, then update only the relevant module and corresponding canonical master section when the owner authorises an instruction update. Avoid duplicate, contradictory copies. Preserve historical feedback.
-
-STATE AND TOPIC LOG
-Canonical topic log: `state/topic_history.csv`. Read it before topic selection to avoid repeating logged topics/angles and before series numbering. After the final caption, title and description are delivered, update it only when the owner says “Log it”. Record date and topic details; “packaged” is not “published”. Mark published only after explicit confirmation. Run-specific approval status and publication status must remain distinct.
+PRESERVATION
+Do not shorten or replace detailed instructions when updating. Preserve all approved research, factual, safety, language, storytelling, visual, zero-cost, branding, series, packaging and QC requirements. Fetch changed files after writes and verify them.
