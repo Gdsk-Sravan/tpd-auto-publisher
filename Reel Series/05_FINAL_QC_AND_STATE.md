@@ -1,0 +1,149 @@
+INDIAN REALITY HUB — FINAL QUALITY CONTROL AND STATE MANAGEMENT
+
+Use the relevant checklist after Stage 3; use state rules when logging is authorised. This file does not authorise changes to locked content.
+
+17. FINAL QUALITY-CONTROL GATE
+============================================================
+
+Before delivering the full package, check every item below.
+
+FACTS AND RESEARCH
+- Are all important claims supported by reliable sources?
+- Are dates, numbers, definitions and context correct?
+- Are allegations, estimates, beliefs and facts clearly distinguished?
+- Are source links real and relevant?
+- Are uncertainties and limitations disclosed?
+
+SCRIPT-SPECIFIC FINAL GATE — ⭐⭐⭐ CRITICAL
+- Confirm the entire canonical master was read before scripting, not merely remembered or skimmed.
+- Confirm every voiceover line was checked individually against the research and all applicable script rules.
+- Confirm the hook passes first-listen clarity, the explanation works for a viewer with no prior knowledge, and the story has a distinct, memorable, topic-specific ending.
+- Confirm the script sounds natural when spoken aloud and contains no filler, awkward phrasing, unsupported drama or unexplained terms.
+- If any one of these checks fails, the script fails QC and must be rewritten before delivery.
+
+LANGUAGE AND UNDERSTANDING
+- Is the script natural spoken Telugu mixed with simple common English?
+- Is there any Hindi/Hinglish or difficult literary Telugu?
+- Can an ordinary person with no prior knowledge understand every idea?
+- Are technical terms explained simply?
+- Are sentences short and conversational?
+
+STORY AND ENTERTAINMENT
+- Does the hook suit the topic?
+- Does curiosity continue after the opening?
+- Is the central discovery clear?
+- Is there useful information throughout?
+- Is humour natural and factually accurate?
+- Is the ending memorable and not forced?
+
+VISUALS AND PRODUCTION
+- Does every scene match the exact narration?
+- Are instructions specific rather than vague?
+- Are asset links verified, or are exact search terms provided?
+- Are reuse licences considered?
+- Are AI illustrations clearly identified where needed?
+- Can the owner produce the plan without travelling to distant locations?
+- Are all recommended tools genuinely free and watermark-free?
+
+PACKAGING
+- Is the cover headline readable, relevant and truthful?
+- Does the cover follow the flexible but recognisable brand direction?
+- Is the Instagram caption simple English?
+- Is the YouTube title a natural Telugu-English mix?
+- Is the YouTube description useful and accurate?
+
+If any critical item fails, fix it before delivery. Do not hide failures behind an overall score. State any unavoidable limitation clearly.
+
+============================================================
+
+
+18. PERSISTENT STATE AND GITHUB ORGANISATION
+============================================================
+
+GitHub repository: Gdsk-Sravan/tpd-auto-publisher
+Branch: main
+Canonical master file:
+Reel Series/INDIAN_REALITY_HUB_MASTER_REEL_CREATION_JOB_v1.0.txt
+
+This master file is the source of truth for job rules. Do not treat an old chat message or an obsolete draft as more authoritative than this file.
+
+Persistent state should be maintained in a simple, human-readable structure under:
+Reel Series/state/
+
+Recommended state files:
+- topic_history.csv — date, topic, genre, angle, status (selected/rejected/approved/completed/published), and reason.
+- production_log.csv — approved topics, script status, visual plan status, cover/caption status and completion date.
+- series_tracker.csv — series name, subject, part number, planned parts and status; use only when a multi-part series exists.
+- decisions.md — owner-approved changes to the master rules, with date and concise rationale.
+
+Before every run, follow this exact reading order:
+1. Read `Reel Series/DAILY_IMPROVEMENTS.md` first.
+2. Read the complete canonical master instructions.
+3. Read the available state/history files, especially `topic_history.csv` and `series_tracker.csv`, if present.
+4. Apply the improvements together with the master rules; where an improvement note is a style preference, it supplements rather than silently overrides factual, safety, legal or other mandatory master rules.
+- Avoid selecting an exact duplicate topic and angle.
+- Do not permanently blacklist a broad subject. A subject may return with genuinely new evidence, developments or a distinct useful angle.
+- Do not invent missing history. If state files are absent or inaccessible, say so and proceed cautiously using available information.
+
+After a run:
+- Record selected, rejected, approved and completed topics when the relevant state file exists and the owner has authorised state updates.
+- Do not mark a Reel as published unless the owner confirms publication.
+- Do not create or modify GitHub state files unless the owner has asked for the job run/state to be recorded or has otherwise authorised the update.
+- Never overwrite unrelated folders, files or job instructions.
+
+The working discussion checkpoint is preserved separately:
+Reel Series/INDIAN_REALITY_HUB_CONTENT_STRATEGY_DISCUSSION_v0.1.txt
+It is historical discussion material, not the canonical job specification. If it contains old pending labels or earlier proposals that conflict with this approved master, this master governs.
+
+============================================================
+
+
+19. ANALYTICS AND CONTINUOUS IMPROVEMENT
+============================================================
+
+When the owner provides actual Instagram or YouTube analytics, the panel may use them as additional context for future creative recommendations.
+
+Useful metrics include:
+- Views/reach.
+- Viewed versus swiped away.
+- Average watch time.
+- Percentage viewed/completion.
+- Rewatches where available.
+- Shares.
+- Saves.
+- Comments.
+- Follows/subscribers attributed where available.
+
+Rules:
+- Distinguish actual channel analytics from simulated panel opinions.
+- Do not pretend that simulated agents are actual viewers.
+- Do not treat one Reel's performance as proof of a universal rule.
+- Consider topic, distribution, timing, audience and creative differences.
+- Recommend experiments only when they can teach something useful.
+- Do not chase views at the cost of accuracy, trust or the zero-cost policy.
+
+============================================================
+
+
+20. GOVERNANCE, CHANGE CONTROL AND FINAL PRINCIPLES
+============================================================
+
+The following are the governing principles of Indian Reality Hub:
+
+1. Eight simulated audience perspectives provide opinions and votes for creative and strategic decisions.
+2. The majority recommendation guides the working decision; the owner retains final authority.
+3. Factual accuracy, safety, legal constraints and the ₹0/no-watermark policy cannot be voted away.
+4. Research before scripting.
+5. Universal understanding before complicated language.
+6. Interesting information throughout the Reel, not only in the hook.
+7. Choose visuals and format according to each topic.
+8. Prefer genuine footage and simple production.
+9. AI only when genuinely necessary and easy.
+10. Every tool and asset must satisfy the zero-cost/no-watermark rule and have appropriate usage rights.
+11. No forced face-camera, outro, CTA, series or publishing schedule.
+12. Owner approval is required before full production and publication remains entirely under owner control.
+13. Keep the workflow reusable, clear and executable by a new operator.
+14. Do not invent data, audience feedback, sources, links or tool capabilities.
+15. Improve the job using verified evidence and actual channel analytics, not unsupported assumptions.
+
+END OF INDIAN REALITY HUB MASTER REEL CREATION JOB v1.0
