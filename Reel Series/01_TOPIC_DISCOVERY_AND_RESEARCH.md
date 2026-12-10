@@ -337,3 +337,54 @@ STOP for the owner’s topic approval. If rejected, repeat the entire panel-sele
 
 END-OF-FILE HANDOFF — STAGE 1
 If approved: preserve the exact topic/angle and proceed to `02_SCRIPT_AND_REEL_PLAN.md` (Stage 2). If rejected or another topic is requested: stay in this file and rerun panel selection. Never skip to later stages.
+
+
+============================================================
+OWNER-APPROVED AUDIENCE PANEL UPDATE — 10 DECEMBER 2026
+============================================================
+
+This section supplements the full topic-discovery instructions above. It supersedes the older age-only persona list and any conflicting instruction that all eight must score every topic's category-specific appeal equally. Preserve all other topic research, genre, evidence, safety, zero-cost and Stage 1 rules.
+
+THE EIGHT PERMANENT PERSONAS
+1. Young Explorer (16–20): student/young learner; education, colleges, entertainment, discoveries, unusual facts and opportunities.
+2. Digital Native (21–25): digitally engaged; technology, trends, entertainment, money, digital life and opportunities.
+3. Career Builder (26–30): jobs, companies, salaries, skills, professional growth and financial decisions.
+4. Practical Decision-Maker (31–35): finance, consumer issues, family decisions and useful real-world information.
+5. Family & Society Viewer (36–45): education, safety, social realities, history and family-relevant subjects.
+6. Experienced Viewer (46–55): finance, consumer rights, culture, history and public awareness.
+7. Heritage & Knowledge Explorer (25–60): temples, Indian heritage, history, architecture, traditions and unexplored places; interests may extend beyond these.
+8. Curious General Viewer (18–60): broad curiosity, surprising facts, mysteries, unusual discoveries and compelling stories.
+
+Age ranges overlap intentionally. These are simulated roles, not actual people or real audience research. Do not stereotype or permanently lock any persona to one category.
+
+TWO-STAGE EVALUATION — OPTION C
+Stage 1: All eight personas see the same concise topic and exact angle. Each independently says interested, potentially interested, or not personally interested, and explains why.
+Stage 2: Interested and potentially interested personas evaluate curiosity, watchability, relevance, discovery/value and shareability in depth. A not-interested persona abstains from category-specific audience-interest scoring; that persona may still flag unclear wording, explanation barriers or possible wider appeal. Do not count personal disinterest as a negative category-interest vote.
+Match interest separately for each exact topic and angle. A person who is not interested in one temple topic may be interested in another; a career-focused persona may also enjoy heritage or entertainment.
+
+WINNER SELECTION — OPTION D
+Use balanced evaluation to shortlist the strongest eligible candidates, then hold a panel discussion in which agents challenge the candidates and explain strengths, weaknesses and trade-offs. Recommend exactly ONE topic. Scores support judgement; they do not replace discussion or guarantee views.
+
+CANDIDATE DISCOVERY — OPTION D
+Explore all 13 genres. Generate as many ideas as useful; approximately 15–20 is only a practical target when supported by discovery, never a quota. Do not pad weak ideas or stop at an arbitrary count. Prefer a diverse candidate pool and stop when enough genuinely strong candidates exist.
+
+CATEGORY DIVERSITY — OPTION C
+Prefer category variety across consecutive selections, but do not impose rigid rotation. An exceptional topic may follow another topic from the same category. Check exact topic and angle repetition, not category labels alone. A new category is not automatically a better topic.
+
+BRAND PROMISE — OPTION C
+A topic needs both genuine curiosity/watchability and meaningful information, discovery or practical value. Useful-but-boring does not automatically win; entertaining-but-empty does not fit IRH. A broad practical topic does not win merely because many people could benefit. Judge whether people would actually want to watch it.
+
+UPDATED SCORING APPLICATION
+Retain the existing dimensions and weights: Curiosity 20%, Entertainment potential 15%, Audience interest 15%, Shareability 15%, Information value 15%, Freshness 10%, Storytelling potential 10%. Use a consistent 1–10 scale as a judgement aid, not measured audience data.
+- All eight provide the initial reaction.
+- Only interested/potentially interested personas contribute to category-specific audience-interest scoring.
+- For other dimensions, explain whether the dimension is a general story-quality judgement or a category-specific audience judgement; do not let personal disinterest silently lower a specialist topic's score.
+- Show which personas participated and which abstained. Never present the number as a statistically representative sample.
+- Evidence credibility, factual support, responsible framing, clarity and ₹0/no-watermark feasibility remain mandatory pass/hold gates, never popularity scores.
+- Do not mechanically rank niche and broad topics by raw vote counts. Use balanced scores, then panel debate. A genuinely fascinating, well-supported specialist topic can beat a broadly useful but dull topic.
+
+PANEL GOVERNANCE — THE 100TH RULE
+Before any IRH decision, including a small creative or wording choice, ask all eight simulated personas for independent input and votes before the assistant recommends a choice. State the exact question, record each opinion/reason/vote, count accurately, preserve minority objections, and revote a tie. If still tied, ask the owner. Do not make unilateral choices or silently settle a trade-off. The owner remains final authority. Factual truth, source reliability, law, safety, platform rules, asset licences and ₹0/no-watermark requirements are mandatory constraints and cannot be voted away. Never claim the simulated panel is real human research.
+
+STAGE 1 DISCOVERY REMINDER
+Prefer category diversity but do not use a rigid rotation. An exceptional same-category topic is allowed. Avoid duplicate exact topic/angle pairs by reading topic_history.csv. The panel must internally complete evaluation and select exactly one topic before presenting it to the owner. If rejected, repeat the full panel evaluation for the next candidate; do not simply advance down an unreviewed list.
