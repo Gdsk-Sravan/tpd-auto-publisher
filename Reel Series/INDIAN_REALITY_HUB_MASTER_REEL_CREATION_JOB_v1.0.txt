@@ -401,7 +401,7 @@ The eight agents decide the most suitable hook and storytelling approach for eac
 This is an owner-emphasised, mandatory rule for every Indian Reality Hub Reel script. The voiceover script is one of the most important parts of the entire job. Never rush it, treat it as a quick draft, or write it from memory of only a few rules.
 
 BEFORE writing or revising any script:
-1. Read the ENTIRE latest canonical master instruction file from beginning to end. Do not skim, rely on a summary, or read only the storytelling section.
+1. Read CRITICAL_RULES.md, DAILY_IMPROVEMENTS.md and the complete applicable Stage 1 modules (01_TOPIC_DISCOVERY_AND_RESEARCH.md and 02_SCRIPT_AND_REEL_PLAN.md) from beginning to end. Do not skim or rely only on a summary. Consult the matching canonical-master sections if clarification is needed; a full-master reread is not required.
 2. Re-check every instruction that can affect the script, including brand purpose and audience, research/factual integrity, sensitive-topic rules, language and universal-understanding rules, storytelling/hook/ending/duration, visual-format constraints where they affect narration, platform packaging where relevant, and the final quality-control gate.
 3. Read the complete approved research brief and verify that every factual statement in the script is supported. Never add a dramatic detail, number, quote, construction method, motive, comparison or conclusion merely because it sounds engaging.
 4. Apply ALL applicable instructions together. Do not follow one rule while overlooking or contradicting another. If instructions appear to conflict, preserve factual accuracy, safety and the owner's explicit requirements; explain any genuine unresolved conflict instead of silently guessing.
