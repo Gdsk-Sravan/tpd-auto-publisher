@@ -23,7 +23,7 @@ For every run, continuation, revision or approval, read **`00_APPROVALS_AND_WORK
 - `INDIAN_REALITY_HUB_CONTENT_STRATEGY_DISCUSSION_v0.1.txt` — historical discussion, not a live workflow controller.
 
 ## Legacy files
-The former `00_WORKFLOW_AND_GOVERNANCE.md`, `01_TOPIC_DISCOVERY_AND_RESEARCH.md` and `02_SCRIPT_AND_REEL_PLAN.md` are retained unchanged for audit/history. They are not active routing files. Use the new version 2.0 files above. Do not delete legacy material.
+The former `00_WORKFLOW_AND_GOVERNANCE.md`, `01_TOPIC_DISCOVERY_AND_RESEARCH.md` and `02_SCRIPT_AND_REEL_PLAN.md` are retained as legacy audit copies with clear legacy notices. They are not active routing files. Use the new version 2.0 files above. Do not delete legacy material.
 
 ## Separation
 Money Saver and Grab the Offer are separate jobs and must remain outside this Reel Creation folder.
