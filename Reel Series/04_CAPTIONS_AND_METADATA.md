@@ -68,3 +68,10 @@ Stop for the owner’s approval of all three metadata items. Revisions remain in
 
 END-OF-FILE HANDOFF — STAGE 4
 If all three items are approved: proceed to `05_FINAL_QC_AND_STATE.md` (Stage 5) and wait for the separate “Log it” command. Metadata approval alone does not authorise a log write. If revisions are requested or metadata is not approved: remain here and do not write the CSV.
+
+
+============================================================
+OWNER-APPROVED PANEL GOVERNANCE — 10 DECEMBER 2026
+============================================================
+
+Before choosing or recommending any caption wording, hook, question, hashtag set, YouTube title, description, series label or other packaging detail, consult all eight simulated audience personas under the 100th rule. Obtain independent opinions and votes, preserve minority objections and recommend only after the panel responds. Do not silently choose even a small wording detail. Truthfulness, platform rules, source accuracy and series-tracker requirements remain mandatory.
