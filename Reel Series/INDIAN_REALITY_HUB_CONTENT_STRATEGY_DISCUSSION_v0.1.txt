@@ -1268,3 +1268,35 @@ This addendum records the owner's clarified workflow. This discussion file remai
 5. Log it: after metadata approval, wait for the separate “Log it” command. Then record date, topic, genre, exact angle and series/part details in the canonical topic-history CSV, verify the GitHub write, and mark status packaged (not published).
 
 Each numbered module 01–05 must end with an explicit handoff naming the next file. Approval moves to the next named file; rejection/revision remains in the current file. After verified Stage 5 logging, the run ends. The next run starts at Stage 1 after reading the topic log. Older workflow descriptions in this historical discussion are not executable when they conflict with this owner-approved clarification and the current canonical master.
+
+
+============================================================
+25. OWNER-APPROVED AUDIENCE PANEL DESIGN — 10 DECEMBER 2026
+============================================================
+
+This section records the six decisions reached by asking the eight simulated audience personas. It supersedes earlier pending discussion items about persona design, evaluation, scoring and candidate selection only where they conflict. Earlier discussion remains preserved as historical context.
+
+THE EIGHT PERSONAS
+1. Young Explorer (16–20): student/young learner; education, colleges, entertainment, discoveries, unusual facts and opportunities.
+2. Digital Native (21–25): technology, trends, entertainment, money, digital life and opportunities.
+3. Career Builder (26–30): jobs, companies, salaries, skills, professional growth and financial decisions.
+4. Practical Decision-Maker (31–35): finance, consumer issues, family decisions and practical information.
+5. Family & Society Viewer (36–45): education, safety, social realities, history and family-relevant subjects.
+6. Experienced Viewer (46–55): finance, consumer rights, culture, history and public awareness.
+7. Heritage & Knowledge Explorer (25–60): temples, heritage, history, architecture, traditions and unexplored places.
+8. Curious General Viewer (18–60): broad curiosity, surprising facts, mysteries and unusual discoveries.
+
+These are simulated personas, not actual people, independent human reviewers, surveys or analytics. Ages overlap intentionally; do not stereotype or restrict them to one category.
+
+SIX DECISIONS
+1. Persona structure — Option C: eight permanent personas with varied ages, interests and mindsets.
+2. Topic evaluation — Option C: two-stage evaluation. All eight see the topic and give an initial reaction. Interested/potentially interested personas evaluate category-specific audience appeal in depth. Uninterested personas abstain from lowering that appeal score but may identify clarity barriers or possible wider appeal.
+3. Winner selection — Option D: balanced scoring to shortlist, then panel discussion/debate; exactly one recommendation.
+4. Discovery — Option D: explore all 13 genres and as many candidates as useful. Approximately 15–20 is a practical target only when supported; no fixed quota, minimum, maximum or padding.
+5. Diversity — Option C: prefer category variety without rigid rotation. Exceptional same-category topics are allowed. Track exact subject/angle repetition, not category labels alone.
+6. Brand promise — Option C: genuine curiosity/watchability plus meaningful information, discovery or practical value. Useful-but-boring does not automatically win; entertaining-but-empty does not fit the brand.
+
+THE 100TH RULE
+The owner stated that the assistant must never make an IRH decision alone, even a very small one. Before recommending a choice, ask all eight simulated personas for independent input, votes and reasons; count votes accurately; preserve dissent; revote ties; if still tied, ask the owner. The assistant may synthesize and recommend only after the panel responds. The owner remains final authority. Facts, evidence, safety, legal, platform, licence and ₹0/no-watermark constraints remain mandatory and cannot be voted away.
+
+These decisions are incorporated into the canonical master addendum and current numbered modules. Older pending questions in this historical discussion are resolved by this section and the current master.
