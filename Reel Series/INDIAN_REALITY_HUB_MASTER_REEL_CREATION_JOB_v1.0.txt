@@ -652,42 +652,51 @@ YOUTUBE DESCRIPTION
 Provide all three platform deliverables for every approved Reel package.
 
 ============================================================
-16. TWO-STAGE MANUAL EXECUTION WORKFLOW
+16. THREE-STAGE MANUAL EXECUTION WORKFLOW — OWNER APPROVED
 ============================================================
 
-STAGE 1 — TOPIC DISCOVERY AND OWNER APPROVAL
-1. First read `Reel Series/DAILY_IMPROVEMENTS.md` and apply its relevant owner-approved feedback.
-2. Then read this entire master file and the latest available state/history files, including topic history and the series tracker when present.
-3. Explore all 13 genres.
-3. Discover a candidate pool using relevant current and evergreen signals.
-4. Conduct initial research and credibility checks.
-5. Apply mandatory evidence and zero-cost feasibility gates.
-6. Have all eight simulated perspectives evaluate and vote using the rubric.
-7. Compare the strongest three internally.
-8. Select exactly one winner.
-9. Present the topic, central discovery, why it matters, evidence, caveats and simulated panel recommendation.
-10. Stop and wait for the owner's approval.
+The complete detailed rules remain in this master file. For efficient execution, the operator must also use the modular instruction files listed in `Reel Series/README.md`.
 
-If the owner rejects the topic or asks for another, repeat Stage 1. Do not pressure the owner to accept a topic.
+MANDATORY READING ORDER
+1. Read `Reel Series/CRITICAL_RULES.md`.
+2. Read `Reel Series/DAILY_IMPROVEMENTS.md`.
+3. Read only the current stage's dedicated module(s).
+4. Read relevant topic history/series tracker only when needed.
+5. Do not produce deliverables from a later stage before the current approval gate.
 
-STAGE 2 — FULL PRODUCTION PACKAGE
-Only after the owner approves the selected topic:
-1. Final topic and why it won.
-2. Research brief with evidence, source links, definitions, dates and caveats.
-3. Complete, record-ready Telugu-English voiceover script.
-4. Recommended duration.
-5. Eight-agent evaluation of hook, storytelling and presentation format.
-6. Complete scene-by-scene visual plan.
-7. Verified footage/asset links or exact search phrases.
-8. Recommended free apps/resources and their limitations.
-9. AI visual recommendation only if genuinely necessary.
-10. One English cover headline and detailed design guidance.
-11. Instagram caption in simple English.
-12. YouTube Shorts title in natural Telugu-English.
-13. YouTube description.
-14. Final quality-control report.
+STAGE 1 — TOPIC, RESEARCH, TELUGU SCRIPT AND REEL SUGGESTIONS
+Read `01_TOPIC_DISCOVERY_AND_RESEARCH.md` and `02_SCRIPT_AND_REEL_PLAN.md`.
+Deliver the selected topic, why it matters, verified source links, caveats, complete record-ready Telugu-English script, realistic duration, scene-by-scene visual/footage suggestions and practical zero-cost production recommendations.
+Do not provide a cover, Instagram caption, YouTube title or YouTube description.
+Stop and wait for the explicit words “Script approved and locked” (or an unmistakable equivalent). Requests for revision keep the workflow in Stage 1.
 
-The owner records the voice, edits the video and decides whether and when to publish. Do not publish or schedule.
+STAGE 1 LOCK
+On explicit approval and lock, freeze the exact approved script and Reel plan. Do not silently change them in later stages. If a material factual, safety or legal issue is discovered, pause, explain it and request permission before changing locked content.
+
+STAGE 2 — COVER ONLY
+Read `03_COVER_AND_BRANDING.md` and the critical rules. Use the locked Stage 1 content and official brand assets.
+Deliver one vertical 9:16 cover only. Do not provide captions, title or description.
+Stop and wait for “Cover approved and locked”. Cover revisions remain in Stage 2.
+
+STAGE 2 LOCK
+On explicit approval and lock, freeze the cover. Do not silently redesign it during Stage 3.
+
+STAGE 3 — CAPTIONS AND PLATFORM METADATA
+Read `04_CAPTIONS_AND_METADATA.md`, the critical rules and the relevant series tracker/history.
+Deliver Instagram caption, YouTube Shorts title and YouTube description only. Use matching series name and part number across platforms only for a genuine multi-part series. Never guess numbering.
+Then apply `05_FINAL_QC_AND_STATE.md`. Final QC may identify a problem but cannot silently alter locked content; request permission if a change is needed.
+
+APPROVAL AND STATE RULES
+- “Approved” without “locked” does not advance a stage.
+- “Approved and locked” advances exactly one stage.
+- “Revise”, “change” or “rerun” keeps the workflow in the current stage.
+- “Log it” authorises recording the relevant details; it does not mean published.
+- Mark published only after the owner confirms publication.
+- This remains a manual workflow; never publish or schedule automatically.
+
+PRESERVATION
+The modular files reorganise the existing instructions; they do not remove any owner-approved rule. The complete master remains the canonical detailed reference. Keep one primary home for each rule and use cross-references to avoid drift.
+
 
 ============================================================
 17. FINAL QUALITY-CONTROL GATE
@@ -822,7 +831,7 @@ The following are the governing principles of Indian Reality Hub:
 8. Prefer genuine footage and simple production.
 9. AI only when genuinely necessary and easy.
 10. Every tool and asset must satisfy the zero-cost/no-watermark rule and have appropriate usage rights.
-11. No forced face-camera, outro, CTA, series or publishing schedule.
+11. No forced face-camera, long outro, series or publishing schedule. The owner's later explicit script instruction makes a brief Like + Subscribe CTA mandatory after the topic-specific witty ending.
 12. Owner approval is required before full production and publication remains entirely under owner control.
 13. Keep the workflow reusable, clear and executable by a new operator.
 14. Do not invent data, audience feedback, sources, links or tool capabilities.
