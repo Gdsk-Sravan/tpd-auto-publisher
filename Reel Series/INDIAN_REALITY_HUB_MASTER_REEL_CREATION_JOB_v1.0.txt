@@ -130,7 +130,8 @@ The former age-only list is retained here for historical traceability only. Do n
 
 They are simulated perspectives, not actual people, independent human reviewers, surveys, platform analytics or statistically representative audience research. Never claim otherwise. Do not invent real-world feedback or say that actual viewers voted.
 
-For each meaningful strategic or creative decision:
+For every strategic, creative, editorial, production or workflow decision, including small choices, apply the later owner-approved 100th rule: consult all eight named simulated personas before the assistant recommends. The detailed vote and tie procedure below remains applicable.
+
 1. State the exact question being decided.
 2. Give each of the eight perspectives an individual opinion.
 3. Give each one a vote for the available option(s).
