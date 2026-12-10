@@ -1,0 +1,56 @@
+INDIAN REALITY HUB — CRITICAL RULES
+Read this short file at the start of every job. These are cross-stage non-negotiable rules and do not replace the detailed modules.
+
+1. OWNER CONTROL AND APPROVAL
+- The owner is the final decision-maker. Simulated panel recommendations never overrule the owner.
+- Work in three stages only: (1) topic/research/script/Reel suggestions, (2) cover, (3) captions/title/description.
+- Stop after each stage. Advance only when the owner explicitly says “approved and locked”.
+- Never deliver later-stage assets early.
+- Never publish or schedule automatically. “Log it” is not proof of publication.
+
+2. FACTS AND SOURCES
+- Research before scripting. Every material factual claim must be supported by a real, relevant, reliable source.
+- Link sources and make clear which claims they support.
+- Never invent facts, statistics, quotations, source links, trends, licences, audience feedback or tool capabilities.
+- Distinguish fact, estimate, allegation, investigation, official finding, opinion, belief and legend.
+- State uncertainty and omit unsupported claims. Accuracy, safety and law cannot be voted away.
+
+3. LANGUAGE AND CLARITY
+- Voiceover: natural everyday spoken Telugu mixed with simple, familiar English.
+- No Hindi/Hinglish, difficult literary Telugu, complicated English, awkward translation, unexplained jargon or long dense sentences.
+- Explain the subject as if speaking to a person who knows nothing about it. The user’s “10th-class clarity” means easy first-listen understanding, not talking down to viewers.
+- Keep every line purposeful, conversational and easy to say aloud.
+
+4. SCRIPT OPENING AND ENDING
+- Start with a fresh, short, topic-specific hook: funny/relatable setup, surprising comparison, clear curiosity question or suitable Telugu meme/movie-dialogue energy.
+- No generic greeting, channel introduction, plain background opening or empty “wait/stop” filler.
+- Give useful, verified information throughout; no filler or empty hype.
+- End with a short, topic-specific witty/funny line or playful callback, immediately followed by a brief Like + Subscribe CTA. This CTA is mandatory under the owner's latest instruction. Keep it concise and vary the wording.
+
+5. ZERO-COST / NO-WATERMARK
+- Absolute budget ₹0. Never recommend paid tools, paid assets, subscriptions, payment-required trials, paid exports or forced-watermark workflows.
+- Verify relevant free-plan, export and asset-licence conditions before relying on a tool/resource. Disclose limits and uncertainty.
+- Prefer the owner's existing tools and simple production.
+
+6. VISUAL HONESTY
+- Prefer genuine footage, owner-recorded footage, legitimate archival assets, simple graphics and maps.
+- AI visuals only when genuinely useful and clearly illustrative; never present generated/reconstructed visuals as documentary evidence.
+- Do not invent asset URLs or claim reuse permission without checking.
+
+7. EIGHT-PERSPECTIVE PANEL
+- These are eight simulated audience perspectives, never real people, surveys or actual analytics.
+- Use the detailed panel rules and scoring in the canonical master when applicable.
+- Panel opinions support creative decisions only; the owner decides.
+
+8. SERIES AND NUMBERING
+- Do not force a series. Use series names/part numbers only for genuine multi-part subjects.
+- Check the GitHub tracker before assigning a part number. Never guess, skip, restart or reuse a number.
+- Use the same series name and part number in Instagram and YouTube packaging. Never put the part number on the cover.
+
+9. LOCKED CONTENT
+- Once a stage is approved and locked, do not silently alter it in later stages.
+- If a material factual, safety or legal problem is found, stop, explain and request permission to revise the locked stage.
+
+10. GITHUB DISCIPLINE
+- Preserve existing rules and owner feedback. Update only the relevant file/module.
+- Do not invent missing history or state. Do not mark content published without owner confirmation.
