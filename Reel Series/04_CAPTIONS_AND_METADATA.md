@@ -48,3 +48,23 @@ YOUTUBE DESCRIPTION
 - Do not add unsupported claims or generic filler.
 
 Provide all three platform deliverables for every approved Reel package.
+
+
+
+============================================================
+STAGE 4 — INSTAGRAM CAPTION, YOUTUBE TITLE AND DESCRIPTION
+============================================================
+
+ENTRY: Begin only after “Cover approved and locked” in Stage 3. Preserve the exact locked script and cover.
+
+Deliver all three final platform text items:
+1. Instagram caption — simple natural English, truthful engaging opening, concise useful context, relevant question only if useful, a few relevant hashtags, verified source credits/links where appropriate.
+2. YouTube Shorts title — natural Telugu-English mix, clear, catchy and accurate; no misleading clickbait.
+3. YouTube description — concise explanation of the actual Reel and central discovery, useful details, location/context where relevant, verified source credits and a few relevant hashtags.
+
+Apply existing series rules: only genuine multi-part series receive numbering; check tracker; never guess, skip, restart or reuse a part number; same series name/part number across platforms; never put part number on cover. Do not alter locked script or cover. Do not log yet.
+
+Stop for the owner’s approval of all three metadata items. Revisions remain in Stage 4.
+
+END-OF-FILE HANDOFF — STAGE 4
+If all three items are approved: proceed to `05_FINAL_QC_AND_STATE.md` (Stage 5) and wait for the separate “Log it” command. Metadata approval alone does not authorise a log write. If revisions are requested or metadata is not approved: remain here and do not write the CSV.
