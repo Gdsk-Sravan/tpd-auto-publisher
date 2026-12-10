@@ -166,3 +166,15 @@ The owner reiterated the previously agreed logging rule:
 - Before every topic-selection run, read the log. Avoid duplicate topics and angles. A broad subject may be revisited only for a genuinely different angle, new evidence or material development; make the distinction clear.
 - Do not log prematurely at topic approval, script approval or cover approval. Do not mark `published` unless the owner separately confirms publication.
 - “Log it” authorises the GitHub log update; use the details already present in the approved final package rather than asking the owner to repeat them.
+
+
+## 10 December 2026 — Owner clarification: five checkpoints with explicit file-to-file handoffs
+
+This five-checkpoint sequence supersedes the earlier three-stage and four-checkpoint descriptions. Keep those entries as historical records only; execute this sequence:
+1. Panel evaluates all 13-genre candidates, votes, and finalizes exactly one topic internally; present that topic with brief background to the owner for approval. Rejection means repeat panel selection for the next candidate.
+2. After topic approval, deep research, full script and real scene/footage/production suggestions. Wait for “Script approved and locked”.
+3. After script lock, create actual cover. Wait for “Cover approved and locked”.
+4. After cover lock, provide Instagram caption, YouTube title and description. Wait for approval of all three.
+5. After metadata approval, wait for “Log it”; then update and verify the topic-history CSV with date, topic, genre, exact angle, series/part details and status packaged. Do not mark published without confirmation.
+
+Every module 01–05 must finish with an explicit handoff naming the next file. Revisions/rejections stay in the current module. After verified Stage 5 logging, end the run; the next run starts at module 01 after reading history.
