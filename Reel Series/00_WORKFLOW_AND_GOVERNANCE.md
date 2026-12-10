@@ -11,7 +11,7 @@ MANDATORY READING ORDER — EVERY NEW JOB
 1. Read CRITICAL_RULES.md.
 2. Read DAILY_IMPROVEMENTS.md and apply all relevant owner-approved feedback.
 3. Read only the current checkpoint's dedicated instruction file(s).
-4. Read relevant history/tracker files when a topic, series number or previous decision depends on them.
+4. Before topic selection, read `state/topic_history.csv` to avoid repeating logged topics/angles. Read relevant series tracker/history when numbering or prior decisions depend on them.
 5. Do not read unrelated stage modules early. Do not produce future-checkpoint deliverables before approval.
 
 CHECKPOINT 1 — TOPIC SELECTION ONLY
@@ -110,7 +110,7 @@ For each run, track:
 - Platform metadata: not started / draft / approved.
 - Published: only “published” after the owner explicitly confirms publication.
 
-Do not write run-specific state unless the owner asks for logging or otherwise authorises the update. Do not confuse “approved and locked” with “published”.
+Do not write run-specific state unless the owner asks for logging or otherwise authorises the update. After Checkpoint 4, “Log it” means append the completed topic/package to `state/topic_history.csv` with its date and details; it does not mean published. Do not confuse “approved and locked” with “published”.
 
 APPROVAL LANGUAGE
 - “Approve this topic” advances from Checkpoint 1 to Checkpoint 2 only.
