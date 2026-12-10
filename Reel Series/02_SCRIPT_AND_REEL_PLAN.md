@@ -1,4 +1,4 @@
-INDIAN REALITY HUB — STAGE 1B: SCRIPT AND REEL PLAN
+INDIAN REALITY HUB — CHECKPOINT 2: DEEP RESEARCH, SCRIPT AND REEL PLAN
 
 Read only after the owner explicitly approves a topic in Checkpoint 1. Read with CRITICAL_RULES.md, DAILY_IMPROVEMENTS.md, the approved topic proposal and relevant source material. This is Checkpoint 2: perform the deep research, script and Reel plan here. Topic approval does not approve the script. Stop after delivery and wait for “Script approved and locked” before any cover work.
 
@@ -38,7 +38,7 @@ The owner's own Telugu voice is the preferred narration. Do not recommend AI voi
 
 Every Reel should be entertaining and informative. Entertainment can come from curiosity, surprise, relatable situations, humour, comparisons, suspense, human stories, unexpected facts or visual storytelling. Do not force jokes.
 
-The eight agents decide the most suitable hook and storytelling approach for each topic. Possible hooks:The opening hook must pass a first-listen clarity test: a person who knows nothing about the subject should understand it immediately. Start with a fresh, short, topic-specific funny or relatable setup, surprising comparison, strong curiosity question, or Telugu movie-dialogue/meme-style energy when it genuinely fits. Do not begin with a plain introduction, channel name, generic greeting or empty “wait/stop” filler. The hook must connect directly to the topic and lead straight into the subject and its first interesting fact. Avoid confusing wordplay, obscure movie references and jokes that need explaining. Create a fresh hook for every topic; do not reuse one formula.
+The eight simulated audience personas decide the most suitable hook and storytelling approach for each topic under the 100th rule. The opening hook must pass a first-listen clarity test: a person who knows nothing about the subject should understand it immediately. Start with a fresh, short, topic-specific funny or relatable setup, surprising comparison, strong curiosity question, or Telugu movie-dialogue/meme-style energy when it genuinely fits. Do not begin with a plain introduction, channel name, generic greeting or empty “wait/stop” filler. The hook must connect directly to the topic and lead straight into the subject and its first interesting fact. Avoid confusing wordplay, obscure movie references and jokes that need explaining. Create a fresh hook for every topic; do not reuse one formula.
 - Funny or relatable situation.
 - Surprising fact.
 - Strong question.
