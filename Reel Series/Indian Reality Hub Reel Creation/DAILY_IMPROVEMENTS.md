@@ -215,3 +215,12 @@ Age ranges overlap intentionally. Personas are not stereotypes and are not restr
 The owner explicitly instructed: never make an IRH decision unilaterally, even a very small decision. Before the assistant recommends any creative, editorial, strategic, production, wording, visual, tool, resource or workflow choice, all eight simulated personas must first provide independent opinions, votes and brief reasons. Count accurately, preserve dissent, and revote ties; if still tied, ask the owner. The assistant synthesizes only after agent input. The owner remains final authority. Mandatory facts, evidence, safety, legal, platform, licence and zero-cost constraints cannot be voted away. Do not claim these simulated personas are real agents, real people or audience research.
 
 This update supplements earlier approved feedback; it does not delete any script, cover, visual, metadata, zero-cost, research or five-checkpoint rule.
+
+## 10 December 2026 — Owner clarification: series part-number placement
+
+The owner confirmed that for a genuine multi-part Reel series, the same series name and part number must appear consistently in **both**:
+- Instagram caption.
+- YouTube title and description.
+
+The part number must **never** appear on the Reel cover. This clarification resolves the older master wording that said part numbers belonged in the caption only. Preserve the existing requirements: do not force a series, check the tracker before assigning a number, and never guess, skip, restart or reuse a part number.
+
