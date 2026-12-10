@@ -819,8 +819,8 @@ Rules:
 
 The following are the governing principles of Indian Reality Hub:
 
-1. Eight simulated audience perspectives provide opinions and votes for creative and strategic decisions.
-2. The majority recommendation guides the working decision; the owner retains final authority.
+1. The eight named permanent simulated audience personas provide independent opinions, reasons and votes before the assistant recommends any creative, editorial, strategic, production or workflow choice, including small decisions (the 100th rule).
+2. The two-stage, interest-aware method governs topic evaluation: all eight give initial reactions; only interested/potentially interested personas contribute to category-specific appeal scoring. The panel recommendation guides the working decision; the owner retains final authority.
 3. Factual accuracy, safety, legal constraints and the ₹0/no-watermark policy cannot be voted away.
 4. Research before scripting.
 5. Universal understanding before complicated language.
