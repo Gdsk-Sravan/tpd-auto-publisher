@@ -33,5 +33,5 @@ RULE OWNERSHIP — KEEP ONE PRIMARY HOME
 CHANGE RULE
 When a new correction arrives, record it in DAILY_IMPROVEMENTS.md if the owner asks to preserve it, then update only the relevant module and corresponding canonical master section when the owner authorises an instruction update. Avoid duplicate, contradictory copies. Preserve historical feedback.
 
-STATE
-Run-specific approval status and publication status must remain distinct. Never infer a missing topic history or series number. Read available state files before assigning a part number.
+STATE AND TOPIC LOG
+Canonical topic log: `state/topic_history.csv`. Read it before topic selection to avoid repeating logged topics/angles and before series numbering. After the final caption, title and description are delivered, update it only when the owner says “Log it”. Record date and topic details; “packaged” is not “published”. Mark published only after explicit confirmation. Run-specific approval status and publication status must remain distinct.
