@@ -224,3 +224,73 @@ The owner confirmed that for a genuine multi-part Reel series, the same series n
 
 The part number must **never** appear on the Reel cover. This clarification resolves the older master wording that said part numbers belonged in the caption only. Preserve the existing requirements: do not force a series, check the tracker before assigning a number, and never guess, skip, restart or reuse a part number.
 
+## 10 December 2026 — Owner feedback: clarity, useful Reel suggestions, English cover wording and series verification
+
+This entry records the owner's corrections from the Lonar Lake Reel workflow. Apply these instructions on future runs. They supplement the existing rules and do not authorize changing any already-locked artifact.
+
+### 1. Topic selection and explanation
+- Present the selected topic in plain, easy language so the owner can immediately understand what the subject is and what the Reel will reveal.
+- Keep the short topic proposal separate from the deep research/script stage, following the five-checkpoint workflow.
+- Explain the exact angle and the central discovery; do not rely on a technical topic label alone.
+- Before recommending any topic or creative direction, follow the eight-persona panel rules already recorded above. Each persona must give an independent opinion, vote and reason; label the panel as simulated.
+
+### 2. Script language and first-listen clarity
+- Keep the voiceover in natural spoken Telugu mixed with simple, familiar everyday English words.
+- The user specifically wants English words where they are clearer and more natural; do not replace familiar English with difficult or formal Telugu.
+- Avoid difficult literary Telugu, difficult English, specialist/science terms, jargon and long sentences.
+- If a technical word is necessary in the voiceover, explain it immediately in very simple words before using it again. Do not assume viewers know terms such as "meteorite" or "crater".
+- The full explanation must be understandable to an ordinary viewer with no prior knowledge, at approximately a 10th-class comprehension level.
+- Keep the script conversational and easy to speak aloud. Give several specific, verified interesting details throughout; do not stop after one basic fact or add filler.
+- Use a fresh, topic-specific opening hook. The first line must create curiosity and be understandable on first hearing.
+- Finish with a topic-specific funny/witty Telugu line or natural dialogue, then a short Like + Subscribe request. Do not replace the punchline with a plain/formal CTA. Keep both concise and natural.
+
+### 3. Reel scene plan and usable visual suggestions
+- Do not provide vague suggestions such as "show a video of the lake" without explaining what exact visual is needed and what narration it supports.
+- Give practical, scene-by-scene suggestions that match the exact voiceover lines. Say what the viewer should see, what to search for or record, and where the visual should appear.
+- Prefer actual relevant video footage when it exists and can be used appropriately. Provide direct, working asset/video/image links wherever a suitable link can be verified.
+- If a direct asset link cannot be verified, provide exact search words and the relevant trusted source/site. Never invent or guess a URL.
+- Clearly separate genuine footage/photos, maps or diagrams, and AI-generated illustrative visuals. Never present an AI illustration or reconstruction as real documentary footage.
+- Check and explain reuse/licensing conditions before implying that a public video or image can be reused. Publicly viewable does not automatically mean reusable.
+- Keep production practical and aligned with the existing ₹0/no-watermark rules and the owner's available tools. Do not suggest paid assets, subscriptions or watermark-based workflows.
+
+### 4. Cover headline — simple English that viewers understand instantly
+- The cover's main headline should use simple, familiar English words. The owner explicitly prefers English wording on the cover.
+- Do not use difficult or specialist terms in the headline, even if they are scientifically correct. For the Lonar Lake cover, "meteorite" and "crater" were rejected as unfamiliar words; the approved simpler direction was "A ROCK FROM SPACE MADE THIS LAKE?"
+- The headline must be understood immediately by someone who has not opened the Reel and knows nothing about the topic.
+- Keep one strong, truthful, topic-first headline. Avoid long explanations, paragraphs, unnecessary Telugu wording, competing headlines or decorative clutter.
+- Use one clear topic-relevant focal visual, strong mobile readability and the required vertical 9:16 format.
+- Use only the latest official owner-provided/approved IRH logo asset, unchanged. Never redraw, approximate, recreate or recolour it. Keep the brand name readable as required by the canonical cover rules.
+- Never put a series part number on the cover.
+- Before delivery, inspect the actual rendered cover for spelling, headline simplicity, factual match, logo fidelity, safe areas, dimensions and visual honesty. Deliver the actual cover file, not a search image or merely a concept.
+- Consult all eight simulated personas before recommending or changing headline wording or visual direction; show their separate views, votes and reasons and preserve dissent. Their feedback is simulated, not real audience research.
+- Once the owner says "Cover approved and locked" (or an unmistakable equivalent), do not change it in later stages.
+
+### 5. Series mapping and part numbers — mandatory verification before metadata
+- Do not invent a series name or part number based only on the topic's genre, a proposed category list, or the order in which Reels are produced.
+- Before writing Instagram or YouTube metadata, reopen the owner's latest series/topic-to-series mapping and the current series tracker/history in GitHub. Check which named series the exact topic belongs to and the next valid part number for that series.
+- Treat a proposed series/category list as provisional unless the owner explicitly approved it as the final series map. Do not silently promote a proposal into an approved mapping.
+- Part numbering is maintained separately within each genuine series; it is not one channel-wide sequence. Part 1 in one series does not make the next unrelated Reel Part 2.
+- Use the exact same approved series name and part number in the Instagram caption, YouTube title and YouTube description. Never show the part number on the cover.
+- If the approved mapping or tracker is missing, inaccessible, ambiguous or does not contain the topic, do not guess. Stop and tell the owner what exact mapping/tracker detail is unavailable; retrieve or clarify it before assigning a series or number.
+- Do not use an assistant-invented assignment as precedent. In the Lonar Lake run, the assignment "Incredible Indian Places — Part 1" was stated without a verified approved series mapping/tracker. Treat that assignment as unverified; do not log or carry it forward as an approved series decision unless the owner confirms it against the actual mapping.
+- The owner previously requested a large topic-to-series mapping list. Locate and read the actual latest owner-approved mapping on every relevant run; do not rely on memory, a partial summary, or a similarly named proposed list.
+
+### 6. Platform metadata and approval discipline
+- Instagram caption: simple, natural English; clear and truthful opening; concise explanation; useful context; only a few relevant hashtags; verified source credits/links where appropriate.
+- YouTube Shorts title: natural Telugu-English mix; short, clear, catchy and accurate; avoid difficult words and misleading clickbait.
+- YouTube description: concise, useful explanation of the actual Reel, with important context and verified sources/credits where appropriate.
+- Keep the platform wording aligned with the locked script and cover. Do not add facts or claims that are absent from the research/approved script.
+- Present all three platform items together and wait for the owner's approval of all three. Do not move to final QC or logging after partial approval.
+- Never silently change a locked script or cover while preparing captions or titles.
+
+### 7. Mandatory pre-delivery readback
+Before presenting any future topic/script/visual plan/cover/metadata package:
+1. Re-read the controller, current-run state, CRITICAL_RULES.md, this DAILY_IMPROVEMENTS.md and only the active stage file.
+2. Check the latest owner-approved series mapping and tracker before assigning series details.
+3. Compare the deliverable against the owner's latest corrections above, not just the generic template.
+4. Check every factual claim and every external link; do not invent footage links, series names, part numbers, audience feedback or approvals.
+5. Confirm the deliverable is at the current approval checkpoint and do not provide later-stage assets early.
+6. If a required source file or mapping cannot be found/read, state that clearly and ask for the missing source instead of guessing.
+
+The owner's central expectation is continuity: read and apply the actual previous decisions and corrections before every run so the same mistakes are not repeated.
+
