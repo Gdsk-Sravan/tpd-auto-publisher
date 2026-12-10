@@ -167,7 +167,7 @@ Before any topic is shown to the owner for approval, first evaluate candidate to
 
 The owner reiterated the previously agreed logging rule:
 - First complete all production checkpoints, including final Instagram caption, YouTube Shorts title and YouTube description.
-- Only after the complete final package is delivered, if the owner says **“Log it”**, update the canonical file `Reel Series/Indian Reality Hub Reel Creation/Indian Reality Hub Reel Creation/state/topic_history.csv`.
+- Only after the complete final package is delivered, if the owner says **“Log it”**, update the canonical file `Reel Series/Indian Reality Hub Reel Creation/state/topic_history.csv`.
 - Record the current date, exact topic, primary genre, exact angle, series name and part number when applicable, status `packaged`, and useful notes.
 - This log exists so future topic discovery checks what has already been covered and does not repeat the same topic/angle.
 - Before every topic-selection run, read the log. Avoid duplicate topics and angles. A broad subject may be revisited only for a genuinely different angle, new evidence or material development; make the distinction clear.
