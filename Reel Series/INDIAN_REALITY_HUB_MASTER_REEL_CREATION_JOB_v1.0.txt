@@ -668,7 +668,7 @@ MANDATORY READING ORDER
 
 CHECKPOINT 1 — TOPIC SELECTION ONLY
 Read `01_TOPIC_DISCOVERY_AND_RESEARCH.md`, critical rules and relevant history.
-Explore all 13 genres and use the eight simulated audience perspectives to choose the strongest candidate. Present ONE topic at a time with only its name/primary genre, a brief plain-language background explaining what it is, the central discovery/angle, why it may be worth covering and a concise simulated-panel recommendation. Include only a few preliminary references if useful for understanding the topic.
+Explore all 13 genres and use the eight simulated audience perspectives to choose the strongest candidate. Before presenting any topic to the owner, complete all eight individual opinions, votes, brief reasoning, accurate tally and majority recommendation. Present only the strongest panel-recommended candidate. If rejected, repeat the panel evaluation for the next strongest candidate. These are simulated perspectives, not actual people or audience research. Present ONE topic at a time with only its name/primary genre, a brief plain-language background explaining what it is, the central discovery/angle, why it may be worth covering and a concise simulated-panel recommendation. Include only a few preliminary references if useful for understanding the topic.
 This is a topic-choice checkpoint, not the deep-research stage. Do not deliver a detailed research dossier, full fact-check, script, scene plan, cover or platform metadata. Stop and wait for explicit topic approval. If rejected, present the next strongest topic, one at a time. Never script an unapproved topic.
 
 CHECKPOINT 2 — DEEP RESEARCH, SCRIPT AND REEL PLAN
