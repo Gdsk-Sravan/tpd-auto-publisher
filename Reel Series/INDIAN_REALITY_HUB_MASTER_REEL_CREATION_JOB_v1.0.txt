@@ -767,8 +767,7 @@ This master file is the source of truth for job rules. Do not treat an old chat 
 Persistent state should be maintained in a simple, human-readable structure under:
 Reel Series/state/
 
-Recommended state files:
-- topic_history.csv — date, topic, genre, angle, status (selected/rejected/approved/completed/published), and reason.
+Canonical topic log (create/use this exact path): `Reel Series/state/topic_history.csv` — date, topic, primary genre, exact angle, series name, part number, status and notes. Use ISO dates. This is the durable duplicate-avoidance record.
 - production_log.csv — approved topics, script status, visual plan status, cover/caption status and completion date.
 - series_tracker.csv — series name, subject, part number, planned parts and status; use only when a multi-part series exists.
 - decisions.md — owner-approved changes to the master rules, with date and concise rationale.
@@ -785,7 +784,8 @@ Before every run, follow this exact reading order:
 - Do not invent missing history. If state files are absent or inaccessible, say so and proceed cautiously using available information.
 
 After a run:
-- Record selected, rejected, approved and completed topics when the relevant state file exists and the owner has authorised state updates.
+- Do not log a topic merely because it was proposed, approved or scripted. After Checkpoint 4 has delivered the final Instagram caption, YouTube Shorts title and YouTube description, update `Reel Series/state/topic_history.csv` only when the owner explicitly says “Log it”. Record the current date, topic, primary genre, exact angle, series/part details when applicable, status `packaged` and a concise note. Do not mark `published` unless the owner separately confirms publication.
+- Before every topic-selection run, read this CSV and avoid repeating logged topics/angles. A broad subject may return only with a genuinely distinct angle, new evidence or material development; explain the distinction and check the history.
 - Do not mark a Reel as published unless the owner confirms publication.
 - Do not create or modify GitHub state files unless the owner has asked for the job run/state to be recorded or has otherwise authorised the update.
 - Never overwrite unrelated folders, files or job instructions.
