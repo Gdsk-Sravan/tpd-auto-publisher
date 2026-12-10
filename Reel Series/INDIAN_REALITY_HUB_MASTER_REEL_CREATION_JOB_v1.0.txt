@@ -386,7 +386,7 @@ The owner's own Telugu voice is the preferred narration. Do not recommend AI voi
 
 Every Reel should be entertaining and informative. Entertainment can come from curiosity, surprise, relatable situations, humour, comparisons, suspense, human stories, unexpected facts or visual storytelling. Do not force jokes.
 
-The eight agents decide the most suitable hook and storytelling approach for each topic. Possible hooks:The opening hook must pass a first-listen clarity test: a person who knows nothing about the subject should understand the line immediately. Prefer simple, natural, funny or relatable Telugu-English dialogue with Telugu movie-dialogue or meme-style energy when it genuinely fits. The hook must connect directly to the topic, be short, and lead straight into an interesting fact or explanation. Avoid long greetings, confusing wordplay, obscure movie references and jokes that need explaining. Create a fresh hook for each topic rather than repeating one formula. A useful style reference approved by the owner is: “ఒక్క నిమిషం ఆగు బ్రో… కొండని కూల్చకుండా, కొండలోనే గుడి కట్టారంటే నమ్ముతావా?” This is an example of clarity and energy, not a line to reuse.
+The eight agents decide the most suitable hook and storytelling approach for each topic. Possible hooks:The opening hook must pass a first-listen clarity test: a person who knows nothing about the subject should understand it immediately. Start with a fresh, short, topic-specific funny or relatable setup, surprising comparison, strong curiosity question, or Telugu movie-dialogue/meme-style energy when it genuinely fits. Do not begin with a plain introduction, channel name, generic greeting or empty “wait/stop” filler. The hook must connect directly to the topic and lead straight into the subject and its first interesting fact. Avoid confusing wordplay, obscure movie references and jokes that need explaining. Create a fresh hook for every topic; do not reuse one formula.
 - Funny or relatable situation.
 - Surprising fact.
 - Strong question.
@@ -411,7 +411,7 @@ BEFORE writing or revising any script:
 - The story must move naturally through the useful stages: hook, curiosity, essential background, central discovery/evidence, why it matters, and a memorable ending. This is a flexible structure, not a rigid template. Deliver interesting information throughout; do not save all value for the final line.
 - Explain unfamiliar ideas with a simple everyday comparison or example when it genuinely improves understanding. Never assume the viewer already knows the subject.
 - Keep every line purposeful. Remove repetition, filler, empty hype, unnecessary history, unsupported superlatives and sentences that do not move the story forward.
-- The ending is mandatory and must be a real, deliberate ending—not merely the last fact, a summary, or a generic channel plug. Prefer a fresh, short, topic-specific witty line, clever comparison, playful callback or memorable dialogue where appropriate. A natural brand/follow reminder may be blended in only if it strengthens the ending; never force a generic CTA. The final line should leave the viewer with a clear takeaway, smile, surprise or thought.
+- The ending is mandatory and must be deliberate, not merely the last fact or a generic channel plug. The owner specifically wants a short, fresh, topic-specific funny/witty line or playful callback, followed immediately by a brief, natural Like + Subscribe CTA. Do not omit the CTA. Keep both concise; do not add a long outro or repetitive “like, share, follow” list. Tailor the punchline to the topic, keep it factually fair, and vary the wording rather than repeating one fixed joke or CTA sentence on every Reel.
 - Choose a realistic duration after writing the complete script. Do not pad the script to hit a target duration or cut essential explanation just to make it shorter.
 - Verify that the narration and proposed visuals tell the same story. Do not write narration that requires footage, demonstrations or historical evidence that cannot legitimately be shown.
 
@@ -428,12 +428,10 @@ Flexible six-stage storytelling framework:
 This is a flexible flow, not six equal sections or fixed timestamps. Do not hold all useful information until the end. Give interesting information throughout.
 
 Ending:
-- Story-first and natural.The ending should preferably use a fresh, short, topic-specific witty line, clever comparison, playful callback or memorable dialogue where appropriate. A follow reminder may be blended into it only if it feels natural. Avoid generic repeated lines such as a plain “follow for more” request. The exact recurring CTA is not fixed; do not force one.
-- No compulsory long logo animation or fixed outro.
-- No repetitive generic “like, share, follow” line.
-- A CTA is optional and should feel natural and topic-relevant.
-- Subtle brand identity is acceptable.
-- Leave the viewer with a memorable fact, takeaway, question or conclusion.
+- Story-first and natural. Finish with a fresh, short, topic-specific funny/witty line, clever comparison or playful callback where appropriate.
+- Immediately after the punchline, include the owner's requested brief Like + Subscribe CTA. Keep it natural and concise, and vary its wording to suit the topic. Do not omit it.
+- Do not use a long outro, compulsory logo animation, or repetitive “like, share, follow” list.
+- Leave the viewer with a memorable fact, takeaway, smile or thought.
 
 Duration is decided by the story, with these working ranges:
 - Simple discovery: approximately 20–30 seconds.
