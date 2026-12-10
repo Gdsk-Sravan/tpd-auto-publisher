@@ -12,10 +12,13 @@ Prepared: 9 December 2026
 0. PURPOSE, AUTHORITY AND HOW TO USE THIS FILE
 ============================================================
 
-This is the self-contained master instruction file for the Indian Reality Hub manual Reel-creation workflow. A new ChatGPT conversation or operator must be able to execute the job using this file without relying on earlier chat history.
+This is the complete canonical rulebook for the Indian Reality Hub manual Reel-creation workflow. It retains the full detailed requirements; it is not the file to reread in full at every stage.
 
 DOCUMENT PRECEDENCE — READ THIS FIRST
-- This master contains the complete detailed rules. The five numbered modules are the stage-specific execution copies, while CRITICAL_RULES.md contains cross-stage non-negotiable rules and DAILY_IMPROVEMENTS.md preserves dated owner feedback.
+- Always begin every run or continuation with `00_APPROVALS_AND_WORKFLOW_CONTROL.md`, then inspect `state/current_run.md`. The controller determines which single stage file is active.
+- `01_TOPIC_SELECTION.md` is the only active topic-selection file. `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` is the single consolidated working file after topic approval. `03_COVER_AND_BRANDING.md`, `04_CAPTIONS_AND_METADATA.md` and `05_FINAL_QC_AND_STATE.md` handle only their named stages.
+- The former `00_WORKFLOW_AND_GOVERNANCE.md`, `01_TOPIC_DISCOVERY_AND_RESEARCH.md` and `02_SCRIPT_AND_REEL_PLAN.md` are retained as legacy audit copies, not active instructions. Do not execute them.
+- This master contains the complete detailed rules. The stage files are focused execution guides that point back to the relevant master sections; they do not replace, shorten or weaken this rulebook. CRITICAL_RULES.md contains cross-stage non-negotiable rules and DAILY_IMPROVEMENTS.md preserves dated owner feedback.
 - Later, explicitly owner-approved dated addenda supersede earlier conflicting wording. In particular, the 10 December 2026 addendum near the end of this master controls the eight personas, two-stage interest evaluation, six panel-design decisions and the 100th rule. Do not execute the earlier age-only persona list or the earlier instruction that all eight score every topic's category-specific appeal equally.
 - The five-checkpoint workflow in Section 16 and modules 01–05 controls execution and approval. Earlier three-stage/four-checkpoint notes in DAILY_IMPROVEMENTS.md and the historical discussion are historical records only.
 - Preserve all non-conflicting original requirements. If a genuine conflict remains after applying these precedence rules, stop and ask the owner rather than silently choosing.
@@ -652,48 +655,37 @@ YOUTUBE DESCRIPTION
 Provide all three platform deliverables for every approved Reel package.
 
 ============================================================
-16. FIVE-CHECKPOINT MANUAL EXECUTION WORKFLOW — OWNER APPROVED
-============================================================
+16. MODULAR FIVE-CHECKPOINT EXECUTION WORKFLOW — OWNER APPROVED
 
-The five numbered modules 01–05 are the five sequential checkpoints. Each module ends with an explicit handoff. This clarifies execution and does not remove or weaken detailed rules elsewhere in this master.
+MANDATORY ROUTING
+Always read `00_APPROVALS_AND_WORKFLOW_CONTROL.md` first, then `state/current_run.md`. Open only the file assigned to the verified current state. Before every transition, return to the controller, verify the exact owner approval, update state and then open the next file.
 
-MANDATORY READING
-1. Read CRITICAL_RULES.md and DAILY_IMPROVEMENTS.md.
-2. Read 00_WORKFLOW_AND_GOVERNANCE.md.
-3. Before every new topic run, read state/topic_history.csv.
-4. Read the current numbered module in full; consult relevant master sections and historical discussion for details.
-5. Never replace detailed source instructions with a summary or rely on memory when source files are available.
+ACTIVE STAGE FILES
+1. `01_TOPIC_SELECTION.md` — topic discovery only; panel finalizes exactly one topic; present it for owner approval. Rejection repeats the panel process.
+2. `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` — after topic approval, complete deep research, evidence, caveats, script, scene plan, footage/assets, tools and practical production suggestions together in this one workspace. Wait for “Script approved and locked”.
+3. `03_COVER_AND_BRANDING.md` — after script lock, create the actual cover. Wait for “Cover approved and locked”.
+4. `04_CAPTIONS_AND_METADATA.md` — after cover lock, deliver Instagram caption, YouTube title and description. Wait for approval of all three.
+5. `05_FINAL_QC_AND_STATE.md` — after metadata approval, complete final QC and wait for explicit “Log it”; only then update and verify topic history.
 
-CHECKPOINT 1 — PANEL FINALIZES TOPIC; OWNER APPROVES
-Read 01_TOPIC_DISCOVERY_AND_RESEARCH.md. Explore all 13 genres, read topic history, build a meaningful candidate pool, apply the weighted rubric and evidence/credibility/₹0 feasibility gates. All eight simulated perspectives individually evaluate, score, reason and vote. Compare strongest candidates internally and finalize exactly ONE winner before showing it to the owner. Present only that topic with primary genre, short plain-language background, exact angle, why it is interesting and concise panel result. Do not present an unreviewed shortlist or begin deep research/script writing. Stop for owner topic approval. If rejected, repeat full panel selection for the next strongest candidate.
+GATES
+- Topic approval authorizes research/script preparation only.
+- “Script approved and locked” authorizes cover creation only.
+- “Cover approved and locked” authorizes platform metadata only.
+- Approval of all three metadata items authorizes final QC and waiting for “Log it”; it does not authorize logging.
+- “Log it” authorizes one packaged-topic history update, not publication.
+- Never publish or schedule automatically. Never mark published without separate owner confirmation.
 
-CHECKPOINT 2 — DEEP RESEARCH, SCRIPT AND REAL REEL SUGGESTIONS
-Only after topic approval, read 02_SCRIPT_AND_REEL_PLAN.md. Deliver claim-mapped sources, caveats, complete record-ready Telugu-English script, realistic duration, detailed scene-by-scene voiceover/visual plan, verified genuine footage/asset links or exact search phrases, on-screen text, recording/editing suggestions, fallbacks, presentation style and zero-cost/no-watermark resources. Preserve all existing hook, six-stage storytelling, 10th-class clarity, witty ending plus brief Like + Subscribe CTA, factual and QC rules. Do not provide cover or metadata. Stop for “Script approved and locked”.
+STATE AND FILE RESPONSIBILITY
+- `state/current_run.md` records the active Reel and verified approval state.
+- `state/topic_history.csv` records completed packaged topics for duplicate prevention.
+- `00_APPROVALS_AND_WORKFLOW_CONTROL.md` owns routing and gate control.
+- `01_TOPIC_SELECTION.md` owns topic-selection execution.
+- `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` owns the complete post-topic-approval working package.
+- Cover, metadata and final-QC files own only their respective stages.
+- The master remains the detailed source of all approved requirements. CRITICAL_RULES and DAILY_IMPROVEMENTS remain cross-stage references.
 
-CHECKPOINT 3 — ACTUAL COVER
-Only after script lock, read 03_COVER_AND_BRANDING.md and create one actual 9:16 cover following every existing brand/logo/headline/visual rule. Do not replace the cover with generic suggestions. Never invent the official logo. Stop for “Cover approved and locked”.
-
-CHECKPOINT 4 — INSTAGRAM CAPTION, YOUTUBE TITLE AND DESCRIPTION
-Only after cover lock, read 04_CAPTIONS_AND_METADATA.md. Deliver all three final platform text items, following existing source, language, hashtag and series rules. Do not change locked content or log yet. Stop for owner approval of all three metadata items.
-
-CHECKPOINT 5 — EXPLICIT “LOG IT”
-Only after metadata approval, read 05_FINAL_QC_AND_STATE.md and wait for the owner’s “Log it”. Fetch the latest state/topic_history.csv, check for an identical topic/angle, append date, topic, primary genre, exact angle, series/part details when applicable, status packaged and useful notes. Update using latest SHA and fetch back to verify. Do not duplicate. Never mark published without separate owner confirmation. If “Log it” is not given, do not change the CSV.
-
-APPROVAL AND HANDOFF RULES
-- Topic approved → module 02; rejected → remain in module 01 and repeat panel selection.
-- “Script approved and locked” → module 03; otherwise remain in module 02.
-- “Cover approved and locked” → module 04; otherwise remain in module 03.
-- All three metadata items approved → module 05 and wait for “Log it”; otherwise remain in module 04.
-- “Log it” completed and read-back verified → end this run. The next new run starts at module 01 after reading topic history.
-- Never confuse topic approval, script lock, cover lock, metadata approval or log authorization. Never publish or schedule automatically.
-
-PERSISTENT STATUS
-Track topic proposed/approved/rejected; script draft/revision/approved-locked; cover draft/revision/approved-locked; metadata draft/revision/approved; log pending/logged; publication only after explicit confirmation. Keep statuses distinct.
-
-PRESERVATION
-All previously approved research, evidence, sensitive-topic, language, storytelling, visual, zero-cost, logo, series, platform packaging, QC and governance rules remain in force. Five checkpoints change execution order, not the substance of existing instructions.
-
-
+No gate may be skipped, inferred or combined. Revisions remain in the current stage. A new run starts from the controller and topic-selection file after checking topic history.
+ 
 ============================================================
 17. FINAL QUALITY-CONTROL GATE
 ============================================================
@@ -767,12 +759,12 @@ Canonical topic log (create/use this exact path): `Reel Series/Indian Reality Hu
 - decisions.md — owner-approved changes to the master rules, with date and concise rationale.
 
 Before every run, follow this exact reading order:
-1. Read `Reel Series/Indian Reality Hub Reel Creation/CRITICAL_RULES.md` and `Reel Series/Indian Reality Hub Reel Creation/DAILY_IMPROVEMENTS.md`.
-2. Read `Reel Series/Indian Reality Hub Reel Creation/00_WORKFLOW_AND_GOVERNANCE.md` and identify the current approval-gated stage.
-3. Read only the relevant stage module(s) in full.
-4. Read available state/history files, especially `topic_history.csv` and `series_tracker.csv`, when the current task depends on them.
-5. Consult relevant canonical-master sections when needed. A full-master reread is not required at every stage.
-6. Apply improvements together with the master rules; style preferences never override factual, safety, legal or other mandatory constraints.
+1. Read `Reel Series/Indian Reality Hub Reel Creation/00_APPROVALS_AND_WORKFLOW_CONTROL.md` first, then `state/current_run.md`.
+2. Read `CRITICAL_RULES.md` and relevant latest owner feedback in `DAILY_IMPROVEMENTS.md`.
+3. For a new run, read `state/topic_history.csv`; for an existing run, rely on the verified current-run state and locked artifacts.
+4. Open only the active stage file named by the controller.
+5. Consult only relevant sections of this master; a full-master reread is not required at every stage.
+6. Apply all relevant approved improvements and mandatory factual, safety, legal, platform, licensing and zero-cost constraints.
 - Avoid selecting an exact duplicate topic and angle.
 - Do not permanently blacklist a broad subject. A subject may return with genuinely new evidence, developments or a distinct useful angle.
 - Do not invent missing history. If state files are absent or inaccessible, say so and proceed cautiously using available information.
