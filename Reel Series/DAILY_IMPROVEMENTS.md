@@ -149,3 +149,8 @@ The required order is:
 Topic approval is distinct from script approval. The topic proposal must remain concise and background-only; detailed research belongs in the script checkpoint. The eight perspectives are simulated, not real audience research. Owner retains final authority.
 
 This four-checkpoint instruction supersedes the earlier 10 December entry describing topic, research and script as one combined Stage 1 approval. Preserve that earlier entry as historical context, but do not execute it.
+
+
+## 10 December 2026 — Mandatory simulated-panel approval before every topic proposal
+
+Before any topic is shown to the owner for approval, first evaluate candidate topics through all eight simulated audience perspectives. Each perspective gives an individual opinion, vote and brief reason; count votes accurately and apply the established tie procedure. Present only the strongest panel-recommended topic, one at a time. If rejected, repeat the panel evaluation for the next strongest candidate. The panel is simulated, not real people or actual audience research; the owner remains final decision-maker.
