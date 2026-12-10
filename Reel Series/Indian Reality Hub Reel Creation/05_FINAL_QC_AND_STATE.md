@@ -13,12 +13,13 @@ Check that the approved topic, research, locked script, locked cover, Instagram 
 **Do not update the topic-history CSV until the owner explicitly says “Log it”.** Metadata approval is not logging authorization. “Log it” does not mean the Reel has been published.
 
 After exact “Log it”:
-1. Fetch the latest `state/topic_history.csv` from GitHub and use its current SHA.
-2. Check for an identical topic/angle. Do not append a duplicate.
-3. Append exactly one row using the existing header: `date,topic,primary_genre,angle,series_name,part_number,status,notes`. Use status `packaged`; leave series/part blank for a standalone Reel.
-4. Update GitHub, fetch the CSV again and verify the exact row.
-5. Update `state/current_run.md` to LOGGED only after successful readback.
-6. Never mark `published` unless the owner separately confirms publication. Never publish or schedule automatically.
+1. Immediately update `state/current_run.md` to LOG_PENDING, recording the exact “Log it” authorization and date. This state means logging is authorized and in progress; it is not completion.
+2. Fetch the latest `state/topic_history.csv` from GitHub and use its current SHA.
+3. Check for an identical topic/angle. Do not append a duplicate. If an identical row already exists, verify it and do not append another.
+4. Append exactly one row using the existing header: `date,topic,primary_genre,angle,series_name,part_number,status,notes`. Use status `packaged`; leave series/part blank for a standalone Reel.
+5. Update GitHub, fetch the CSV again and verify the exact row.
+6. Update `state/current_run.md` to LOGGED only after successful readback.
+7. Never mark `published` unless the owner separately confirms publication. Never publish or schedule automatically.
 
 ## Completion
 Report the verified log date and topic. The run is complete. A future run must restart at the controller and topic-selection stage; do not carry over approval from the previous Reel.
