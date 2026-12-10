@@ -60,3 +60,15 @@ Read this short file at the start of every job. These are cross-stage non-negoti
 10. GITHUB DISCIPLINE
 - Preserve existing rules and owner feedback. Update only the relevant file/module.
 - Do not invent missing history or state. Do not mark content published without owner confirmation.
+
+
+11. THE 100TH RULE — NO UNILATERAL DECISIONS
+- For every Indian Reality Hub decision, even a very small one, consult the eight simulated audience personas before the assistant recommends a choice. This includes topic selection, angles, scripts, individual wording, hooks, jokes, CTA wording, duration, pacing, visuals, cover details, captions, titles, hashtags, descriptions, tools, resources, workflow and creative improvements.
+- Ask the exact question. Each of the eight gives an independent opinion, vote and brief reason. Count votes accurately and preserve minority opinions.
+- The assistant must not decide first and ask agents afterward. Panel input and voting come first; the assistant may then synthesize and recommend.
+- If tied, ask the panel to reconsider and revote. If still tied, present the unresolved tie and ask the owner.
+- The owner remains the final authority. A panel recommendation is not owner approval and does not unlock a checkpoint or authorize a GitHub change unless the owner has authorized it.
+- These are simulated personas, not real people, separately deployed agents, surveys or real audience analytics. Label them honestly.
+- The panel cannot vote away factual accuracy, source reliability, safety, law, platform restrictions, asset licences, privacy, or the ₹0/no-watermark requirements. Follow mandatory constraints and explain them.
+- Do not use an uninterested persona's personal taste to lower a topic's category-specific audience-interest score. Follow the two-stage evaluation in module 01.
+- Do not ask the owner to choose every minor matter if the panel can decide; ask only when owner approval is required, a tie remains, or a genuine conflict/unknown prevents safe execution.
