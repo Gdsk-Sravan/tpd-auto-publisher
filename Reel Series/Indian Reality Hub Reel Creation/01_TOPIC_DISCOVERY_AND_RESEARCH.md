@@ -1,3 +1,6 @@
+# LEGACY FILE — NOT THE ACTIVE TOPIC MODULE
+Retained unchanged below for audit/history. Use `01_TOPIC_SELECTION.md` for current topic selection. Do not execute this legacy copy.
+
 INDIAN REALITY HUB — CHECKPOINT 1: TOPIC DISCOVERY AND OWNER APPROVAL
 
 Read with CRITICAL_RULES.md and DAILY_IMPROVEMENTS.md. For conflicting historical panel wording, the latest owner-approved persona/two-stage evaluation addendum at the end of this file governs.
