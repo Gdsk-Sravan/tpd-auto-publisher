@@ -1,6 +1,6 @@
-INDIAN REALITY HUB — STAGE 1A: TOPIC DISCOVERY AND RESEARCH
+INDIAN REALITY HUB — CHECKPOINT 1: TOPIC DISCOVERY AND OWNER APPROVAL
 
-Read with CRITICAL_RULES.md and DAILY_IMPROVEMENTS.md.
+Read with CRITICAL_RULES.md and DAILY_IMPROVEMENTS.md. For conflicting historical panel wording, the latest owner-approved persona/two-stage evaluation addendum at the end of this file governs.
 
 TOPIC-SELECTION CHECKPOINT — STRICT SCOPE
 This module is used first, before any script work. Explore all 13 genres and use the eight simulated audience perspectives to identify the strongest candidate. Present ONE topic at a time with only: (1) topic name and primary genre, (2) brief, plain-language background explaining what it is, (3) central discovery/angle and why it is worth considering, and (4) concise simulated-panel vote/recommendation. Add only a few preliminary references if they help the owner understand the subject.
@@ -12,7 +12,6 @@ MANDATORY PANEL GATE — BEFORE SHOWING ANY TOPIC TO THE OWNER
 - Do not skip panel evaluation, do not present an unreviewed candidate, and do not imply actual human agents or real audience research were contacted. These are eight simulated perspectives.
 - If the owner rejects the proposed topic, run the panel selection process again for the remaining suitable candidates and present the next strongest topic, one at a time. Do not simply move down a list without evaluating it through the panel.
 - The panel's recommendation is advisory. The owner remains the final decision-maker.
-This module is used first, before any script work. Explore all 13 genres and use the eight simulated audience perspectives to identify the strongest candidate. Present ONE topic at a time with only: (1) topic name and primary genre, (2) brief, plain-language background explaining what it is, (3) central discovery/angle and why it is worth considering, and (4) concise simulated-panel vote/recommendation. Add only a few preliminary references if they help the owner understand the subject.
 
 This is NOT the deep-research or scripting checkpoint. Do not deliver a full research dossier, exhaustive fact-check, script, scenes, cover, caption or YouTube metadata here. The background must be just enough for an informed topic choice. Deep research begins only after the owner explicitly approves the topic, using 02_SCRIPT_AND_REEL_PLAN.md. If the owner rejects the topic or asks for another, present the next strongest candidate, one at a time. Never script an unapproved topic. Stop and wait after every topic proposal.
 
@@ -90,15 +89,8 @@ A topic may fit multiple genres. Select one primary genre and mention secondary 
 
 The eight simulated audience perspectives are the job's decision-making panel for creative, audience and production choices.
 
-Use these eight consistent perspectives:
-1. Age 18
-2. Age 20
-3. Age 22
-4. Age 24
-5. Age 26
-6. Age 30
-7. Age 34
-8. Age 35
+LEGACY AGE-ONLY PERSONA LIST — SUPERSEDED.
+Do not use the age-only list below as the current panel. Use the eight named permanent personas in the owner-approved audience panel update at the end of this file and in CRITICAL_RULES.md.
 
 They are simulated perspectives, not actual people, independent human reviewers, surveys, platform analytics or statistically representative audience research. Never claim otherwise. Do not invent real-world feedback or say that actual viewers voted.
 
@@ -241,10 +233,7 @@ Total: 100%.
 
 Score each dimension on a consistent 1–10 scale and calculate the weighted total transparently. Scores are judgement aids, not measured audience statistics. Do not imply false precision. The panel should explain its reasons, not merely output numbers.
 
-Scoring calculation method:
-- Each of the eight simulated perspectives independently gives a 1–10 score for each scoring dimension for every eligible candidate.
-- For each dimension, calculate the arithmetic mean of the eight individual scores. Show the individual scores or a compact transparent breakdown when presenting the evaluation internally.
-- Apply the stated percentage weight to each dimension's eight-perspective average, then add the weighted results to obtain the candidate's overall score.
+Scoring calculation method — earlier equal-panel scoring is superseded by the owner-approved two-stage method at the end of this file. Keep the existing weighted dimensions, but only interested/potentially interested personas score category-specific audience appeal. Other dimensions must be clearly identified as general story-quality or category-specific audience judgements. State who participated and abstained; do not count personal disinterest as a negative score or dilute a specialist topic's appeal average. Mandatory evidence, clarity, safety and zero-cost checks remain pass/hold gates.
 - Keep evidence credibility, clarity, safety and ₹0 production feasibility as pass/hold gates, not popularity-score dimensions. A candidate that fails a mandatory gate cannot win because of a high score.
 - If two or more candidates are close, explain the meaningful differences and use the final panel comparison to decide. Do not manufacture precision or claim the arithmetic predicts actual views.
 
