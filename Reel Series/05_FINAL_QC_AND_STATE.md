@@ -1,6 +1,6 @@
 INDIAN REALITY HUB — FINAL QUALITY CONTROL AND STATE MANAGEMENT
 
-Use the relevant checklist after Stage 3; use state rules when logging is authorised. This file does not authorise changes to locked content.
+Use the matching quality-control checklist before delivering each of the four approval checkpoints, then run final packaging QC after Checkpoint 4. Use state rules when logging is authorised. This file does not authorise changes to locked content.
 
 ============================================================
 17. FINAL QUALITY-CONTROL GATE
@@ -16,7 +16,7 @@ FACTS AND RESEARCH
 - Are uncertainties and limitations disclosed?
 
 SCRIPT-SPECIFIC FINAL GATE — ⭐⭐⭐ CRITICAL
-- Confirm the entire canonical master was read before scripting, not merely remembered or skimmed.
+- Confirm CRITICAL_RULES.md, DAILY_IMPROVEMENTS.md and all applicable current-checkpoint modules were read in full before scripting; consult relevant canonical-master sections where needed. A full-master reread is not required.
 - Confirm every voiceover line was checked individually against the research and all applicable script rules.
 - Confirm the hook passes first-listen clarity, the explanation works for a viewer with no prior knowledge, and the story has a distinct, memorable, topic-specific ending.
 - Confirm the script sounds natural when spoken aloud and contains no filler, awkward phrasing, unsupported drama or unexplained terms.
