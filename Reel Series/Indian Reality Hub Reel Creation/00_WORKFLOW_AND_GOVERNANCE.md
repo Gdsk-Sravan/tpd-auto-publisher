@@ -1,3 +1,8 @@
+# LEGACY FILE — NOT THE ACTIVE WORKFLOW CONTROLLER
+This file is retained unchanged for historical audit. Do not execute it. The active workflow controller is `00_APPROVALS_AND_WORKFLOW_CONTROL.md`, which must be read first on every run.
+
+Previous content retained below without modification:
+
 INDIAN REALITY HUB — FIVE-CHECKPOINT MANUAL REEL WORKFLOW
 Version 3.0 | Effective 10 December 2026
 Repository: Gdsk-Sravan/tpd-auto-publisher | Branch: main
