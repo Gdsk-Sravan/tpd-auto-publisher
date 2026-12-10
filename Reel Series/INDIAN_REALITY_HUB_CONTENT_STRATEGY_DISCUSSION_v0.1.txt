@@ -1251,3 +1251,20 @@ Do not treat the following as approved until discussed:
     - Until then, maintain this file as a working discussion checkpoint only.
 
 END OF DISCUSSION UPDATE — VERSION 0.2
+
+
+============================================================
+24. OWNER CLARIFICATION — FIVE APPROVAL/ACTION CHECKPOINTS
+============================================================
+
+[OWNER-APPROVED OPERATIONAL CLARIFICATION — 10 DECEMBER 2026]
+
+This addendum records the owner's clarified workflow. This discussion file remains historical context; the canonical master and numbered modules are executable instructions.
+
+1. Topic selection: the eight simulated perspectives evaluate, score and vote on candidates across all 13 genres, then finalize exactly one recommended topic internally. Only then present that one topic with brief background and its angle/reason to the owner for approval. If rejected, repeat panel selection for the next strongest candidate.
+2. Script and real suggestions: after topic approval, conduct deep research and deliver the complete script and practical real scene/footage/asset/production suggestions. Wait for “Script approved and locked”.
+3. Cover: after script lock, create the actual cover and wait for “Cover approved and locked”.
+4. Title, caption and description: after cover lock, deliver Instagram caption, YouTube Shorts title and YouTube description. Wait for approval of all three.
+5. Log it: after metadata approval, wait for the separate “Log it” command. Then record date, topic, genre, exact angle and series/part details in the canonical topic-history CSV, verify the GitHub write, and mark status packaged (not published).
+
+Each numbered module 01–05 must end with an explicit handoff naming the next file. Approval moves to the next named file; rejection/revision remains in the current file. After verified Stage 5 logging, the run ends. The next run starts at Stage 1 after reading the topic log. Older workflow descriptions in this historical discussion are not executable when they conflict with this owner-approved clarification and the current canonical master.
