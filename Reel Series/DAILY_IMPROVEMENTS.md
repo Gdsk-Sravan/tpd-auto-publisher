@@ -134,3 +134,18 @@ The owner approved reorganising the Reel job into three separate approval-gated 
 - Each rule should have one primary home. Avoid duplicate versions that can drift; cross-reference where needed.
 - For each run, read the current stage's module rather than reading unrelated future-stage design and packaging instructions prematurely.
 - Existing rules are preserved; modularisation is an organisational change, not permission to weaken or delete them.
+
+
+## 10 December 2026 — Owner clarification: four distinct approval checkpoints (supersedes earlier three-stage workflow note)
+
+The owner explicitly confirmed that topic selection is separate from script creation and agreed that the previously identified workflow conflicts must be corrected.
+
+The required order is:
+1. **Topic selection:** explore all 13 genres and use the eight simulated audience perspectives. Present ONE suitable topic at a time with only a brief, simple background so the owner understands what the topic is, plus its angle/why it may be worth covering and a concise panel recommendation. This is not the deep-research stage. Stop and wait for topic approval. If rejected, offer the next strongest topic. Never script an unapproved topic.
+2. **Script and Reel plan:** only after topic approval, conduct the full research and deliver the complete script, sources, caveats, duration, detailed visuals and practical zero-cost production recommendations. Stop for “Script approved and locked”.
+3. **Cover:** only after the script is approved and locked. Stop for “Cover approved and locked”.
+4. **Captions and platform metadata:** only after the cover is approved and locked. Deliver Instagram caption, YouTube Shorts title and description.
+
+Topic approval is distinct from script approval. The topic proposal must remain concise and background-only; detailed research belongs in the script checkpoint. The eight perspectives are simulated, not real audience research. Owner retains final authority.
+
+This four-checkpoint instruction supersedes the earlier 10 December entry describing topic, research and script as one combined Stage 1 approval. Preserve that earlier entry as historical context, but do not execute it.
