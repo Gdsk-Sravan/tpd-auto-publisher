@@ -48,7 +48,10 @@ Script presentation:
 - Provide the full script exactly as it should be spoken, in natural Telugu-English.
 - Separate narration into readable paragraphs or numbered beats.
 - Mark pronunciation/meaning help only where genuinely useful.
-- Estimate realistic voiceover duration from the actual script; do not claim an arbitrary duration.
+- Estimate realistic voiceover duration from the actual script. The preferred starting target is approximately 30–45 seconds when the topic allows, but the story determines the final duration; do not pad or cut essential information to hit a target.
+- Use the owner's own recorded Telugu voice by default. Do not suggest AI voiceover as the default.
+- Keep audio simple: suitable low-volume, legally reusable background music only when it helps. Do not require elaborate sound design or frequent sound effects.
+- Do not require manual sentence-by-sentence subtitles or paid subtitle services. Use minimal English headlines and key facts on screen; suggest automatic Telugu captions only if a convenient genuinely free option is verified.
 - Clearly distinguish spoken narration from optional on-screen text and production notes.
 
 ## Deliverable D — Voiceover-matched scene and Reel plan
@@ -71,7 +74,8 @@ Prefer genuine footage and suitable owner-recorded material. Use graphics/maps/d
 - Prefer simple, accessible tools and the shortest practical production path.
 - Provide a realistic fallback for every critical asset/tool dependency.
 - The owner prefers their own recorded voice. Do not propose AI voice by default.
-- Keep production practical; aim for a manageable 30–60 minute workflow where the topic reasonably permits it, without sacrificing accuracy or visual quality.
+- Keep production practical; aim for a manageable 30–60 minute owner editing/assembly workflow where the topic reasonably permits it, without sacrificing accuracy or visual quality. Research and asset verification may take longer.
+- Do not produce or recommend the cover, cover headline, cover design or cover-creation tools at this checkpoint. Those belong to the separate cover stage after script lock.
 
 ## Deliverable F — Script and production quality checks
 Before delivery, verify:
