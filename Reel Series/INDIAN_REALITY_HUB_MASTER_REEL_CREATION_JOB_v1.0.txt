@@ -654,7 +654,7 @@ YOUTUBE DESCRIPTION
 Provide all three platform deliverables for every approved Reel package.
 
 ============================================================
-16. THREE-STAGE MANUAL EXECUTION WORKFLOW — OWNER APPROVED
+16. FOUR-CHECKPOINT MANUAL EXECUTION WORKFLOW — OWNER APPROVED
 ============================================================
 
 The complete detailed rules remain in this master file. For efficient execution, the operator must also use the modular instruction files listed in `Reel Series/README.md`.
@@ -662,39 +662,39 @@ The complete detailed rules remain in this master file. For efficient execution,
 MANDATORY READING ORDER
 1. Read `Reel Series/CRITICAL_RULES.md`.
 2. Read `Reel Series/DAILY_IMPROVEMENTS.md`.
-3. Read only the current stage's dedicated module(s).
+3. Read only the current checkpoint's dedicated module.
 4. Read relevant topic history/series tracker only when needed.
-5. Do not produce deliverables from a later stage before the current approval gate.
+5. Do not produce deliverables from a later checkpoint before the current approval gate.
 
-STAGE 1 — TOPIC, RESEARCH, TELUGU SCRIPT AND REEL SUGGESTIONS
-Read `01_TOPIC_DISCOVERY_AND_RESEARCH.md` and `02_SCRIPT_AND_REEL_PLAN.md`.
-Deliver the selected topic, why it matters, verified source links, caveats, complete record-ready Telugu-English script, realistic duration, scene-by-scene visual/footage suggestions and practical zero-cost production recommendations.
-Do not provide a cover, Instagram caption, YouTube title or YouTube description.
-Stop and wait for the explicit words “Script approved and locked” (or an unmistakable equivalent). Requests for revision keep the workflow in Stage 1.
+CHECKPOINT 1 — TOPIC SELECTION ONLY
+Read `01_TOPIC_DISCOVERY_AND_RESEARCH.md`, critical rules and relevant history.
+Explore all 13 genres and use the eight simulated audience perspectives to choose the strongest candidate. Present ONE topic at a time with only its name/primary genre, a brief plain-language background explaining what it is, the central discovery/angle, why it may be worth covering and a concise simulated-panel recommendation. Include only a few preliminary references if useful for understanding the topic.
+This is a topic-choice checkpoint, not the deep-research stage. Do not deliver a detailed research dossier, full fact-check, script, scene plan, cover or platform metadata. Stop and wait for explicit topic approval. If rejected, present the next strongest topic, one at a time. Never script an unapproved topic.
 
-STAGE 1 LOCK
-On explicit approval and lock, freeze the exact approved script and Reel plan. Do not silently change them in later stages. If a material factual, safety or legal issue is discovered, pause, explain it and request permission before changing locked content.
+CHECKPOINT 2 — DEEP RESEARCH, SCRIPT AND REEL PLAN
+Begin only after topic approval. Read `02_SCRIPT_AND_REEL_PLAN.md`, the topic module as needed, critical rules and relevant improvements. Research the approved topic thoroughly. Deliver the complete Telugu-English script, reliable sources mapped to claims, caveats, realistic duration, detailed scene-by-scene visual/footage plan, on-screen text, verified asset links or exact search terms, fallbacks and practical zero-cost production recommendations. Do not provide cover or captions/metadata. Stop and wait for “Script approved and locked”. Revisions remain in this checkpoint.
 
-STAGE 2 — COVER ONLY
-Read `03_COVER_AND_BRANDING.md` and the critical rules. Use the locked Stage 1 content and official brand assets.
-Deliver one vertical 9:16 cover only. Do not provide captions, title or description.
-Stop and wait for “Cover approved and locked”. Cover revisions remain in Stage 2.
+CHECKPOINT 2 LOCK
+On explicit script approval and lock, freeze the exact approved script and Reel plan. Do not silently change them later. If a material factual, safety or legal issue is discovered, pause, explain and request permission before changing locked content.
 
-STAGE 2 LOCK
-On explicit approval and lock, freeze the cover. Do not silently redesign it during Stage 3.
+CHECKPOINT 3 — COVER ONLY
+Begin only after script lock. Read `03_COVER_AND_BRANDING.md` and critical rules. Use the locked script/topic and official brand assets. Deliver one vertical 9:16 cover only. Never fake the official logo. Stop and wait for “Cover approved and locked”. Revisions remain in this checkpoint.
 
-STAGE 3 — CAPTIONS AND PLATFORM METADATA
-Read `04_CAPTIONS_AND_METADATA.md`, the critical rules and the relevant series tracker/history.
-Deliver Instagram caption, YouTube Shorts title and YouTube description only. Use matching series name and part number across platforms only for a genuine multi-part series. Never guess numbering.
-Then apply `05_FINAL_QC_AND_STATE.md`. Final QC may identify a problem but cannot silently alter locked content; request permission if a change is needed.
+CHECKPOINT 3 LOCK
+On explicit cover approval and lock, freeze the cover. Do not silently redesign it during packaging.
+
+CHECKPOINT 4 — CAPTIONS AND PLATFORM METADATA
+Begin only after cover lock. Read `04_CAPTIONS_AND_METADATA.md`, critical rules and the relevant series tracker/history. Deliver Instagram caption, YouTube Shorts title and YouTube description only. Use matching series name and part number only for a genuine multi-part series. Never guess numbering. Apply final packaging QC from `05_FINAL_QC_AND_STATE.md`; QC cannot silently alter locked content.
 
 APPROVAL AND STATE RULES
-- “Approved” without “locked” does not advance a stage.
-- “Approved and locked” advances exactly one stage.
-- “Revise”, “change” or “rerun” keeps the workflow in the current stage.
-- “Log it” authorises recording the relevant details; it does not mean published.
+- Explicit topic approval advances only from Checkpoint 1 to Checkpoint 2; it does not approve a script.
+- “Script approved and locked” advances from Checkpoint 2 to Checkpoint 3.
+- “Cover approved and locked” advances from Checkpoint 3 to Checkpoint 4.
+- “Approved” without “locked” does not advance script or cover checkpoints.
+- “Revise”, “change” or “rerun” keeps the workflow in the current checkpoint.
+- “Log it” authorises recording relevant details; it does not mean published.
 - Mark published only after the owner confirms publication.
-- This remains a manual workflow; never publish or schedule automatically.
+- Never publish or schedule automatically.
 
 PRESERVATION
 The modular files reorganise the existing instructions; they do not remove any owner-approved rule. The complete master remains the canonical detailed reference. Keep one primary home for each rule and use cross-references to avoid drift.
