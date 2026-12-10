@@ -7,7 +7,7 @@ This module is used first, before any script work. Explore all 13 genres and use
 
 MANDATORY PANEL GATE — BEFORE SHOWING ANY TOPIC TO THE OWNER
 - Do not bring a topic proposal to the owner until the eight simulated audience perspectives have completed their topic evaluation and vote.
-- First generate a candidate shortlist internally across the 13 eligible genres. Then have all eight perspectives evaluate the candidates using the established panel process: individual opinion, vote, brief reasoning, accurate vote count and majority recommendation. Use a tie reconsideration process where needed.
+- First generate a candidate shortlist internally across the 13 eligible genres. Then have all eight perspectives give an initial interest reaction for each candidate. Interested/potentially interested personas evaluate category-specific appeal in depth; uninterested personas abstain from lowering that appeal score but may flag clarity or wider-audience issues. Record individual reasons and votes accurately, and follow the tie procedure. Use a tie reconsideration process where needed.
 - Select the strongest candidate based on the completed panel recommendation. Only then present that single selected topic to the owner for approval.
 - Do not skip panel evaluation, do not present an unreviewed candidate, and do not imply actual human agents or real audience research were contacted. These are eight simulated perspectives.
 - If the owner rejects the proposed topic, run the panel selection process again for the remaining suitable candidates and present the next strongest topic, one at a time. Do not simply move down a list without evaluating it through the panel.
