@@ -2,6 +2,11 @@ INDIAN REALITY HUB — STAGE 1A: TOPIC DISCOVERY AND RESEARCH
 
 Read with CRITICAL_RULES.md and DAILY_IMPROVEMENTS.md.
 
+TOPIC-SELECTION CHECKPOINT — STRICT SCOPE
+This module is used first, before any script work. Explore all 13 genres and use the eight simulated audience perspectives to identify the strongest candidate. Present ONE topic at a time with only: (1) topic name and primary genre, (2) brief, plain-language background explaining what it is, (3) central discovery/angle and why it is worth considering, and (4) concise simulated-panel vote/recommendation. Add only a few preliminary references if they help the owner understand the subject.
+
+This is NOT the deep-research or scripting checkpoint. Do not deliver a full research dossier, exhaustive fact-check, script, scenes, cover, caption or YouTube metadata here. The background must be just enough for an informed topic choice. Deep research begins only after the owner explicitly approves the topic, using 02_SCRIPT_AND_REEL_PLAN.md. If the owner rejects the topic or asks for another, present the next strongest candidate, one at a time. Never script an unapproved topic. Stop and wait after every topic proposal.
+
 ============================================================
 1. BRAND, PURPOSE AND AUDIENCE
 ============================================================
