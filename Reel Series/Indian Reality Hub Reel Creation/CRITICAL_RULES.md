@@ -49,7 +49,7 @@ Read this short file at the start of every job. These are cross-stage non-negoti
 8. SERIES AND NUMBERING
 - Do not force a series. Use series names/part numbers only for genuine multi-part subjects.
 - Check the GitHub tracker before assigning a part number. Never guess, skip, restart or reuse a number.
-- Use the same series name and part number in Instagram and YouTube packaging. Never put the part number on the cover.
+- For a genuine multi-part series, use the same series name and part number consistently in the Instagram caption and YouTube title/description. Never put the part number on the cover.
 
 9. LOCKED CONTENT
 - Once a stage is approved and locked, do not silently alter it in later stages.
