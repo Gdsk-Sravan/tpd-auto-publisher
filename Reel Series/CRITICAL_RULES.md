@@ -10,6 +10,8 @@ Read this short file at the start of every job. These are cross-stage non-negoti
 - Never deliver later-stage assets early.
 - Never publish or schedule automatically. “Log it” is not proof of publication.
 
+- Before presenting any topic proposal, complete the eight-perspective simulated panel evaluation and vote; only show the strongest panel-recommended topic. If rejected, re-evaluate remaining candidates through the panel.
+
 2. FACTS AND SOURCES
 - Research before scripting. Every material factual claim must be supported by a real, relevant, reliable source.
 - Link sources and make clear which claims they support.
