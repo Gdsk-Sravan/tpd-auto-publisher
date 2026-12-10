@@ -437,13 +437,13 @@ Ending:
 - Do not use a long outro, compulsory logo animation, or repetitive “like, share, follow” list.
 - Leave the viewer with a memorable fact, takeaway, smile or thought.
 
-Duration is decided by the story, with these working ranges:
-- Simple discovery: approximately 20–30 seconds.
-- Standard explainer: approximately 30–40 seconds.
-- Interesting story: approximately 40–60 seconds.
-- Complex subject: longer if essential to explain accurately.
+Duration is decided by the story. The owner's preferred starting target is approximately 30–45 seconds when the topic allows. Use these more specific working ranges to estimate the actual script:
+- One simple surprising fact: approximately 20–30 seconds.
+- A straightforward explainer: approximately 30–45 seconds.
+- An interesting story or discovery: approximately 45–60 seconds.
+- A complex subject: longer when essential to explain it accurately and clearly.
 
-These are guides, not limits. Do not pad a short story or remove essential information just to hit a timer. Recommend a realistic duration after writing the script.
+The 30–45 second preference is a starting target, not a hard limit or a promise of better reach. These ranges are guides, not limits. Do not pad a short story or remove essential explanation just to hit a timer. Recommend a realistic duration after writing the complete script.
 
 ============================================================
 11. VISUAL FORMAT AND PRODUCTION RECOMMENDATIONS
@@ -523,7 +523,7 @@ For each approved Reel, after the agents evaluate the topic, provide clear sugge
 - Where to obtain footage, images, maps, icons, graphics or animations.
 - Direct verified links or exact search phrases.
 - Whether AI images or AI video are genuinely needed.
-- Cover creation recommendation.
+- Do not provide cover concepts, cover headlines, cover design or cover-tool recommendations during the research/script/Reel-plan checkpoint. Cover work belongs exclusively to the next checkpoint after the script is approved and locked.
 - Text and graphics recommendation.
 - Audio/music resource recommendation.
 - Any relevant limitations, licences or export restrictions.
