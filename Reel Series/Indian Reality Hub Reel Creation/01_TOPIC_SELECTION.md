@@ -27,7 +27,7 @@ Present only:
 3. Central discovery/question/angle.
 4. Why it is worth considering and why viewers may care.
 5. Concise panel outcome: individual perspectives' overall positions, vote tally, key reasoning and any dissent.
-6. A small number of preliminary references only when needed to establish that the topic is real and promising.
+6. The strongest initial verified evidence with relevant source links, plus important caveats or unresolved facts. Keep this concise and limited to establishing that the topic is real and promising; full research remains in Stage 2.
 7. Ask whether the owner approves this topic for full research and production.
 
 Do not show an unreviewed shortlist or begin the next checkpoint automatically.
