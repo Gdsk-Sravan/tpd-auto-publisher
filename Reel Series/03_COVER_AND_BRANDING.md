@@ -1,4 +1,4 @@
-INDIAN REALITY HUB — STAGE 2: COVER AND BRANDING
+INDIAN REALITY HUB — CHECKPOINT 3: COVER AND BRANDING
 
 Read only after the owner says “Script approved and locked” at Checkpoint 2. Preserve the exact locked script and Reel plan. This is Checkpoint 3; do not create captions or metadata here. Read with CRITICAL_RULES.md and use the official logo asset.
 
@@ -7,7 +7,7 @@ Read only after the owner says “Script approved and locked” at Checkpoint 2.
 ============================================================
 
 ⭐ FINALIZED COVER SYSTEM — OWNER REQUESTED PANEL REVIEW
-These decisions are the working cover rules for future Indian Reality Hub Reels. They consolidate the owner's stated preferences and the recommendations of eight simulated audience perspectives. The panel is simulated, not actual human audience research. The owner retains final authority.
+These decisions are the working cover rules for future Indian Reality Hub Reels. They consolidate the owner's stated preferences and the recommendations of eight simulated audience perspectives. The current panel uses the eight named permanent personas in CRITICAL_RULES.md and the canonical master addendum; any earlier age-only persona references are superseded. The panel is simulated, not actual human audience research. The owner retains final authority.
 
 ⭐ 1. HEADLINE-FIRST HIERARCHY
 - The topic headline is the main focus and receives the largest, clearest text treatment.
