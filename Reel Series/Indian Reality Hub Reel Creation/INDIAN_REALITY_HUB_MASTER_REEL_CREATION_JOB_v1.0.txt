@@ -619,7 +619,7 @@ A multi-part series may be proposed only when a subject genuinely needs multiple
 - Ensure every part delivers useful, complete information.
 - Do not create empty suspense episodes just to force another view.
 - Give the series a clear name.
-- Use “Part 1”, “Part 2”, etc. in the caption only, never on the cover.
+- Use the same series name and part number consistently in the Instagram caption and YouTube title/description for a genuine multi-part series. Never put a part number on the cover.
 - Ensure each episode makes sense and offers value on its own.
 - Maintain logical progression so someone discovering a later part can find useful earlier parts.
 
@@ -771,7 +771,7 @@ Before every run, follow this exact reading order:
 - Do not invent missing history. If state files are absent or inaccessible, say so and proceed cautiously using available information.
 
 After a run:
-- Do not log a topic merely because it was proposed, approved or scripted. After Checkpoint 4 has delivered the final Instagram caption, YouTube Shorts title and YouTube description, update `Reel Series/Indian Reality Hub Reel Creation/state/topic_history.csv` only when the owner explicitly says “Log it”. Record the current date, topic, primary genre, exact angle, series/part details when applicable, status `packaged` and a concise note. Do not mark `published` unless the owner separately confirms publication.
+- Do not log a topic merely because it was proposed, approved or scripted. After Checkpoint 4 has delivered the final Instagram caption, YouTube Shorts title and YouTube description, update `Reel Series/Indian Reality Hub Reel Creation/state/topic_history.csv` only when the owner explicitly says “Log it”. Immediately after that exact command, set `state/current_run.md` to LOG_PENDING; then fetch the latest CSV, check for an identical topic/angle, append one row if absent, and verify the GitHub readback. Set the run to LOGGED only after successful verification. Record the current date, topic, primary genre, exact angle, series/part details when applicable, status `packaged` and a concise note. Do not mark `published` unless the owner separately confirms publication.
 - Before every topic-selection run, read this CSV and avoid repeating logged topics/angles. A broad subject may return only with a genuinely distinct angle, new evidence or material development; explain the distinction and check the history.
 - Do not mark a Reel as published unless the owner confirms publication.
 - Do not create or modify GitHub state files unless the owner has asked for the job run/state to be recorded or has otherwise authorised the update.
