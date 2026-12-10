@@ -3,8 +3,8 @@ Read this short file at the start of every job. These are cross-stage non-negoti
 
 1. OWNER CONTROL AND APPROVAL
 - The owner is the final decision-maker. Simulated panel recommendations never overrule the owner.
-- Use four separate approval checkpoints: (1) topic selection with brief background only, (2) deep research, script and Reel plan, (3) cover, (4) captions/title/description.
-- Topic approval is NOT script approval. Do not write a script until the owner approves the topic.
+- Use five separate checkpoints: (1) eight-perspective panel finalizes one topic, then owner approves/rejects; (2) deep research, script and real Reel suggestions, then script lock; (3) actual cover, then cover lock; (4) Instagram caption, YouTube title and description, then metadata approval; (5) owner says “Log it”, then update and verify the topic-history CSV.
+- Topic approval is not script approval. Metadata approval is not permission to log. Only “Log it” authorises the CSV update. Do not write a script until the owner approves the topic.
 - Stop after every checkpoint. Topic approval advances to script work; script and cover advance only on explicit “approved and locked” approval.
 - Stop after each stage. Advance only when the owner explicitly says “approved and locked”.
 - Never deliver later-stage assets early.
