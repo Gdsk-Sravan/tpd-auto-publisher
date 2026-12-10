@@ -154,3 +154,15 @@ This four-checkpoint instruction supersedes the earlier 10 December entry descri
 ## 10 December 2026 — Mandatory simulated-panel approval before every topic proposal
 
 Before any topic is shown to the owner for approval, first evaluate candidate topics through all eight simulated audience perspectives. Each perspective gives an individual opinion, vote and brief reason; count votes accurately and apply the established tie procedure. Present only the strongest panel-recommended topic, one at a time. If rejected, repeat the panel evaluation for the next strongest candidate. The panel is simulated, not real people or actual audience research; the owner remains final decision-maker.
+
+
+## 10 December 2026 — Owner clarification: “Log it” happens after final platform metadata
+
+The owner reiterated the previously agreed logging rule:
+- First complete all production checkpoints, including final Instagram caption, YouTube Shorts title and YouTube description.
+- Only after the complete final package is delivered, if the owner says **“Log it”**, update the canonical file `Reel Series/state/topic_history.csv`.
+- Record the current date, exact topic, primary genre, exact angle, series name and part number when applicable, status `packaged`, and useful notes.
+- This log exists so future topic discovery checks what has already been covered and does not repeat the same topic/angle.
+- Before every topic-selection run, read the log. Avoid duplicate topics and angles. A broad subject may be revisited only for a genuinely different angle, new evidence or material development; make the distinction clear.
+- Do not log prematurely at topic approval, script approval or cover approval. Do not mark `published` unless the owner separately confirms publication.
+- “Log it” authorises the GitHub log update; use the details already present in the approved final package rather than asking the owner to repeat them.
