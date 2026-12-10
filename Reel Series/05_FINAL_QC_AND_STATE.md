@@ -142,3 +142,16 @@ The following are the governing principles of Indian Reality Hub:
 15. Improve the job using verified evidence and actual channel analytics, not unsupported assumptions.
 
 END OF INDIAN REALITY HUB MASTER REEL CREATION JOB v1.0
+
+
+TOPIC LOGGING — OWNER COMMAND “LOG IT”
+- Do not write a topic-history entry merely because a topic was proposed, approved, scripted or had its cover created.
+- Only after Checkpoint 4 has delivered the final Instagram caption, YouTube Shorts title and YouTube description, wait for the owner's explicit “Log it” instruction.
+- On “Log it”, update `Reel Series/state/topic_history.csv` with the topic and the current date, primary genre, exact angle, series name/part number when applicable, and status `packaged`. Include a concise note when useful. Do not mark `published` unless the owner separately confirms publication.
+- Before every future topic-selection run, read this log and avoid repeating an already logged topic/angle. Do not permanently blacklist a broad subject: a genuinely different angle, new evidence or material development may be considered, but explain the distinction and check the history first.
+- “Log it” is the explicit authorization to update this file. Do not ask the owner to repeat the topic details; use the approved and packaged content from the current run.
+
+CANONICAL TOPIC HISTORY CSV
+Path: `Reel Series/state/topic_history.csv`
+Header fields: `date,topic,primary_genre,angle,series_name,part_number,status,notes`.
+Use ISO date format (YYYY-MM-DD). Leave series_name/part_number blank for standalone Reels. Use status `packaged` when final metadata is complete and logged; change to `published` only after explicit owner confirmation. Check existing rows before appending; do not create duplicate entries for the same topic and angle.
