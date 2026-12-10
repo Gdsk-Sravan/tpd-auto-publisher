@@ -50,3 +50,10 @@ Track topic proposed/approved/rejected; script draft/revision/locked; cover draf
 
 PRESERVATION
 Five checkpoints clarify execution order; they do not weaken or delete any existing owner-approved research, evidence, sensitive-topic, language, storytelling, visual, zero-cost, logo, series, packaging or QC rule.
+
+
+============================================================
+OWNER-APPROVED PANEL GOVERNANCE UPDATE — 10 DECEMBER 2026
+============================================================
+
+The eight audience personas and the 100th rule in CRITICAL_RULES.md and the canonical master govern all five checkpoints. Before every creative, editorial, strategic, production or other choice—including small wording/design decisions—obtain independent input and votes from all eight simulated personas before recommending a working choice. Preserve dissent and tie-revote rules. Do not claim real human research. The topic-specific two-stage relevance method in module 01 applies to audience-interest scoring; it does not permit uninterested personas to penalize a category they do not personally enjoy. Mandatory evidence, safety, legal, platform, licence, ₹0/no-watermark and state-integrity rules remain non-votable constraints.
