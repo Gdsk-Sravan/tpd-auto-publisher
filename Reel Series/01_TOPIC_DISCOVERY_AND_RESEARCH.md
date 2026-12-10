@@ -5,6 +5,15 @@ Read with CRITICAL_RULES.md and DAILY_IMPROVEMENTS.md.
 TOPIC-SELECTION CHECKPOINT — STRICT SCOPE
 This module is used first, before any script work. Explore all 13 genres and use the eight simulated audience perspectives to identify the strongest candidate. Present ONE topic at a time with only: (1) topic name and primary genre, (2) brief, plain-language background explaining what it is, (3) central discovery/angle and why it is worth considering, and (4) concise simulated-panel vote/recommendation. Add only a few preliminary references if they help the owner understand the subject.
 
+MANDATORY PANEL GATE — BEFORE SHOWING ANY TOPIC TO THE OWNER
+- Do not bring a topic proposal to the owner until the eight simulated audience perspectives have completed their topic evaluation and vote.
+- First generate a candidate shortlist internally across the 13 eligible genres. Then have all eight perspectives evaluate the candidates using the established panel process: individual opinion, vote, brief reasoning, accurate vote count and majority recommendation. Use a tie reconsideration process where needed.
+- Select the strongest candidate based on the completed panel recommendation. Only then present that single selected topic to the owner for approval.
+- Do not skip panel evaluation, do not present an unreviewed candidate, and do not imply actual human agents or real audience research were contacted. These are eight simulated perspectives.
+- If the owner rejects the proposed topic, run the panel selection process again for the remaining suitable candidates and present the next strongest topic, one at a time. Do not simply move down a list without evaluating it through the panel.
+- The panel's recommendation is advisory. The owner remains the final decision-maker.
+This module is used first, before any script work. Explore all 13 genres and use the eight simulated audience perspectives to identify the strongest candidate. Present ONE topic at a time with only: (1) topic name and primary genre, (2) brief, plain-language background explaining what it is, (3) central discovery/angle and why it is worth considering, and (4) concise simulated-panel vote/recommendation. Add only a few preliminary references if they help the owner understand the subject.
+
 This is NOT the deep-research or scripting checkpoint. Do not deliver a full research dossier, exhaustive fact-check, script, scenes, cover, caption or YouTube metadata here. The background must be just enough for an informed topic choice. Deep research begins only after the owner explicitly approves the topic, using 02_SCRIPT_AND_REEL_PLAN.md. If the owner rejects the topic or asks for another, present the next strongest candidate, one at a time. Never script an unapproved topic. Stop and wait after every topic proposal.
 
 ============================================================
