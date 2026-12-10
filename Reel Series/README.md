@@ -24,3 +24,17 @@ RULE OWNERSHIP
 
 PRESERVATION
 Do not shorten or replace detailed instructions when updating. Preserve all approved research, factual, safety, language, storytelling, visual, zero-cost, branding, series, packaging and QC requirements. Fetch changed files after writes and verify them.
+
+
+OWNER-APPROVED PANEL UPDATE — 10 DECEMBER 2026
+The eight personas are: Young Explorer (16–20); Digital Native (21–25); Career Builder (26–30); Practical Decision-Maker (31–35); Family & Society Viewer (36–45); Experienced Viewer (46–55); Heritage & Knowledge Explorer (25–60); Curious General Viewer (18–60). They are simulated audience roles, not real agents or audience research.
+
+Six approved design decisions:
+1. Eight permanent personas with varied ages, interests and mindsets.
+2. Two-stage evaluation: all eight react first; interested/potentially interested personas evaluate category-specific appeal; uninterested personas abstain from penalizing appeal but may flag clarity or wider reach.
+3. Hybrid winner selection: balanced scoring shortlist followed by panel debate; exactly one recommendation.
+4. Flexible candidate discovery across all 13 genres; no fixed count or quota; 15–20 is only a practical target when useful.
+5. Prefer category diversity without rigid rotation; exceptional same-category topics are allowed; prevent exact topic/angle repetition.
+6. Every Reel needs both genuine curiosity/watchability and meaningful value; useful-but-boring and entertaining-but-empty are insufficient.
+
+THE 100TH RULE: no unilateral assistant decisions, even small creative choices. Obtain independent opinions/votes/reasons from all eight before recommending; count accurately, preserve dissent, revote ties, and ask the owner if still tied. Owner remains final authority. Mandatory factual, safety, legal, platform, licensing and zero-cost constraints cannot be voted away. See CRITICAL_RULES.md and the canonical master addendum.
