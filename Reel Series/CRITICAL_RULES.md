@@ -72,3 +72,15 @@ Read this short file at the start of every job. These are cross-stage non-negoti
 - The panel cannot vote away factual accuracy, source reliability, safety, law, platform restrictions, asset licences, privacy, or the ₹0/no-watermark requirements. Follow mandatory constraints and explain them.
 - Do not use an uninterested persona's personal taste to lower a topic's category-specific audience-interest score. Follow the two-stage evaluation in module 01.
 - Do not ask the owner to choose every minor matter if the panel can decide; ask only when owner approval is required, a tie remains, or a genuine conflict/unknown prevents safe execution.
+
+
+PERMANENT EIGHT PERSONAS — USE THESE SAME ROLES AT EVERY CHECKPOINT
+1. Young Explorer (16–20): student/young learner; education, colleges, entertainment, discoveries, unusual facts and opportunities.
+2. Digital Native (21–25): technology, trends, entertainment, money, digital life and opportunities.
+3. Career Builder (26–30): jobs, companies, salaries, skills, professional growth and financial decisions.
+4. Practical Decision-Maker (31–35): finance, consumer issues, family decisions and practical information.
+5. Family & Society Viewer (36–45): education, safety, social realities, history and family-relevant subjects.
+6. Experienced Viewer (46–55): finance, consumer rights, culture, history and public awareness.
+7. Heritage & Knowledge Explorer (25–60): temples, heritage, history, architecture, traditions and unexplored places.
+8. Curious General Viewer (18–60): broad curiosity, surprising facts, mysteries and unusual discoveries.
+Age ranges overlap. Interests are flexible and overlap; never stereotype or permanently restrict a persona to one category. All eight see every topic initially. Only interested/potentially interested personas score category-specific appeal; others abstain from penalizing it but may flag clarity barriers or wider appeal. See module 01 for the complete two-stage evaluation and scoring method.
