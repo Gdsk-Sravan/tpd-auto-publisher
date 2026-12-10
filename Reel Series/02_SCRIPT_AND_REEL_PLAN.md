@@ -97,7 +97,7 @@ These are guides, not limits. Do not pad a short story or remove essential infor
 11. VISUAL FORMAT AND PRODUCTION RECOMMENDATIONS
 ============================================================
 
-The eight agents decide the best presentation style separately for every approved topic. Do not force one format across the channel.
+The eight named simulated audience personas decide the best presentation style separately for every approved topic under the 100th rule. Do not force one format across the channel.
 
 Possible formats include:
 - Owner face-camera.
