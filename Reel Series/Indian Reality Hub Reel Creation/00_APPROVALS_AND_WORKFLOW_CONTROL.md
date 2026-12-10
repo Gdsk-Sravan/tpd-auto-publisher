@@ -29,7 +29,7 @@ Version 2.0 | Mandatory entry point for every run
 | SCRIPT_LOCKED | Create actual 9:16 cover using approved script | “Cover approved and locked” | `03_COVER_AND_BRANDING.md` |
 | COVER_LOCKED | Instagram caption, YouTube title and description | Approval of all three | `04_CAPTIONS_AND_METADATA.md` |
 | METADATA_APPROVED | Final package QC; prepare to log | Exact “Log it” | `05_FINAL_QC_AND_STATE.md` |
-| LOG_PENDING | Append/verify topic-history row only after “Log it” | Verified GitHub readback | Run complete |
+| LOG_PENDING | Append/verify topic-history row; this state is entered immediately after the exact owner command “Log it” | Successful GitHub readback of the exact row (or verified existing identical row) | Update state to LOGGED; run complete |
 | LOGGED | No further production in this run | New explicit run request | Start NEW run |
 
 ## Gate definitions — never confuse them
@@ -37,7 +37,7 @@ Version 2.0 | Mandatory entry point for every run
 - “Script approved and locked” authorizes cover creation only.
 - “Cover approved and locked” authorizes platform metadata only.
 - Approval of Instagram caption, YouTube title and description authorizes final QC and waiting for “Log it”; it does not authorize logging.
-- “Log it” authorizes one topic-history update. It does not confirm publication.
+- On exact “Log it”, first record state LOG_PENDING in `state/current_run.md`; then perform and verify the one authorized topic-history update. Only after successful readback set state LOGGED. “Log it” does not confirm publication.
 - Never mark a Reel published unless the owner separately confirms it. Never publish or schedule automatically.
 
 ## Rejection and revision
