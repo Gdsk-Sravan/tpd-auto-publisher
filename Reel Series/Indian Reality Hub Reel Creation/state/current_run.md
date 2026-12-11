@@ -1,6 +1,6 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-State: COVER_LOCKED
-Last updated: 2026-12-10
+State: LOG_PENDING
+Last updated: 2026-12-11
 
 ## Approved topic
 - Topic: Lonar Lake — the Indian meteorite-impact crater lake
@@ -16,12 +16,12 @@ Last updated: 2026-12-10
 - Locked script: Lonar Lake script Version 4, approved in the conversation on 2026-12-10.
 - Cover lock: explicitly received from owner on 2026-12-10 ("Approved and locked").
 - Locked cover: `IRH_Lonar_Lake_Cover_English_v3.png` (1080 × 1920; 9:16); owner-approved in the conversation on 2026-12-10. Headline: "A ROCK FROM SPACE MADE THIS LAKE?"
-- Metadata approval: not received
-- "Log it": not received
-- Publication confirmation: not received
+- Metadata approval: explicitly received from owner on 2026-12-11 ("That is also approved and locked"), covering Instagram caption, YouTube Shorts title and YouTube description.
+- Logging authorization: exact instruction "Log it" received on 2026-12-11.
+- Publication confirmation: not received.
 
 ## Current action
-Proceed with Stage 4 only: prepare the Instagram caption, YouTube Shorts title and YouTube description. Keep the locked script and cover unchanged. Apply `04_CAPTIONS_AND_METADATA.md`, the canonical master, CRITICAL_RULES.md and latest applicable owner feedback. Present all three together and wait for the owner's approval of all three.
+LOG_PENDING: logging is authorized and in progress. Complete Stage 5 final QC and then update/verify `state/topic_history.csv`. Do not mark published.
 
 ## State integrity
-The owner explicitly approved and locked the script and cover. This authorizes platform metadata preparation only. Do not perform final QC or update topic history until all three metadata items are approved and the owner separately says "Log it". Never mark the Reel published without separate owner confirmation.
+The owner explicitly approved and locked the topic, script, cover and all three metadata items. The exact "Log it" authorization was received on 2026-12-11. No publication confirmation has been received.
