@@ -1,5 +1,5 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-State: LOG_PENDING
+State: LOGGED
 Last updated: 2026-12-11
 
 ## Approved topic
@@ -21,7 +21,13 @@ Last updated: 2026-12-11
 - Publication confirmation: not received.
 
 ## Current action
-LOG_PENDING: logging is authorized and in progress. Complete Stage 5 final QC and then update/verify `state/topic_history.csv`. Do not mark published.
+LOGGED: Stage 5 final QC completed and the exact packaged-topic row was appended to `state/topic_history.csv` and verified by GitHub readback. Publication is not confirmed; do not mark published.
 
 ## State integrity
 The owner explicitly approved and locked the topic, script, cover and all three metadata items. The exact "Log it" authorization was received on 2026-12-11. No publication confirmation has been received.
+
+## Logging completion
+- Log date: 2026-12-11.
+- Verified topic-history row: appended once and read back successfully.
+- Status recorded: packaged (not published).
+- Series/part: left blank because the previous assignment was unverified and no approved mapping was available in this run.
