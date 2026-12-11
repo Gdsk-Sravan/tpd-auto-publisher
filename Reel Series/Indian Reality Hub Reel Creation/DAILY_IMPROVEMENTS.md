@@ -294,3 +294,60 @@ Before presenting any future topic/script/visual plan/cover/metadata package:
 
 The owner's central expectation is continuity: read and apply the actual previous decisions and corrections before every run so the same mistakes are not repeated.
 
+## 11 December 2026 — Konark Reel: cover, series continuity and platform packaging improvements
+
+This entry captures the owner's feedback and decisions from the Konark Sun Temple Reel. Apply the reusable improvements to future Indian Reality Hub runs. Topic-specific creative decisions remain specific to this Reel unless the owner says otherwise.
+
+### 1. Cover concept development and alternate-account variation
+- Before recommending a cover direction, all eight simulated audience personas must independently review the options, give their preference/vote and a short reason. Show the vote count and preserve dissent; do not present simulated feedback as real audience testing.
+- Compare genuinely different visual compositions, not merely colour variations. For this Konark topic, the two directions considered were (A) a close-up stone wheel as the dominant focal point with the temple behind it, and (B) a wider temple-and-wheel composition with more architectural context.
+- The panel preferred the close-up wheel direction for the primary cover. When the owner asked for a second cover for the old account, make it visibly different in composition and storytelling rather than duplicating the first cover with minor styling changes.
+- For alternate account/channel versions, retain the same factual topic and approved central headline when continuity is useful, but change the visual hierarchy, crop, framing and composition so the two covers are clearly distinct.
+- Keep the cover focused on one dominant topic-relevant visual and a short, immediately understandable English headline. Do not overcrowd it with extra claims, icons, callouts or decorative text.
+- For this Konark run, the selected headline was **“THIS STONE WHEEL TELLS TIME!”**. This is the topic-specific selected headline, not a mandatory reusable template.
+- Use the latest official IRH logo asset unchanged, preserving its original colours and artwork. Keep the brand name readable. Do not redraw, approximate or recolour the logo.
+- Deliver an actual vertical 9:16 cover (1080 × 1920 is acceptable), inspect it at phone-screen size, and ensure headline/logo safe areas and spelling are correct.
+- Never put a series name or part number on the cover.
+- If the background is AI-generated, clearly disclose that it is an illustration and not documentary photography. Do not present AI-generated temple imagery as a real photograph or historical record.
+
+### 2. Series continuity — owner-confirmed continuation
+- The owner clarified during the Konark packaging stage that this Reel should continue the first series already started: **Incredible Indian Places — Part 2**.
+- For this run, use exactly **“Incredible Indian Places”** as the series name and **“Part 2”** as the part number in the Instagram caption, YouTube Shorts title and YouTube description.
+- The owner explicitly supplied/confirmed this continuation after the assistant failed to carry forward the earlier series context. Treat this as an owner-confirmed decision for the Konark Reel; do not represent the previously unverified Lonar Lake “Part 1” assignment as independently validated by a tracker.
+- When the owner explicitly identifies a continuation and part number based on prior work, preserve that decision and do not repeatedly ask them to provide the same mapping. Still check accessible GitHub history/tracker for consistency and record any missing tracker state honestly.
+- For future topics, do not automatically assign every Reel to this series. Use it only when the owner or an approved mapping confirms that the topic belongs. Keep numbering sequential within that series and consistent across platforms.
+- Use the exact same series name and part number across Instagram and YouTube. Do not place the part number on the cover.
+
+### 3. Instagram caption
+- Use simple, natural English with a truthful curiosity-led first line.
+- Include the exact series label near the beginning when the Reel is part of a series, formatted clearly as **“INCREDIBLE INDIAN PLACES | PART 2”** (update the part number for future confirmed episodes).
+- Explain the central discovery in a few short paragraphs and add only useful context. Avoid repeating the full voiceover script.
+- Include a relevant question when it naturally encourages viewers to respond.
+- Use a small set of topic-specific hashtags, including the series/brand tag where appropriate. Avoid hashtag stuffing.
+- Do not add unsupported precision claims or overstate what the historical mechanism could do.
+
+### 4. YouTube Shorts title
+- Use a natural Telugu-English mix that is easy to understand at a glance.
+- Include the same approved series name and part number used in the Instagram caption.
+- Keep the topic and central curiosity clear; avoid difficult words, misleading clickbait and unnecessary length.
+- A useful structure for this run was: **“Incredible Indian Places | Part 2 🇮🇳 Konark రాతి చక్రం Time ఎలా చెప్తుంది?”**. Treat this as a style reference, not compulsory wording for future videos.
+
+### 5. YouTube description
+- Begin with the same series name and part number used on Instagram and in the title.
+- Briefly explain what the Reel actually covers, including the location, historical context and central discovery.
+- Add only a few supporting details that are verified and consistent with the approved research/script. Do not turn the description into a second full script.
+- Include relevant, verified source references/credits where appropriate. Check that URLs work and lead to the intended source; do not invent or assume links.
+- Finish with a small number of relevant hashtags. Keep series naming and numbering identical across all platforms.
+
+### 6. Approval and logging discipline
+- After cover approval, prepare Instagram caption, YouTube Shorts title and YouTube description together. Wait for explicit approval of all three before moving to final QC.
+- If the owner requests a correction to series name/part number, apply it consistently to all three platform items before asking for approval again.
+- After all metadata is approved, wait for the owner's exact **“Log it”** instruction unless it has already been explicitly supplied for that completed package.
+- When logging, record the series name and part number in the topic-history row when applicable, with status **packaged**. Verify the exact GitHub readback. Do not mark the Reel published unless the owner separately confirms publication.
+- Do not claim a series tracker or mapping file exists unless it has been located and read. If no tracker exists, preserve the owner's explicit decision in current-run state/topic history and flag the missing tracker as a file-maintenance issue rather than blocking an owner-confirmed assignment.
+
+### 7. Continuity lesson
+- The owner expects decisions and improvements established in earlier Reels to carry forward. Before presenting metadata, review the existing series context and prior approved packaging, not only the current topic's research.
+- Do not make the owner repeat a series decision that is already established or explicitly clarified in the current conversation.
+- Never silently replace an owner-confirmed series assignment with a standalone label, a guessed number, or a different series.
+
