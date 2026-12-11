@@ -1,33 +1,28 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-State: LOGGED
+State: TOPIC_APPROVED
 Last updated: 2026-12-11
 
-## Approved topic
-- Topic: Lonar Lake — the Indian meteorite-impact crater lake
-- Primary genre: Incredible India & Interesting Facts
+## Current approved topic
+- Topic: Konark Sun Temple — the stone wheels and their connection to telling time
+- Primary genre: Indian History, Heritage & Temples
 - Secondary connection: Science, Technology & Indian Innovations
-- Exact angle: How a meteorite impact created a lake in Maharashtra, how scientists know it was an impact crater, and why this place is scientifically important.
-- Topic approval: Explicitly received from owner on 2026-12-10 ("Do it").
-- Run identifier/date: 2026-12-10
+- Exact angle: Explain in simple everyday Telugu how the Konark Sun Temple was designed as the Sun God's chariot, what its carved stone wheels represent, and how sunlight and shadows on the wheel are used to estimate time. Verify the actual mechanism and avoid unsupported claims about precision or every wheel functioning identically.
+- Topic approval: Explicitly received from owner on 2026-12-11 ("Approved bro").
+- Run identifier/date: 2026-12-11
 
 ## Verified approvals
-- Topic: approved
-- Script lock: explicitly received from owner on 2026-12-10 ("Script approved and locked").
-- Locked script: Lonar Lake script Version 4, approved in the conversation on 2026-12-10.
-- Cover lock: explicitly received from owner on 2026-12-10 ("Approved and locked").
-- Locked cover: `IRH_Lonar_Lake_Cover_English_v3.png` (1080 × 1920; 9:16); owner-approved in the conversation on 2026-12-10. Headline: "A ROCK FROM SPACE MADE THIS LAKE?"
-- Metadata approval: explicitly received from owner on 2026-12-11 ("That is also approved and locked"), covering Instagram caption, YouTube Shorts title and YouTube description.
-- Logging authorization: exact instruction "Log it" received on 2026-12-11.
-- Publication confirmation: not received.
+- Topic: approved.
+- Script: not yet approved or locked.
+- Cover: not authorized; requires exact "Script approved and locked" first.
+- Platform metadata: not authorized; requires "Cover approved and locked" first.
+- Logging: not authorized; requires final metadata approval followed by exact "Log it".
+- Publication: not confirmed.
 
 ## Current action
-LOGGED: Stage 5 final QC completed and the exact packaged-topic row was appended to `state/topic_history.csv` and verified by GitHub readback. Publication is not confirmed; do not mark published.
+TOPIC_APPROVED: Begin deep research, evidence review, complete voiceover script and voiceover-matched practical Reel production plan. Stop for the exact owner approval phrase "Script approved and locked."
 
-## State integrity
-The owner explicitly approved and locked the topic, script, cover and all three metadata items. The exact "Log it" authorization was received on 2026-12-11. No publication confirmation has been received.
-
-## Logging completion
-- Log date: 2026-12-11.
-- Verified topic-history row: appended once and read back successfully.
-- Status recorded: packaged (not published).
-- Series/part: left blank because the previous assignment was unverified and no approved mapping was available in this run.
+## Prior completed run
+- Previous run: Lonar Lake — the Indian meteorite-impact crater lake.
+- Previous run state: LOGGED on 2026-12-11; packaged topic-history row verified.
+- Previous publication confirmation: not received.
+- See `state/topic_history.csv` for completed topic history.
