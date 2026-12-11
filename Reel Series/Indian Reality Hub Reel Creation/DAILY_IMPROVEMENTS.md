@@ -351,3 +351,38 @@ This entry captures the owner's feedback and decisions from the Konark Sun Templ
 - Do not make the owner repeat a series decision that is already established or explicitly clarified in the current conversation.
 - Never silently replace an owner-confirmed series assignment with a standalone label, a guessed number, or a different series.
 
+
+## 11 December 2026 — Konark Reel: opening hook, script flow and ending improvements
+
+This entry records the owner's script-level feedback from the Konark Reel. Apply the reusable principles to future Indian Reality Hub scripts; do not mechanically copy the Konark wording or alter an already-locked script without the owner's permission.
+
+### 1. Opening hook — get to the point immediately
+- Make the first spoken line short, instantly understandable and strongly connected to the topic.
+- Put the central surprise or curiosity up front rather than beginning with a slow introduction, background paragraph or channel greeting.
+- Prefer a relatable contrast or surprising question that makes the viewer want the explanation. For Konark, the approved opening direction was: **“Phone లేకుండానే Time! అది కూడా 700 ఏళ్ల క్రితమే!”**
+- Follow the hook immediately with the subject and the central question/discovery. Do not let the hook become an unrelated joke or misleading clickbait.
+- Keep the wording natural for spoken Telugu mixed with familiar everyday English; avoid difficult literary Telugu and jargon.
+
+### 2. Script flow — explain the discovery clearly
+- After the hook, identify the place/subject quickly and raise one direct curiosity question.
+- Explain the central mechanism or discovery in simple, logical steps before adding supporting background.
+- Prefer concrete details that help viewers picture how something works. For the Konark example, explain the raised centre, the sunlight and the shadow falling on the wheel surface before discussing the traditional time divisions.
+- Add supporting facts only when they strengthen the main discovery or help the viewer understand the subject. Keep facts accurate and qualify estimates/limitations; never exaggerate precision.
+- Make each sentence easy to understand on first hearing and easy for the owner to speak naturally. Avoid dense blocks, unnecessary repetition and filler.
+
+### 3. Ending — connect a topic-specific punchline to the CTA
+- Finish the explanation with a short, witty or playful line that refers directly to the topic's central idea. Avoid generic jokes that could be attached to any Reel.
+- Follow the punchline immediately with a brief, natural Like/Subscribe CTA. The CTA should feel like the continuation of the joke or the subject, not a separate long outro.
+- Keep both lines concise, memorable and understandable without specialist knowledge. Do not repeat multiple requests to like, share, follow and subscribe.
+- For Konark, the approved topic-linked ending played on the stone wheel telling time and the viewer taking too long to subscribe. Treat that as a one-time example, not reusable copy.
+
+### 4. Preferred overall narration rhythm
+1. Immediate, relatable surprise or curiosity hook.
+2. Quickly name the subject and pose the central question.
+3. Explain the main discovery in simple, visual steps.
+4. Add a few specific, verified supporting facts and relevant context.
+5. Bring the explanation back to why the discovery is remarkable.
+6. Deliver a topic-specific witty punchline.
+7. End with a short Like + Subscribe CTA.
+
+This is a flexible storytelling guide, not a rigid template. Keep the script factually grounded, conversational, clear to a viewer with no prior knowledge (approximately 10th-class comprehension), and consistent with the approved research and production rules. For every future creative/script decision, continue to follow the eight-persona simulated-panel and owner-approval requirements; panel opinions are simulated, not real audience research.
