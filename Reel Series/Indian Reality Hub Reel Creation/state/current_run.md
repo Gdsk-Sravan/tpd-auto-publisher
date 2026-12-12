@@ -1,5 +1,5 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-State: LOG_PENDING
+State: LOGGED
 Last updated: 2026-12-12
 
 ## Current approved topic
@@ -17,11 +17,11 @@ Last updated: 2026-12-12
 - Locked cover: Alternate Konark cover created for the old account, 1080 × 1920 (9:16), using the panel-reviewed wider temple-and-wheel composition and the headline "THIS STONE WHEEL TELLS TIME!".
 - Cover asset: /mnt/data/konark_irh_old_account_alternate_cover.png (conversation artifact; not a GitHub asset).
 - Platform metadata: APPROVED by owner on 2026-12-12. Approved package: existing Instagram caption plus Alternative YouTube Title and Description (Option 2).
-- Logging: LOG_PENDING. Owner gave exact "Log it" authorization on 2026-12-12; topic-history update and readback are in progress.
+- Logging: LOGGED on 2026-12-12. Exact topic-history row appended and verified by GitHub readback. Series: Incredible Indian Places — Part 2. Status: packaged.
 - Publication: not confirmed.
 
 ## Current action
-LOG_PENDING: Append and verify the approved Konark topic-history row. Do not alter the locked script or cover. Publication remains unconfirmed.
+LOGGED: Topic-history row successfully appended and readback-verified on 2026-12-12. Run complete. Do not alter the locked script or cover. Publication remains unconfirmed.
 
 ## Prior completed run
 - Previous run: Lonar Lake — the Indian meteorite-impact crater lake.
