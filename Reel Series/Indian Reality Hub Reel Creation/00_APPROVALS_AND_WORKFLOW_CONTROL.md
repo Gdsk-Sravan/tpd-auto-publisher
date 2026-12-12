@@ -63,6 +63,8 @@ Before editing any instruction:
 5. Never delete an old source or historical decision merely to make the folder look tidy.
 
 ## Permanent visual storytelling resource
+- The owner-approved production toolkit is mobile-first and restricted to the six core tools/services listed in `06_VISUAL_STORYTELLING_LIBRARY/07_TOOLKIT_PROMPTS_AND_QC.md` (VN, Google Flow, Google Earth Studio, Canva, Pexels, Pixabay), with Mixkit as an optional supplementary stock source. Phone-native features are allowed. Do not add other apps or desktop software without explicit owner approval.
+- Production handovers must prioritize Android/mobile-browser workflows and verify current mobile compatibility, ₹0 access, export and watermark conditions. Flow and Earth Studio are optional, never dependencies.
 - `06_VISUAL_STORYTELLING_LIBRARY/README.md` is the reusable visual storytelling playbook. Before choosing visuals for any Reel, consult its `00_VISUAL_SELECTION_RULES.md` and only the technique guides relevant to the topic. The library informs choices; it does not replace the run-specific production handover or approval gate.
 
 ## File map
