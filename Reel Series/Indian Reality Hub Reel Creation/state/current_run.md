@@ -1,25 +1,30 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-State: TOPIC_APPROVED
+State: SCRIPT_LOCKED
 Last updated: 2026-12-12
 
 ## Current approved topic
-- Topic: AI-powered local monsoon-onset advisories to help Indian farmers make sowing decisions
+- Topic: Kolkata's underwater Metro beneath the Hooghly River
 - Primary genre: Science, Technology & Indian Innovations
-- Secondary connection: Indian Society & Ground Reality
-- Exact angle: Explain how AI-assisted weather forecasting can provide localized monsoon-onset information to farmers before sowing, what the 2025 pilot and 2026 rollout actually delivered, and what the farmer-feedback figures do—and do not—prove. Do not imply AI guarantees rainfall, crop success or improved yields.
+- Secondary connection: Incredible India & Interesting Facts
+- Exact angle: Explain how Kolkata's Metro crosses beneath the Hooghly River, how the twin under-river tunnels were constructed and protected against water ingress, and what makes this engineering achievement notable.
 - Run identifier/date: 2026-12-12
 
 ## Verified approvals
-- Topic: explicitly approved by owner on 2026-12-12: “Topic approved kindly proceed with the script by reading all the improvements that I have provided. Consider all those. Then you create a script. And also get the approval from the agents. If there is any review, correct it, then you provide me the final script.”
-- Script: not yet approved or locked.
-- Cover: not started.
+- Topic: explicitly approved by owner on 2026-12-12.
+- Script: owner message “Script upload and locked” on 2026-12-12, interpreted in context as approval and lock of the complete Kolkata underwater Metro script. The approved script includes the topic-specific CTA: “Metroలో station మిస్ అయితే తర్వాత దిగొచ్చు… కానీ మా Subscribe station మిస్ అవ్వకండి! Like చేసి Subscribe చేయండి!”
+- Cover: not started; now authorised as the next checkpoint.
 - Platform metadata: not started.
 - Logging: not authorized.
 
-## Current action
-TOPIC_APPROVED: complete deep research, claim-to-source verification, eight-perspective simulated panel review, final revised Telugu-English voiceover script, and voiceover-matched scene plan. Present the complete script and supporting production/research notes. Stop and request the exact phrase “Script approved and locked.” Do not create a cover, captions, platform metadata or log at this stage.
+## Locked script and research record
+- Complete script was presented in the conversation on 2026-12-12 in WritingBlock ID 62841 and approved/locked by the owner's subsequent instruction.
+- Research evidence used: PIB / Ministry of Railways and Kolkata Metro Rail Corporation technical brief. Core claims include the approximately 520 m under-river crossing, approximately 13 m below the riverbed, 66-day tunnelling achievement, EPB tunnel-boring method, concrete lining/sealing measures, and passenger services commencing 15 March 2024.
+- Script and scene plan remain the approved basis for the cover. Do not silently rewrite the locked script. If a material factual, legal or safety issue is discovered, stop and ask the owner before changing it.
 
-## Prior completed run
+## Current action
+SCRIPT_LOCKED: return to `00_APPROVALS_AND_WORKFLOW_CONTROL.md`, then open only `03_COVER_AND_BRANDING.md` and create the actual 9:16 cover using the locked script and approved brand assets. Before recommending cover concepts, headlines or visual choices, obtain independent opinions, votes and reasons from all eight simulated personas, revise based on the review, and then present the reviewed cover/recommendation. Stop and wait for the exact owner gate “Cover approved and locked.” Do not create Instagram caption, YouTube title/description, perform final logging or publish at this stage.
+
+## Prior completed runs
 - Konark Sun Temple — stone wheels and their connection to telling time; LOGGED on 2026-12-12, packaged. Publication not confirmed.
 - Lonar Lake — Indian meteorite-impact crater lake; LOGGED on 2026-12-11, packaged. Publication not confirmed.
 - See state/topic_history.csv for completed topic history.
