@@ -117,3 +117,69 @@ The owner wants the topic-specific final artwork to feel as though it was person
 “An original digital hand-painted editorial illustration, as if carefully painted by a person on a laptop drawing canvas; expressive visible brush strokes, layered painterly texture, hand-drawn edges, nuanced painted lighting and subtle imperfections; thoughtful composition based only on the verified subject details supplied; visually rich but not photorealistic, not generic AI concept art, not stock vector art, not a template infographic, no fabricated text, labels, numbers, logos or signatures.”
 
 Adapt the subject, composition, palette and factual constraints for every episode. This style paragraph is a starting point, not permission to invent visual facts.
+
+
+
+## I. Google Flow — two connected 8-second explanation clips (16 seconds total)
+Owner-approved production method | 13 December 2026
+
+### Purpose
+For every topic where AI-generated motion genuinely makes the central concept easier to understand, prepare **two different, sequential, copy-ready Google Flow prompts**. Each prompt is designed for one 8-second clip. Together they form one simple 16-second visual explanation inside the Reel.
+
+These are not two random B-roll prompts and not two versions of the same shot. They must divide the topic's core process/concept into two logically connected parts:
+- **PART 1 — What starts / what is happening:** show the first essential action, cause, mechanism or stage in the simplest visual way.
+- **PART 2 — What happens next / what it leads to:** continue the same process and show the next essential action, result or consequence.
+
+The exact division must be chosen from the verified facts of the individual topic. Do not force a topic into a literal construction sequence if its real explanation is a comparison, transformation, system, journey, cause-and-effect or another structure. In that case, divide the explanation into the two most natural, easy-to-understand visual halves.
+
+### Required prompt package for every topic
+The production handover must provide all of the following:
+1. **Core concept in one plain sentence:** what the viewer should understand after watching both clips.
+2. **Part 1 purpose:** one simple idea only; explain what begins or how the first essential stage works.
+3. **Part 1 — exact copy-ready Google Flow prompt:** specify the subject, setting, one clear visual action, camera movement, 9:16 vertical composition, natural realistic motion, 8-second duration, and factual visual constraints.
+4. **Part 2 purpose:** the next logical idea; show what happens after Part 1, or the result/consequence.
+5. **Part 2 — exact copy-ready Google Flow prompt:** continue the same subject, setting, visual language, camera perspective and lighting. It must visually follow Part 1 rather than restart or contradict it.
+6. **Voiceover alignment:** identify which exact locked narration line(s) belong over Part 1 and Part 2. The generated clips are visual explanations; do not ask Flow to create Telugu narration, captions or readable text.
+7. **Continuity note:** explicitly state the details that must remain consistent between both generations (same location, subject identity/species/design, time of day, weather, palette, camera direction and stage of the process, as relevant).
+8. **Factual exclusions:** list any action, tool, structure, scale, timing, material, person or outcome that is not verified and must not be invented.
+9. **Fallback:** if Flow is unavailable, the free allowance is exhausted, generation is poor, or the clip misrepresents the facts, use verified real footage, photographs with simple VN movement, or an approved simple diagram. Never let the AI clip become a factual dependency.
+
+### Prompt-writing rules
+- Each clip is **8 seconds** and contains one clear explanatory action or visual idea. Avoid cramming the whole story into one clip.
+- The two prompts must be different but connected: Part 1 establishes the process; Part 2 advances it. Avoid repeating the same establishing shot.
+- Use simple visual storytelling that a 10th-class student can understand without labels or technical knowledge.
+- Make the process visually legible: show the relevant subject and action clearly, use a suitable close-up/wide shot, and avoid unnecessary cinematic spectacle.
+- Write prompts specifically for the researched topic. Never use generic placeholders as the final prompts.
+- Keep both clips visually coherent with the real footage and the overall Reel. AI-generated scenes are illustrative reconstructions, not documentary proof.
+- Do not invent physics, biology, engineering steps, people, tools, materials, geography, architecture, chronology, scale or outcomes. Where the precise mechanism is uncertain, use a conservative visual representation or do not generate that scene.
+- Do not ask the generator to render titles, subtitles, logos, labels, statistics, watermarks or readable text. Add any necessary verified on-screen text separately in VN.
+- Avoid abrupt scene changes, morphing, object duplication, impossible movement, inconsistent anatomy, distorted structures and implausible camera movement.
+- If the tool supports a reference image/clip workflow in the owner's current account, it may be used to improve continuity; do not assume that feature is available. If not, repeat the same concise continuity description in both prompts.
+- Generate one clip at a time, inspect it, and only then decide whether the second generation is worth spending credits on. A failed or inaccurate generation must not be used just because credits were spent.
+
+### Example — Meghalaya living root bridges
+This is an illustration of the two-part logic, not a substitute for researching and approving the exact scene details for the episode.
+
+**Core concept:** Khasi and Jaintia communities guide the aerial roots of rubber fig trees so that living roots gradually form usable crossings.
+
+**PART 1 — Guide the roots across**
+- Visual purpose: make the viewer understand that people guide living aerial roots towards/across a stream or gap.
+- Prompt must focus on the verified root-guiding stage, clearly showing the living tree roots and the crossing context. Do not depict a finished bridge suddenly appearing.
+- Narration alignment: the locked line explaining the tree's aerial roots and how people guide them.
+
+**PART 2 — Roots develop into a crossing**
+- Visual purpose: show the next stage: guided roots grow, are directed/intertwined and gradually form a stronger living crossing, only to the extent supported by the research.
+- Prompt must continue the same location and visual design from Part 1. Do not imply instant growth within eight seconds; use a clearly illustrative passage-of-time treatment only if the narration and research support it, and do not add a fabricated duration.
+- Narration alignment: the locked line explaining how the living root structure develops and becomes usable.
+
+### Editing and placement
+- Place the two 8-second clips consecutively where the script explains the core concept. They may be separated only if the narration structure genuinely requires it.
+- Label the timeline internally as **Flow Part 1 (00:08)** and **Flow Part 2 (00:08)**; these are production labels, not mandatory on-screen text.
+- Use the original Flow outputs and retain any required provenance/watermark. Do not crop or obscure a watermark to evade tool conditions.
+- Match cuts or use a simple transition only if needed. Keep narration clear and avoid adding effects that distract from the explanation.
+- The two clips together contribute approximately 16 seconds of the final Reel; they do not dictate the total Reel duration or replace real footage, evidence visuals, laptop-research identity or final topic artwork.
+- Do not force Flow into a topic where real footage, a photograph, a diagram or a map explains better. Record why Flow is useful for that specific topic.
+
+### Google Flow watermark and rights
+The owner has explicitly accepted the visible Google Flow watermark on Flow-generated clips. This is a narrow exception for Google Flow only; it does not approve unrelated forced-watermark tools or paid tools. Continue to require a genuinely free generation/export route and comply with Google's current terms. A Google watermark alone is not a copyright claim, but it does not guarantee that every generated scene is free of third-party rights issues or that a platform can never issue a claim. Avoid protected characters, recognisable copyrighted scenes, third-party artwork and unlicensed music. Use original narration and appropriately licensed audio. Verify current tool terms and platform disclosure requirements during production.
+
