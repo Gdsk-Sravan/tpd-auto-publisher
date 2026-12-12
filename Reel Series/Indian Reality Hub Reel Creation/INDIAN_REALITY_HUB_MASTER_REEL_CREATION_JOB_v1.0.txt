@@ -935,6 +935,13 @@ D. RESTRICTIONS
 - Re-check changing mobile compatibility, free limits, export restrictions, attribution and asset licences during each production run. Never claim a tool is unlimited, watermark-free or commercially reusable without current verification.
 - Browser research and official source/licensing websites may be consulted for fact-checking and rights verification; this does not authorize adding another production app.
 
+F. RESEARCH-PROCESS / BEHIND-THE-SCENES VISUALS
+- When a Reel benefits from showing how the creator researched the subject, consult `06_VISUAL_STORYTELLING_LIBRARY/08_RESEARCH_PROCESS_AND_BEHIND_THE_SCENES.md`.
+- Keep this separate from subject-explainer visuals: a laptop-research scene communicates the act of investigation; it does not explain the subject itself or prove a factual claim.
+- Choose between genuine owner-recorded laptop B-roll, one AI-generated cinematic research still with restrained VN movement, or an optional hybrid. Prefer genuine footage when practical; do not require the owner to appear on camera.
+- AI-generated research scenes are illustrative, not documentary evidence. Never fabricate source pages, browser results, quotations, statistics or documents. If a real screen is shown, use the actual verified source and protect personal/private information.
+- Keep the insert brief and narration-matched; it is optional and must not become a repetitive template forced into every Reel.
+
 E. OPERATIONAL SOURCE OF TRUTH
 The detailed approved list and mobile execution rules are maintained in:
 `06_VISUAL_STORYTELLING_LIBRARY/07_TOOLKIT_PROMPTS_AND_QC.md`
