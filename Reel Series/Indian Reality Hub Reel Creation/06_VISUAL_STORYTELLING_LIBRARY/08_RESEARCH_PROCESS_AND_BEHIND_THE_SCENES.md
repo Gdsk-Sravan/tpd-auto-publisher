@@ -1,75 +1,97 @@
-# RESEARCH PROCESS AND BEHIND-THE-SCENES VISUALS
-Version 1.0 | Reusable visual guide for showing how IRH discovers and verifies a story
+# RECURRING RESEARCH IDENTITY — LAPTOP B-ROLL + FINAL RESEARCH ARTWORK
+Version 1.1 | Owner clarification | Reusable visual signature for every IRH video
 
-## Purpose — show the research, not explain the subject
-Use this technique when the Reel should briefly communicate that Indian Reality Hub investigates a subject before presenting the discovery. The visual is about the creator's research process: a person at a laptop, reading sources, comparing information and making notes.
+## The owner's intended format
+Every Indian Reality Hub video should carry a consistent, recognisable research identity:
+1. **Researcher-at-laptop shot:** a recurring side-angle or over-the-shoulder view of the creator researching on a laptop. This is a recognisable behind-the-scenes visual motif across videos.
+2. **Topic-specific research artwork:** a custom artwork/illustration created for that video's subject, based on the verified research. Reveal this artwork near the end so viewers see a visual representation of what the research uncovered.
 
-This is NOT a diagram of the subject and NOT a sequence explaining the subject's mechanism. For example, on the Meghalaya living-root-bridges Reel, the research visual shows a person investigating living-root-bridge sources on a laptop. The bridge's root-growth mechanism belongs in the story visuals elsewhere.
+These are two separate visual elements with different jobs. The laptop shot communicates that IRH investigates its subjects. The final artwork gives the investigation a memorable visual payoff. Neither should be confused with ordinary factual footage or with a step-by-step mechanism diagram unless the topic genuinely calls for one.
 
-## Preferred creative treatment
-Create a cinematic, believable research-desk visual, preferably a side/rear three-quarter or over-the-shoulder view:
-- A person seated at a laptop, visibly focused on reading.
-- Laptop screen suggests genuine research: browser tabs, article layout, photographs of Meghalaya living root bridges, perhaps a map/photo reference. Avoid tiny fake text or fabricated readable quotations.
-- A notebook and pen may appear as supporting details, not as the main subject.
-- Natural, restrained desk lighting; documentary/behind-the-scenes mood; uncluttered composition.
-- Vertical 9:16 framing for Shorts/Reels, with the researcher and laptop clearly readable on a phone.
-- Keep the person's identity generic unless the owner supplies and explicitly chooses to use their own reference photo.
-- No channel logo, watermark, headline, decorative infographic, root-bridge diagram or extra unrelated props unless specifically requested.
+This is an intended recurring IRH format, not a one-off Meghalaya technique. Keep the visual language consistent across topics while making the artwork specific to each topic.
 
-## Three honest production routes
-Choose one route based on what the owner can actually capture and what best suits the Reel:
+## A. Recurring laptop-research shot — use in every video
+### Preferred camera composition
+- Side-angle or rear three-quarter view showing the creator seated at a laptop; the face does not need to be visible.
+- Over-the-shoulder angle showing the laptop screen and the creator's hand/trackpad.
+- Medium shot first, with optional close-up detail of scrolling or opening a source.
+- Keep a similar framing, lighting mood and composition across videos so it becomes a recognisable channel signature.
+- Capture real footage on the phone where practical. Record a few seconds longer than needed so it can be edited cleanly.
+- For each topic, the laptop must show real topic-specific research pages or photographs when the screen is legible. Do not fabricate browser pages, search results, headlines, source names or statistics.
+- Protect personal accounts, private tabs, notifications, passwords and confidential employer information.
 
-### Route A — owner-recorded research footage (most authentic)
-Use the phone camera to record the owner genuinely researching:
-1. Side/rear three-quarter medium shot: owner reading at laptop.
-2. Over-the-shoulder shot: actual relevant source pages open on screen.
-3. Close-up detail: hand scrolling or opening a source; optional notebook note.
-Record each shot steadily for about 6–10 seconds, even if only 1–3 seconds will be used in the final Reel. Use a stable phone support or fixed surface, clean the lens, avoid screen glare and keep the room/background simple.
-Use the real source pages, not invented pages or fake search results.
+### If the creator does not want to film themselves
+Use one consistent AI-generated cinematic research still or short visual, with a generic researcher at a laptop, and apply restrained movement in VN. Keep the same overall visual style from video to video. Clearly treat it as illustrative B-roll, not authentic footage of the creator or proof that a specific research session happened.
 
-### Route B — AI-generated cinematic research still (when the owner wants an illustration)
-Create ONE image, not a collage or subject-explainer infographic. Prompt:
-“Cinematic, realistic documentary-style behind-the-scenes photograph, side/rear three-quarter view of a generic Indian content researcher seated at a laptop in a modest, tidy home workspace, studying research about Meghalaya's living root bridges. Laptop screen visibly suggests genuine browser research with several tabs and a clean article layout, with a relevant photograph of a living root bridge in Meghalaya on screen; screen text is not required to be legible. Focused natural posture, one hand near trackpad, subtle notebook and pen, soft practical desk lighting, believable everyday environment, editorial documentary photography, realistic proportions, vertical 9:16 composition. The subject is the act of researching on a laptop, not an illustration of how a root bridge grows. No infographic, no collage, no labels, no captions, no logos, no watermark, no fake readable text.”
-For other topics, replace only the subject-specific research reference on the laptop screen. Avoid inventing source names, headlines, statistics or documents. Treat this output as an AI-generated illustrative scene, not documentary proof that the owner was photographed researching. Do not imply it is actual camera footage.
+Reusable prompt for a generic recurring visual:
+“Cinematic realistic documentary-style behind-the-scenes image, side/rear three-quarter view of a researcher seated at a laptop in a modest tidy home workspace, focused on investigating a subject, one hand near the trackpad, browser tabs and a clean article layout visible but no readable fabricated text, subtle notebook and pen, natural practical desk lighting, authentic everyday environment, editorial documentary photography, vertical 9:16 composition, consistent understated visual identity, no logos, no captions, no watermark, no infographic, no collage.”
 
-### Route C — hybrid (often the strongest if practical)
-Use a generated cinematic research still as a brief establishing visual, then cut to a real phone screen recording or owner-recorded over-the-shoulder shot of the actual source page. This combines a polished mood with visible, verifiable research. Do not show private account data, personal notifications or unrelated browser tabs.
+For a real owner likeness, use the owner's own reference photograph only if they explicitly provide and choose to use it. Otherwise keep the researcher generic.
 
-## Turn a still image into a moving clip in VN (Android)
-A still can feel like a short video through restrained keyframe movement:
-1. Save the approved image to the phone gallery.
-2. Open VN and create a 9:16 project; import the image.
-3. Set the image clip to roughly 3–4 seconds.
-4. At the start, set the image framing slightly wider. Add a keyframe.
-5. Move the playhead to the end and add a second keyframe with a gentle push-in toward the laptop screen/researcher (roughly 108–115% scale, keeping the subject in frame).
-6. Preview the movement. Keep it smooth and subtle; no fast zoom, shake or flashy transition.
-7. Add narration and, if needed, a quiet keyboard/room tone only if legally reusable and available at ₹0. Do not let sound effects imply actions that did not happen.
-8. Export using the project's normal approved settings and inspect on a phone screen.
+## B. Topic-specific research artwork — reveal near the end of every video
+Create one original artwork concept for each topic, using the verified findings as its content. It should feel like a considered visual interpretation of the research, not a generic stock image or a random decorative poster.
 
-If the current VN version or phone does not expose the expected keyframe controls, do not introduce another app. Use a simple still with a gentle crop/scale available in VN, or use Route A footage instead.
+### Artwork planning brief
+Before creating it:
+1. Identify the single central discovery or takeaway supported by the research.
+2. Select 2–4 supporting details that are genuinely established by reliable sources.
+3. Decide the best visual metaphor/composition for this specific topic (for example, an editorial illustration, cinematic conceptual artwork, annotated scene, visual comparison or symbolic composition).
+4. Decide what the viewer should notice first and what detail rewards a closer look.
+5. Write a precise image-generation prompt. Include factual visual constraints and explicitly exclude unsupported details.
+6. Generate artwork only after the research supports its content. Do not invent dates, numbers, labels, people, events, architecture, objects or mechanisms.
+7. Check the generated image for visual inaccuracies, distorted objects, misleading depictions and text errors. Avoid generated text where possible; add any essential verified labels separately in Canva/VN.
 
-## Meghalaya example — recommended short sequence
-- Shot/visual 1: side/rear view of researcher at laptop, 2–3 seconds.
-- Shot/visual 2: close over-shoulder crop showing the actual living-root-bridge research page or photograph, 1–2 seconds.
-- Transition into genuine Meghalaya living-root-bridge footage for the actual discovery.
-Use the research insert only where the narration naturally says the research led to an interesting finding. Keep the total research-process insert concise (usually about 3–5 seconds, not a long montage). Do not force it into every Reel; use it when it adds trust, narrative context or a behind-the-scenes identity.
+### How to reveal it in the Reel
+- Place the artwork close to the ending, after the story has delivered the key discovery.
+- Use it as a final visual payoff or memorable synthesis, not as a substitute for explaining the story.
+- Hold long enough for the viewer to understand it; a gentle VN push-in or pan is sufficient.
+- The artwork can be full-screen or a short crop/reveal depending on composition. Avoid making it look like an ordinary slide deck.
+- Tie the final narration to the central discovery and artwork. Do not add new factual claims that were not established earlier.
+- The artwork should be unique to the topic, while the recurring laptop shot remains visually consistent.
 
-## Authenticity and privacy rules
-- Never fabricate a browser result, official source, article, statistic, quotation, date or research note.
-- If the scene is staged after the research or AI-generated, treat it as illustrative behind-the-scenes material; do not claim it is live footage of the exact research session.
-- A real screen recording or over-the-shoulder clip must show a real page that supports the topic; verify the source before filming.
-- Hide personal email, account names, private tabs, notifications, bookmarks, passwords and unrelated personal data.
-- Do not show confidential work information or employer systems.
-- Do not imply that AI-generated imagery is real documentary footage.
-- Do not use a generic laptop shot as evidence for any factual claim. It only communicates the research process.
+## C. Meghalaya living-root-bridges example
+- Recurring laptop shot: side/rear three-quarter view of the creator researching Meghalaya's living root bridges; an over-the-shoulder insert may show a real verified source page or real bridge photograph.
+- End artwork: a bespoke editorial/cinematic artwork representing the verified discovery about the living root bridges and the communities' living engineering tradition. The artwork should be designed only after the exact factual claims and visual details have been verified. Do not include unverified formation-time or longevity numbers.
+- Keep these visually distinct: the laptop shot is the research signature; the final artwork is the topic-specific research payoff. Genuine bridge footage remains the evidence of the actual place.
 
-## Selection rule
-Use the smallest effective combination. If a genuine owner-recorded shot is easy and looks good, prefer it. If the owner wants a designed visual and does not want to film themselves, use one AI-generated research still with honest illustrative treatment and restrained VN motion. A hybrid is optional, not mandatory.
+## D. VN mobile editing workflow
+### Laptop shot
+1. Import the real recorded clip (or approved illustrative still) into VN.
+2. Use a short insert, typically around 2–3 seconds, where the narration naturally establishes investigation or discovery.
+3. If using a still, add a start keyframe and a gentle end keyframe push-in towards the laptop (approximately 108–115% scale, keeping the screen and researcher composed).
+4. If using real footage, trim to the strongest natural movement; avoid unnecessary effects.
 
-## Research basis
-This approach follows established B-roll guidance: plan a shot list; vary wide/medium/close and over-the-shoulder views; capture enough duration to edit; and ensure supplemental footage supports the narrative. See:
-- Adobe, “What is B-roll footage and why is it important?” https://www.adobe.com/in/creativecloud/video/discover/b-roll.html
-- Climate of the Past, “Video abstract toolkit” (B-roll planning and wide/medium/close coverage): https://www.climate-of-the-past.net/about/promote_your_work/video_abstract_toolkit.html
-- University of Toronto Engineering Education Technology Office, “B-roll Footage: Supporting narration with relevant visuals”: https://edtech.engineering.utoronto.ca/b-roll-footage-supporting-narration/
+### Final artwork
+1. Import the topic-specific artwork near the final section of the timeline.
+2. Give it enough screen time to read visually; duration depends on detail and narration, often around 2–4 seconds.
+3. Use a gentle push-in or pan only if it helps reveal the important detail.
+4. Align the artwork with the final discovery/takeaway in the narration.
+5. Check that the artwork is not being mistaken for a real photograph or documentary record. Where needed, identify it as an illustration through a small, unobtrusive label or the surrounding narration.
 
-These are general filming principles; the topic-specific visual choices and authenticity rules above are IRH production decisions.
+If the current VN version does not expose the expected keyframe controls, use a simple crop/scale available in VN or keep the still static. Do not add another application.
+
+## E. Consistency and creative variation
+- The laptop-research visual is the recurring signature: keep its camera angle, framing and overall mood broadly consistent across videos.
+- The final artwork is not a repeated template: change its composition and visual metaphor to suit each topic's central discovery.
+- Do not force the same colour palette, objects, layout or illustration style when it harms the topic. Maintain brand-level polish and recognisability without making unrelated subjects look identical.
+- The artwork is a visual synthesis of research, not an evidence source. Claims must be supported by cited/verified research independently.
+- The research laptop shot and final artwork are planned in the research/visual-concept stage, not left as an afterthought at final editing.
+
+## F. Planning and approval requirements
+For every topic's research/script/visual plan, include:
+1. The recurring laptop-research shot plan (side/rear angle and/or over-the-shoulder).
+2. Topic-specific screen content to show, based on real verified sources.
+3. The final artwork concept and its central supported takeaway.
+4. A copy-ready image-generation prompt, with visual accuracy constraints.
+5. A clear note of which details must not appear because they are unverified.
+6. Suggested placement and VN movement for the final artwork.
+7. The simulated eight-persona panel's feedback on clarity, interest and whether the artwork creates a satisfying final payoff. Record votes and dissent honestly; this is a simulated panel, not actual audience research.
+8. Owner approval remains required at the existing workflow gates. Artwork concepts may be proposed during planning; do not treat them as approved until the owner approves the relevant stage.
+
+## G. Authenticity, rights and zero-cost rules
+- Never fabricate sources, research pages, documents, data, quotations or factual visual details.
+- AI-generated artwork is illustrative, not documentary evidence.
+- Never imply a generated laptop scene is actual footage of the owner.
+- Use only the approved mobile toolkit and absolute ₹0/no-forced-watermark rules in `07_TOOLKIT_PROMPTS_AND_QC.md`.
+- Verify current image-generation access, export and usage terms before relying on a tool. If an image-generation route is not genuinely available at ₹0, do not make it a required dependency; pause and offer an approved no-cost alternative for the owner's decision.
+- Keep the final artwork original to the topic and do not copy a living artist's exact style.
