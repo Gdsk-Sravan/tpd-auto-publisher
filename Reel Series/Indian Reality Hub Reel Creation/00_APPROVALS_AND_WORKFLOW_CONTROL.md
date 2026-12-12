@@ -26,7 +26,8 @@ Version 2.0 | Mandatory entry point for every run
 |---|---|---|---|
 | NEW / TOPIC_SELECTION | Discover and propose exactly one topic | Explicit topic approval | `01_TOPIC_SELECTION.md` |
 | TOPIC_APPROVED | Deep research, script, scene plan and practical production suggestions in one workspace | “Script approved and locked” | `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` |
-| SCRIPT_LOCKED | Create actual 9:16 cover using approved script | “Cover approved and locked” | `03_COVER_AND_BRANDING.md` |
+| SCRIPT_LOCKED | Prepare the complete production instructions and asset handover for owner execution | “Production instructions and assets approved” | `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md` |
+| PRODUCTION_APPROVED | Create actual 9:16 cover using the locked script and approved production plan | “Cover approved and locked” | `03_COVER_AND_BRANDING.md` |
 | COVER_LOCKED | Instagram caption, YouTube title and description | Approval of all three | `04_CAPTIONS_AND_METADATA.md` |
 | METADATA_APPROVED | Final package QC; prepare to log | Exact “Log it” | `05_FINAL_QC_AND_STATE.md` |
 | LOG_PENDING | Append/verify topic-history row; this state is entered immediately after the exact owner command “Log it” | Successful GitHub readback of the exact row (or verified existing identical row) | Update state to LOGGED; run complete |
@@ -34,7 +35,8 @@ Version 2.0 | Mandatory entry point for every run
 
 ## Gate definitions — never confuse them
 - Topic approval authorizes research and script preparation only.
-- “Script approved and locked” authorizes cover creation only.
+- “Script approved and locked” locks the script and authorizes preparation of the production instructions/assets package; it does NOT authorize cover creation.
+- “Production instructions and assets approved” authorizes cover creation. The owner does not need to upload or finish the video before this gate.
 - “Cover approved and locked” authorizes platform metadata only.
 - Approval of Instagram caption, YouTube title and description authorizes final QC and waiting for “Log it”; it does not authorize logging.
 - On exact “Log it”, first record state LOG_PENDING in `state/current_run.md`; then perform and verify the one authorized topic-history update. Only after successful readback set state LOGGED. “Log it” does not confirm publication.
@@ -43,6 +45,7 @@ Version 2.0 | Mandatory entry point for every run
 ## Rejection and revision
 - Topic rejected: remain in TOPIC_SELECTION and repeat the full panel selection process for the next candidate. Do not show an unreviewed runner-up.
 - Script revisions: remain in APPROVED_TOPIC_WORKSPACE and edit the same working artifact.
+- Production-instruction/asset revisions: remain in PRODUCTION_HANDOVER stage; update the same handover and wait for explicit approval.
 - Cover revisions: remain in COVER stage.
 - Metadata revisions: remain in metadata stage.
 - Ambiguous approval: ask one concise clarification; never infer approval.
@@ -62,6 +65,7 @@ Before editing any instruction:
 ## File map
 - `01_TOPIC_SELECTION.md` — topic selection only.
 - `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` — one consolidated post-topic-approval workspace.
+- `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md` — complete production handover and its approval gate; no cover.
 - `03_COVER_AND_BRANDING.md` — cover only.
 - `04_CAPTIONS_AND_METADATA.md` — platform text only.
 - `05_FINAL_QC_AND_STATE.md` — final checks and authorized logging only.
