@@ -935,12 +935,14 @@ D. RESTRICTIONS
 - Re-check changing mobile compatibility, free limits, export restrictions, attribution and asset licences during each production run. Never claim a tool is unlimited, watermark-free or commercially reusable without current verification.
 - Browser research and official source/licensing websites may be consulted for fact-checking and rights verification; this does not authorize adding another production app.
 
-F. RESEARCH-PROCESS / BEHIND-THE-SCENES VISUALS
-- When a Reel benefits from showing how the creator researched the subject, consult `06_VISUAL_STORYTELLING_LIBRARY/08_RESEARCH_PROCESS_AND_BEHIND_THE_SCENES.md`.
-- Keep this separate from subject-explainer visuals: a laptop-research scene communicates the act of investigation; it does not explain the subject itself or prove a factual claim.
-- Choose between genuine owner-recorded laptop B-roll, one AI-generated cinematic research still with restrained VN movement, or an optional hybrid. Prefer genuine footage when practical; do not require the owner to appear on camera.
-- AI-generated research scenes are illustrative, not documentary evidence. Never fabricate source pages, browser results, quotations, statistics or documents. If a real screen is shown, use the actual verified source and protect personal/private information.
-- Keep the insert brief and narration-matched; it is optional and must not become a repetitive template forced into every Reel.
+F. RECURRING RESEARCH IDENTITY — LAPTOP SHOT + FINAL TOPIC ARTWORK
+- For EVERY IRH video, plan the recurring side/rear or over-the-shoulder laptop-research shot AND one unique topic-specific research artwork to reveal near the end. Consult `06_VISUAL_STORYTELLING_LIBRARY/08_RESEARCH_PROCESS_AND_BEHIND_THE_SCENES.md`.
+- The laptop shot is the consistent channel signature across videos; broadly preserve its framing and mood. It communicates investigation, not proof of any factual claim.
+- The final artwork is a bespoke visual synthesis of the video's verified central discovery. It must change with the topic and provide a memorable end payoff; it is not generic stock or a repeatable empty template.
+- Include both elements in the research/script/visual plan, with real source pages to show on screen, an artwork concept and copy-ready prompt, supported details, prohibited unverified details, and VN placement/movement.
+- Prefer genuine owner-recorded laptop footage when practical. A generic AI-generated researcher scene may be used only as clearly illustrative B-roll, never represented as actual footage of the owner. Protect private information on real screens.
+- Never fabricate sources, browser results, quotations, statistics or artwork details. AI artwork is not documentary evidence; factual claims must be independently supported by research.
+- Use only the approved mobile toolkit and absolute ₹0/no-forced-watermark requirements. If the required image-generation workflow is not genuinely available at ₹0, do not silently substitute a paid tool; present a compliant fallback and seek owner direction.
 
 E. OPERATIONAL SOURCE OF TRUTH
 The detailed approved list and mobile execution rules are maintained in:
