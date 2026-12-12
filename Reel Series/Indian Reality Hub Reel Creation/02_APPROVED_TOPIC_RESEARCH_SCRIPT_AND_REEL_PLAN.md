@@ -172,7 +172,7 @@ Use this flexible narration rhythm when suitable:
 - The closing line should arise from the subject or central discovery and feel memorable, not generic.
 - A witty/playful line may be used only when it genuinely suits the topic and the requested tone. Do not force a joke.
 - When the owner explicitly requests a fully serious script or serious ending, keep the ending serious too; follow it with the short topic-specific Like + Subscribe CTA.
-- The CTA must be concise, natural and connected to the topic where possible. Do not add a long outro or a list of Like, Share, Follow and Subscribe requests.
+- The Like + Subscribe CTA itself must be short, natural and specifically tailored to the current topic or its central discovery; a generic “Like and Subscribe” line alone is not sufficient. Do not add a long outro or a list of Like, Share, Follow and Subscribe requests.
 - Before recommending ending/CTA wording, obtain all eight simulated personas' independent feedback, votes and reasons; preserve dissent and tally accurately.
 - Do not copy a previous Reel's punchline or CTA verbatim. Tailor the closing line and CTA to the current subject.
 
