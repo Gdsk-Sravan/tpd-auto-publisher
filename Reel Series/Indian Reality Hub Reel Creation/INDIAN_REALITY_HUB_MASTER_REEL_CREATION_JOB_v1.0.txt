@@ -726,6 +726,8 @@ STORY AND ENTERTAINMENT
 - Is the ending memorable and not forced?
 
 VISUALS AND PRODUCTION
+- Select visuals by the viewer's learning need; consult the permanent `06_VISUAL_STORYTELLING_LIBRARY/` playbook. Do not force maps or generic stock footage when another technique better explains the narration.
+- Distinguish genuine footage, archival material, generic stock, diagrams, staged reconstructions and AI-generated illustrations. Never present illustrative material as documentary evidence.
 - Does every scene match the exact narration?
 - Are instructions specific rather than vague?
 - Are asset links verified, or are exact search terms provided?
