@@ -104,8 +104,9 @@ Before delivery, verify:
 ## Approval gate and handoff
 End by asking for the exact approval phrase: **“Script approved and locked.”**
 - If changes are requested, revise this same workspace only. Keep all already-approved facts and sections unless the owner asks to change them.
-- Do not create a cover, captions, metadata or log before script lock.
-- Once the script is explicitly locked, update `state/current_run.md` to SCRIPT_LOCKED, return to `00_APPROVALS_AND_WORKFLOW_CONTROL.md`, and open only `03_COVER_AND_BRANDING.md`.
+- Do not create a cover, captions, metadata or log at this checkpoint.
+- Once the script is explicitly locked, update `state/current_run.md` to SCRIPT_LOCKED, return to `00_APPROVALS_AND_WORKFLOW_CONTROL.md`, and open only `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md`.
+- The next stage converts the scene plan and resource research into a complete, executable production handover. Cover creation is not authorized by script lock.
 
 
 ---
