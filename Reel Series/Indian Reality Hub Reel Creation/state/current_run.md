@@ -1,5 +1,5 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-State: SCRIPT_LOCKED
+State: COVER_LOCKED
 Last updated: 2026-12-12
 
 ## Current approved topic
@@ -12,8 +12,8 @@ Last updated: 2026-12-12
 ## Verified approvals
 - Topic: explicitly approved by owner on 2026-12-12.
 - Script: owner message “Script upload and locked” on 2026-12-12, interpreted in context as approval and lock of the complete Kolkata underwater Metro script. The approved script includes the topic-specific CTA: “Metroలో station మిస్ అయితే తర్వాత దిగొచ్చు… కానీ మా Subscribe station మిస్ అవ్వకండి! Like చేసి Subscribe చేయండి!”
-- Cover: not started; now authorised as the next checkpoint.
-- Platform metadata: not started.
+- Cover: owner explicitly approved and locked with the exact phrase “Cover approved and locked” on 2026-12-12. Approval applies to the cover presented in this conversation; no separate cover asset path has been recorded in this state file.
+- Platform metadata: now authorised as the next checkpoint; not yet prepared or approved.
 - Logging: not authorized.
 
 ## Locked script and research record
