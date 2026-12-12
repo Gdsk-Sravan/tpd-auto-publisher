@@ -456,3 +456,19 @@ The owner clarified and approved a specific ending style after reviewing the Meg
 - Have all eight permanent simulated personas independently review multiple topic-specific ending options, show their individual opinions/votes/reasons and tally accurately, then refine the chosen line before presenting the script. Do not invent unanimity or claim real external agents were contacted.
 - Humour must respect people, cultures and serious subject matter. If the topic is sensitive or the owner explicitly asks for a serious tone, use a respectful topic-linked ending and a short topic-specific Like + Subscribe CTA instead.
 - This preference is a recurring default for every daily/future script unless the owner changes it for a particular Reel.
+
+
+## 13 December 2026 — Separate production-instructions/assets approval before cover
+
+The owner clarified the intended workflow after script lock. This is a new mandatory approval gate and supersedes any conflicting instruction that script lock immediately authorizes cover creation.
+
+1. After the owner says **“Script approved and locked”**, do not create the cover. Prepare a complete, practical production-instructions-and-assets handover for the owner to execute.
+2. The handover must include, as applicable: scene-by-scene timings; exact approved narration mapped to each scene; verified photo/video asset pages and direct download links where available; licence/reuse and attribution details; Google Earth Studio project/export instructions; VN photo animation and editing steps; research-screen-recording suggestions and source pages; Google Flow prompts, model/settings, current credit cost/free-limit caveats; fallback visuals; final assembly order; and a production checklist.
+3. Keep this package tied to the locked script. Do not silently rewrite the script in this stage. Clearly distinguish genuine subject footage, illustrative stock, maps, diagrams and AI-generated illustrative material.
+4. Keep the owner's absolute ₹0/no-watermark requirement. Do not treat daily credits, paid credits or subscription-only features as free unlimited resources. If a suggested tool is credit-limited or may incur cost, disclose it and provide a genuinely ₹0 fallback; do not make paid/credit-based generation a required dependency.
+5. Present the complete handover and wait for the exact approval: **“Production instructions and assets approved.”** Revisions remain in this stage and the same handover is updated.
+6. Only after that approval may the job advance to cover creation. The owner does NOT need to finish or upload the video before cover creation. Video upload/review may be offered later as optional feedback, never as a mandatory approval gate.
+7. After production approval, update `state/current_run.md` to `PRODUCTION_APPROVED`, return to the controller and open `03_COVER_AND_BRANDING.md`.
+8. Preserve the existing later gates: “Cover approved and locked”, approval of Instagram caption + YouTube title + description, then the separate “Log it” command. Never publish or schedule automatically.
+
+This clarification adds one approval checkpoint; it does not remove the eight-persona panel, research, script, scene-plan, factual-integrity, licensing, brand or final-QC requirements. The owner remains the final authority.
