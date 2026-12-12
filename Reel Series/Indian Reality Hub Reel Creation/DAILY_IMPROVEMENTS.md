@@ -386,3 +386,59 @@ This entry records the owner's script-level feedback from the Konark Reel. Apply
 7. End with a short Like + Subscribe CTA.
 
 This is a flexible storytelling guide, not a rigid template. Keep the script factually grounded, conversational, clear to a viewer with no prior knowledge (approximately 10th-class comprehension), and consistent with the approved research and production rules. For every future creative/script decision, continue to follow the eight-persona simulated-panel and owner-approval requirements; panel opinions are simulated, not real audience research.
+
+
+## 12 December 2026 — Kolkata Underwater Metro: hook, panel-review timing, topic-linked CTA and downloadable footage
+
+This entry records the owner's explicit request to carry today's corrections into every future Indian Reality Hub run. Apply these instructions together with the existing five-checkpoint workflow, eight-persona panel and 100th rule. These are reusable process and quality rules; the Kolkata-specific wording is not a reusable template.
+
+### 1. Panel review must happen BEFORE recommendations are presented
+- For every creative or production decision, consult all eight permanent simulated audience personas before presenting a recommendation to the owner. This includes the opening hook, hook visual, on-screen caption, script wording, ending/CTA, footage choice, edit treatment, cover and metadata.
+- Do not first present a recommendation and only afterwards create a panel vote to justify it. The sequence is: develop viable options internally → obtain each persona's independent opinion, vote and reason → accurately tally and preserve dissent → resolve ties using the established revote rule → make corrections based on the review → present the reviewed recommendation/deliverable to the owner.
+- When the owner specifically asks for agent review of a script, review the complete draft with all eight personas before presenting the final revised script. Include their useful criticisms, make appropriate corrections, and then show the final draft. Do not expose an unreviewed draft as if it were the panel-reviewed final.
+- Show the eight individual perspectives, votes and concise reasons when reporting a panel decision. State the tally accurately. Do not invent unanimity or conceal dissent. If a tie remains after the required revote, ask the owner rather than selecting unilaterally.
+- The personas are simulated audience perspectives, not real agents, external AI agents, people, surveys or analytics. Never imply that actual independent agents were contacted. The owner has final authority, and panel preferences cannot override factual, legal, licensing, safety or zero-cost requirements.
+
+### 2. Opening hook — short, immediate and visually arresting
+- The first spoken hook should be one short, topic-specific line. Avoid a long setup, slow introduction, generic filler or multiple sentences before the central curiosity.
+- The hook must be understandable on first hearing to someone with no prior knowledge. Use natural spoken Telugu mixed with familiar everyday English.
+- For serious knowledge topics, keep the subject itself serious and factual. Do not force humour into the hook or make fun of the subject, people, engineering or discovery.
+- Avoid repeating the same fact or wording in the hook, introduction, explanation and ending. Each next line must add new information or move the story forward.
+- Before recommending the hook wording, have all eight simulated personas independently review the options and explain their preferences. Make any appropriate refinements before showing the recommendation.
+
+### 3. Hook visual and on-screen top caption
+- The first visual must stop scrolling through a clear, surprising, topic-relevant image or movement. Prefer a strong real-world visual over a generic city shot or an unrelated cinematic effect.
+- Review hook-visual options with all eight simulated personas before recommending one. Explain why the chosen visual makes a viewer curious and how it connects truthfully to the subject.
+- When the owner asks for a short caption at the top of the video, provide concise wording—normally two or three words—readable on a phone screen and directly connected to the central discovery. Review wording options with the eight personas before recommending the final choice.
+- Keep the on-screen hook caption distinct from the spoken hook; it can reinforce the curiosity without simply duplicating a long sentence.
+- Never use a visual or caption that implies generic stock footage is genuine footage of the specific location or event.
+
+### 4. Ending — playful, memorable and directly connected to the topic
+- The final punchline must arise from the actual subject, its central discovery or a familiar situation associated with it. A generic joke or generic Subscribe sentence is not enough.
+- Keep the factual explanation serious. Put the humour only in the ending/CTA when it suits the topic.
+- The witty line should flow naturally into a brief Like + Subscribe request. Avoid long outros, multiple calls to action or repeating the same punchline across unrelated Reels.
+- All eight personas must review ending/CTA alternatives before the recommendation is presented. Show individual preferences, reasons and an accurate vote count. If there is a tie, follow the revote/owner decision rule.
+- For the Kolkata underwater Metro Reel, the owner approved this topic-specific ending: “Metroలో station మిస్ అయితే తర్వాత దిగొచ్చు… కానీ మా Subscribe station మిస్ అవ్వకండి! Like చేసి Subscribe చేయండి!” This is locked for that Reel only; do not reuse it as a template for other topics.
+
+### 5. Real, directly downloadable stock footage — no YouTube-only recommendations
+- When the owner asks for footage to download and use in editing, prioritise stock libraries with direct download workflows, such as Pexels, Pixabay, Mixkit, Coverr and comparable reputable sources.
+- Do not rely on YouTube links or tell the owner to download from YouTube when the owner has said YouTube downloading is not usable for their workflow. YouTube may be offered only as a viewing/reference source if explicitly useful, clearly separated from downloadable assets.
+- Prefer HD/Full HD or 4K files, and vertical 9:16 footage when it is available and visually suitable. State the available resolution, orientation, format and duration only when verified on the actual asset page.
+- Link to the individual asset page or direct download page, not merely a broad search-results page, whenever a suitable asset can be verified. Do not invent or guess asset URLs.
+- Verify the current licence and reuse conditions for each recommended clip. A free download does not automatically mean unrestricted commercial or social-media reuse. Note attribution requirements, restrictions and any uncertainty.
+- Distinguish clearly between (a) actual footage of the named place/event, (b) generic illustrative stock footage, and (c) diagrams/animations/AI-generated visuals. Never label generic footage as authentic footage of the subject.
+- If exact real footage is not available in the permitted stock libraries, say so plainly. Offer a truthful combination of available location footage, illustrative stock and clearly labelled diagrams rather than pretending a match exists.
+- Before recommending footage or a particular asset, have all eight simulated personas review its usefulness for the hook or scene. Mandatory licensing, factual and zero-cost checks remain non-negotiable and cannot be voted away.
+
+### 6. Pre-delivery review sequence — mandatory
+Before presenting a final script or creative recommendation:
+1. Read the latest controller, current-run state, critical rules, improvements file and active stage instructions.
+2. Confirm the current approval checkpoint and do not cross into a later stage.
+3. Have all eight simulated personas independently review the relevant options/draft before the recommendation or final deliverable is shown.
+4. Record each persona's opinion, vote and reason; tally accurately and preserve dissent.
+5. Revise the draft in response to valid panel feedback and factual/editorial checks.
+6. Verify claims, sources, direct links, asset identity, licence, resolution and zero-cost conditions as applicable.
+7. Present the reviewed final recommendation/deliverable and clearly identify the next approval gate.
+8. Do not describe simulated personas as actual external agents or claim that real-world testing occurred.
+
+These rules supplement the existing owner-approved improvements. Preserve all prior entries and do not silently rewrite or remove historical decisions.
