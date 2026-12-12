@@ -106,3 +106,124 @@ End by asking for the exact approval phrase: **“Script approved and locked.”
 - If changes are requested, revise this same workspace only. Keep all already-approved facts and sections unless the owner asks to change them.
 - Do not create a cover, captions, metadata or log before script lock.
 - Once the script is explicitly locked, update `state/current_run.md` to SCRIPT_LOCKED, return to `00_APPROVALS_AND_WORKFLOW_CONTROL.md`, and open only `03_COVER_AND_BRANDING.md`.
+
+
+---
+
+## Owner-approved script creation improvements — mandatory execution rules
+
+This section consolidates the latest owner-approved script feedback recorded in `DAILY_IMPROVEMENTS.md`. It clarifies how the existing research, creative, script and scene-plan requirements must be executed. It does not remove or weaken any existing factual, safety, licensing, zero-cost, approval or production rule. Where an older generic instruction conflicts with this section, follow this newer owner-approved clarification.
+
+### 1. Research completely before drafting
+- Complete the deep research and claim-to-source record before writing any script lines.
+- Identify the central discovery, the strongest supporting facts, the necessary context and the limits of what the evidence establishes.
+- Verify every material date, number, age, duration, comparison, technical explanation and named entity against credible sources.
+- Prefer primary evidence and corroborate important claims with reputable independent or specialist sources.
+- Do not invent details, overstate certainty, convert estimates into exact facts or use a dramatic claim that the evidence does not support.
+- Omit unsupported claims or qualify them plainly. Keep source links attached to the claims they support.
+
+### 2. Develop and review the hook before presenting it
+- Develop more than one viable hook internally when useful; do not mechanically reuse a previous Reel's opening.
+- Before recommending the hook, have all eight permanent simulated audience personas independently assess the options, giving each persona's preference/vote and concise reason.
+- Tally accurately, preserve dissent and apply the established tie/revote rule. If a tie remains unresolved, ask the owner.
+- Revise the selected hook using valid panel feedback and factual checks before presenting it.
+- The spoken hook must be one short, topic-specific line that is immediately understandable on first hearing and creates a genuine reason to continue.
+- Put the central surprise, contrast or curiosity up front. Avoid greetings, channel introductions, slow background setup, generic “wait/stop” filler and misleading clickbait.
+- Use natural spoken Telugu with familiar everyday English. For serious knowledge topics, do not force humour into the hook.
+- Keep the hook distinct from the first explanatory line; the next line must add information rather than repeat the hook.
+
+### 3. Explain the actual discovery or mechanism clearly
+- Identify the place/subject quickly after the hook and establish the central question.
+- Explain the central discovery or how the mechanism works in simple, logical, visual steps before adding secondary background.
+- Prefer concrete details that help a first-time viewer picture what happens, how it happens and what makes it unusual.
+- Include several specific, verified and interesting details throughout the script. Do not stop after one basic fact, and do not save all useful information for the ending.
+- Add supporting facts only when they strengthen understanding, curiosity or significance.
+- Explain why the discovery matters without exaggerating its importance.
+- Each sentence must add a new fact, clarify a mechanism, build justified curiosity or move the story forward. Remove repetition, filler and empty dramatic language.
+- Do not force a rigid story template or a fixed duration if it makes the explanation less clear.
+
+### 4. Telugu-English language and first-listen comprehension
+- Write the complete voiceover in natural, conversational Telugu mixed with simple, familiar everyday English words.
+- Use familiar English terms where they sound clearer and more natural; do not translate every English word into formal Telugu merely for the sake of translation.
+- Do not use Hindi/Hinglish, difficult literary Telugu, complicated English, awkward literal translations or unnecessarily formal phrasing.
+- Keep sentences short, speakable and easy to understand on first hearing.
+- Assume the viewer knows nothing about the topic. Target clear 10th-class comprehension.
+- Explain any necessary unfamiliar scientific, technical, historical or institutional term immediately in ordinary language before relying on it again.
+- Explain unfamiliar names, abbreviations and units only to the extent needed to understand the story.
+- The script should sound like a person naturally explaining something interesting to a friend, not like a textbook, news bulletin or translated article.
+
+### 5. Script flow, retention and information density
+Use this flexible narration rhythm when suitable:
+1. A short, immediate, topic-specific curiosity hook.
+2. Quickly identify the subject and central question.
+3. Explain the main discovery/mechanism in clear steps.
+4. Deliver multiple specific, verified supporting details at useful intervals.
+5. Explain the significance and any important limitation.
+6. End with a concise topic-specific closing line and CTA.
+
+- Do not repeat the same fact in the hook, introduction, explanation and ending.
+- Do not spend too much of the Reel on generic background before delivering the discovery.
+- Do not use forced suspense, unsupported drama, empty rhetorical questions or filler.
+- Do not artificially pad the script to reach a target duration or cut essential information to fit one.
+- Estimate the voiceover duration from the actual final spoken words and a realistic speaking pace. Approximately 30–45 seconds is a starting preference only when the topic allows.
+
+### 6. Ending and Like + Subscribe CTA — owner clarification
+- The general preferred ending is a short, topic-specific closing line followed immediately by a brief, natural Like + Subscribe CTA.
+- The closing line should arise from the subject or central discovery and feel memorable, not generic.
+- A witty/playful line may be used only when it genuinely suits the topic and the requested tone. Do not force a joke.
+- When the owner explicitly requests a fully serious script or serious ending, keep the ending serious too; follow it with the short topic-specific Like + Subscribe CTA.
+- The CTA must be concise, natural and connected to the topic where possible. Do not add a long outro or a list of Like, Share, Follow and Subscribe requests.
+- Before recommending ending/CTA wording, obtain all eight simulated personas' independent feedback, votes and reasons; preserve dissent and tally accurately.
+- Do not copy a previous Reel's punchline or CTA verbatim. Tailor the closing line and CTA to the current subject.
+
+### 7. Mandatory full-script panel review BEFORE owner delivery
+The owner must not receive an unreviewed draft presented as the finished script. Follow this sequence:
+1. Complete the research and prepare a full internal draft.
+2. Have all eight permanent simulated personas independently review the complete draft, not just the topic or hook.
+3. Collect each persona's opinion, vote and concise reason. Their review should consider hook strength, first-listen clarity, natural Telugu-English, explanation of the central mechanism, useful information density, pacing/retention, factual comprehension, ending and CTA.
+4. Record the individual perspectives and accurately tally support, concerns and dissent. Do not manufacture unanimity.
+5. Identify concrete weaknesses and revise the script where the feedback is valid and consistent with evidence and owner instructions.
+6. Recheck every factual line against the claim-to-source record after revisions. Recheck natural spoken language and remove repetition/filler.
+7. Only then present the revised script as the panel-reviewed draft, together with a concise and truthful panel review summary.
+- The personas are simulated audience perspectives, not real external agents, recruited people, surveys, analytics or actual audience testing. Never imply otherwise.
+- The owner remains the final decision-maker. Panel preferences cannot override factual accuracy, safety, law, licensing, platform rules, the ₹0 requirement or an explicit owner instruction.
+
+### 8. Scene plan must follow the final voiceover exactly
+- Finalise the spoken script before preparing scene timings and matching visuals.
+- For each scene, quote the exact voiceover line(s) it supports and give a realistic duration.
+- Specify the precise shot or visual needed and explain why it supports that line. Avoid vague directions such as “show bridge footage” without identifying the shot.
+- Prefer genuine footage of the actual place, object, people or process when available and legally reusable.
+- Distinguish clearly between genuine subject footage, genuine photographs, generic illustrative stock, maps/diagrams, animation and AI-generated illustration.
+- Never imply generic stock or AI-generated imagery is authentic footage of the named place, event, people or historical process.
+- Provide an individual verified asset page/direct download link when available. If no exact asset can be verified, give an accurate search phrase and the relevant reputable source; do not invent URLs.
+- Verify each asset's licence, reuse conditions, attribution requirements, resolution, orientation and download availability before recommending it. Publicly viewable does not mean reusable.
+- Prefer directly downloadable stock libraries and usable free assets. Do not rely on YouTube-only download recommendations for the owner's editing workflow; YouTube may be labelled separately as a viewing/reference source only.
+- Include a realistic fallback for every critical visual gap, such as a clearly labelled diagram, map, genuine still with restrained movement or owner-recorded footage.
+- Review meaningful hook-visual, scene-treatment and asset-choice alternatives with all eight simulated personas before recommending them. Mandatory factual, legal, licensing and zero-cost checks remain non-negotiable.
+
+### 9. Production, voice and duration constraints
+- Keep the production path genuinely ₹0: no paid subscriptions, trials, hidden paid steps, required credit-card signup, paid credits or forced-watermark exports.
+- Verify current free-plan limits and asset reuse rights rather than assuming that a tool or download is free.
+- Use the owner's own recorded Telugu voice by default; do not make AI voice the default.
+- Keep music low-volume and legally reusable, and include it only when it helps. Do not require elaborate sound design or frequent effects.
+- Do not require manual sentence-by-sentence subtitles or paid subtitle services. Use minimal on-screen English headlines/key facts; recommend automatic Telugu captions only when a genuinely free and practical option is verified.
+- Keep editing manageable, normally within the existing practical 30–60 minute assembly target where the topic permits, without compromising accuracy or visual quality.
+
+### 10. Mandatory pre-delivery script checklist
+Before presenting the script and Reel plan, confirm:
+- [ ] Deep research and claim-to-source verification were completed before drafting.
+- [ ] Hook options were reviewed by all eight simulated personas before a hook was recommended.
+- [ ] The complete draft was reviewed by all eight simulated personas before owner delivery.
+- [ ] Individual feedback, votes, reasons and dissent are represented honestly; the tally is accurate.
+- [ ] The script explains the central discovery/mechanism in clear, logical, visual steps.
+- [ ] Several specific, verified details are distributed throughout the narration.
+- [ ] Every sentence adds value; repetition, filler and unsupported drama are removed.
+- [ ] Telugu-English is natural, simple, first-listen clear and easy to speak aloud.
+- [ ] Necessary technical terms are explained immediately.
+- [ ] The ending follows the owner's requested tone and includes a short, topic-specific Like + Subscribe CTA.
+- [ ] Duration is estimated from the actual final voiceover, not imposed by padding or cutting.
+- [ ] Scene plan matches the final voiceover line by line.
+- [ ] Footage identity, links, licences, resolution, orientation, download access and ₹0 status are verified or honestly marked unavailable.
+- [ ] Genuine footage, illustrative stock, diagrams and AI visuals are clearly distinguished.
+- [ ] No cover, cover headline, platform metadata or topic-history logging is produced before its separate approval checkpoint.
+
