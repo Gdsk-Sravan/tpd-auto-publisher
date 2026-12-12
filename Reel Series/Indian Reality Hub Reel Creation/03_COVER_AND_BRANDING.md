@@ -3,7 +3,7 @@ Version 2.0 | Stage 3
 
 ## Entry conditions
 1. Read `00_APPROVALS_AND_WORKFLOW_CONTROL.md` first.
-2. Confirm `state/current_run.md` says SCRIPT_LOCKED and the approved script is available.
+2. Confirm `state/current_run.md` says PRODUCTION_APPROVED, the script is SCRIPT_LOCKED, and the production instructions/assets package has explicit owner approval recorded. Script lock alone is not sufficient.
 3. Apply the complete cover/branding rules in Section 13 of the canonical master, all relevant CRITICAL_RULES.md requirements and latest applicable owner feedback in DAILY_IMPROVEMENTS.md.
 4. Do not rewrite or alter the locked script during cover creation.
 
