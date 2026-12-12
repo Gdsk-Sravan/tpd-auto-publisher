@@ -8,6 +8,13 @@ Version 1.0 | Post-script-lock production handover and approval gate
 4. Read `06_VISUAL_STORYTELLING_LIBRARY/00_VISUAL_SELECTION_RULES.md` and the relevant technique guides before selecting visual approaches. Do not default to maps or generic stock footage when another method explains better.
 5. Do not rewrite the locked script. This stage translates it into executable production instructions and a verified asset package.
 
+## Mobile-first tool restriction — mandatory
+- The owner primarily works on an Android phone. Use only the owner-approved toolkit in `06_VISUAL_STORYTELLING_LIBRARY/07_TOOLKIT_PROMPTS_AND_QC.md`: VN, Google Flow, Google Earth Studio, Canva, Pexels and Pixabay; Mixkit is optional as a supplementary stock source.
+- Phone-native recorder, Files/Downloads, gallery and browser capabilities are allowed without installing another app.
+- Do not recommend or require desktop software or any additional app/platform (including Blender, QGIS, OBS Studio, Kdenlive, Shotcut, ComfyUI or YouTube Create) unless the owner explicitly approves a toolkit change.
+- Give Android/mobile-browser instructions first. For Google Flow and Google Earth Studio, verify the exact mobile workflow, free access, export, watermark and attribution requirements before including them. Both are optional; always provide an approved-toolkit fallback.
+- Use the smallest subset of approved tools needed for the specific Reel. The list is not a requirement to use every tool.
+
 ## Required handover — complete, practical and topic-specific
 Use the visual library as a reusable decision resource, not as a checklist. For each scene, choose only the techniques that improve explanation, evidence, curiosity or memory. Record why the selected visual is better than realistic alternatives.
 Prepare one consolidated production handover for the owner. Include every item relevant to this Reel:
@@ -17,7 +24,7 @@ Prepare one consolidated production handover for the owner. Include every item r
 3. **Photographs and VN animation:** verified individual photo source pages, reuse/licence notes, download details, VN import/duration/keyframe/zoom/title instructions and a fallback.
 4. **Real-world footage:** verified individual asset pages or direct download pages from suitable libraries; distinguish actual footage of the named place from generic illustrative stock. Verify resolution, orientation, duration, format, licence and attribution where available.
 5. **Research/evidence visuals:** exact official/reliable pages and documents to screen-record, which claim each visual supports, suggested crop/scroll/highlight, and owner-recorded footage suggestions.
-6. **AI-generated visuals, only where genuinely useful:** complete copy-ready prompt, tool/model, aspect ratio, duration, output count, resolution and current displayed credit/free-plan cost. Clearly label reconstructions as illustrative. Do not make paid credits or a credit-based service a required dependency.
+6. **AI-generated visuals, only where genuinely useful:** complete copy-ready prompt, tool/model, aspect ratio, duration, output count, resolution and current displayed credit/free-plan cost. Google Flow is optional and may be used only after its mobile workflow and genuinely ₹0 export are verified; provide a VN/stock/Canva fallback. Clearly label reconstructions as illustrative. Do not make paid credits or a credit-based service a required dependency.
 7. **VN assembly instructions:** ordered timeline, approximate timings, narration alignment, transitions, titles, audio, attribution, export format and safe-area guidance.
 8. **Asset register:** each asset's exact URL, type, scene, rights/licence/attribution status, download status and fallback. Never invent a URL or claim reuse permission without verification.
 9. **Zero-cost compliance:** absolute ₹0 budget; verify current free limits and watermark/export conditions. Daily credits are not unlimited and may not be treated as guaranteed availability. Provide a genuinely free fallback for any limited or uncertain tool.
