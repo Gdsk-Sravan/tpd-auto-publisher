@@ -1,5 +1,5 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-State: METADATA_APPROVED
+State: LOG_PENDING
 Last updated: 2026-12-12
 
 ## Current approved topic
@@ -14,7 +14,7 @@ Last updated: 2026-12-12
 - Script: owner message “Script upload and locked” on 2026-12-12, interpreted in context as approval and lock of the complete Kolkata underwater Metro script. The approved script includes the topic-specific CTA: “Metroలో station మిస్ అయితే తర్వాత దిగొచ్చు… కానీ మా Subscribe station మిస్ అవ్వకండి! Like చేసి Subscribe చేయండి!”
 - Cover: owner explicitly approved and locked with the exact phrase “Cover approved and locked” on 2026-12-12. Approval applies to the cover presented in this conversation; no separate cover asset path has been recorded in this state file.
 - Platform metadata: owner explicitly confirmed all three items (Instagram caption, YouTube Shorts title and YouTube description) are approved on 2026-12-12.
-- Logging: not authorized.
+- Logging: owner explicitly authorized with “Log it” after confirming all three metadata items approved, on 2026-12-12; logging in progress.
 
 ## Locked script and research record
 - Complete script was presented in the conversation on 2026-12-12 in WritingBlock ID 62841 and approved/locked by the owner's subsequent instruction.
@@ -22,7 +22,7 @@ Last updated: 2026-12-12
 - Script and scene plan remain the approved basis for the cover. Do not silently rewrite the locked script. If a material factual, legal or safety issue is discovered, stop and ask the owner before changing it.
 
 ## Current action
-METADATA_APPROVED: owner has approved the Instagram caption, YouTube Shorts title and YouTube description together. The package is treated as a standalone Reel; no owner-approved series assignment or part number is recorded for Kolkata Metro. Return to the controller, then perform final QC using `05_FINAL_QC_AND_STATE.md`. Await the exact “Log it” command before writing topic history.
+LOG_PENDING: owner explicitly said “Log it” after confirming all three metadata items were approved. Final QC confirms topic, locked script, locked cover and approved platform metadata are aligned. Treat Kolkata Metro as a standalone Reel; no owner-approved series assignment or part number is recorded. Append exactly one packaged row to `state/topic_history.csv`, fetch it again and verify the exact row. Then update this state to LOGGED. Publication is not confirmed.
 ## Prior completed runs
 - Konark Sun Temple — stone wheels and their connection to telling time; LOGGED on 2026-12-12, packaged. Publication not confirmed.
 - Lonar Lake — Indian meteorite-impact crater lake; LOGGED on 2026-12-11, packaged. Publication not confirmed.
