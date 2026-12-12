@@ -656,21 +656,23 @@ YOUTUBE DESCRIPTION
 Provide all three platform deliverables for every approved Reel package.
 
 ============================================================
-16. MODULAR FIVE-CHECKPOINT EXECUTION WORKFLOW — OWNER APPROVED
+16. MODULAR APPROVAL-GATED EXECUTION WORKFLOW — OWNER APPROVED
 
 MANDATORY ROUTING
 Always read `00_APPROVALS_AND_WORKFLOW_CONTROL.md` first, then `state/current_run.md`. Open only the file assigned to the verified current state. Before every transition, return to the controller, verify the exact owner approval, update state and then open the next file.
 
 ACTIVE STAGE FILES
 1. `01_TOPIC_SELECTION.md` — topic discovery only; panel finalizes exactly one topic; present it for owner approval. Rejection repeats the panel process.
-2. `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` — after topic approval, complete deep research, evidence, caveats, script, scene plan, footage/assets, tools and practical production suggestions together in this one workspace. Wait for “Script approved and locked”.
-3. `03_COVER_AND_BRANDING.md` — after script lock, create the actual cover. Wait for “Cover approved and locked”.
-4. `04_CAPTIONS_AND_METADATA.md` — after cover lock, deliver Instagram caption, YouTube title and description. Wait for approval of all three.
-5. `05_FINAL_QC_AND_STATE.md` — after metadata approval, complete final QC and wait for explicit “Log it”; only then update and verify topic history.
+2. `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` — after topic approval, complete deep research, evidence, caveats, script and voiceover-matched scene plan. Wait for “Script approved and locked”.
+3. `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md` — after script lock, convert the approved scene plan into a complete, practical production handover: scene timings, verified asset links/licences, tool-specific instructions, prompts/settings, editing sequence, alternatives and checklist. Wait for “Production instructions and assets approved”. The owner does not need to upload or finish the video before this approval.
+4. `03_COVER_AND_BRANDING.md` — only after production instructions/assets approval, create the actual cover. Wait for “Cover approved and locked”.
+5. `04_CAPTIONS_AND_METADATA.md` — after cover lock, deliver Instagram caption, YouTube title and description. Wait for approval of all three.
+6. `05_FINAL_QC_AND_STATE.md` — after metadata approval, complete final QC and wait for explicit “Log it”; only then update and verify topic history.
 
 GATES
 - Topic approval authorizes research/script preparation only.
-- “Script approved and locked” authorizes cover creation only.
+- “Script approved and locked” authorizes the production handover stage, not cover creation.
+- “Production instructions and assets approved” authorizes cover creation. A completed-video upload or video review is not required for this gate.
 - “Cover approved and locked” authorizes platform metadata only.
 - Approval of all three metadata items authorizes final QC and waiting for “Log it”; it does not authorize logging.
 - “Log it” authorizes one packaged-topic history update, not publication.
@@ -681,7 +683,8 @@ STATE AND FILE RESPONSIBILITY
 - `state/topic_history.csv` records completed packaged topics for duplicate prevention.
 - `00_APPROVALS_AND_WORKFLOW_CONTROL.md` owns routing and gate control.
 - `01_TOPIC_SELECTION.md` owns topic-selection execution.
-- `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` owns the complete post-topic-approval working package.
+- `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` owns research, script and voiceover-matched scene plan.
+- `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md` owns the executable production handover and production approval gate.
 - Cover, metadata and final-QC files own only their respective stages.
 - The master remains the detailed source of all approved requirements. CRITICAL_RULES and DAILY_IMPROVEMENTS remain cross-stage references.
 
