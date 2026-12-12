@@ -442,3 +442,17 @@ Before presenting a final script or creative recommendation:
 8. Do not describe simulated personas as actual external agents or claim that real-world testing occurred.
 
 These rules supplement the existing owner-approved improvements. Preserve all prior entries and do not silently rewrite or remove historical decisions.
+
+
+## 12 December 2026 — Topic-linked Telugu comedy punchline + CTA (daily default)
+
+The owner clarified and approved a specific ending style after reviewing the Meghalaya living-root-bridges script. Apply this as a standing rule to every future Indian Reality Hub script, not just Meghalaya:
+- The ending should normally sound like a funny, relatable Telugu movie-comedy dialogue, not a plain documentary conclusion, generic pun or ordinary factual comparison.
+- The punchline must be built directly from that Reel's topic or central discovery and should naturally involve the viewer in the joke where appropriate.
+- Preferred comedic mechanism: make the topic/subject the active character doing something remarkable, contrast it with the viewer merely watching or not doing their small part, and turn that tease into the Like + Subscribe CTA.
+- The CTA must complete the joke and be explicitly spoken: ask the viewer to Like and Subscribe. It must be brief, conversational, topic-specific and flow directly from the punchline. A generic “Like and Subscribe” sentence detached from the joke is not sufficient.
+- Example approved by the owner for Meghalaya's living root bridges: “చెట్టు ఇంత కష్టపడి bridge కడుతుంటే… మీరు మాత్రం చూస్తూ కూర్చున్నారా? కనీసం Like కొట్టి Subscribe అయినా చేయండి!” This illustrates the humour/CTA structure; do not reuse it for unrelated topics.
+- The hook must still be a separate, powerful, short, topic-specific scroll-stopper. Do not make the hook funny at the expense of clarity or factual accuracy. The comedic punchline belongs at the end unless the owner asks otherwise.
+- Have all eight permanent simulated personas independently review multiple topic-specific ending options, show their individual opinions/votes/reasons and tally accurately, then refine the chosen line before presenting the script. Do not invent unanimity or claim real external agents were contacted.
+- Humour must respect people, cultures and serious subject matter. If the topic is sensitive or the owner explicitly asks for a serious tone, use a respectful topic-linked ending and a short topic-specific Like + Subscribe CTA instead.
+- This preference is a recurring default for every daily/future script unless the owner changes it for a particular Reel.
