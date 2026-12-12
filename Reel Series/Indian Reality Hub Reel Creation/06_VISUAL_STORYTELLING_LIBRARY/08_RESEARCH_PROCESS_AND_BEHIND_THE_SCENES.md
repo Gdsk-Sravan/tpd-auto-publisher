@@ -95,3 +95,25 @@ For every topic's research/script/visual plan, include:
 - Use only the approved mobile toolkit and absolute ₹0/no-forced-watermark rules in `07_TOOLKIT_PROMPTS_AND_QC.md`.
 - Verify current image-generation access, export and usage terms before relying on a tool. If an image-generation route is not genuinely available at ₹0, do not make it a required dependency; pause and offer an approved no-cost alternative for the owner's decision.
 - Keep the final artwork original to the topic and do not copy a living artist's exact style.
+
+
+## H. Owner clarification — make the final artwork look digitally hand-painted on a laptop
+The owner wants the topic-specific final artwork to feel as though it was personally painted on a laptop, rather than looking like a generic AI image, stock illustration or ready-made infographic.
+
+### Required visual treatment
+- Aim for a **digital hand-painted illustration**: visible brushwork, layered paint, deliberate hand-drawn contours, textured shading and small natural imperfections.
+- The composition should feel authored and carefully built on a digital canvas, with a distinctive human artistic touch.
+- Avoid the overly polished, generic “AI concept art” look, stock-vector appearance, template infographic layout, glossy 3D render and slide-deck styling.
+- Keep the artwork specific to the verified discovery in that episode. The Meghalaya living-root-bridge artwork, for example, should visually interpret the real living bridge and its root-guiding engineering tradition, not simply show a generic fantasy forest.
+- Do not add fake handwriting, fake signatures, fake app branding, fabricated source labels or invented factual annotations.
+
+### How to connect it to the laptop
+- The recurring laptop-research shot and the final artwork are separate planned shots, but the edit may create a visual connection: show the artwork displayed on a laptop screen, then reveal the finished full-frame artwork.
+- If showing a drawing process, use genuine screen recording/footage of the owner creating it. Do not fabricate a time-lapse or cursor/brush actions and present them as an actual recording.
+- If the image is AI-generated, it may still use a digital hand-painted aesthetic, but do not claim or imply that the owner literally painted it. The “painted on my laptop” direction is an artistic look unless genuine creation footage exists.
+- When genuine personal creation footage is unavailable, use the consistent researcher-at-laptop shot followed by the finished digital-painting-style artwork; do not fake proof of authorship.
+
+### Reusable style direction for each topic's artwork prompt
+“An original digital hand-painted editorial illustration, as if carefully painted by a person on a laptop drawing canvas; expressive visible brush strokes, layered painterly texture, hand-drawn edges, nuanced painted lighting and subtle imperfections; thoughtful composition based only on the verified subject details supplied; visually rich but not photorealistic, not generic AI concept art, not stock vector art, not a template infographic, no fabricated text, labels, numbers, logos or signatures.”
+
+Adapt the subject, composition, palette and factual constraints for every episode. This style paragraph is a starting point, not permission to invent visual facts.
