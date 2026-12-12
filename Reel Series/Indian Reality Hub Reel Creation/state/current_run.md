@@ -1,29 +1,20 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-State: LOGGED
+State: TOPIC_SELECTION
 Last updated: 2026-12-12
 
-## Current approved topic
-- Topic: Kolkata's underwater Metro beneath the Hooghly River
-- Primary genre: Science, Technology & Indian Innovations
-- Secondary connection: Incredible India & Interesting Facts
-- Exact angle: Explain how Kolkata's Metro crosses beneath the Hooghly River, how the twin under-river tunnels were constructed and protected against water ingress, and what makes this engineering achievement notable.
-- Run identifier/date: 2026-12-12
-
-## Verified approvals
-- Topic: explicitly approved by owner on 2026-12-12.
-- Script: owner message “Script upload and locked” on 2026-12-12, interpreted in context as approval and lock of the complete Kolkata underwater Metro script. The approved script includes the topic-specific CTA: “Metroలో station మిస్ అయితే తర్వాత దిగొచ్చు… కానీ మా Subscribe station మిస్ అవ్వకండి! Like చేసి Subscribe చేయండి!”
-- Cover: owner explicitly approved and locked with the exact phrase “Cover approved and locked” on 2026-12-12. Approval applies to the cover presented in this conversation; no separate cover asset path has been recorded in this state file.
-- Platform metadata: owner explicitly confirmed all three items (Instagram caption, YouTube Shorts title and YouTube description) are approved on 2026-12-12.
-- Logging: completed on 2026-12-12. The exact Kolkata Metro topic/angle row was appended to `state/topic_history.csv` and successfully verified by GitHub readback. Status: packaged; publication not confirmed.
-
-## Locked script and research record
-- Complete script was presented in the conversation on 2026-12-12 in WritingBlock ID 62841 and approved/locked by the owner's subsequent instruction.
-- Research evidence used: PIB / Ministry of Railways and Kolkata Metro Rail Corporation technical brief. Core claims include the approximately 520 m under-river crossing, approximately 13 m below the riverbed, 66-day tunnelling achievement, EPB tunnel-boring method, concrete lining/sealing measures, and passenger services commencing 15 March 2024.
-- Script and scene plan remain the approved basis for the cover. Do not silently rewrite the locked script. If a material factual, legal or safety issue is discovered, stop and ask the owner before changing it.
+## Current run
+- Run identifier/date: 2026-12-12 (new run started after previous run was verified LOGGED).
+- Current stage: Topic discovery and owner approval only.
+- Topic: Not yet approved.
+- Genre: Not yet approved.
+- Exact angle: Not yet approved.
+- Topic approval: Awaiting owner decision.
+- Script, cover and platform metadata: Not started.
+- Logging: Not authorized.
 
 ## Current action
-LOGGED: the Kolkata underwater Metro Reel package is complete. The exact topic/angle row was appended to `state/topic_history.csv` and verified by GitHub readback on 2026-12-12. The entry is standalone (series/part blank), status packaged. Publication is not confirmed.
-## Prior completed runs
-- Konark Sun Temple — stone wheels and their connection to telling time; LOGGED on 2026-12-12, packaged. Publication not confirmed.
-- Lonar Lake — Indian meteorite-impact crater lake; LOGGED on 2026-12-11, packaged. Publication not confirmed.
-- See state/topic_history.csv for completed topic history.
+TOPIC_SELECTION: explore all 13 approved genres, check `state/topic_history.csv` for repeated subjects/angles, apply the two-stage interest-aware eight-persona panel and recommend exactly ONE evidence-supported, ₹0-feasible topic. Do not write a script, prepare a cover or metadata, or log anything until the relevant owner approval gates are met.
+
+## Previous completed run
+- Kolkata's underwater Metro beneath the Hooghly River — LOGGED on 2026-12-12, packaged. Publication not confirmed.
+- Earlier completed runs: Konark Sun Temple and Lonar Lake; see `state/topic_history.csv`.
