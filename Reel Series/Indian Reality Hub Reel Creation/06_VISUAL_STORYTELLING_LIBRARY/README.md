@@ -23,6 +23,7 @@ The owner primarily creates on an Android phone. Production must use only the ap
 - `05_EXPERIMENTS_DEMONSTRATIONS_AND_RECREATIONS.md` — safe demonstrations, physical explanations and reconstructions.
 - `06_REVEALS_POV_AND_STORY_TRANSITIONS.md` — curiosity reveals, first-person sequences, visual metaphors and transitions.
 - `07_TOOLKIT_PROMPTS_AND_QC.md` — zero-cost tool candidates, reusable prompt templates, asset register and final checks.
+- `08_RESEARCH_PROCESS_AND_BEHIND_THE_SCENES.md` — cinematic laptop-research visuals, owner-recorded B-roll, AI-illustrative stills and VN motion workflow.
 
 ## Core principles
 - Explanation before decoration.
