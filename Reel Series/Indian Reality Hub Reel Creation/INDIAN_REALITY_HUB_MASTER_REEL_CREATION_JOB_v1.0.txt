@@ -951,3 +951,52 @@ The controller, visual-library README and production handover must point to and 
 
 END OF OWNER-APPROVED ADDENDUM
 
+
+
+============================================================
+OWNER-APPROVED ADDENDUM — 13 DECEMBER 2026
+TWO-PART GOOGLE FLOW EXPLANATION CLIPS (8 + 8 SECONDS)
+============================================================
+
+PURPOSE
+For every topic where AI-generated motion genuinely improves understanding, prepare two different, connected, copy-ready Google Flow prompts. Each prompt is for one 8-second clip; together they provide approximately 16 seconds of simple visual explanation of the topic's central concept.
+
+TWO-PART EXPLANATION RULE
+1. FLOW PART 1 — show the first essential stage, action, cause or mechanism: what starts and what is happening.
+2. FLOW PART 2 — show the next logical stage, result or consequence: what happens next and why it matters.
+The exact split must follow the verified facts of the topic. For topics that are not literal processes, split the central explanation into the two most natural visual halves (for example, cause/effect, before/after, system/input/output, or problem/solution). Do not force an inaccurate chronological sequence.
+
+REQUIRED PRODUCTION OUTPUT FOR EACH TOPIC
+- One-sentence plain-language statement of the core concept.
+- A distinct, exact, copy-ready 8-second prompt for Part 1.
+- A distinct, exact, copy-ready 8-second prompt for Part 2.
+- Exact locked narration lines aligned to each clip.
+- Continuity instructions to keep subject, location, design, lighting, palette and camera direction consistent.
+- Verified factual constraints and details the generator must not invent.
+- A real-footage/photo/diagram fallback.
+- A note explaining why Flow is more useful than the available alternatives for this topic.
+
+PROMPT QUALITY RULES
+- One clear explanatory idea/action per 8-second clip; do not overload the scene.
+- Part 2 must advance Part 1, not repeat it or restart the explanation.
+- Use simple, legible visual storytelling understandable to a 10th-class student.
+- Make both prompts specific to the researched topic. No generic prompts as final deliverables.
+- Do not invent science, engineering, biology, geography, chronology, people, tools, materials, scale or outcomes.
+- Do not generate captions, labels, logos, statistics or readable text; add verified text separately in VN if needed.
+- AI-generated visuals are illustrative reconstructions, never documentary evidence.
+- Generate and inspect Part 1 before using credits for Part 2. Reject inaccurate or confusing output and use the fallback.
+- The two clips may occupy about 16 seconds of the Reel, but do not dictate the full Reel length or replace real footage, evidence visuals, recurring laptop-research shot or topic-specific final artwork.
+- Flow is optional. Use it only when it materially improves explanation and the current genuinely free route is available.
+
+GOOGLE FLOW WATERMARK — NARROW OWNER-APPROVED EXCEPTION
+The owner explicitly accepts the visible Google Flow watermark on Google Flow-generated clips. This exception applies only to Google Flow and supersedes the prior no-forced-watermark restriction only for Flow outputs. It does not permit paid tools, paid credits, forced-watermark tools from other providers or any other relaxation of the absolute ₹0 requirement. Preserve the watermark and comply with Google's current terms. A Google watermark alone is not a copyright claim, but it does not guarantee that every generated clip is free of third-party rights issues or immune from platform claims. Continue to avoid protected characters, copyrighted scenes, unlicensed artwork and unlicensed music; use original narration and properly licensed audio.
+
+SOURCE OF DETAILED EXECUTION
+Follow Section I in:
+06_VISUAL_STORYTELLING_LIBRARY/08_RESEARCH_PROCESS_AND_BEHIND_THE_SCENES.md
+and the matching addendum in:
+02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md
+
+This addendum changes only the Google Flow two-clip production method and its narrow watermark exception. All other research, script, panel, approval, toolkit, factual-integrity and owner-control rules remain unchanged.
+
+END OF OWNER-APPROVED ADDENDUM
