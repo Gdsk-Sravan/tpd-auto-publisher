@@ -4,6 +4,9 @@ Version 1.0 | Permanent reusable production playbook
 ## Purpose
 This library helps Indian Reality Hub explain each subject with the clearest and most engaging visuals available. It is a decision aid, not a checklist to force every technique into every Reel.
 
+## Approved mobile-first toolkit
+The owner primarily creates on an Android phone. Production must use only the approved toolkit documented in `07_TOOLKIT_PROMPTS_AND_QC.md`: VN, Google Flow, Google Earth Studio, Canva, Pexels and Pixabay, with Mixkit as an optional supplementary stock source. Phone-native recorder, Files, gallery and browser capabilities are allowed without installing additional apps. Do not add other apps or desktop software unless the owner explicitly approves a change.
+
 ## How to use it
 1. Read `00_VISUAL_SELECTION_RULES.md` first.
 2. Choose only techniques that help viewers understand, feel, compare, verify or remember the specific story.
@@ -25,6 +28,7 @@ This library helps Indian Reality Hub explain each subject with the clearest and
 - Explanation before decoration.
 - Authenticity before spectacle.
 - ₹0 before convenience; no trials, hidden paid steps, forced watermarks or paid credits.
+- Mobile-first execution using the approved toolkit only; desktop-only tools are not part of the workflow.
 - A tool is not “free” until the exact required workflow and export are verified.
 - Maps only when geography materially helps.
 - Never present stock, staged, generated or reconstructed imagery as authentic documentary footage.
