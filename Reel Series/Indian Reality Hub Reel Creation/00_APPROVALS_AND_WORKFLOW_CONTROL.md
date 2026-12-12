@@ -62,6 +62,9 @@ Before editing any instruction:
 4. Fetch the changed file again and verify content, links, handoffs and required rules.
 5. Never delete an old source or historical decision merely to make the folder look tidy.
 
+## Permanent visual storytelling resource
+- `06_VISUAL_STORYTELLING_LIBRARY/README.md` is the reusable visual storytelling playbook. Before choosing visuals for any Reel, consult its `00_VISUAL_SELECTION_RULES.md` and only the technique guides relevant to the topic. The library informs choices; it does not replace the run-specific production handover or approval gate.
+
 ## File map
 - `01_TOPIC_SELECTION.md` — topic selection only.
 - `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` — one consolidated post-topic-approval workspace.
@@ -69,6 +72,7 @@ Before editing any instruction:
 - `03_COVER_AND_BRANDING.md` — cover only.
 - `04_CAPTIONS_AND_METADATA.md` — platform text only.
 - `05_FINAL_QC_AND_STATE.md` — final checks and authorized logging only.
+- `06_VISUAL_STORYTELLING_LIBRARY/` — permanent reusable visual technique, tool, prompt, example and QC playbook.
 - `state/current_run.md` — live run status and approvals.
 - `state/topic_history.csv` — completed topic/angle history.
 - `INDIAN_REALITY_HUB_MASTER_REEL_CREATION_JOB_v1.0.txt` — complete detailed canonical rules.
