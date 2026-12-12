@@ -22,8 +22,7 @@ Last updated: 2026-12-12
 - Script and scene plan remain the approved basis for the cover. Do not silently rewrite the locked script. If a material factual, legal or safety issue is discovered, stop and ask the owner before changing it.
 
 ## Current action
-SCRIPT_LOCKED: return to `00_APPROVALS_AND_WORKFLOW_CONTROL.md`, then open only `03_COVER_AND_BRANDING.md` and create the actual 9:16 cover using the locked script and approved brand assets. Before recommending cover concepts, headlines or visual choices, obtain independent opinions, votes and reasons from all eight simulated personas, revise based on the review, and then present the reviewed cover/recommendation. Stop and wait for the exact owner gate “Cover approved and locked.” Do not create Instagram caption, YouTube title/description, perform final logging or publish at this stage.
-
+COVER_LOCKED: prepare Instagram caption, YouTube Shorts title and description together, following `04_CAPTIONS_AND_METADATA.md`, the master packaging rules and latest applicable owner feedback. Do not alter the locked script or cover. This Kolkata Metro topic is treated as a standalone Reel; no owner-approved multi-part series assignment or part number exists for it. Obtain review from all eight simulated personas before presenting metadata recommendations; revise based on their feedback. Present all three items together and wait for the owner's approval of all three. Do not perform final logging or publish.
 ## Prior completed runs
 - Konark Sun Temple — stone wheels and their connection to telling time; LOGGED on 2026-12-12, packaged. Publication not confirmed.
 - Lonar Lake — Indian meteorite-impact crater lake; LOGGED on 2026-12-11, packaged. Publication not confirmed.
