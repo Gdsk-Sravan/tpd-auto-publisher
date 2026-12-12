@@ -1,19 +1,34 @@
 # TOOLKIT, PROMPTS AND PRODUCTION QC
 Version 1.0
 
-## Zero-cost tool candidates — verify each run
-These are candidates, not guarantees of current free access or suitability:
-- VN: mobile editing, still-image movement, titles and assembly.
-- Kdenlive / Shotcut: desktop video editing alternatives.
-- Blender: open-source 3D modelling and animation.
-- QGIS: open-source GIS and spatial data.
-- OBS Studio: screen recording.
-- Google Earth Studio: geographic camera animation; retain required attribution.
-- ComfyUI with compatible local models: local image/video generation, dependent on hardware, setup and model licences.
-- Pexels / Pixabay / Mixkit: possible stock sources; verify each individual asset's current terms.
-- Google Flow or other credit-based tools: optional only after checking current credits, export terms, watermarks and whether use is genuinely ₹0. Never make a limited daily-credit service the only route.
+## OWNER-APPROVED MOBILE-FIRST TOOLKIT — USE ONLY THIS SET
 
-Do not promise a tool is free, unlimited, watermark-free or commercially reusable without checking the current official terms and the exact workflow.
+The owner primarily produces Indian Reality Hub content on an Android mobile phone. This is the approved production toolkit. Do not introduce additional apps, software or platforms into a production plan unless the owner explicitly approves a future change.
+
+### Six approved core tools / services
+1. **VN Video Editor (Android app)** — primary and final video editing: assemble narration, footage, stills, titles, subtitles, transitions, audio and export.
+2. **Google Flow** — optional AI-generated visual scenes when they materially improve the story. Use only when the current mobile workflow, free access/credits, export, watermark and usage terms are verified. Never make Flow a required dependency; provide a VN + real-footage/photo/diagram fallback.
+3. **Google Earth Studio** — optional geographic camera animation when geography genuinely matters. The owner has accessed it on mobile, but it is primarily designed for desktop browsers; treat mobile operation as a compatibility/workaround workflow. Verify that the exact project controls and export work on the owner's phone before relying on it. Include required attribution.
+4. **Canva (Android app/mobile)** — covers, simple diagrams, timelines, labels and graphic elements.
+5. **Pexels (mobile website)** — source individual downloadable photos/videos; verify each asset's licence and download route.
+6. **Pixabay (mobile website)** — source individual downloadable photos/videos; verify each asset's licence and download route.
+
+### Approved supplementary asset source
+- **Mixkit (mobile website)** — an additional stock-footage source, not a required app and not a dependency. Use only when an individual asset's download, licence and reuse terms are verified.
+
+### Phone-native capabilities (no additional app requirement)
+Use the phone's built-in voice recorder/microphone, Files/Downloads manager, gallery and browser where needed. Do not prescribe another app for voice recording, file management, screen capture, audio cleanup or subtitles unless the owner explicitly approves it.
+
+### Mobile-first operating rules
+- Give Android/mobile-browser steps first. Do not assume access to a Windows/Mac computer, mouse, desktop browser or desktop-only controls.
+- For every selected tool, state whether the required action is supported by its Android app, mobile website or a mobile-browser workaround. Do not call a website an Android app.
+- If a feature is unavailable or unreliable on mobile, choose a workflow within the approved toolkit rather than silently adding a desktop application.
+- Keep the workflow practical for a phone: download only needed assets, use clear filenames/folders, avoid excessive parallel apps and check storage/export size.
+- The six tools are a maximum approved toolkit, not a checklist. Use only the smallest subset needed for each Reel.
+- Google Flow and Google Earth Studio are optional specialist tools, not mandatory stages. Their current mobile availability and ₹0 feasibility must be checked at the time of use.
+- No paid subscriptions, trials, paid credits, required payment cards, paid exports or forced-watermark workflows. If a tool's free route cannot complete the required export, do not use it for that deliverable.
+- Do not recommend Kdenlive, Shotcut, Blender, QGIS, OBS Studio, ComfyUI, YouTube Create, or other additional apps/platforms in IRH production instructions. They are outside the currently approved toolkit unless the owner later changes this rule.
+- Browser research and official source websites may be used to verify facts and asset rights; they are not additional production apps.
 
 ## Reusable research-to-visual prompt
 “Here is the locked narration: [paste exact lines]. For each line, identify the viewer's visual learning need. Propose up to three visual approaches from this library. For each, state what is seen, why it helps, whether it is authentic footage/stock/diagram/animation/reconstruction/AI illustration, the exact source or asset search phrase, rights checks required, ₹0 feasibility, time/skill burden and fallback. Recommend only the strongest approach. Do not invent asset URLs or licences.”
