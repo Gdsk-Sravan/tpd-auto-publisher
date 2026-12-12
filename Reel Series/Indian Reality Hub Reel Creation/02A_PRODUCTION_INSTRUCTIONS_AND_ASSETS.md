@@ -46,3 +46,22 @@ Present the complete production handover and ask for the exact phrase: **“Prod
 
 ## Handoff
 After explicit approval, update `state/current_run.md` to `PRODUCTION_APPROVED`, record the exact approval phrase/date and the approved handover path. Return to `00_APPROVALS_AND_WORKFLOW_CONTROL.md` and open only `03_COVER_AND_BRANDING.md`.
+
+
+
+## Owner-approved production addendum — two-part Google Flow explanation (13 December 2026)
+
+For every topic where AI motion will materially improve understanding, include a **two-part Google Flow explanation package: two different 8-second prompts, producing approximately 16 seconds total**. Consult Section I of `06_VISUAL_STORYTELLING_LIBRARY/08_RESEARCH_PROCESS_AND_BEHIND_THE_SCENES.md`.
+
+The production handover must include:
+- The core concept explained in one simple sentence.
+- **Flow Part 1 (8 seconds):** a copy-ready, topic-specific prompt showing the first essential stage/action/cause.
+- **Flow Part 2 (8 seconds):** a separate copy-ready prompt showing the next stage/result/consequence, continuing the same visual world.
+- The exact locked narration lines aligned to each clip.
+- A continuity lock for subject, location, visual design, lighting, palette and camera direction.
+- Factual exclusions and a verified real-footage/photo/diagram fallback.
+
+Do not generate two repetitive shots. Divide the core explanation into the two most natural visual halves for that topic. Each 8-second prompt should communicate one simple idea, avoid fabricated details and avoid generated text. Keep the clips consecutive where the script explains the concept. They contribute about 16 seconds to the Reel; they do not require every topic to use Flow, do not replace genuine evidence footage, and do not change the overall Reel duration by themselves.
+
+Generate and inspect Part 1 before spending credits on Part 2. If the result is inaccurate, visually confusing or inconsistent, revise or use the fallback rather than retaining it merely because credits were spent. Preserve any Google Flow watermark and comply with current terms. The owner accepts the Google Flow watermark specifically; this does not relax the ₹0 requirement or permit unrelated forced-watermark tools. A watermark alone is not a copyright claim, but no guarantee of zero platform claims may be made.
+
