@@ -904,3 +904,41 @@ The six decisions above govern the audience-panel design; they do not change the
 Never merge or skip these gates. All other existing detailed rules remain in force.
 
 END OF OWNER-APPROVED ADDENDUM
+
+============================================================
+OWNER-APPROVED ADDENDUM — 13 DECEMBER 2026
+MOBILE-FIRST PRODUCTION AND RESTRICTED TOOLKIT
+============================================================
+
+The owner primarily creates Indian Reality Hub content using an Android mobile phone. This addendum makes the approved production environment mobile-first and restricts production recommendations to the following toolkit. It supplements the original master and supersedes conflicting tool recommendations only; all unrelated research, creative, safety, licensing, ₹0, panel and approval requirements remain in force.
+
+A. APPROVED CORE TOOLKIT — USE ONLY THESE
+1. VN Video Editor (Android): primary editor and final assembly/export tool.
+2. Google Flow: optional AI-generated visuals. Before every use, verify the exact mobile workflow, currently available free access/credits, export availability, watermark conditions and usage terms. Never make it mandatory or rely on it as the only way to create a scene.
+3. Google Earth Studio: optional geographic animation when geography materially helps. The owner has accessed it on mobile, but it is primarily designed for desktop browsers; treat mobile use as a compatibility/workaround workflow. Verify the required controls and export on the owner's phone before relying on it, and preserve required attribution.
+4. Canva (Android/mobile): covers, simple diagrams, timelines, labels and graphic elements.
+5. Pexels (mobile website): individual downloadable stock photos/videos, subject to asset-specific rights and download verification.
+6. Pixabay (mobile website): individual downloadable stock photos/videos, subject to asset-specific rights and download verification.
+
+B. OPTIONAL SUPPLEMENTARY SOURCE
+- Mixkit (mobile website) may be used as an additional stock-asset source when a specific asset is useful and its individual download and reuse terms are verified. It is not a required app or production dependency.
+
+C. PHONE-NATIVE CAPABILITIES
+The built-in phone recorder/microphone, browser, gallery and Files/Downloads manager may be used without installing additional applications. Do not prescribe another app for audio cleanup, subtitles, screen capture, file management or other tasks unless the owner explicitly approves it.
+
+D. RESTRICTIONS
+- Do not recommend, require or introduce other apps, desktop software or production platforms in IRH plans unless the owner explicitly approves a toolkit change. This excludes previous candidate recommendations such as Blender, QGIS, OBS Studio, Kdenlive, Shotcut, ComfyUI and YouTube Create.
+- Give Android app/mobile website/mobile-browser instructions first. Clearly distinguish an Android app from a mobile website or a desktop-oriented browser workaround.
+- The six approved tools are not a checklist. Use only the smallest subset needed for each Reel.
+- Flow and Earth Studio are optional specialist tools, not mandatory workflow stages. Always give a practical fallback using the other approved tools and verified stock assets.
+- Absolute ₹0 remains mandatory: no paid subscriptions, trials, paid credits, required payment cards, paid exports or forced-watermark workflows. If the current free route cannot complete the needed task, do not use that route.
+- Re-check changing mobile compatibility, free limits, export restrictions, attribution and asset licences during each production run. Never claim a tool is unlimited, watermark-free or commercially reusable without current verification.
+- Browser research and official source/licensing websites may be consulted for fact-checking and rights verification; this does not authorize adding another production app.
+
+E. OPERATIONAL SOURCE OF TRUTH
+The detailed approved list and mobile execution rules are maintained in:
+`06_VISUAL_STORYTELLING_LIBRARY/07_TOOLKIT_PROMPTS_AND_QC.md`
+The controller, visual-library README and production handover must point to and enforce this restriction. If the owner later approves a change, record it as a dated addendum and update all affected references without deleting historical decisions.
+
+END OF OWNER-APPROVED ADDENDUM
+
