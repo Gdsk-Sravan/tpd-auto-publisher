@@ -1,0 +1,38 @@
+# INDIAN REALITY HUB — PRODUCTION INSTRUCTIONS AND ASSETS
+Version 1.0 | Post-script-lock production handover and approval gate
+
+## Entry conditions
+1. Read `00_APPROVALS_AND_WORKFLOW_CONTROL.md` first.
+2. Confirm `state/current_run.md` says SCRIPT_LOCKED and the exact script/research/scene plan is approved and locked.
+3. Read `CRITICAL_RULES.md`, applicable latest entries in `DAILY_IMPROVEMENTS.md`, the locked Stage 2 workspace and relevant canonical-master requirements.
+4. Do not rewrite the locked script. This stage translates it into executable production instructions and a verified asset package.
+
+## Required handover — complete, practical and topic-specific
+Prepare one consolidated production handover for the owner. Include every item relevant to this Reel:
+
+1. **Scene-by-scene production table:** scene number, exact locked narration lines, duration, intended visual, why it supports the line, required asset and status.
+2. **Geographical animation:** exact Google Earth Studio sequence, project settings, camera/framing guidance, labels, export settings and attribution requirements where relevant.
+3. **Photographs and VN animation:** verified individual photo source pages, reuse/licence notes, download details, VN import/duration/keyframe/zoom/title instructions and a fallback.
+4. **Real-world footage:** verified individual asset pages or direct download pages from suitable libraries; distinguish actual footage of the named place from generic illustrative stock. Verify resolution, orientation, duration, format, licence and attribution where available.
+5. **Research/evidence visuals:** exact official/reliable pages and documents to screen-record, which claim each visual supports, suggested crop/scroll/highlight, and owner-recorded footage suggestions.
+6. **AI-generated visuals, only where genuinely useful:** complete copy-ready prompt, tool/model, aspect ratio, duration, output count, resolution and current displayed credit/free-plan cost. Clearly label reconstructions as illustrative. Do not make paid credits or a credit-based service a required dependency.
+7. **VN assembly instructions:** ordered timeline, approximate timings, narration alignment, transitions, titles, audio, attribution, export format and safe-area guidance.
+8. **Asset register:** each asset's exact URL, type, scene, rights/licence/attribution status, download status and fallback. Never invent a URL or claim reuse permission without verification.
+9. **Zero-cost compliance:** absolute ₹0 budget; verify current free limits and watermark/export conditions. Daily credits are not unlimited and may not be treated as guaranteed availability. Provide a genuinely free fallback for any limited or uncertain tool.
+10. **Final production checklist:** all assets accounted for, narration matched, factual visuals honest, attribution retained, export settings and final review steps.
+
+## Decision and panel rules
+- Follow the 100th rule for creative/production choices: all eight permanent simulated personas independently review meaningful options before the assistant recommends a choice; show votes, reasons and dissent honestly. They are simulated perspectives, not real people or audience analytics.
+- Factual, safety, legal, licensing, platform and ₹0/no-watermark constraints are mandatory and cannot be voted away.
+- Prefer the owner's existing tools and the shortest practical workflow. Do not add tools without a clear production benefit.
+- Keep all visual suggestions faithful to the locked narration. Never imply generic stock or AI visuals are authentic footage of the actual place/event.
+
+## Approval gate
+Present the complete production handover and ask for the exact phrase: **“Production instructions and assets approved.”**
+- If the owner requests changes, remain in this stage and revise the same handover.
+- Do not create the cover before explicit production-instructions/assets approval.
+- The owner does not need to create, finish or upload the video before approving this handover.
+- Video upload/review may be offered as optional later feedback, but it is not a workflow gate and must never block cover creation after production approval.
+
+## Handoff
+After explicit approval, update `state/current_run.md` to `PRODUCTION_APPROVED`, record the exact approval phrase/date and the approved handover path. Return to `00_APPROVALS_AND_WORKFLOW_CONTROL.md` and open only `03_COVER_AND_BRANDING.md`.
