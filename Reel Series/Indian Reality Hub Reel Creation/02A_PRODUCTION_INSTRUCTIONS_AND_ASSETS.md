@@ -5,9 +5,11 @@ Version 1.0 | Post-script-lock production handover and approval gate
 1. Read `00_APPROVALS_AND_WORKFLOW_CONTROL.md` first.
 2. Confirm `state/current_run.md` says SCRIPT_LOCKED and the exact script/research/scene plan is approved and locked.
 3. Read `CRITICAL_RULES.md`, applicable latest entries in `DAILY_IMPROVEMENTS.md`, the locked Stage 2 workspace and relevant canonical-master requirements.
-4. Do not rewrite the locked script. This stage translates it into executable production instructions and a verified asset package.
+4. Read `06_VISUAL_STORYTELLING_LIBRARY/00_VISUAL_SELECTION_RULES.md` and the relevant technique guides before selecting visual approaches. Do not default to maps or generic stock footage when another method explains better.
+5. Do not rewrite the locked script. This stage translates it into executable production instructions and a verified asset package.
 
 ## Required handover — complete, practical and topic-specific
+Use the visual library as a reusable decision resource, not as a checklist. For each scene, choose only the techniques that improve explanation, evidence, curiosity or memory. Record why the selected visual is better than realistic alternatives.
 Prepare one consolidated production handover for the owner. Include every item relevant to this Reel:
 
 1. **Scene-by-scene production table:** scene number, exact locked narration lines, duration, intended visual, why it supports the line, required asset and status.
