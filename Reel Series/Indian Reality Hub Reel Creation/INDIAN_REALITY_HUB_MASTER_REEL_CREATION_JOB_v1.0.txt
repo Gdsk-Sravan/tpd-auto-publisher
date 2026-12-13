@@ -1000,3 +1000,36 @@ and the matching addendum in:
 This addendum changes only the Google Flow two-clip production method and its narrow watermark exception. All other research, script, panel, approval, toolkit, factual-integrity and owner-control rules remain unchanged.
 
 END OF OWNER-APPROVED ADDENDUM
+
+
+============================================================
+OWNER-APPROVED ADDENDUM — 13 DECEMBER 2026
+STRICT TWO-PART WORKFLOW: SCRIPT FIRST, PRODUCTION AFTER LOCK
+============================================================
+
+This addendum supersedes any earlier instruction that combines script development, scene planning and practical production suggestions in one post-topic-approval workspace. The owner requires two separate discussions and deliverables for every Indian Reality Hub Reel.
+
+PART 1 — SCRIPT DEVELOPMENT ONLY
+- After topic approval, the assistant works only on script-relevant research, factual verification, creative decisions, hook, storytelling, complete voiceover, ending/CTA and full-script panel review.
+- Research enough to substantiate every material narration claim and provide the claim-to-source record and relevant caveats.
+- Apply the eight-persona 100th rule before creative recommendations. All eight simulated personas must independently review the complete script before it is presented as the reviewed draft. Show their feedback, votes/reasons and dissent honestly.
+- Discuss and revise the script with the owner until the owner is satisfied.
+- Do not include scene-by-scene Reel suggestions, footage or photo sources, downloadable assets, maps, diagrams, geographic animation, Google Earth Studio directions, Google Flow prompts, AI image prompts, visual shot lists, editing instructions, VN timelines, asset licences or cover concepts in Part 1.
+- The only transition gate is the exact owner phrase: “Script approved and locked.”
+
+PART 2 — COMPLETE REEL PRODUCTION PLANNING AND ASSETS
+- Begins only after the exact script-lock approval.
+- The production stage owns all visual and execution work tied to the locked script: scene-by-scene Reel suggestions, timings, videos, genuine and illustrative footage, downloadable photos, maps, diagrams, geographic animations, AI/Google Flow prompts, final topic artwork, recurring laptop-research shot, research-screen recordings, on-screen text, VN editing/assembly instructions, source pages, licences, attribution, download details and ₹0 fallbacks.
+- Prepare one complete consolidated production handover. Do not silently alter the locked script.
+- The production handover approval remains: “Production instructions and assets approved.”
+- Only after that approval may the workflow proceed to the cover stage.
+
+FILE OWNERSHIP
+- `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` is script-only. The previous combined script-plus-Reel-plan scope is superseded.
+- `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md` is the sole owner of post-lock visual planning, production suggestions, asset research and execution instructions.
+- The controller must route TOPIC_APPROVED to Part 1 and SCRIPT_LOCKED to Part 2.
+- This separation does not remove or weaken research accuracy, panel review, visual honesty, mobile-first toolkit, ₹0, licensing, owner approval or later workflow requirements.
+
+For the active Dholavira run, remain in TOPIC_APPROVED. The script has not been approved or locked. No Part 2 production work is authorized.
+
+END OF OWNER-APPROVED ADDENDUM
