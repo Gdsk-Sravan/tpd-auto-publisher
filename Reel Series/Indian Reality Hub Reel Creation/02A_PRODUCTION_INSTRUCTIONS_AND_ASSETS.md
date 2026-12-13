@@ -3,8 +3,8 @@ Version 1.0 | Post-script-lock production handover and approval gate
 
 ## Entry conditions
 1. Read `00_APPROVALS_AND_WORKFLOW_CONTROL.md` first.
-2. Confirm `state/current_run.md` says SCRIPT_LOCKED and the exact script/research/scene plan is approved and locked.
-3. Read `CRITICAL_RULES.md`, applicable latest entries in `DAILY_IMPROVEMENTS.md`, the locked Stage 2 workspace and relevant canonical-master requirements.
+2. Confirm `state/current_run.md` says SCRIPT_LOCKED and the complete voiceover script plus its script-relevant claim-to-source research record are approved and locked. No scene plan is expected from Part 1; create the scene-by-scene production plan here for the first time.
+3. Read `CRITICAL_RULES.md`, applicable latest entries in `DAILY_IMPROVEMENTS.md`, the locked Part 1 script workspace and relevant canonical-master requirements.
 4. Read `06_VISUAL_STORYTELLING_LIBRARY/00_VISUAL_SELECTION_RULES.md` and the relevant technique guides before selecting visual approaches. Do not default to maps or generic stock footage when another method explains better.
 5. Do not rewrite the locked script. This stage translates it into executable production instructions and a verified asset package.
 
@@ -63,5 +63,5 @@ The production handover must include:
 
 Do not generate two repetitive shots. Divide the core explanation into the two most natural visual halves for that topic. Each 8-second prompt should communicate one simple idea, avoid fabricated details and avoid generated text. Keep the clips consecutive where the script explains the concept. They contribute about 16 seconds to the Reel; they do not require every topic to use Flow, do not replace genuine evidence footage, and do not change the overall Reel duration by themselves.
 
-Generate and inspect Part 1 before spending credits on Part 2. If the result is inaccurate, visually confusing or inconsistent, revise or use the fallback rather than retaining it merely because credits were spent. Preserve any Google Flow watermark and comply with current terms. The owner accepts the Google Flow watermark specifically; this does not relax the ₹0 requirement or permit unrelated forced-watermark tools. A watermark alone is not a copyright claim, but no guarantee of zero platform claims may be made.
+Generate and inspect Part 1 before spending credits on Part 2. If the result is inaccurate, visually confusing or inconsistent, revise or use the fallback rather than retaining it merely because credits were spent. Preserve any Google Flow watermark and comply with current terms. The owner accepts the visible Google Flow watermark as the sole forced-watermark exception; this does not relax the ₹0 requirement or permit unrelated forced-watermark tools. A watermark alone is not a copyright claim, but no guarantee of zero platform claims may be made.
 
