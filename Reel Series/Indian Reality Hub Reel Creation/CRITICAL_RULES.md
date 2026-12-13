@@ -1,16 +1,15 @@
-INDIAN REALITY HUB — CRITICAL RULES
-Read this short file at the start of every job. These are cross-stage non-negotiable rules and do not replace the detailed modules.
-
-1. OWNER CONTROL AND APPROVAL
+1. OWNER CONTROL AND APPROVAL — SIX SEPARATE STAGES
 - The owner is the final decision-maker. Simulated panel recommendations never overrule the owner.
-- Use five separate checkpoints: (1) eight-perspective panel finalizes one topic, then owner approves/rejects; (2) deep research, script and real Reel suggestions, then script lock; (3) actual cover, then cover lock; (4) Instagram caption, YouTube title and description, then metadata approval; (5) owner says “Log it”, then update and verify the topic-history CSV.
-- Topic approval is not script approval. Metadata approval is not permission to log. Only “Log it” authorises the CSV update. Do not write a script until the owner approves the topic.
-- Stop after every checkpoint. Topic approval advances to script work; script and cover advance only on explicit “approved and locked” approval.
-- Use the exact gate for each checkpoint: topic requires explicit topic approval (not “locked” wording); script requires “Script approved and locked”; cover requires “Cover approved and locked”; metadata requires approval of all three items; logging requires the separate “Log it” command. Do not apply the script/cover lock phrase to topic or metadata approval.
-- Never deliver later-stage assets early.
-- Never publish or schedule automatically. “Log it” is not proof of publication.
-
-- Before presenting any topic proposal, complete the current two-stage, interest-aware evaluation in module 01. All eight give initial reactions; only interested/potentially interested personas score category-specific appeal. If rejected, repeat the complete panel process.
+- Stage 1 — Topic selection: complete the eight-persona topic-selection process and present exactly one recommendation. Wait for explicit owner approval (“Topic approved and locked”).
+- Stage 2 — Script development ONLY: after topic approval, conduct script-relevant research, develop the hook and story, write the complete voiceover and obtain the eight-persona full-script review. Do not include production suggestions, scene plans, visuals, asset research, maps, footage, photographs, AI prompts or editing instructions. Wait for “Script approved and locked”.
+- Stage 3 — Production planning and assets: only after script lock, prepare the complete scene-by-scene production handover, visual suggestions, footage/photos/maps/diagrams, AI prompts where useful, asset sources/licences, recurring laptop-research shot, unique final artwork, VN instructions and ₹0 fallbacks. Wait for “Production instructions and assets approved”.
+- Stage 4 — Actual cover: only after production approval, create and present the actual 9:16 cover. Wait for “Cover approved and locked”.
+- Stage 5 — Platform metadata: only after cover lock, prepare Instagram caption, YouTube Shorts title and description. Wait until the owner approves all three.
+- Stage 6 — Final QC and logging: verify the complete package. Do not update the topic-history CSV until the owner separately says “Log it”.
+- Stop after every checkpoint. Never deliver later-stage work early or infer approval from general positive feedback.
+- Exact gate phrases: “Topic approved and locked”; “Script approved and locked”; “Production instructions and assets approved”; “Cover approved and locked”; approval of all three metadata items; and “Log it”.
+- On “Log it”, set LOG_PENDING first, append/verify one topic-history row, then set LOGGED only after GitHub readback succeeds.
+- Never publish or schedule automatically. “Log it” means packaged-workflow logging only, not publication.
 
 2. FACTS AND SOURCES
 - Research before scripting. Every material factual claim must be supported by a real, relevant, reliable source.
@@ -32,7 +31,8 @@ Read this short file at the start of every job. These are cross-stage non-negoti
 - End with a short, topic-specific witty/funny line or playful callback, immediately followed by a brief Like + Subscribe CTA. This CTA is mandatory under the owner's latest instruction. Keep it concise and vary the wording.
 
 5. ZERO-COST / NO-WATERMARK
-- Absolute budget ₹0. Never recommend paid tools, paid assets, subscriptions, payment-required trials, paid exports or forced-watermark workflows.
+- Absolute budget ₹0. Never recommend paid tools, paid assets, subscriptions, payment-required trials or paid exports.
+- Forced watermarks are prohibited generally. The only owner-approved exception is the visible Google Flow watermark on Google Flow-generated clips; preserve it and comply with current Google terms. This exception does not permit paid credits or any other forced-watermark tool.
 - Verify relevant free-plan, export and asset-licence conditions before relying on a tool/resource. Disclose limits and uncertainty.
 - Prefer the owner's existing tools and simple production.
 
@@ -69,7 +69,7 @@ Read this short file at the start of every job. These are cross-stage non-negoti
 - If tied, ask the panel to reconsider and revote. If still tied, present the unresolved tie and ask the owner.
 - The owner remains the final authority. A panel recommendation is not owner approval and does not unlock a checkpoint or authorize a GitHub change unless the owner has authorized it.
 - These are simulated personas, not real people, separately deployed agents, surveys or real audience analytics. Label them honestly.
-- The panel cannot vote away factual accuracy, source reliability, safety, law, platform restrictions, asset licences, privacy, or the ₹0/no-watermark requirements. Follow mandatory constraints and explain them.
+- The panel cannot vote away factual accuracy, source reliability, safety, law, platform restrictions, asset licences, privacy, or the ₹0 requirements and watermark rule (Google Flow's visible watermark is the sole owner-approved exception). Follow mandatory constraints and explain them.
 - Do not use an uninterested persona's personal taste to lower a topic's category-specific audience-interest score. Follow the two-stage evaluation in module 01.
 - Do not ask the owner to choose every minor matter if the panel can decide; ask only when owner approval is required, a tie remains, or a genuine conflict/unknown prevents safe execution.
 
