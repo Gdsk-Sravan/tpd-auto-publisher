@@ -28,15 +28,15 @@ Present only:
 4. Why it is worth considering and why viewers may care.
 5. Concise panel outcome: individual perspectives' overall positions, vote tally, key reasoning and any dissent.
 6. The strongest initial verified evidence with relevant source links, plus important caveats or unresolved facts. Keep this concise and limited to establishing that the topic is real and promising; full research remains in Stage 2.
-7. Ask whether the owner approves this topic for full research and production.
+7. Ask whether the owner approves this topic for Part 1 script development only. Topic approval does not authorize scene planning, visual research or production assets.
 
 Do not show an unreviewed shortlist or begin the next checkpoint automatically.
 
 ## Approval gate
-- Exact explicit owner approval moves the run to APPROVED_TOPIC_WORKSPACE.
+- Explicit owner approval (normally the exact phrase “Topic approved and locked”) moves the run to TOPIC_APPROVED.
 - Rejection means remain in TOPIC_SELECTION, run the panel selection process again and propose the next strongest eligible topic. Do not simply reveal an unreviewed runner-up.
 - Ambiguous feedback means ask whether the topic is approved; do not assume.
 - Topic approval is not script approval, cover approval, metadata approval or permission to log.
 
 ## Handoff
-After approval, update `state/current_run.md` with the approved topic, genre, exact angle, date and status TOPIC_APPROVED. Then return to `00_APPROVALS_AND_WORKFLOW_CONTROL.md` and open only `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md`.
+After approval, update `state/current_run.md` with the approved topic, genre, exact angle, exact approval phrase/date and status TOPIC_APPROVED. This authorizes Part 1 script development only. Return to `00_APPROVALS_AND_WORKFLOW_CONTROL.md` and open only `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md`.
