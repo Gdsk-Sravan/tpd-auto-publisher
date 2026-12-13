@@ -22,3 +22,12 @@ LOGGED: topic-history row appended and verified in `state/topic_history.csv`. Th
 ## Previous completed run
 - Kolkata's underwater Metro beneath the Hooghly River — LOGGED on 2026-12-12, packaged. Publication not confirmed.
 - Earlier completed runs: Konark Sun Temple and Lonar Lake; see `state/topic_history.csv`.
+
+## New run — 2026-12-13
+- Current stage: TOPIC_APPROVED.
+- Topic: Dholavira — the Harappan city's ancient water-management system.
+- Primary genre: Indian History, Heritage & Ancient Engineering.
+- Exact angle: Explain how the people of Dholavira in the Rann of Kutch planned and built reservoirs, channels, dams/check structures and wells to collect and manage water in a dry environment; distinguish archaeological evidence from modern interpretation and avoid unsupported claims about exact age, capacity or year-round water supply.
+- Topic selection method: Ten-topic panel vote. Eight simulated audience personas each cast three votes; a four-way tie in the first round was resolved by a second vote among the four finalists. Dholavira received 3 of 8 final votes and was the panel recommendation. Votes are simulated editorial perspectives, not real audience research.
+- Topic approval: Owner explicitly approved and locked on 2026-12-13 (exact phrase: “Topic approved and locked”).
+- Current action: Proceed to Stage 2 — deep research, script and Reel plan. Script approval remains pending; do not prepare production handover or cover until the exact script-lock approval.
