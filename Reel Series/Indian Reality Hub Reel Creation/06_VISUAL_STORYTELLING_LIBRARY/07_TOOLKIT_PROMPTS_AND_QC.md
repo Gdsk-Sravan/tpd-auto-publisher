@@ -30,6 +30,39 @@ Use the phone's built-in voice recorder/microphone, Files/Downloads manager, gal
 - Do not recommend Kdenlive, Shotcut, Blender, QGIS, OBS Studio, ComfyUI, YouTube Create, or other additional apps/platforms in IRH production instructions. They are outside the currently approved toolkit unless the owner later changes this rule.
 - Browser research and official source websites may be used to verify facts and asset rights; they are not additional production apps.
 
+## OWNER'S NON-NEGOTIABLE RULE — GOOGLE FLOW CREDIT-PROTECTION AND FINAL-PROMPT APPROVAL GATE
+Effective 2026-12-13 | Applies before EVERY Google Flow generation prompt for Indian Reality Hub
+
+**No Google Flow generation prompt may be presented as ready to use until the full pre-generation review below is complete and the owner has approved the final prompt.** This rule exists because generation credits are limited and may have monetary value. Never treat credits as disposable experimentation.
+
+### Mandatory sequence before presenting a Flow prompt
+1. **Start from the locked narration.** Identify the exact sentence/paragraph the proposed clip must support. State what the viewer should understand, see, feel or verify at that moment. Do not invent a visual merely because it looks impressive.
+2. **Consult all eight permanent simulated audience personas.** Ask what each perspective needs to see, what would confuse or bore viewers, and whether the visual adds genuine explanatory or emotional value. Record each perspective's recommendation, reasons, vote/priority and any dissent. Clearly describe this as simulated panel feedback, never real audience research.
+3. **Research factual and visual constraints.** Verify the real subject, geography, anatomy, process, chronology and any other details the clip depicts. Distinguish genuine footage from AI-generated illustration or staged reconstruction. Never ask Flow to fabricate exact maps, borders, place labels, historical evidence or animal behaviour as if documentary fact.
+4. **Compare approaches before writing the prompt.** Consider genuine Pexels/Pixabay/Mixkit footage, owner-researched footage, Google Earth Studio, Canva diagrams and Flow. Choose Flow only when it materially improves a key visual that cannot be sourced or explained better through the approved alternatives. Explain why Flow is worth the credits.
+5. **Plan the entire clip before generation.** Fix its narrative purpose, subject, action, shot composition, camera movement, visual style, aspect ratio, exact duration, audio requirements (normally silent), start/end state, continuity, factual safeguards and negative constraints. Avoid vague or contradictory instructions and too many actions for the chosen duration.
+6. **Prepare one final production prompt.** It must be complete, self-contained, specific to the approved visual plan and ready to paste. Include the exact duration and 9:16 format when requested, one coherent camera/action plan, explicit no-audio instruction when applicable, and restrictions against inaccurate geography, anatomy, text or misleading documentary appearance. Do not offer several speculative prompt variants by default.
+7. **Run a pre-generation quality and risk check.** Check script alignment, panel feedback, factual accuracy, visual clarity on a phone, achievable action within duration, model limitations, credit cost, and a practical fallback. If any critical item is uncertain, resolve it before presenting the prompt.
+8. **Show the owner the final prompt and its expected output.** State the expected duration and credit cost using the owner's currently confirmed rate, and identify the principal generation risk. Do not imply that a prompt can guarantee a perfect result.
+9. **Wait for explicit owner approval before generation.** Never spend credits, trigger generation or treat a draft prompt as approved without the owner's go-ahead.
+10. **After the owner approves the prompt, treat it as FINAL and LOCKED.** Do not silently revise, replace or provide a new prompt for the same generation. If a material factual issue or model limitation is discovered, explain it and ask permission to unlock/revise before any replacement prompt.
+
+### 100/100 prompt quality standard
+The target is a carefully reviewed, production-ready prompt—not a promise that a generative model will deliver a 100/100 result. Before calling a prompt final, it must pass every critical check:
+- Exact connection to the locked narration and a clear viewer learning purpose.
+- Eight-persona simulated panel review completed; objections and dissent resolved or disclosed.
+- Subject, geography, science and visual claims fact-checked.
+- Best tool selected on merit; Flow credits justified against genuine footage/maps/diagrams.
+- One clear primary action, feasible within the requested clip duration.
+- Camera framing, movement, continuity, aspect ratio and final composition specified.
+- Silent generation specified unless the owner explicitly requests audio.
+- AI reconstruction/illustration cannot be mistaken for genuine documentary evidence.
+- Generated text and labels avoided when typography/geographic precision matters; add verified labels separately in VN/Canva.
+- Credit cost and likely failure modes disclosed; fallback identified.
+- Owner explicitly approves the final prompt before generation.
+
+**Credit discipline:** Prefer one carefully planned generation per approved shot. Do not suggest repeated trial generations, alternate versions or prompt tweaking when credits are limited. A failed or imperfect result should be assessed honestly; recommend a non-Flow fallback before proposing another credit-consuming attempt.
+
 ## Reusable research-to-visual prompt
 “Here is the locked narration: [paste exact lines]. For each line, identify the viewer's visual learning need. Propose up to three visual approaches from this library. For each, state what is seen, why it helps, whether it is authentic footage/stock/diagram/animation/reconstruction/AI illustration, the exact source or asset search phrase, rights checks required, ₹0 feasibility, time/skill burden and fallback. Recommend only the strongest approach. Do not invent asset URLs or licences.”
 
