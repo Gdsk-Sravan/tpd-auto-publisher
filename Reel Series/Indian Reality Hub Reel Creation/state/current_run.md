@@ -2,14 +2,14 @@
 Active state: TOPIC_APPROVED
 Last updated: 2026-12-13
 
-## ACTIVE RUN — Dholavira
+## ACTIVE RUN — Loktak Lake
 - Run identifier/date: 2026-12-13.
 - Current state: TOPIC_APPROVED.
 - Current stage: Part 1 — script development only.
-- Topic: Dholavira — the Harappan city's ancient water-management system.
-- Primary genre: Indian History, Heritage & Ancient Engineering.
-- Exact angle: Explain how the people of Dholavira in the Rann of Kutch planned and built reservoirs, channels, dams/check structures and wells to collect and manage water in a dry environment; distinguish archaeological evidence from modern interpretation and avoid unsupported claims about exact age, capacity or year-round water supply.
-- Topic selection method: Ten-topic panel vote. Eight simulated audience personas each cast three votes; a four-way tie in the first round was resolved by a second vote among the four finalists. Dholavira received 3 of 8 final votes and was the panel recommendation. Votes are simulated editorial perspectives, not real audience research.
+- Topic: Loktak Lake — its floating Phumdis, Keibul Lamjao National Park and the Sangai deer.
+- Primary genre: Indian Nature, Wildlife & Environment.
+- Secondary genre: Incredible India & Interesting Facts.
+- Exact angle: Explain in simple language how Phumdis form from vegetation, soil and organic matter; how the floating wetland supports Keibul Lamjao National Park; how the endangered Sangai deer is adapted to move across this habitat; and why the lake's natural water-level cycle matters to the Phumdi ecosystem. Distinguish documented facts from interpretation and avoid unsupported current population claims.
 - Topic approval: Owner explicitly approved and locked on 2026-12-13 (exact phrase: “Topic approved and locked”).
 - Script approval: PENDING. No script is locked.
 - Production approval: NOT STARTED. No production assets, visual plans or production handover are authorized yet.
@@ -17,6 +17,12 @@ Last updated: 2026-12-13
 - Metadata approval: NOT STARTED.
 - Logging: NOT AUTHORIZED.
 - Current action: Develop the script only, following `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md`. Do not prepare scene plans, photos, videos, maps, AI prompts, asset research, editing instructions or cover material before the exact script-lock approval.
+
+## PARKED TOPIC — Dholavira
+- Topic: Dholavira — the Harappan city's ancient water-management system.
+- Topic had been approved and locked on 2026-12-13, but the owner later chose to change direction and proceed with Loktak Lake instead.
+- Dholavira script was never approved or locked. No production work was authorized.
+- Status: PARKED / NOT PROCEEDING IN THIS RUN. It may be reconsidered in a future run with a fresh owner decision.
 
 ## PREVIOUS COMPLETED RUN — Meghalaya's living root bridges
 - Run identifier/date: 2026-12-12.
