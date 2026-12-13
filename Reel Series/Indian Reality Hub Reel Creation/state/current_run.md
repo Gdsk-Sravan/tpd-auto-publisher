@@ -1,22 +1,22 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-Active state: TOPIC_APPROVED
+Active state: SCRIPT_LOCKED
 Last updated: 2026-12-13
 
 ## ACTIVE RUN — Loktak Lake
 - Run identifier/date: 2026-12-13.
-- Current state: TOPIC_APPROVED.
-- Current stage: Part 1 — script development only.
+- Current state: SCRIPT_LOCKED.
+- Current stage: Part 2 — complete production instructions and assets handover.
 - Topic: Loktak Lake — its floating Phumdis, Keibul Lamjao National Park and the Sangai deer.
 - Primary genre: Indian Nature, Wildlife & Environment.
 - Secondary genre: Incredible India & Interesting Facts.
 - Exact angle: Explain in simple language how Phumdis form from vegetation, soil and organic matter; how the floating wetland supports Keibul Lamjao National Park; how the endangered Sangai deer is adapted to move across this habitat; and why the lake's natural water-level cycle matters to the Phumdi ecosystem. Distinguish documented facts from interpretation and avoid unsupported current population claims.
 - Topic approval: Owner explicitly approved and locked on 2026-12-13 (exact phrase: “Topic approved and locked”).
-- Script approval: PENDING. No script is locked.
-- Production approval: NOT STARTED. No production assets, visual plans or production handover are authorized yet.
+- Script approval: Owner explicitly approved and locked on 2026-12-13 (exact phrase: “Script approved and locked”). Locked narration: the shorter Loktak Lake script approved in this conversation.
+- Production approval: PENDING. Production handover is now authorized for preparation; owner approval is still required.
 - Cover approval: NOT STARTED.
 - Metadata approval: NOT STARTED.
 - Logging: NOT AUTHORIZED.
-- Current action: Develop the script only, following `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md`. Do not prepare scene plans, photos, videos, maps, AI prompts, asset research, editing instructions or cover material before the exact script-lock approval.
+- Current action: Prepare the complete Loktak Lake production instructions and assets handover using `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md`. Do not create the cover until the owner approves the production handover.
 
 ## PARKED TOPIC — Dholavira
 - Topic: Dholavira — the Harappan city's ancient water-management system.
