@@ -25,7 +25,7 @@ Version 2.0 | Mandatory entry point for every run
 | State | Only permitted work | Required owner gate | Next file |
 |---|---|---|---|
 | NEW / TOPIC_SELECTION | Discover and propose exactly one topic | Explicit topic approval | `01_TOPIC_SELECTION.md` |
-| TOPIC_APPROVED | Deep research, script, scene plan and practical production suggestions in one workspace | “Script approved and locked” | `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` |
+| TOPIC_APPROVED | Script stage only: necessary factual research, creative decisions, panel review and complete voiceover script. No production assets or Reel scene plan. | “Script approved and locked” | `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` |
 | SCRIPT_LOCKED | Prepare the complete production instructions and asset handover for owner execution | “Production instructions and assets approved” | `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md` |
 | PRODUCTION_APPROVED | Create actual 9:16 cover using the locked script and approved production plan | “Cover approved and locked” | `03_COVER_AND_BRANDING.md` |
 | COVER_LOCKED | Instagram caption, YouTube title and description | Approval of all three | `04_CAPTIONS_AND_METADATA.md` |
@@ -34,7 +34,8 @@ Version 2.0 | Mandatory entry point for every run
 | LOGGED | No further production in this run | New explicit run request | Start NEW run |
 
 ## Gate definitions — never confuse them
-- Topic approval authorizes research and script preparation only.
+- Topic approval authorizes only the script stage: necessary fact-checking, creative/script development and full-script panel review. Do not prepare or present production assets, scene-by-scene Reel suggestions, maps, photos, videos, AI prompts, editing instructions or asset sources in this stage.
+- Script approval authorizes the separate production handover stage, where all visual/production research and deliverables are prepared together.
 - “Script approved and locked” locks the script and authorizes preparation of the production instructions/assets package; it does NOT authorize cover creation.
 - “Production instructions and assets approved” authorizes cover creation. The owner does not need to upload or finish the video before this gate.
 - “Cover approved and locked” authorizes platform metadata only.
@@ -69,7 +70,8 @@ Before editing any instruction:
 
 ## File map
 - `01_TOPIC_SELECTION.md` — topic selection only.
-- `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` — one consolidated post-topic-approval workspace.
+- `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` — script-only workspace: fact-checking needed for narration, creative decisions, panel reviews and complete voiceover script.
+- `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md` — all post-script-lock production planning: scene-by-scene Reel suggestions, videos, photos, maps, prompts, sources, licences, editing and complete asset handover.
 - `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md` — complete production handover and its approval gate; no cover.
 - `03_COVER_AND_BRANDING.md` — cover only.
 - `04_CAPTIONS_AND_METADATA.md` — platform text only.
