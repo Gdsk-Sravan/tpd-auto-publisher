@@ -472,3 +472,32 @@ The owner clarified the intended workflow after script lock. This is a new manda
 8. Preserve the existing later gates: “Cover approved and locked”, approval of Instagram caption + YouTube title + description, then the separate “Log it” command. Never publish or schedule automatically.
 
 This clarification adds one approval checkpoint; it does not remove the eight-persona panel, research, script, scene-plan, factual-integrity, licensing, brand or final-QC requirements. The owner remains the final authority.
+
+
+## 13 December 2026 — Mandatory separation: script development and Reel production
+
+The owner explicitly requested that every Indian Reality Hub Reel be divided into two distinct working parts. This is a standing workflow rule for all current and future runs.
+
+### Part 1 — Script development (script-only)
+- After topic approval, discuss and perfect the voiceover script first.
+- Research only what is needed to substantiate the narration. Maintain claim-to-source evidence and caveats.
+- Develop and panel-review hooks, storytelling, full script, ending and CTA under the 100th rule.
+- Have all eight simulated personas review the complete script before presenting the reviewed draft.
+- The owner may request revisions and discuss the script until satisfied.
+- Do NOT include scene-by-scene Reel suggestions, footage/photo sources, asset lists, maps, diagrams, Google Earth Studio directions, Google Flow prompts, AI image prompts, visual shot lists, editing/VN instructions, production assets or cover concepts in Part 1.
+- The only gate to Part 2 is the exact owner phrase: **“Script approved and locked.”**
+
+### Part 2 — Complete Reel production planning and assets
+- Begins only after the script is explicitly approved and locked.
+- Prepare one complete, consolidated production handover tied exactly to the locked narration.
+- Include all relevant Reel suggestions, scene-by-scene timings and visuals, genuine footage and downloadable video sources, photos, maps, diagrams, geographic animation, AI/Google Flow prompts, final topic artwork, recurring laptop-research shot, source-page screen recordings, on-screen text, VN editing and assembly instructions.
+- Verify individual asset pages, download availability, licences/reuse terms, attribution, resolution/orientation and ₹0 access. Clearly distinguish genuine subject footage from generic stock, diagrams and AI illustrations.
+- Follow the mobile-first approved toolkit and all existing zero-cost, factual-integrity and visual-honesty rules.
+- The separate approval gate remains: **“Production instructions and assets approved.”**
+- Cover creation remains a later stage after production handover approval.
+
+### File and state alignment
+- `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` is now a script-only workspace. Its former combined script/scene-plan scope is superseded.
+- `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md` owns all production planning, visual suggestions, maps, prompts, photos, videos, asset research and editing instructions.
+- Update controller routing and canonical master references consistently. Do not delete historical records; this addendum supersedes only the conflicting combined-stage workflow.
+- For the current Dholavira run, remain in TOPIC_APPROVED until the owner approves the script. No production planning is authorized yet.
