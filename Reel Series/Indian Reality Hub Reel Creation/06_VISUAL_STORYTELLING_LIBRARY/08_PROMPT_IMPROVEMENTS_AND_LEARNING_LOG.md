@@ -1,129 +1,133 @@
 # INDIAN REALITY HUB — PROMPT IMPROVEMENTS & LEARNING LOG
-Version 1.0
+Version 1.1
 Created: 2026-12-13
-Purpose: Preserve lessons from generated visuals and improve future prompts systematically without wasting generation credits.
+Purpose: Keep a dated record of (1) rules and practices that already exist before each review, and (2) genuinely new observations and improvements learned from a particular generated visual. This prevents us from mistaking an existing rule for a new discovery, repeating the same recommendation, or forgetting what is already implemented.
 
-## How to use this file
-- Read this file before planning any new Google Flow prompt or other AI-generated visual for Indian Reality Hub.
-- Keep the existing locked-prompt approval gate in `07_TOOLKIT_PROMPTS_AND_QC.md`. This file supplements it; it does not replace or weaken it.
-- Add a dated entry whenever a generated video, prompt, or visual workflow reveals a useful improvement.
-- Record observed issues, not assumptions. Separate what is directly visible in the output from possible causes or hypotheses.
-- Do not retroactively change a prompt or regenerate an already accepted clip just to satisfy a newly learned improvement.
-- Apply relevant lessons to future Reels only. Do not turn every lesson into a universal rule if it only applies to one subject or shot type.
-- Preserve successful elements as well as shortcomings, so future prompts do not lose what already works.
-- Credit protection comes first: one planned generation per approved shot where possible. Prefer editing, labels, genuine footage, maps or diagrams to another generation.
+## Mandatory use before every future visual prompt
+1. Read the current approved production rules, especially `07_TOOLKIT_PROMPTS_AND_QC.md`, and read this learning log.
+2. For the current Reel/asset, write the dated entry under exactly two main headings:
+   - **A. EXISTING RULES / PRACTICES ALREADY IN PLACE**
+   - **B. NEW OBSERVATIONS FROM THIS VIDEO / IMPROVEMENTS TO APPLY**
+3. Under section A, list only relevant rules that were already present before reviewing this video. Give the exact source file/section where practical. Do not rewrite them as if they were newly discovered.
+4. Under section B, record only what this specific output newly revealed, including observed strengths, visible shortcomings, and actionable improvements. Mark whether each point is genuinely new, a more specific application of an existing rule, or a repeated issue.
+5. If the video reveals no new lesson on a particular point, say so. Do not manufacture improvements to fill the log.
+6. Before writing a future prompt, compare the proposed prompt requirements against section A and all earlier section B entries. Reuse existing rules, apply relevant lessons, and identify any unresolved or repeated issue.
+7. Do not silently change the approved production rules. If a learning-log item should become a permanent rule, propose the exact change and obtain owner approval before editing the canonical rules file.
+8. Preserve the current asset decision. Do not regenerate or spend credits on an already accepted clip unless the owner explicitly approves it.
+9. Keep observations factual: separate what is visible in the video from hypotheses about why the model produced it.
+10. Add new dated entries in reverse chronological order or append them consistently; never delete older lessons merely because a newer prompt supersedes them.
 
-## Reusable prompt-planning rules
+## How the two headings should be interpreted
 
-### 1. Begin with the viewer's learning need
-For each proposed clip, specify:
-- The exact locked narration line(s) it supports.
-- What the viewer should recognise, understand or feel after seeing it.
-- Whether the visual is documentary evidence, an illustrative reconstruction, an animation or a geographical locator.
-- What must be visible for the visual to communicate successfully on a phone screen.
+### A. EXISTING RULES / PRACTICES ALREADY IN PLACE
+This is a baseline snapshot, not a list of new discoveries. Examples include:
+- Prompt must support exact locked narration and a clear viewer learning purpose.
+- Fact-check subject, geography, science, anatomy and visual claims.
+- Compare Flow with genuine footage, Earth Studio and diagrams before spending credits.
+- Do not rely on AI-generated geography for precise factual maps.
+- Add verified labels separately in VN/Canva when generated text is unreliable.
+- Distinguish authentic footage from AI illustration/reconstruction.
+- Specify composition, camera movement, duration, continuity, 9:16 format and no-audio requirements where relevant.
+- Review the output for accuracy and usefulness; prefer editing or authentic assets over another paid/limited-credit generation.
+Always check the canonical rules file for the exact current wording. This example list is not a replacement for it.
 
-### 2. Choose the right visual source
-- Use genuine, appropriately licensed footage when the real subject or event can be shown clearly.
-- Use Google Earth Studio or another verified map workflow for precise geographical journeys, location relationships, borders and destination identification.
-- Use Google Flow for distinctive cinematic scenes, difficult-to-film views, explanatory visualisations or reconstructions where it adds clear value.
-- Use diagrams/labels in VN or Canva when precision and legibility matter more than cinematic realism.
-- Never use AI-generated geography as the sole authority for a factual map or location sequence.
-- Do not force a fixed number of Flow seconds or clips into every Reel. Allocate tools according to the story.
-
-### 3. Make every prompt concrete
-A future prompt should specify, as relevant:
-- One primary subject and one coherent visual purpose.
-- Accurate subject appearance, environment, scale and spatial relationships.
-- One feasible action or camera journey, broken into timed beats if needed.
-- Shot size, camera angle, lens/visual perspective and camera movement.
-- Start frame, continuity requirements and final frame.
-- Vertical 9:16 framing and subject placement safe for mobile viewing.
-- Natural lighting, documentary/cinematic treatment and realistic motion.
-- No generated titles, captions, labels, logos, watermarks or interface elements when these will be added separately.
-- No narration, music or sound effects unless explicitly requested.
-- Negative constraints against invented geography, distorted structures, implausible physics, inaccurate anatomy, duplicated subjects and misleading details.
-
-### 4. Protect factual clarity
-- If a location must be identified, make the geographic sequence and the visual evidence appropriate to the tool. Do not expect Flow to reliably create a precise map zoom.
-- If labels are important, add verified labels separately in VN/Canva.
-- If an AI visual illustrates a process rather than records it, keep the narration and editing from presenting it as genuine footage.
-- Check whether the generated visual actually communicates the intended fact, not merely whether it looks attractive.
-
-### 5. Evaluate output before accepting it
-Review the generated clip at normal phone size and ask:
-- Can a viewer identify the intended subject/place?
-- Does the shot accurately represent the narration?
-- Are scale, geography, anatomy, motion and physical relationships credible?
-- Is the camera movement smooth and understandable?
-- Does the clip have a useful beginning and ending for editing?
-- Is the visual clear without relying on generated text?
-- Can any weakness be fixed with a label, crop, trim, overlay, map, genuine footage or edit in VN instead of spending more credits?
-
-Record a balanced assessment: strengths, limitations, whether it is usable, and the specific lesson for the next prompt.
+### B. NEW OBSERVATIONS FROM THIS VIDEO / IMPROVEMENTS TO APPLY
+Record:
+- What specifically worked in this output.
+- What specifically failed, looked unclear or could mislead the viewer.
+- Which items are **NEW**, which are **MORE SPECIFIC APPLICATIONS** of an existing rule, and which are **REPEATED** from earlier entries.
+- What exact change should be made to future research, shot design, tool selection or prompt wording.
+- Whether the lesson applies only to this topic/shot or can be reused broadly.
+- What should be fixed in editing rather than by generating again.
 
 ---
 
-## Dated learning log
+## Dated review log
 
 ### 2026-12-13 — Loktak Lake / India-to-Manipur-to-Loktak map reveal
-**Asset reviewed:** Owner-generated 8-second Google Flow video, file `1000244646.mp4`.
-**Decision for this Reel:** Keep and use this existing video for the current Loktak Reel as a starting-point cinematic visual. Do not regenerate it or spend additional Flow credits to correct it. Any limitations can be handled with editing, verified labels and supporting authentic footage where practical.
+**Asset reviewed:** Owner-generated 8-second Google Flow video, `1000244646.mp4`.
+**Decision for this Reel:** Use the existing video as a cinematic starting-point/reveal shot if it fits the edit. Do not regenerate it or spend more Flow credits to correct it. Use VN labels and other available footage/maps to provide context where practical.
 
-**What worked**
+### A. EXISTING RULES / PRACTICES ALREADY IN PLACE
+These rules existed in the canonical toolkit before this video was reviewed; this video did not originate them.
+
+1. **Accurate geography and map-tool choice** — The existing Flow credit-protection gate says not to ask Flow to fabricate exact maps, borders or place labels as documentary fact. The toolkit also says to consider Google Earth Studio for geographic camera animation and never rely on AI-generated geography as the sole authority for a factual map sequence.
+2. **Verified labels added in editing** — Existing guidance says to avoid generated text where precision matters and add verified labels separately in VN/Canva.
+3. **Research and factual safeguards** — Existing guidance requires verification of geography, subject details and visual claims before prompting.
+4. **Authentic footage versus AI illustration** — Existing guidance requires distinguishing genuine footage from AI-generated illustration/reconstruction and not presenting illustration as documentary evidence.
+5. **One coherent visual purpose and feasible camera journey** — Existing guidance requires a clear narrative purpose, coherent action, camera movement, continuity and final composition.
+6. **Credit protection** — Existing guidance requires comparing Flow with genuine footage, maps and diagrams, obtaining approval before generation, and preferring non-Flow fixes over repeated trial generations.
+
+**Baseline conclusion:** Most broad principles raised by this review were already implemented in the canonical prompt/QC rules. They must not be logged as brand-new rules. The value of this review is that it shows specific ways those existing rules need to be applied to a real map-reveal output.
+
+### B. NEW OBSERVATIONS FROM THIS VIDEO / IMPROVEMENTS TO APPLY
+
+**What worked in this specific output**
 - Cinematic satellite-style opening establishes India quickly.
-- The movement towards the Northeast and the final lake reveal creates a strong documentary/travel-film feeling.
-- The vertical 9:16 framing is suitable for Reels and Shorts.
-- The camera journey is reasonably smooth and the final lake view is visually attractive.
-- The clip is usable as a cinematic reveal even if it is not a precise map explainer.
+- Movement towards the Northeast and the final lake reveal create a strong documentary/travel-film feeling.
+- Vertical 9:16 framing is suitable for Reels and Shorts.
+- Camera movement is reasonably smooth; final lake view is visually attractive.
+- The clip can serve as a cinematic reveal even though it is not a precise map explainer.
 
-**Issues observed in this output**
-1. The transition into the mountainous Northeast does not clearly identify Manipur.
-2. The geographic path from India to Manipur to Loktak is not sufficiently explicit for a viewer to confidently understand the location.
-3. The final lake view shows many circular green floating patches/islands. This is visually striking, but it may not communicate the real appearance and distribution of Loktak's Phumdis accurately.
-4. The final close aerial view looks more like stylised floating islands than a clearly identifiable view of Loktak Lake.
-5. No location labels are present. A viewer may not know where the camera has arrived.
+**Specific issues observed**
+1. **Manipur is not clearly identifiable** during the transition into the mountainous Northeast. *(MORE SPECIFIC APPLICATION of the existing geography-accuracy rule.)*
+2. The visual journey does not make the India → Manipur → Loktak relationship sufficiently clear to a viewer. *(MORE SPECIFIC APPLICATION of the existing map-tool-selection rule.)*
+3. The lake shows many circular green floating patches/islands. This looks visually attractive, but may not accurately communicate the real appearance and distribution of Loktak's Phumdis. *(NEW, topic-specific visual observation requiring reference research.)*
+4. The final close aerial view looks more like stylised floating islands than a clearly identifiable view of Loktak Lake. *(NEW, output-specific observation.)*
+5. The video contains no location labels, so the destination is not self-identifying. *(Observed here; the remedy of adding verified labels in VN already exists.)*
 
-**Improvements for future prompts**
-- Do not rely on Google Flow alone for precise India → state → district → lake geography. Prefer Google Earth Studio or another verified map workflow for the geographical locator, subject to mobile/export feasibility.
-- If Flow is used for a cinematic map-to-landscape transition, explicitly state that geographical precision is not to be inferred from the generated map imagery; use verified map footage and labels to establish the real location.
-- For Loktak-like wetland scenes, research the actual appearance, scale, density, distribution and relationship of Phumdis to open water before describing them. Avoid generic repeated circular green islands unless reference evidence supports that appearance.
-- Describe Phumdis as natural floating masses of vegetation/organic matter with realistic irregular shapes and distribution, not as uniform artificial platforms or decorative floating circles.
-- Keep the lake reveal visually attractive but geographically and ecologically credible. Avoid overloading one short clip with India, state, district, lake and detailed wetland morphology if the model cannot represent them reliably.
-- Add verified place labels in VN during editing (for this sequence, as appropriate: “INDIA”, “MANIPUR”, “LOKTAK LAKE”). Do not ask Flow to generate small map labels or text.
-- Consider separating the job into two visual roles in future Reels: (a) accurate map/location reveal using a map tool; (b) cinematic real-world landscape/wetland shot using genuine footage or Flow.
-- Before using AI-generated wildlife or ecology visuals, compare against reliable reference images/footage and avoid presenting invented details as documentary evidence.
+**Improvements to apply in future prompts/workflows**
+- **Geographical locator:** Use Earth Studio or another verified map workflow for India → state → destination when precise location recognition is important. Keep Flow for the cinematic reveal, not as the sole factual map.
+- **Split visual roles:** Consider two distinct shots where needed: (a) accurate map/location orientation, and (b) cinematic landscape/wetland reveal. Do not force one generative clip to perform both jobs if it compromises clarity.
+- **Phumdi reference research:** Before prompting a Loktak/wetland scene, inspect reliable real photographs or footage to understand the actual shape, scale, density, distribution and relationship of Phumdis to open water.
+- **Avoid generic repeated circles:** Do not describe or accept uniform circular green islands as Phumdis unless reference evidence supports that appearance. Prompt for naturally irregular floating masses and realistic distribution only after verifying the references.
+- **Destination recognition:** Plan the final frame around a recognisable, reference-supported view rather than merely a beautiful generic lake. If Flow cannot reliably reproduce it, use genuine footage.
+- **Editing fix for this current clip:** Add concise, verified location labels in VN at suitable moments (for example, INDIA, MANIPUR, LOKTAK LAKE). Do not regenerate this clip for missing labels.
+- **Scope:** The geography/tool-selection lesson is broadly reusable for future location Reels. The Phumdi morphology lesson is specific to Loktak and comparable floating-wetland subjects; do not apply it indiscriminately to other lakes.
 
 **Prompt-writing lesson**
-A visually impressive continuous zoom is not automatically a geographically informative map animation. Future prompts must define whether the goal is (a) cinematic mood, (b) accurate geographic orientation, or (c) both. If both are required, use the tool best suited to each role rather than forcing one generative clip to do everything.
+A cinematic continuous zoom is not automatically an accurate or informative map animation. Before prompting, decide whether the shot's main job is cinematic mood, accurate geographic orientation, or both. If both are needed, use the best tool for each role and combine them in editing.
 
 **Current asset status**
-- Use the existing 8-second clip in the current Loktak Reel if it fits the edit.
+- Use the existing 8-second clip in the current Loktak Reel if it fits.
 - No additional generation is authorised or required for this clip.
-- Apply the improvements above to future prompts; do not treat this log entry as permission to reopen an already approved prompt.
+- Carry the relevant lessons into future prompts; do not reopen this accepted asset just to chase perfection.
 
 ---
 
-## Entry template for future observations
+## Template for every future dated review
 
 ### YYYY-MM-DD — [Reel topic / asset / prompt test]
 **Asset reviewed:** [filename, prompt ID or description]
-**Decision for current Reel:** [Use as-is / use with editing / do not use / pending review. State whether regeneration is prohibited or approved.]
+**Decision for current Reel:** [Use as-is / use with editing / do not use / pending review. State whether regeneration is authorised.]
 
+### A. EXISTING RULES / PRACTICES ALREADY IN PLACE
+- [Existing rule/practice — cite canonical file and section.]
+- [Existing rule/practice — cite canonical file and section.]
+- [State explicitly if a relevant rule is not yet present.]
+
+### B. NEW OBSERVATIONS FROM THIS VIDEO / IMPROVEMENTS TO APPLY
 **What worked**
-- [Specific observed strength]
+- [Specific observed strength.]
 
 **Issues observed**
-1. [Specific visible issue]
-2. [Specific visible issue]
+1. [Specific visible issue — classify as NEW / MORE SPECIFIC APPLICATION / REPEATED.]
+2. [Specific visible issue — classify as NEW / MORE SPECIFIC APPLICATION / REPEATED.]
 
-**Improvements for future prompts**
-- [Actionable prompt-writing change]
-- [Research/reference requirement]
-- [Tool-selection or editing alternative]
+**Improvements for future prompts/workflows**
+- [Exact actionable change.]
+- [Research/reference or tool-selection change.]
+- [Editing fix versus regeneration decision.]
+- [Scope: topic-specific or broadly reusable.]
 
 **Prompt-writing lesson**
-[One transferable lesson, with its scope clearly stated.]
+[One concise transferable lesson.]
 
 **Current asset status**
-- [What happens to this asset now]
-- [Whether any further generation is authorised]
+- [What happens to this asset now.]
+- [Whether further generation is authorised.]
+
+---
+
+## Relationship to canonical rules
+This file is a learning and comparison log. The canonical production rules remain in `07_TOOLKIT_PROMPTS_AND_QC.md`. A dated observation does not automatically become a permanent rule. When a lesson is approved as a permanent rule, update the canonical file separately and record that promotion in the relevant dated entry.
