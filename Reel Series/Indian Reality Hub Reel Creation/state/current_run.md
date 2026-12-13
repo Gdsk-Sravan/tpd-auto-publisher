@@ -49,3 +49,13 @@ Last updated: 2026-12-13
 - Update this file after each owner-approved transition. Record the exact approval phrase/date and the approved artifact path when one exists.
 - If the GitHub state and a stage artifact conflict, stop and reconcile against the latest verified owner approval; do not guess or advance.
 - Publication is never implied by LOGGED. Only the owner's separate explicit confirmation can establish publication.
+
+
+## INCIDENT RECORD — Loktak Lake, Section 3 (13 December 2026)
+- Incident: A 10-second Google Flow underwater Phumdi visual was generated and rejected by the owner.
+- Credit impact: Owner reported 30 credits consumed.
+- Failure: The underwater mass visually resembled an exaggerated dangling root-ball. The assistant recommended generation without first establishing and inspecting adequate subject-specific visual references and without separately validating model capability for this morphology and continuous camera movement.
+- Responsibility: Assistant production recommendation failure. The owner relied on the assistant's assurance; do not attribute the failure to the owner.
+- Asset status: REJECTED for final Reel; not authentic documentary evidence. It may be retained only as a reference for camera movement, not for Phumdi morphology.
+- Recovery rule: No further Google Flow credits for Loktak Section 3 under the current plan. Reassess the sequence using verified visual references and zero-credit alternatives. Any new credit-consuming proposal requires a fresh evidence/capability review and explicit owner authorization.
+- Workflow state remains SCRIPT_LOCKED / production handover pending. This incident does not authorize cover creation, production approval, metadata or logging.
