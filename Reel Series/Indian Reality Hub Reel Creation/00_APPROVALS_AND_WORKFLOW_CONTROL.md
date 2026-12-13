@@ -22,11 +22,13 @@ Version 2.0 | Mandatory entry point for every run
 
 ## Stage routing and permissions
 
+The six owner checkpoints are: topic approval → script lock → production-handover approval → cover lock → approval of all three metadata items → separate “Log it” authorization. Each is a hard stop; never skip or merge them.
+
 | State | Only permitted work | Required owner gate | Next file |
 |---|---|---|---|
 | NEW / TOPIC_SELECTION | Discover and propose exactly one topic | Explicit topic approval | `01_TOPIC_SELECTION.md` |
-| TOPIC_APPROVED | Script stage only: necessary factual research, creative decisions, panel review and complete voiceover script. No production assets or Reel scene plan. | “Script approved and locked” | `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` |
-| SCRIPT_LOCKED | Prepare the complete production instructions and asset handover for owner execution | “Production instructions and assets approved” | `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md` |
+| TOPIC_APPROVED | Part 1 script development only: script-relevant research, hook/story decisions, complete voiceover and eight-persona full-script review. No production planning or assets. | “Script approved and locked” | `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` |
+| SCRIPT_LOCKED | Part 2: prepare the complete scene-by-scene production instructions, visual plan and verified asset handover for owner execution | “Production instructions and assets approved” | `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md` |
 | PRODUCTION_APPROVED | Create actual 9:16 cover using the locked script and approved production plan | “Cover approved and locked” | `03_COVER_AND_BRANDING.md` |
 | COVER_LOCKED | Instagram caption, YouTube title and description | Approval of all three | `04_CAPTIONS_AND_METADATA.md` |
 | METADATA_APPROVED | Final package QC; prepare to log | Exact “Log it” | `05_FINAL_QC_AND_STATE.md` |
@@ -70,9 +72,8 @@ Before editing any instruction:
 
 ## File map
 - `01_TOPIC_SELECTION.md` — topic selection only.
-- `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` — script-only workspace: fact-checking needed for narration, creative decisions, panel reviews and complete voiceover script.
-- `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md` — all post-script-lock production planning: scene-by-scene Reel suggestions, videos, photos, maps, prompts, sources, licences, editing and complete asset handover.
-- `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md` — complete production handover and its approval gate; no cover.
+- `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` — Part 1 script-only workspace: fact-checking needed for narration, creative decisions, panel reviews and complete voiceover script.
+- `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md` — Part 2 post-script-lock production planning, visual suggestions, verified assets, editing instructions and production approval gate; no cover.
 - `03_COVER_AND_BRANDING.md` — cover only.
 - `04_CAPTIONS_AND_METADATA.md` — platform text only.
 - `05_FINAL_QC_AND_STATE.md` — final checks and authorized logging only.
