@@ -894,14 +894,14 @@ D. UPDATED TOPIC-EVALUATION METHOD
 - Prefer category diversity when two candidates are otherwise comparably strong, but an exceptional candidate can justify consecutive topics from the same category. Avoid exact topic/angle repetition; a broad subject may return for a genuinely distinct angle, new evidence or material development.
 - After balanced evaluation, compare the strongest eligible candidates in panel discussion. Record reasons, objections and the vote. Select exactly one recommendation for the owner. Do not show an unreviewed shortlist unless the owner asks.
 
-E. OPERATIONAL REMINDER
-The six decisions above govern the audience-panel design; they do not change the five owner checkpoints:
+E. HISTORICAL OPERATIONAL REMINDER — SUPERSEDED
+The five-checkpoint workflow below is retained only as historical context. It is superseded by the owner-approved six-stage workflow addendum dated 13 December 2026. Do not execute this older combined script-and-Reel-plan sequence:
 1. Topic proposal and owner approval.
 2. Deep research, script and Reel plan; “Script approved and locked”.
 3. Actual cover; “Cover approved and locked”.
 4. Instagram caption, YouTube title and description; approval of all three.
 5. Explicit “Log it”, followed by verified topic-history update.
-Never merge or skip these gates. All other existing detailed rules remain in force.
+The current six-stage workflow in the latest dated addendum governs. Never merge or skip its gates.
 
 END OF OWNER-APPROVED ADDENDUM
 
@@ -1033,3 +1033,36 @@ FILE OWNERSHIP
 For the active Dholavira run, remain in TOPIC_APPROVED. The script has not been approved or locked. No Part 2 production work is authorized.
 
 END OF OWNER-APPROVED ADDENDUM
+
+
+============================================================
+OWNER-APPROVED CORRECTION — CURRENT WORKFLOW AND WATERMARK RULE
+13 DECEMBER 2026
+============================================================
+
+CURRENT SIX-STAGE WORKFLOW — THIS SECTION GOVERNS
+1. Topic selection: eight-persona selection process; present exactly one topic; wait for explicit owner approval (“Topic approved and locked”).
+2. Script development ONLY: script-relevant research, claim verification, hook/story development, complete voiceover, eight-persona full-script review and owner revisions. No visual production plan, scene plan, photos, footage, maps, AI prompts, assets or editing instructions. Wait for “Script approved and locked”.
+3. Production planning and assets: only after script lock, prepare the complete scene-by-scene Reel plan and executable handover: visuals, genuine/illustrative footage, photos, maps, diagrams, Flow/Earth Studio where useful, AI artwork, laptop-research shot, source pages, licensing, attribution, downloads, VN assembly and ₹0 fallbacks. Wait for “Production instructions and assets approved”.
+4. Actual 9:16 cover: only after production approval. Wait for “Cover approved and locked”.
+5. Platform metadata: only after cover lock. Prepare Instagram caption, YouTube Shorts title and description; wait for approval of all three.
+6. Final QC and logging: verify the package; wait for the separate “Log it” command; set LOG_PENDING, append/verify the history row, and set LOGGED only after successful readback.
+
+No stage approval is implied by the next-stage deliverable. Never publish or schedule automatically. LOGGED means packaged workflow complete, not published.
+
+FILE OWNERSHIP
+- 01_TOPIC_SELECTION.md: topic discovery and approval only.
+- 02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md: Part 1 script-only work.
+- 02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md: Part 2 production planning and all visual/asset execution work.
+- 03_COVER_AND_BRANDING.md: actual cover only.
+- 04_CAPTIONS_AND_METADATA.md: Instagram caption, YouTube title and description only.
+- 05_FINAL_QC_AND_STATE.md: final QC and owner-authorized logging only.
+- state/current_run.md: exactly one clearly identified active run at the top; completed runs in historical sections.
+
+STATE NAMING
+Use the controller's canonical states consistently: NEW / TOPIC_SELECTION, TOPIC_APPROVED, SCRIPT_LOCKED, PRODUCTION_APPROVED, COVER_LOCKED, METADATA_APPROVED, LOG_PENDING and LOGGED. Do not use APPROVED_TOPIC_WORKSPACE or other informal aliases as machine/workflow states.
+
+WATERMARK CLARIFICATION
+The project budget remains absolutely ₹0. Paid tools, paid assets, subscriptions, payment-required trials, paid credits and paid exports are prohibited. Forced watermarks are prohibited generally. The only owner-approved exception is the visible Google Flow watermark on Google Flow-generated clips; preserve it and comply with Google's current terms. This narrow exception does not authorize paid Flow credits or any other forced-watermark tool.
+
+END OF OWNER-APPROVED CORRECTION
