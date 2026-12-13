@@ -215,3 +215,50 @@ Present the complete production handover to the owner for review. Ask for the ex
 **One Reel. One memorable 10–15-second Signature Explanation. Everything else supports the story.**
 
 Choose the most interesting thing in the topic that can be truthfully and clearly explained through moving visuals. Research it, find the best visual treatment, and make it understandable. Do not force a formula. Do not sacrifice truth for beauty. Preserve the owner's time, tools and credits.
+
+
+## 15. Mandatory visual-ground-truth and irreversible-credit protocol
+This section is a hard safety gate and supplements the existing Flow prompt gate. If any older wording is weaker, this section controls.
+
+### A. Establish what the real subject looks like
+1. For any visual that explains a scientific, ecological, anatomical, geological, engineering, historical or other physical structure/process, gather at least two independent, reliable, subject-specific visual references where reasonably available. Prefer primary/official scientific sources, field documentation, specialist publications or genuine footage of the exact subject.
+2. Inspect the actual images/video, not just captions, search snippets or text descriptions. Record the source URL, what the reference visibly establishes and what it does NOT establish.
+3. Build a concise visual-ground-truth specification: shape, texture, material, scale/proportions where known, relationship to surroundings, natural variation and prohibited misconceptions.
+4. Do not infer visual anatomy or morphology from a verbal description alone. If trustworthy visual references are unavailable or contradictory, stop and disclose the uncertainty.
+
+### B. Prove tool suitability separately
+1. Ask whether the chosen model can plausibly render the verified visual target AND the requested camera movement, continuity, duration and framing.
+2. Use current official model documentation and inspect genuine examples or capability evidence for the same kind of task. Generic claims such as “photorealistic”, “cinematic” or “supports text-to-video” do not prove it can render the subject correctly.
+3. Identify likely failure modes explicitly. Negative prompt instructions are not a substitute for demonstrated capability.
+4. If model capability is unproven, do not spend credits. Use a no-credit route or simplify the shot.
+
+### C. No-credit validation before generation
+- First prepare a reference board or concise annotated visual comparison for the owner to inspect. This is a review aid, not a generated asset and must not consume credits.
+- Compare the intended result against real subject references. The owner must understand what the model is being asked to reproduce and what is uncertain.
+- Where possible, test the visual explanation with existing genuine footage, free editing, a simple hand-built animation or another zero-credit method before considering generation.
+- Do not use a paid/limited-credit generation as a prototype, test, experiment or way to discover whether the subject is understood.
+
+### D. Generation decision and hard stop
+- State exact model, duration, resolution, credit cost shown in the user's current UI, credits at risk, refund status if verified, and known capability limitations. Never treat an estimated published cost as a confirmed account-specific cost.
+- Prompt approval and actual generation authorization are separate checkpoints. Ask for both explicitly; do not interpret a general “proceed” as permission to spend credits.
+- The user must confirm the exact in-product credit cost immediately before generation. If the current UI cost/balance is unknown, stop.
+- One generation maximum per approved shot by default. If it fails visual authenticity or the required movement, stop. No retries, prompt variations or replacement generation unless the owner explicitly reopens the decision after a fresh evidence review.
+- Preserve the failed output for diagnosis only; clearly mark it REJECTED / NOT DOCUMENTARY EVIDENCE. Do not quietly reuse it as an authentic shot.
+- Never claim that a generated result is authentic because it resembles a prompt or looks cinematic. Review the actual rendered frames against the reference board.
+
+### E. Mandatory post-generation acceptance test
+Reject the result if any defining feature is wrong, misleading, exaggerated, invented, inconsistent with references, or likely to teach a false mental model. Review:
+- identity of the subject and environment;
+- shape, texture, material and internal structure;
+- scale and proportions;
+- physical/biological relationships;
+- continuity and camera path;
+- whether cinematic effects obscure or distort the explanation;
+- whether a reasonable viewer could mistake an illustrative reconstruction for genuine footage.
+
+### F. Incident learning — Loktak Phumdi Section 3
+A 10-second AI-generated underwater Phumdi visual consumed 30 credits according to the owner and was rejected. The output's underwater mass appeared as an exaggerated dangling root-ball structure, which was not sufficiently validated against subject-specific visual references before generation. This is a documented production failure.
+- Do not reuse the failed output as an authentic Phumdi explanation.
+- Do not spend further Flow credits on this Section 3 shot under the current plan.
+- Retain only its camera-movement idea as a non-binding reference; do not retain its inaccurate underwater morphology.
+- Rebuild Section 3 using verified visual references and a zero-credit approach unless the owner later explicitly authorizes a new evidence-backed generation decision.
