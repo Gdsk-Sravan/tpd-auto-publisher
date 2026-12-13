@@ -501,3 +501,19 @@ The owner explicitly requested that every Indian Reality Hub Reel be divided int
 - `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md` owns all production planning, visual suggestions, maps, prompts, photos, videos, asset research and editing instructions.
 - Update controller routing and canonical master references consistently. Do not delete historical records; this addendum supersedes only the conflicting combined-stage workflow.
 - For the current Dholavira run, remain in TOPIC_APPROVED until the owner approves the script. No production planning is authorized yet.
+
+
+## 13 December 2026 — Owner warning: irreversible Flow-credit failure and mandatory prevention
+The owner reported that 30 Google Flow credits were consumed by the Loktak Lake Section 3 generation and warned that this was a serious blunder and the final chance to prevent recurrence. The generated underwater Phumdi structure was rejected because it looked like an exaggerated dangling root-ball rather than a verified representation of the dense, irregular organic mat described in the narration.
+
+This incident is an explicit owner-feedback entry and must govern all future IRH production:
+- Do not spend generation credits to test whether a model understands a subject.
+- Establish and inspect subject-specific visual ground truth before writing a generation prompt.
+- Validate the selected model's ability to render that exact subject and camera movement separately from scientific fact-checking.
+- Never treat prompt wording, negative constraints, simulated panel approval or cinematic quality as proof of visual authenticity.
+- Require a no-credit reference review and a zero-credit fallback before any limited-credit generation.
+- State exact in-product cost and credits at risk; if the user's current UI does not confirm them, stop.
+- Prompt approval and actual generation authorization are separate. A general “proceed” is not permission to spend credits.
+- After one failed generation, stop further credit use for that shot unless the owner explicitly reopens it after a fresh evidence/capability review.
+- For Loktak Section 3, no further Flow credits are authorized under the current plan. Rebuild using verified references and a zero-credit production method.
+- The assistant must acknowledge uncertainty plainly and recommend NOT generating when visual authenticity or model capability cannot be established.
