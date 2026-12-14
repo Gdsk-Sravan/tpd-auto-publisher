@@ -356,3 +356,10 @@ Rules:
 - Do not assume generated text will be accurate. Inspect every output. If a result is materially wrong, stop; do not silently repair or automatically regenerate. Present the issue and ask the owner how to proceed.
 - This does not override one-action-per-generation, maximum 15 actions, ₹0 budget, vertical-format requirements, factual safeguards or separate owner approval for generation.
 - Eight simulated audience perspectives supported this approach (8/8); simulated feedback is not real audience research.
+
+
+## 19. Text-free visual communication fallback
+- If Flow cannot render accurate readable text, do not force generated lettering and do not automatically add VN text overlays.
+- Redesign the shot to communicate the same narration through recognisable objects, icons, actions, shapes, colour, comparisons, spatial relationships, symbols or a simple visual metaphor. The voiceover supplies exact terminology and factual qualifications.
+- Keep the visual truthful and unambiguous; never let a metaphor imply an unsupported fact. If the idea cannot be communicated clearly without text, stop and ask the owner before proposing a separate text treatment.
+- Apply this across all actions while preserving Flow-first near-final output, real-footage-first, ₹0 budget, native 9:16, one action per generation and minimal VN rework.
