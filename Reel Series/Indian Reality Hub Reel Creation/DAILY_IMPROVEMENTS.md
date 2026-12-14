@@ -532,3 +532,27 @@ The owner explicitly instructed that the vertical-format requirements must carry
 - Repeat the complete format/safe-area instruction inside EACH shot prompt, even when the overall production brief already states it. Every generated shot is a standalone prompt and must be self-contained.
 - The reusable mandatory prompt wording and per-shot skeleton are stored in `06_VISUAL_STORYTELLING_LIBRARY/07_TOOLKIT_PROMPTS_AND_QC.md`; the governing non-negotiable rule is also in `CRITICAL_RULES.md`.
 - This is a permanent cross-Reel production rule unless the owner explicitly changes it. It does not approve any particular prompt or authorize generation credits.
+
+
+## 14 December 2026 — Owner-mandated exact duration and authentic Indian context in every prompt
+
+The owner explicitly requested that duration and Indian-context requirements be included in every individual generation prompt and carried into every future Indian Reality Hub Reel.
+
+### Exact duration in every prompt
+- Every individual video-generation prompt must state its exact final Reel timecode and final-edit duration in seconds.
+- It must separately state the raw generation duration selected in the tool. Check the current UI; never assume a 5-second or other default.
+- If the generated clip is longer than the final edit allocation, specify the exact portion/duration to retain in VN.
+- Keep the action achievable within the selected duration. Avoid multiple unrelated actions in a short clip.
+- For generated still images, state the intended final Reel time allocation and planned VN hold/movement duration.
+- A duration in the storyboard or another instruction file does not replace writing the exact duration inside each standalone prompt.
+
+### Authentic Indian people and environment by default
+- For India-related scenes, every prompt must explicitly specify an authentic Indian setting and ordinary Indian people wherever people are visible.
+- Name the actual scene context: for example, Indian kirana shop, Indian neighbourhood, Indian home, Indian market, Indian workshop, Indian office or Indian public space.
+- Do not generate generic foreign-looking people or default Western/foreign streets, architecture, shops, homes, vehicles, road markings, props or cultural details in an India-based scene.
+- Describe natural, everyday, context-appropriate Indian appearance and clothing without caricature, stereotypes or invented regional markers.
+- Do not add flags, religious symbols or costumes unless the subject genuinely requires them and the details are verified.
+- When a Reel is specifically about a foreign country or non-Indian historical setting, depict the correct location and people rather than forcing an Indian setting. India is the default only when appropriate to the narration.
+- These requirements must appear inside each individual prompt, not only in a general storyboard or production brief.
+
+This is a standing rule for every future Indian Reality Hub Reel unless the owner explicitly changes it. It does not authorize generation or spending credits.
