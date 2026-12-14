@@ -1,11 +1,11 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-Active state: COVER_LOCKED
+Active state: LOG_PENDING
 Last updated: 2026-12-14
 
 ## ACTIVE RUN — Loktak Lake
 - Run identifier/date: 2026-12-13.
-- Current state: COVER_LOCKED.
-- Current stage: Part 4 — platform metadata preparation.
+- Current state: LOG_PENDING.
+- Current stage: Part 5 — final package QC and authorized topic-history logging.
 - Topic: Loktak Lake — its floating Phumdis, Keibul Lamjao National Park and the Sangai deer.
 - Primary genre: Indian Nature, Wildlife & Environment.
 - Secondary genre: Incredible India & Interesting Facts.
@@ -14,9 +14,10 @@ Last updated: 2026-12-14
 - Script approval: Owner explicitly approved and locked on 2026-12-13 (exact phrase: “Script approved and locked”). Locked narration: the shorter Loktak Lake script approved in this conversation.
 - Production approval: Owner explicitly approved on 2026-12-14 (exact phrase: “Production instructions and assets approved”).
 - Cover approval: Owner explicitly approved and locked on 2026-12-14 (exact phrase: “Cover approved and locked”). Cover artifact: `loktak_lake_cover_9x16.png` (created in conversation; final revised alignment version).
-- Metadata approval: PENDING. Preparation of Instagram caption, YouTube Shorts title and YouTube description is authorized.
-- Logging: NOT AUTHORIZED.
-- Current action: Prepare and present all three platform metadata items using `04_CAPTIONS_AND_METADATA.md`. Do not log or publish.
+- Metadata approval: Owner approved all three metadata items on 2026-12-14 (“Okay. Log it”); interpreted as approval of the presented Instagram caption, YouTube Shorts title and YouTube description.
+- Final QC: Package components align on Loktak Lake, Phumdis, Keibul Lamjao National Park and Sangai deer; standalone Reel, no series/part number. No publication claim.
+- Logging authorization: Exact “Log it” received on 2026-12-14.
+- Current action: Append or verify the single packaged row in `state/topic_history.csv`; then read back and mark LOGGED.
 
 ## PARKED TOPIC — Dholavira
 - Topic: Dholavira — the Harappan city's ancient water-management system.
