@@ -556,3 +556,16 @@ The owner explicitly requested that duration and Indian-context requirements be 
 - These requirements must appear inside each individual prompt, not only in a general storyboard or production brief.
 
 This is a standing rule for every future Indian Reality Hub Reel unless the owner explicitly changes it. It does not authorize generation or spending credits.
+
+
+## 14 December 2026 — Universal narration-first storyboard and 20-action maximum
+The owner specified a repeatable production method for every future Indian Reality Hub Reel:
+- First approve and lock the complete script. Only then begin visual planning.
+- Divide the complete locked narration into no more than 20 coherent visual actions. Twenty is a hard maximum, not a target; use fewer where appropriate.
+- Preserve all narration and its original sequence. Combine related phrases logically rather than deleting or rewriting script content to hit the limit.
+- Give every action its exact narration coverage, visual purpose, one clear visual treatment/source, final-edit duration in seconds and final start–end timecode.
+- Derive timing from the actual natural voiceover recording or a measured natural read, including pauses. Never force a fixed 60-second runtime or allocate equal durations. Mark estimates honestly until verified.
+- The action durations must add up to the measured/approved narration runtime. If there is a mismatch, raise it for the owner's decision; do not rush or alter the locked script.
+- In the post-script-lock production handover, provide a matching self-contained prompt/instruction for every action, up to 20 total. Not every action should be AI-generated; select the most accurate and genuinely zero-cost source/method for each.
+- AI generation remains sequential and separately gated: verify references and model capability, check current cost, obtain prompt approval and explicit generation authorization, inspect the result, then proceed to the next action.
+- This rule is universal for every Reel and must be followed together with the existing 9:16, exact per-prompt duration, authentic Indian-context, zero-cost and visual-honesty requirements.
