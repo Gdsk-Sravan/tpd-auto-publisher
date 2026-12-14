@@ -1,11 +1,11 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-Active state: LOG_PENDING
+Active state: LOGGED
 Last updated: 2026-12-14
 
 ## ACTIVE RUN — Loktak Lake
 - Run identifier/date: 2026-12-13.
-- Current state: LOG_PENDING.
-- Current stage: Part 5 — final package QC and authorized topic-history logging.
+- Current state: LOGGED.
+- Current stage: Complete — packaged workflow logged; publication not confirmed.
 - Topic: Loktak Lake — its floating Phumdis, Keibul Lamjao National Park and the Sangai deer.
 - Primary genre: Indian Nature, Wildlife & Environment.
 - Secondary genre: Incredible India & Interesting Facts.
@@ -17,7 +17,8 @@ Last updated: 2026-12-14
 - Metadata approval: Owner approved all three metadata items on 2026-12-14 (“Okay. Log it”); interpreted as approval of the presented Instagram caption, YouTube Shorts title and YouTube description.
 - Final QC: Package components align on Loktak Lake, Phumdis, Keibul Lamjao National Park and Sangai deer; standalone Reel, no series/part number. No publication claim.
 - Logging authorization: Exact “Log it” received on 2026-12-14.
-- Current action: Append or verify the single packaged row in `state/topic_history.csv`; then read back and mark LOGGED.
+- Logging: Completed and verified by GitHub readback on 2026-12-14; exact topic-history row is present.
+- Final status: LOGGED — packaged workflow complete. Publication has not been confirmed.
 
 ## PARKED TOPIC — Dholavira
 - Topic: Dholavira — the Harappan city's ancient water-management system.
