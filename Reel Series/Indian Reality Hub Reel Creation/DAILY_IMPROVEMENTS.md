@@ -517,3 +517,18 @@ This incident is an explicit owner-feedback entry and must govern all future IRH
 - After one failed generation, stop further credit use for that shot unless the owner explicitly reopens it after a fresh evidence/capability review.
 - For Loktak Section 3, no further Flow credits are authorized under the current plan. Rebuild using verified references and a zero-credit production method.
 - The assistant must acknowledge uncertainty plainly and recommend NOT generating when visual authenticity or model capability cannot be established.
+
+
+## 14 December 2026 — Owner-mandated universal 9:16 vertical format in every Reel prompt
+
+The owner explicitly instructed that the vertical-format requirements must carry forward to every future Indian Reality Hub Reel and must be written inside every individual generation prompt, not merely remembered as a general preference.
+
+- Every Reel's final canvas and VN export must be portrait 9:16 for full-screen mobile viewing.
+- Every individual AI video/image prompt for Reel use must explicitly state **native vertical portrait 9:16**. Never omit the ratio or rely on a tool default.
+- Include the target resolution **1080 × 1920 pixels**, or explicitly say "highest available true 9:16 resolution" where the tool may not support that exact output. Verify the actual selectable/export resolution in the current tool UI; do not claim unsupported resolution.
+- Do not generate landscape, square or 4:3 media with the intention of cropping it into a vertical Reel. If true 9:16 is unavailable, stop and offer an alternative rather than silently changing format.
+- Every prompt must specify phone-first composition: central safe area for the subject/action, sufficient top and bottom clearance for platform interface overlays and separately added captions, and no essential details near edges or accidentally cropped.
+- Specify portrait framing and camera movement appropriate to the shot. A wide subject must be composed intentionally in a vertical frame, not merely cropped from landscape.
+- Repeat the complete format/safe-area instruction inside EACH shot prompt, even when the overall production brief already states it. Every generated shot is a standalone prompt and must be self-contained.
+- The reusable mandatory prompt wording and per-shot skeleton are stored in `06_VISUAL_STORYTELLING_LIBRARY/07_TOOLKIT_PROMPTS_AND_QC.md`; the governing non-negotiable rule is also in `CRITICAL_RULES.md`.
+- This is a permanent cross-Reel production rule unless the owner explicitly changes it. It does not approve any particular prompt or authorize generation credits.
