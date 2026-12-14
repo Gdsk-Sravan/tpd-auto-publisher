@@ -1,6 +1,22 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-Active state: LOGGED
+Active state: TOPIC_APPROVED
 Last updated: 2026-12-14
+
+## ACTIVE RUN — India's Hidden Business Backbone
+- Run identifier/date: 2026-12-14.
+- Current state: TOPIC_APPROVED.
+- Current stage: Part 1 — script development only; script research and writing authorized.
+- Topic: India's Hidden Business Backbone — the scale and digital adoption of India's unincorporated non-agricultural businesses.
+- Primary genre: Indian Business, Brands & Companies.
+- Secondary genre: Money, Finance & Indian Economy; Indian Society & Ground Reality.
+- Exact angle: Explain how India's small, unincorporated businesses — such as neighbourhood shops, workshops, small manufacturing units, traders and service providers — form a major part of the country's everyday economic activity, and what official survey evidence says about their scale, workforce and use of digital tools/payments. Clearly define the survey's coverage and avoid implying that its estimates represent every business in India.
+- Topic approval: Owner explicitly approved and locked on 2026-12-14 (exact phrase: “Topic approved and locked”).
+- Script approval: Not yet approved.
+- Production approval: Not authorized.
+- Cover approval: Not authorized.
+- Metadata approval: Not authorized.
+- Outstanding action: Complete script-relevant research, verify every material claim, prepare the complete Telugu-English voiceover and conduct the eight-persona simulated full-script review. Wait for exact “Script approved and locked”.
+- Publication: Not confirmed; no publishing or scheduling authorized.
 
 ## ACTIVE RUN — Loktak Lake
 - Run identifier/date: 2026-12-13.
