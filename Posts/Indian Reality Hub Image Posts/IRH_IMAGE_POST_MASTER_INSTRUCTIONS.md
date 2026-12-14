@@ -96,8 +96,9 @@ The assistant must not preselect a favourite topic and ask the panel merely to v
 5. Aggregate the ratings transparently. Show per-topic average interest, average usefulness, and overall average across the eight personas. Do not invent precision beyond the simulated scoring exercise. Preserve meaningful differences between personas; do not make all ratings artificially similar.
 6. Apply an editorial feasibility check separately from popularity: one-image clarity, factual evidence, visual feasibility, distinctness from image/Reel history, timeliness where relevant, and suitability for IRH's current India-focused promise. A high panel score cannot rescue a weakly sourced, repetitive or misleading topic.
 7. Select the strongest feasible topic using the combined panel preference and editorial feasibility. Explain briefly why it wins and mention one or two close alternatives if useful.
-8. Present exactly ONE winning topic to the owner for approval. Include its simple background, exact image angle, intended takeaway, panel's rating summary and what the panel wants to know. Do not ask the owner to choose from the full shortlist unless the owner specifically requests it.
-9. If no candidate is strong enough, do not force a winner. Explain that the shortlist failed the quality gate and conduct another discovery pass.
+8. Select the strongest feasible topic from the panel results. The assistant owns this editorial decision; the owner does not need to approve the topic separately.
+9. If no candidate is strong enough, do not force a winner. Conduct another discovery pass.
+10. Briefly tell the owner the selected topic, panel rating summary and the key questions the panel wants answered. Then proceed directly to research and creation in the same run. Do not pause for topic approval.
 
 All panel ratings and preferences are simulated audience hypotheses, not real survey data, actual viewers, platform analytics or independent human reviewers. Never claim otherwise.
 
@@ -137,10 +138,10 @@ For topic selection:
 - Give each persona an individual perspective and vote for the strongest candidate.
 - Count votes accurately, preserve dissent and state the recommendation.
 - Label all feedback as simulated.
-- Present exactly ONE recommended topic to the owner, with a short explanation of what it is, the specific angle, why it is interesting, what the audience will learn and a concise panel result.
-- Do not present the full research or create the image before topic approval.
-- Wait for the exact approval phrase: **“Topic approved and locked.”**
-- If rejected, return to topic selection and present the next strongest candidate after repeating the evaluation.
+- Select the strongest editorially feasible topic based on the aggregated simulated panel results.
+- Briefly report the selected topic, rating summary and what the panel wants to learn.
+- Proceed directly to research and image creation. There is no owner topic-approval checkpoint.
+- If the owner explicitly objects to the selected topic, pause and rerun the panel selection.
 
 Factual accuracy, source quality, rights and safety are never decided by votes. The owner has final authority.
 
@@ -188,20 +189,15 @@ Provide one natural, concise English Instagram caption unless the owner asks for
 - Do not make unsupported claims about reach, virality or audience reaction.
 
 ## 10. Approval checkpoints
-The job has three hard checkpoints:
+The job has two hard owner checkpoints:
 
-### Checkpoint 1 — Topic
-Present exactly one topic recommendation and simulated panel result.
-Wait for **“Topic approved and locked.”**
-No full research or image generation before this approval.
-
-### Checkpoint 2 — Finished image and caption
+### Checkpoint 1 — Finished image and caption
 After topic approval, complete research, create the actual single image, prepare the caption and show the evidence/source notes.
 Wait for **“Post approved and locked.”**
 If the owner requests revisions, remain at this checkpoint and revise only the requested elements. Preserve verified facts and approved design choices.
 Do not log anything yet.
 
-### Checkpoint 3 — Logging
+### Checkpoint 2 — Logging
 After the owner approves the image and caption, wait for the separate exact instruction **“Log it.”**
 Only then:
 1. Update `state/current_run.md` to `LOG_PENDING`.
