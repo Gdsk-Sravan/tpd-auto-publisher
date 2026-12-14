@@ -1,21 +1,23 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-Active state: TOPIC_APPROVED
+Active state: SCRIPT_LOCKED
 Last updated: 2026-12-14
 
 ## ACTIVE RUN — India's Hidden Business Backbone
 - Run identifier/date: 2026-12-14.
-- Current state: TOPIC_APPROVED.
-- Current stage: Part 1 — script development only; script research and writing authorized.
-- Topic: India's Hidden Business Backbone — the scale and digital adoption of India's unincorporated non-agricultural businesses.
+- Current state: SCRIPT_LOCKED.
+- Current stage: Part 2 — production instructions and verified asset handover; production planning authorized.
+- Topic: India's Hidden Business Backbone.
 - Primary genre: Indian Business, Brands & Companies.
 - Secondary genre: Money, Finance & Indian Economy; Indian Society & Ground Reality.
-- Exact angle: Explain how India's small, unincorporated businesses — such as neighbourhood shops, workshops, small manufacturing units, traders and service providers — form a major part of the country's everyday economic activity, and what official survey evidence says about their scale, workforce and use of digital tools/payments. Clearly define the survey's coverage and avoid implying that its estimates represent every business in India.
+- Exact angle: Explain how India's unincorporated non-agricultural businesses contribute to the economy by creating measurable gross value added, supporting employment and connecting manufacturing, trade and services. Use the official ASUSE 2025 GVA and workforce estimates with clear survey-scope caveats; do not imply the figures represent all Indian businesses or the entire economy.
 - Topic approval: Owner explicitly approved and locked on 2026-12-14 (exact phrase: “Topic approved and locked”).
-- Script approval: Not yet approved.
-- Production approval: Not authorized.
+- Script approval: Owner explicitly approved and locked on 2026-12-14 (exact phrase: “Script approved and locked”).
+- Locked script artifact: `locked_scripts/2026-12-14_indias_hidden_business_backbone.md`.
+- Script artifact commit: `e2ac090bf74a09d1732dd7368fd66e17874be0b0`.
+- Production approval: Not yet granted. The next stage may prepare the complete production instructions and verified asset handover, but must wait for exact “Production instructions and assets approved”.
 - Cover approval: Not authorized.
 - Metadata approval: Not authorized.
-- Outstanding action: Complete script-relevant research, verify every material claim, prepare the complete Telugu-English voiceover and conduct the eight-persona simulated full-script review. Wait for exact “Script approved and locked”.
+- Outstanding action: Prepare the complete production handover under `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md`, preserving the locked narration and all current mobile-first, zero-cost and asset-verification safeguards.
 - Publication: Not confirmed; no publishing or scheduling authorized.
 
 ## ACTIVE RUN — Loktak Lake
