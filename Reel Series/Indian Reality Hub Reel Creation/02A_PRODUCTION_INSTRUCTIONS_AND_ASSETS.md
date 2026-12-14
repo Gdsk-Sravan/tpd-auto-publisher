@@ -378,3 +378,12 @@ These are forward-looking quality improvements learned from reviewing the nine s
 - **Keep the current efficient workflow:** Real footage first; Flow only when a suitable genuine clip is unavailable and the current route is confirmed ₹0; one action per generation; native 9:16; no unnecessary VN overlays or repairs. VN remains primarily for assembly, voiceover sync, essential trimming and export.
 - **Use a simple pre-generation clarity check on future videos:** (1) What exactly should viewers understand? (2) What visible change communicates it? (3) Could the visual imply something false? (4) Does it connect naturally to the preceding and following shots? (5) Can the intended result be achieved in one action at the available duration and format? Resolve weaknesses before spending credits.
 - These lessons are production-quality guidance, not a requirement to force the same dark 3D style, golden colour, bar metaphor or visual formula into future topics. Each topic should determine its own truthful visual language.
+
+
+## 21. Make evidence visuals engaging and understandable
+- Avoid using a long PDF scroll, website scroll or document screen recording as a default visual. A source screen can establish credibility, but it often does not explain the discovery to a viewer.
+- For future Reels, use the shortest genuine source glimpse needed to identify the official source, then translate the relevant evidence into a clear, engaging visual explanation that answers: what was found, what it means, and why it matters.
+- Keep source identity and factual traceability honest. Never fabricate or alter an official document, screenshot, table or data. If a statistic is visualised separately, retain the source attribution and all essential population, period, unit and price-basis qualifications.
+- Prefer a topic-specific visual narrative, comparison, scale demonstration, transformation or simple evidence-led animation over a prolonged document scroll, when it improves understanding without distorting the facts.
+- Do not force this treatment into every topic. If the source itself is the important object (for example, a legal notice, map, historical document or original artifact), show the relevant genuine portion clearly and explain why it matters.
+- This is a forward-looking improvement only. Do not reopen, replace or re-edit accepted assets in a current Reel unless the owner explicitly requests it.
