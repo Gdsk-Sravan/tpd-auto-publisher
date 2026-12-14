@@ -140,3 +140,19 @@ Adapt the details to the actual place, region, era and subject. Avoid stereotype
 "SHOT [ID] — FINAL REEL TIMECODE: [start–end]. FINAL EDIT DURATION: [exact seconds]. RAW GENERATION DURATION: [exact selectable tool duration, verified in current UI; do not assume]. VN TRIM: [exact retained portion/duration, if applicable]. FORMAT: Native vertical portrait 9:16; target 1080 × 1920 or highest available true 9:16 resolution; verify actual tool options. Compose for full-screen mobile viewing with central safe-area framing and clear top/bottom interface-overlay space. INDIAN CONTEXT: [specific authentic Indian setting and ordinary Indian people where relevant; no foreign-looking people or generic foreign environment]. ACTION: [one clear feasible action]. CAMERA: [portrait framing and movement]. ENVIRONMENT/LIGHTING/CONTINUITY: [details]. AUDIO: [requirements]. CONSTRAINTS: [no unwanted text, logos, brands, inaccurate cultural/geographic details, or misleading documentary appearance]."
 
 Every prompt must independently include the format, duration and relevant Indian-context instructions. Do not assume the generator remembers a previous shot or a global project setting.
+
+
+## 7. SCRIPT-FIRST STORYBOARD: MAXIMUM 20 ACTIONS PER REEL
+For every Reel, build the visual plan from the approved narration—not the other way around.
+
+1. Wait for the exact “Script approved and locked” checkpoint before production planning.
+2. Read the complete locked script and divide it in its original order into no more than 20 coherent visual actions. Use fewer if possible; never exceed 20 without explicit owner approval.
+3. Preserve the entire narration. Combine naturally related phrases; do not cut, rewrite, rush or omit script content to meet the action cap. Keep important examples, definitions, statistics, qualifications and reveals visually understandable.
+4. For each action, document its ID, exact narration phrase(s), story purpose, one clear visual/action, suitable source/method, duration, and final Reel timecode.
+5. Determine durations from the actual natural voiceover recording or a carefully measured natural read, including pauses. Do not assign equal durations or force a predetermined runtime. Mark unrecorded timings as estimates and verify them before final timeline lock.
+6. Ensure each action's duration and timecode are explicit and all actions add up to the measured/approved narration runtime. If the narration does not fit, flag the conflict and ask the owner; never silently edit the locked script.
+7. Provide one self-contained, action-matched production prompt/instruction for every action (up to 20). Not every action needs AI: prefer the most accurate and genuinely ₹0 method, including existing footage, legitimate stock, owner-recorded material, stills, maps, or VN/Canva graphics.
+8. Every AI prompt must still obey the mandatory per-prompt format, 9:16, exact duration, Indian-context, capability/reference, cost and zero-credit fallback rules elsewhere in this file.
+9. Deliver the complete action breakdown and all corresponding prompts/instructions in the production handover. Then execute credit-consuming generation sequentially, one action at a time, with separate approvals and inspection after each result.
+
+**Never create a fixed 20-shot or 60-second template and force a script into it. Twenty is a maximum action count, not a target count or runtime.**
