@@ -402,3 +402,22 @@ This section records the owner's feedback after reviewing the Flow-generated cli
 - **Review actual full-motion playback before accepting a future Flow clip.** Ask: What do I see? What changes? What does that change mean? Could a viewer misunderstand it? If the intended meaning is not apparent, do not call the clip successful solely because it looks cinematic.
 - **Preserve the current efficient constraints:** one action per generation, native 9:16, ₹0 only, one carefully reviewed generation by default, no automatic retries, and minimal VN rework. Improve the concept before generation rather than repairing a weak result afterwards.
 - These are lessons for future creative decisions, not a compulsory visual style. Let each topic determine its own concrete and truthful visual language.
+
+
+## 23. Use a viewer panel to choose the right visual approach when explanation and visuals only partly align
+This section records the owner's direction after reviewing the Flow-generated GVA clips. It applies to future Reels; it does not authorize rework of accepted clips.
+
+- **Do not force a visual just because it is attractive or technically possible.** If a proposed visual communicates only part of the explanation (for example, roughly half the intended meaning), or the connection feels indirect, pause before writing or generating the Flow prompt.
+- **Bring the concept to the IRH audience panel before deciding.** Use the established eight simulated audience personas as a creative-review panel. Clearly treat their responses as simulated perspectives, not real audience research or measured viewer feedback.
+- **Ask the panel the useful questions:** What would you expect to see while hearing this line? What part of the explanation is missing from the proposed visual? Would you understand the idea without narration? Which visual treatment would make it clearest and most memorable? What could confuse or mislead you?
+- **Show alternatives, not just a yes/no judgement.** Ask the panel to compare genuinely different treatments for the same idea, such as:
+  1. genuine documentary footage / real-world process;
+  2. AI-generated realistic scene or reconstruction (not automatically stylised animation);
+  3. a clear visual explainer using objects, physical actions, comparisons or before/after;
+  4. a map, chart, infographic or data-led visual when the information itself is the story;
+  5. a carefully chosen hybrid of real footage and explanatory visuals.
+- **Ask specifically how AI visualisation can communicate the idea.** The question is not “Which animation should Flow make?” It is “What should the viewer see happening so the spoken explanation becomes understandable?” Consider realistic AI-generated scenes, demonstrations, visual metaphors, spatial comparisons and data visualisation where each is suitable. Flow animation is one possible tool, not the default answer.
+- **Make the recommendation evidence-led and practical.** The panel should identify the clearest option, explain why, flag likely misunderstandings, and state what the viewer should understand after seeing it. Keep factual and statistical claims faithful to the script and source.
+- **Owner makes the final decision.** Present the panel's recommendation and the strongest alternative briefly; do not generate, spend credits or lock a visual direction until the owner approves it. If the panel cannot reach a clear recommendation, explain the uncertainty and ask the owner rather than pretending there is consensus.
+- **Keep production constraints:** ₹0 only, native 9:16, one action per generation, no automatic retries, and minimal VN rework. Choose a better concept before generation rather than repairing it afterwards.
+- This is a decision process, not a fixed style guide. Choose the visual language that best explains each subject.
