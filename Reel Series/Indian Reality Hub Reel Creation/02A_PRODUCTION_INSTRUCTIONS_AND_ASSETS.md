@@ -347,3 +347,12 @@ Rules:
 - A clip may overlap two adjacent narration lines only when it accurately supports both.
 - Do not force a literal visual for every abstract phrase; a clear explanatory graphic is better than unrelated footage.
 - Preserve the correct scope for ₹19.93 lakh crore, 12.81 crore workers and 6.18% growth. The statistic and its qualification must remain connected in the final edit.
+
+
+## 18. Flow-first finish quality and minimal VN rework
+- Follow real-footage-first, Flow-second for each action. Search genuine reusable zero-cost footage; if no suitable match exists, use Flow only when its current route is ₹0 and supports the required format.
+- Make each Flow prompt self-contained and aim for a near-final result: native 9:16, exact subject/action, composition, camera, lighting, motion, background, timing, and essential labels/text only when reliably renderable.
+- Avoid planning routine VN overlays, text animations, effects or repairs. VN is for clip assembly, voiceover synchronization, necessary trimming and final export—not finishing incomplete Flow visuals.
+- Do not assume generated text will be accurate. Inspect every output. If a result is materially wrong, stop; do not silently repair or automatically regenerate. Present the issue and ask the owner how to proceed.
+- This does not override one-action-per-generation, maximum 15 actions, ₹0 budget, vertical-format requirements, factual safeguards or separate owner approval for generation.
+- Eight simulated audience perspectives supported this approach (8/8); simulated feedback is not real audience research.
