@@ -93,3 +93,24 @@ The target is a carefully reviewed, production-ready prompt—not a promise that
 
 ## Change management
 Update this library only when a new reusable technique, verified workflow, important limitation or owner-approved improvement is identified. Date changes and preserve previous useful guidance. Re-check fast-changing tool terms on each actual production run.
+
+
+## UNIVERSAL 9:16 VERTICAL FORMAT — REQUIRED IN EVERY REEL PROMPT
+This is a standing rule for every Indian Reality Hub Reel, not a one-Reel preference.
+
+### Mandatory prompt text
+Copy this specification into every individual AI image/video generation prompt intended for a Reel; do not rely on a general project instruction or assumed tool default:
+
+"FORMAT: Native vertical portrait 9:16 aspect ratio for a full-screen Instagram/YouTube Reel. Target canvas: 1080 × 1920 pixels, or the highest available true 9:16 resolution supported by this tool. Do not generate landscape, square or 4:3. Compose specifically for a phone screen: keep the main subject and all essential action/details inside the central safe area; leave clear top and bottom breathing room for platform interface overlays and separately added captions; avoid placing important content near the edges; use portrait framing and ensure no subject is accidentally cropped."
+
+### Per-prompt verification
+- State "9:16 vertical portrait" explicitly in every prompt, including every separately generated shot and any generated still used in the Reel.
+- State the target resolution explicitly as 1080 × 1920, while clearly identifying the actual available output resolution in the tool. Do not promise unsupported resolution.
+- Before prompt approval, inspect the generation tool's current aspect-ratio/resolution options in the owner's UI. If native 9:16 is unavailable, do not silently accept landscape/square and crop; stop and present a suitable alternative for approval.
+- Keep faces, hands, products, landmarks and action within a central mobile-safe composition, with top/bottom overlay clearance. Tailor the safe area to the particular shot.
+- The final VN timeline and export must be 9:16 portrait. Review the exported video on a phone for framing, overlays, text legibility and edge cropping.
+
+### Reusable per-shot prompt skeleton
+"SHOT [ID] — FINAL REEL TIMECODE [start–end], final edit duration [exact seconds]. FORMAT: Native vertical portrait 9:16; target 1080 × 1920 or highest available true 9:16 resolution. Compose for a full-screen mobile Reel with central safe-area framing and clear top/bottom overlay space. [One clear action and subject]. [Portrait camera framing/movement]. [Environment, lighting and continuity]. [Audio/sound direction]. [Factual/visual constraints and negative prompts]. Do not create landscape or square footage."
+
+The exact final edit duration and the generation tool's separately selected raw generation duration must both be stated where relevant; never assume they are identical.
