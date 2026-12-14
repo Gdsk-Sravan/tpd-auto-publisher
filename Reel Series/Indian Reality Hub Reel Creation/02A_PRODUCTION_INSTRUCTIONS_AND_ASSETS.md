@@ -262,3 +262,47 @@ A 10-second AI-generated underwater Phumdi visual consumed 30 credits according 
 - Do not spend further Flow credits on this Section 3 shot under the current plan.
 - Retain only its camera-movement idea as a non-binding reference; do not retain its inaccurate underwater morphology.
 - Rebuild Section 3 using verified visual references and a zero-credit approach unless the owner later explicitly authorizes a new evidence-backed generation decision.
+
+
+## 16. Owner's latest production direction — video-first, one action per Gemini generation
+This section supersedes any conflicting older wording in this file about preserving every script line in the final edit, fixed action counts, fixed time allocation, or preparing/using multi-action generation prompts.
+
+### A. Plan the video before finalising the audio
+- Choose the strongest visual story first. The owner may record a longer narration (up to around two minutes) and then shorten it to fit the video by removing nonessential/repeated lines, selecting the strongest phrases, modestly adjusting speed where natural, and syncing the retained audio to the finished sequence.
+- A 50–60-second final Reel is a useful target when the available visuals support it, not a forced requirement. Video availability and story clarity determine the final sequence; never claim a runtime is final until the clips and audio are assembled.
+- Keep essential facts, context and qualifications. In particular, statistical claims must retain their correct survey population/scope and comparison period even when the narration is shortened.
+
+### B. Visual action density
+- Use approximately **three meaningful visual actions per 10 seconds** as a guide. It is not a quota.
+- Usually plan around 12–18 actions for a 50–60-second Reel; fewer is fine. Maximum 20 unless the owner explicitly changes the cap.
+- One action is one simple visible event or one coherent explanatory visual. Do not create a new action for every sentence. Combine related narration when one visual can carry it clearly.
+- Avoid unnecessary transitions, repeated shots, decorative filler, and text-heavy screens. The voiceover explains; on-screen text is limited to essential keywords, short labels and verified numbers.
+
+### C. Mandatory one-action-per-generation rule (Gemini and any other video model)
+- **One generation prompt must request exactly ONE action and produce one clip.**
+- Never ask Gemini/the selected video model to make a montage, multiple shots, multiple locations, a sequence of separate activities, a scene change, split-screen, or several independent actions in one generation.
+- If the story needs multiple events, give each event its own action ID and its own separate prompt/clip.
+- A prompt must state the single subject/action, setting, composition, camera behaviour, exact intended final-edit duration/timecode when known, native 9:16 requirements, and relevant factual/visual constraints. For AI video, state the raw generation duration separately after verifying the available options in the current UI.
+- The complete storyboard can be reviewed together, but generation execution is strictly sequential: show only the current action's complete prompt; obtain explicit prompt approval; confirm the exact current in-product cost and separate generation authorization; generate that one clip; inspect the actual result; then proceed to the next action. No batching, parallel generation, or jumping ahead.
+- If the output fails, stop for that action. No retry or replacement generation without a fresh review and explicit owner authorization. Preserve the zero-cost fallback.
+- The ₹0 rule remains absolute. Do not use Gemini/Flow generation if the available route requires paid credits, payment, a paid plan, or other spend. Never assume that a tool's advertised free tier is available to this account; verify in the owner's current UI.
+
+### D. Flexible storyboard fields
+For each action, show only what is useful:
+1. Action ID.
+2. One-sentence description of the single visible event.
+3. Exact/selected narration phrase it supports, or mark it as visual-only.
+4. Purpose in the story.
+5. Best source/method: genuine footage, owner-recorded video, verified screen/map recording, VN/Canva animation, or AI illustration.
+6. Estimated final duration; add exact start/end timecode only after video selection/assembly or verified duration measurement.
+7. Essential on-screen text, if any.
+
+Do not invent exact timings before the available clips are known. Do not force every spoken line to have a separate visual. Not every action needs an AI prompt; only prepare a generation prompt when AI is genuinely the best zero-cost method for that action.
+
+### E. Signature Explanation
+Retain the 10–15-second Signature Explanation as a creative priority when the subject supports it. If it requires several visual events, construct it from several simple one-action clips/graphics in sequence. Do not ask Gemini to create the entire multi-step explanation in one generation.
+
+### F. Audio and final edit
+- Audio is fitted to the visual sequence. Record naturally; remove nonessential lines/repetition, retain the strongest narration, adjust speed modestly if needed, and sync to clips in VN.
+- Do not make the speaker unintelligibly fast to hit an arbitrary duration. If a line cannot fit naturally, shorten/remove it only if its factual meaning and necessary qualification remain intact; obtain owner approval for material meaning changes.
+- Final QC must check audio intelligibility, sync, factual completeness, statistic qualifications, text readability and the actual final runtime.
