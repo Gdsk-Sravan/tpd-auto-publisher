@@ -529,22 +529,14 @@
     }
   ],
   "last_attempt": {
-    "subject": "Airtel Xstream Fiber — ₹799/month, 100 Mbps Bengaluru plan — Broadband Review",
-    "review_title": "Airtel Xstream Fiber — ₹799/month, 100 Mbps Bengaluru plan — Broadband Review",
-    "brand": "Airtel",
-    "category": 17,
-    "subtype": "broadband — fixed fibre connection, 100 Mbps monthly plan",
-    "date": "2026-12-07",
-    "status": "poster_generated_attached_QA_incomplete_logo_provenance_W1_W4_full_fact_gate_audit",
-    "note": "Category 17 selected from freshly read rotation.next_category_to_select=17. Subject selected: Airtel Xstream Fiber ₹799/month 100 Mbps Bengaluru plan. Screened JioFiber ₹699/month 100 Mbps and ACT Fibernet Bengaluru Performance Pack ₹775/month 100 Mbps as like-for-like local alternatives. Airtel was absent from the live generated-subject ledger and 14-day brand cooldown. Opened 14+ pages across Airtel official Bengaluru plans, FAQ and terms, Jio official plan pages, ACT official Bengaluru plan page, TRAI July–September 2026 performance indicators/QoS data, Opensignal's India fixed broadband report as reported by independent publishers, NDTV Gadgets360, Business Standard, Voice&Data, TelecomLead, Tech Raman and others. Verified core facts: Airtel ₹799/month for up to 100 Mbps, price exclusive of GST; 18% GST gives ₹942.82/month; 12 months at this price = ₹11,313.84 before installation and any plan changes; current Airtel terms list ₹1,000 installation fee for monthly plans, with GST treatment/checkout amount to confirm, while Airtel FAQ describes a ₹1,500 advance hardware/installation payment adjusted against bills (terms presentation differs, disclose and verify at checkout); Airtel FUP 3,333 GB per billing cycle, then speed reduced to 1 Mbps under current broadband T&C; JioFiber 100 Mbps ₹699/month + GST = ₹824.82; ACT Bengaluru Performance Pack 100 Mbps ₹775/month listed on ACT's local plan page, tax/availability to verify; TRAI September 2026 fixed-wired subscriber counts: Jio 14.92m, Airtel 11.55m, ACT 2.50m; Opensignal report measurement period 1 Apr–29 Jun 2026, as reported by Tech Raman/other publishers: Airtel 38.4 Mbps download, 26.7 Mbps upload and 486 reliability points; Jio 30.5 Mbps download, 21.0 Mbps upload and 423 reliability points; these are national operator-level results, not a guarantee for this plan or a Bengaluru address. Poster raster generated at 1122×1402 (0.8003 ratio), with nine panels, five badges, teal category styling and a source/footer strip. Final-raster visual inspection: W2 diagonal texture appears across the canvas; W3 marks are visible in each of panels 01–09; W5 handle and W6 footer seals visible. W1/W4 not conclusively verified. Crucially, the approved saved logo reference was not passed to ImageGen and the exact repository PNG was not composited, so logo provenance and watermark authenticity are unverified. Full 25-fact/10-question fact sheet, panel-fit table, complete G1–G19 gate table and exact footer/text scan were not completed; do not publish. Poster is attached in the run output, but strict QA/delivery-complete status remains false.",
-    "poster_generated": true,
-    "poster_qa_passed": false,
-    "poster_attached": true,
-    "poster_delivered": false,
-    "qa_complete": false,
-    "delivery_complete": false,
-    "rotation_advanced": true,
-    "correction_needed": "Do not publish until approved logo provenance is established, W1/W4 are verified, complete 25-fact/10-question/panel-fit/G1–G19/text audits are done, and installation/advance-fee terms are reconciled."
+    "subject": "Indian Railways — 2026 Confirmed Train Ticket Cancellation & Refund Rules",
+    "review_title": "Indian Railways — 2026 Confirmed Train Ticket Cancellation Rules",
+    "brand": "Indian Railways / Ministry of Railways",
+    "category": 18,
+    "subtype": "rail — confirmed reserved ticket cancellation and refund process",
+    "date": "2026-12-14",
+    "status": "research_complete_poster_blocked_exact_logo_asset_unavailable_no_raster",
+    "note": "Panel-first run. Category 18 was selected from live next_category_to_select=18. Editorial-panel topic selection compared Indian Railways cancellation/refund rules, airline baggage charges, and hotel cancellation terms; selected the 2026 confirmed train ticket cancellation rule change for broad passenger usefulness and strong official evidence. Panel expectations: explain the 48/12/4 to 72/24/8 hour change; show deductions (>72h class-wise flat charge; 72–24h 25% fare deduction; 24–8h 50% deduction; under 8h no refund); explain earlier chart preparation (9–18h); clarify confirmed-ticket scope and separate treatment for Tatkal/RAC/WL/disruption cases; highlight the conflict between the official PIB/New India Samachar announcement of implementation and IRCTC's still-live help page showing older 48/12/4 timings and TDR instructions; tell passengers to verify the current refund shown in the booking portal before confirming cancellation. Research used Ministry of Railways PIB release 24 Mar 2026; official New India Samachar (PIB) 16–30 Apr 2026 confirming implementation; Indian Express 26 Mar 2026; Economic Times 25 Mar 2026; IRCTC e-ticket cancellation page accessed 14 Dec 2026; IRCTC refund rules PDF (19 Jan 2026); Railway Board Commercial Circular listing; other reporting. Core finding: official PIB New India Samachar says revised confirmed-ticket windows implemented; however IRCTC's current help page still displays older 48/12/4 rules and TDR process. Do not hide this conflict. No poster raster generated because canonical instruction requires the exact repository logo PNG and prohibits saved-reference substitution; raw asset could not be accessed/materialized in this run. poster_generated=false, poster_qa_passed=false, poster_attached=false, poster_delivered=false, rotation_advanced=false. Keep next_category_to_select=18."
   },
   "state_note": "Canonical afternoon-job files are directly inside BM/post/ on main. Category 16 PhonePe UPI Payments App poster raster generated and attached on 2026-12-07; QA incomplete because approved logo provenance, W1/W4 and W3 crop audit are not verified, exact P2P limit detail is absent from panel 04, and full 25-fact/10-question/G1–G19/native-resolution audit is incomplete. Category 16 consumed; next normal category is 17 — Telecom, Internet & Utilities. Preserve all prior history and cooldowns.",
   "fallback_policy_version": "1.0",
@@ -1273,6 +1265,20 @@
     }
   ],
   "recent_logs": [
+    {
+      "date": "2026-12-14",
+      "failed_gate_or_tool": "Exact approved Indian Reality Hub repository logo PNG could not be materialized for the mandatory image compositor; canonical latest logo override prohibits the saved-reference fallback. No poster raster generated.",
+      "retries_and_searches": "Read complete canonical poster instructions and live rotation-state.json from main. Attempted exact raw repository PNG retrieval; repository asset URL was inaccessible. Researched the panel-selected topic using Ministry of Railways PIB, official New India Samachar PIB publication, IRCTC current cancellation page and refund PDF, Railway Board circular index, Indian Express and Economic Times.",
+      "fallback_level": "Official PIB announcement plus official PIB New India Samachar Apr 16–30, 2026 publication confirming the 72/24/8 confirmed-ticket windows were implemented. Disclosed conflict: IRCTC live help page and Jan 19 PDF still display old 48/12/4 times and TDR process. No unsupported reconciliation or fabricated current portal behaviour.",
+      "selected_subject": "Indian Railways — 2026 Confirmed Train Ticket Cancellation & Refund Rules",
+      "remaining_limitation": "Research and panel expectation brief completed. Poster not generated because mandatory exact repository PNG could not be materialized; no substitute used. Rotation not consumed; next category remains 18.",
+      "poster_generated": false,
+      "poster_qa_passed": false,
+      "poster_attached": false,
+      "poster_delivered": false,
+      "rotation_advanced": false,
+      "deliverable_status": "RESEARCH COMPLETE — POSTER BLOCKED BY EXACT LOGO ASSET ACCESS. Category 18 NOT consumed; next category remains 18."
+    },
     {
       "date": "2026-12-07",
       "failed_gate_or_tool": "Approved logo route not supplied to ImageGen and exact repository PNG not composited; W1/W4 not conclusively verified; complete 25-fact/10-buyer-question sheet, panel-fit table, G1–G19 audit and exact final-text/footer scan not completed. Installation fee/advance-payment wording differs between current Airtel terms and FAQ and needs checkout confirmation.",
