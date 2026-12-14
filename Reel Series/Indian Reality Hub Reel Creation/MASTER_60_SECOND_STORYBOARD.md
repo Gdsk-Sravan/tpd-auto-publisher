@@ -1,7 +1,9 @@
 # Indian Reality Hub — 60-Second Master Storyboard
 Version: 1.0
 Date: 2026-12-14
-Status: WORKING TIMING PLAN — NOT PRODUCTION-APPROVED
+Status: TEMPORARY WORKING PLAN — KEEP UNTIL THIS REEL IS COMPLETED; NOT PRODUCTION-APPROVED
+
+> TEMPORARY FILE: This is a working plan for the current Indian Reality Hub Reel only. Keep it in this folder while production is in progress. After the Reel is completed and the owner confirms, archive, replace, or remove this temporary plan as directed. Do not treat it as a permanent canonical workflow or reuse it automatically for the next Reel.
 
 ## Project and workflow state
 - Repository: Gdsk-Sravan/tpd-auto-publisher
