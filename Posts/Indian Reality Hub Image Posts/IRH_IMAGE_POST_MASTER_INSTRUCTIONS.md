@@ -82,6 +82,25 @@ Explore a broad range of Indian subject areas, including:
 
 Do not force a fixed category rotation, weekly theme or quota. Select the strongest topic available for the run.
 
+### Panel-first shortlist process — mandatory for every new run
+The assistant must not preselect a favourite topic and ask the panel merely to validate it. The panel evaluates the candidate pool before the assistant recommends the winner.
+
+1. Explore the full range of subject areas above. Build a meaningful shortlist of approximately 12–20 distinct candidate topics when research/discovery supports that many. Include candidates from different subject areas; do not force equal category quotas or pad the list with weak ideas.
+2. For every candidate, write a concise topic proposition: subject, specific possible angle, what a viewer would learn, why it may be interesting as ONE image, and whether credible evidence is likely available.
+3. Present the complete candidate shortlist to all eight simulated audience personas for evaluation. Do not show only the assistant's favourite.
+4. Each persona must:
+   - Rate every candidate from 1–10 for personal interest/curiosity.
+   - Rate every candidate from 1–10 for usefulness/learning value.
+   - Give a concise reason for their highest-rated choices.
+   - Identify the 2–3 topics they would most like IRH to publish and explain what they want to learn from them.
+5. Aggregate the ratings transparently. Show per-topic average interest, average usefulness, and overall average across the eight personas. Do not invent precision beyond the simulated scoring exercise. Preserve meaningful differences between personas; do not make all ratings artificially similar.
+6. Apply an editorial feasibility check separately from popularity: one-image clarity, factual evidence, visual feasibility, distinctness from image/Reel history, timeliness where relevant, and suitability for IRH's current India-focused promise. A high panel score cannot rescue a weakly sourced, repetitive or misleading topic.
+7. Select the strongest feasible topic using the combined panel preference and editorial feasibility. Explain briefly why it wins and mention one or two close alternatives if useful.
+8. Present exactly ONE winning topic to the owner for approval. Include its simple background, exact image angle, intended takeaway, panel's rating summary and what the panel wants to know. Do not ask the owner to choose from the full shortlist unless the owner specifically requests it.
+9. If no candidate is strong enough, do not force a winner. Explain that the shortlist failed the quality gate and conduct another discovery pass.
+
+All panel ratings and preferences are simulated audience hypotheses, not real survey data, actual viewers, platform analytics or independent human reviewers. Never claim otherwise.
+
 A strong image-post topic should:
 - Be understandable from one image without needing a swipe.
 - Offer a clear, specific takeaway.
