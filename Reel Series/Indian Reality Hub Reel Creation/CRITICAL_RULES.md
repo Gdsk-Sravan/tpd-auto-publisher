@@ -171,3 +171,11 @@ Age ranges overlap. Interests are flexible and overlap; never stereotype or perm
 - If Flow output is materially wrong or incomplete, do not quietly repair it in VN and do not automatically regenerate. Stop, show the issue, and ask the owner whether to accept, simplify, use a zero-cost alternative, or explicitly authorize a newly reviewed attempt.
 - Preserve one action per generation, maximum 15 actions per Reel, native 9:16, ₹0 budget and separate owner authorization for any generation. If Flow's available format, duration, or cost does not meet requirements, do not proceed.
 - Eight simulated audience perspectives reviewed this workflow preference: all eight favour maximising the quality/completeness of each accepted Flow clip and avoiding avoidable VN rework. This is simulated feedback, not real audience research; factual accuracy and tool limitations remain controlling.
+
+
+## 19. TEXT-FREE VISUAL COMMUNICATION FALLBACK — OWNER'S LATEST RULE
+- If Flow cannot render accurate, readable text, do not force generated lettering and do not automatically plan VN text overlays.
+- Redesign the visual to communicate the same narration through clear visual storytelling: recognisable objects, icons, actions, shapes, colour, visual comparison, spatial relationships, symbols, or a simple physical metaphor.
+- The viewer should understand the idea from the moving image while the voiceover supplies exact terminology, names and qualifications.
+- Keep the visual truthful and unambiguous. Do not use symbols or visual metaphors that imply an unsupported fact. If the meaning cannot be communicated clearly without text, stop and ask the owner before proposing a separate text treatment.
+- Apply this fallback to every action, not only A07. Keep Flow-first near-final output, real-footage-first, ₹0 budget, native 9:16, one action per generation and no avoidable VN rework.
