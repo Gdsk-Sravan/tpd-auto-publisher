@@ -27,6 +27,7 @@ Recognise “Run IRH Image Post Job”, “Run Indian Reality Hub post job”, �
 - This is a manual image-post job, separate from the IRH Reel job.
 - One run creates exactly ONE single-image Instagram feed post and its caption.
 - No carousel, no multi-slide output, no Reel, no automatic publishing or scheduling.
-- Stop at every owner approval gate.
+- The panel selects the topic and guides research; there is no separate owner topic-approval gate.
+- Stop for owner approval of the finished image and caption, then wait for the separate “Log it” command.
 - Do not update topic history until the owner explicitly says **“Log it”**.
 - “Log it” means record the approved package in GitHub; it does not mean the post was published.
