@@ -306,3 +306,44 @@ Retain the 10–15-second Signature Explanation as a creative priority when the 
 - Audio is fitted to the visual sequence. Record naturally; remove nonessential lines/repetition, retain the strongest narration, adjust speed modestly if needed, and sync to clips in VN.
 - Do not make the speaker unintelligibly fast to hit an arbitrary duration. If a line cannot fit naturally, shorten/remove it only if its factual meaning and necessary qualification remain intact; obtain owner approval for material meaning changes.
 - Final QC must check audio intelligibility, sync, factual completeness, statistic qualifications, text readability and the actual final runtime.
+
+
+## 17. Maximum 15 actions and script-to-video synchronization
+This section supersedes the earlier maximum-20 rule and any 12–18 action target.
+
+### A. Action cap
+- Maximum **15 visual actions per Reel**. Use fewer whenever the story remains clear. Around three actions per 10 seconds is a loose guide, not a quota.
+- Do not create one action per sentence. One visual action can support a complete thought or several closely related narration lines. Split only when the viewer needs a genuinely new visual idea.
+- The one-action-per-generation rule remains: every Gemini/video-model prompt requests one visible action and one clip only.
+
+### B. Script-to-video linking method
+Create a Script–Video Sync Map before assembling the Reel. Every action receives a stable ID (A01–A15) and is tied to the exact phrase(s) it supports. Use these columns:
+
+| Action ID | Exact narration anchor | What the viewer sees (one action) | Clip/source filename | Audio in/out or spoken cue | Video in/out | On-screen text | Claim/source note |
+|---|---|---|---|---|---|---|---|
+
+Rules:
+- Keep narration anchors in original script order.
+- Every visual must illustrate, prove, contextualise or meaningfully support the narration playing over it. No unrelated filler footage.
+- A single visual may continue under multiple related sentences if it remains relevant. A new sentence does not automatically require a new clip.
+- When the visual idea changes, create a new action ID and a separate clip/prompt if AI is used.
+- Place important text/statistics at the exact spoken reveal, not before or after it. Keep source/scope qualifications visible and/or spoken.
+- Audio timecodes are measured from the actual recording/waveform or spoken anchor, not guessed from word counts. Video timecodes are set after clips are selected and assembled.
+
+### C. Practical editing order
+1. Build the visual sequence and assign action IDs.
+2. Record or select the natural voiceover take; a longer take is acceptable.
+3. Mark audio anchors for the hook, examples, explanation, statistics, takeaway and CTA.
+4. Trim nonessential narration while preserving logic, factual claims and essential qualifications.
+5. Place each action's clip under its matching narration anchor in VN; use the Sync Map to align audio in/out and video in/out.
+6. Adjust clip lengths, pauses and modest voice speed only as needed. Never sacrifice intelligibility to hit a time target.
+7. If an audio line is removed, re-check whether its visual is still needed. If a clip is removed, re-check whether its narration still has a clear visual match.
+8. Perform final sync QC with sound and muted playback. Check that the hook, examples, GVA explanation, numbers, takeaway and CTA appear at the correct spoken moments.
+
+### D. No drift / no mismatch test
+- With sound on: the visual shown must match the exact spoken idea at that moment.
+- Muted: the visual and minimal text should still communicate the intended beat, without implying a false fact.
+- No statistic appears before its narration reveal; no explanatory label arrives after the relevant visual has disappeared.
+- A clip may overlap two adjacent narration lines only when it accurately supports both.
+- Do not force a literal visual for every abstract phrase; a clear explanatory graphic is better than unrelated footage.
+- Preserve the correct scope for ₹19.93 lakh crore, 12.81 crore workers and 6.18% growth. The statistic and its qualification must remain connected in the final edit.
