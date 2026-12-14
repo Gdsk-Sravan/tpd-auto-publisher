@@ -97,3 +97,14 @@ Age ranges overlap. Interests are flexible and overlap; never stereotype or perm
 - Never recommend repeated prompt trials as a normal fix. After one failed generation, stop all further credit use for that shot. Diagnose the failure, document it and propose a no-credit alternative. Another generation requires a new explicit owner decision after a fresh evidence/capability review.
 - The owner must separately approve the final prompt and separately authorize the actual generation after seeing the exact in-product cost. Neither approval may be inferred from “proceed”, “looks good” or approval of a different stage.
 - If a proposed visual is materially uncertain, the correct recommendation is NOT to generate. Choose a simpler truthful visual or disclose that the requested shot cannot currently be produced reliably.
+
+
+13. UNIVERSAL VERTICAL REEL FORMAT — MANDATORY FOR EVERY REEL AND EVERY GENERATION PROMPT
+- Every Indian Reality Hub Reel is designed for full-screen vertical mobile viewing. The default final canvas is portrait 9:16, target 1080 × 1920 pixels.
+- Every visual-generation prompt intended for a Reel (video or image) MUST explicitly state: "VERTICAL PORTRAIT 9:16 aspect ratio; compose natively for a full-screen mobile Reel; target 1080 × 1920 pixels (or the highest available true 9:16 resolution)." Never omit the aspect ratio and never rely on an unstated default.
+- Do not generate landscape, square or 4:3 media and plan to crop it into a Reel. If a tool cannot generate true 9:16, stop and disclose the limitation before using it; propose a suitable native-vertical or zero-cost alternative.
+- Compose for phone screens: keep the main subject, faces, hands, action and essential visual information within a central safe composition. Leave adequate top and bottom breathing room for Instagram/YouTube interface overlays and any separately added captions. Do not place critical details against the edges.
+- Specify portrait camera framing and movement, with enough headroom/footroom and no accidental cut-off. For wide scenes, design a vertical composition intentionally rather than simply cropping a horizontal frame.
+- State the exact requested aspect ratio and target resolution inside EACH individual prompt. A global instruction elsewhere in the job, a project setting, or the assistant's assumption does not replace writing it in the prompt itself.
+- Before generation, verify the tool's actual aspect-ratio and resolution options in the user's current UI. Distinguish target resolution from the actual selectable/exported resolution; never claim 1080 × 1920 if the tool does not offer it. If only 720p vertical is available, specify the actual available 9:16 output and confirm it is acceptable before generation.
+- Final VN project/export must remain 9:16 portrait. Inspect the rendered export on a phone screen for framing, safe areas, text legibility and unwanted cropping.
