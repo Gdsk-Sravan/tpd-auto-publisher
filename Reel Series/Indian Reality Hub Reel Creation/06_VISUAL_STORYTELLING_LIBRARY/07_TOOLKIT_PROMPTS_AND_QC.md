@@ -114,3 +114,29 @@ Copy this specification into every individual AI image/video generation prompt i
 "SHOT [ID] — FINAL REEL TIMECODE [start–end], final edit duration [exact seconds]. FORMAT: Native vertical portrait 9:16; target 1080 × 1920 or highest available true 9:16 resolution. Compose for a full-screen mobile Reel with central safe-area framing and clear top/bottom overlay space. [One clear action and subject]. [Portrait camera framing/movement]. [Environment, lighting and continuity]. [Audio/sound direction]. [Factual/visual constraints and negative prompts]. Do not create landscape or square footage."
 
 The exact final edit duration and the generation tool's separately selected raw generation duration must both be stated where relevant; never assume they are identical.
+
+
+## MANDATORY DURATION + AUTHENTIC INDIAN CONTEXT IN EVERY INDIVIDUAL PROMPT
+
+### Duration — never omit
+Every individual AI video prompt must contain all applicable fields:
+- **Final Reel timecode:** exact start and end (for example, 00:00–00:03).
+- **Final edit duration:** exact number of seconds to be used in the finished Reel (for example, 3 seconds).
+- **Raw generation duration:** exact selectable generation duration in the tool (for example, 5 seconds), verified from the current UI. Do not assume the tool offers 5 seconds or any other default.
+- **VN trim instruction:** if raw generation duration exceeds the final edit duration, state exactly how many seconds/which portion will be retained. The final edit duration and raw generation duration must never be conflated.
+- One clear action that is feasible within the stated duration. Do not cram multiple unrelated actions into a short clip.
+
+For generated still images, state the intended final Reel time allocation and any planned movement/hold duration in VN, even though the image itself has no video-generation duration.
+
+### Indian people and Indian setting — default for India-related Reels
+For every prompt depicting an India-based scene, explicitly write that the scene must look authentically Indian and use Indian people when people are visible. Do not rely on the model to infer this from the topic.
+
+Use a scene-specific description such as:
+"Authentic contemporary Indian setting: [specific Indian location/environment, e.g. an ordinary Indian neighbourhood kirana shop]. Show ordinary Indian people appropriate to this setting, with natural everyday appearance and context-appropriate clothing. Use believable Indian architecture, shop fittings, products/props, streets, vehicles and environmental details. Do not show foreign/Western-looking people or a generic foreign street, shop, home or city environment."
+
+Adapt the details to the actual place, region, era and subject. Avoid stereotypes, caricatures, token flags, religious symbols or costumes unless genuinely relevant and verified. Do not invent regional details. If the topic is explicitly about a foreign country or a non-Indian historical setting, accurately depict that location instead of forcing an Indian background.
+
+### Mandatory combined per-shot prompt skeleton
+"SHOT [ID] — FINAL REEL TIMECODE: [start–end]. FINAL EDIT DURATION: [exact seconds]. RAW GENERATION DURATION: [exact selectable tool duration, verified in current UI; do not assume]. VN TRIM: [exact retained portion/duration, if applicable]. FORMAT: Native vertical portrait 9:16; target 1080 × 1920 or highest available true 9:16 resolution; verify actual tool options. Compose for full-screen mobile viewing with central safe-area framing and clear top/bottom interface-overlay space. INDIAN CONTEXT: [specific authentic Indian setting and ordinary Indian people where relevant; no foreign-looking people or generic foreign environment]. ACTION: [one clear feasible action]. CAMERA: [portrait framing and movement]. ENVIRONMENT/LIGHTING/CONTINUITY: [details]. AUDIO: [requirements]. CONSTRAINTS: [no unwanted text, logos, brands, inaccurate cultural/geographic details, or misleading documentary appearance]."
+
+Every prompt must independently include the format, duration and relevant Indian-context instructions. Do not assume the generator remembers a previous shot or a global project setting.
