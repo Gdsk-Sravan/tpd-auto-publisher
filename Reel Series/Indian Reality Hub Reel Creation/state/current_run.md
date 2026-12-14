@@ -1,22 +1,22 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-Active state: SCRIPT_LOCKED
-Last updated: 2026-12-13
+Active state: COVER_LOCKED
+Last updated: 2026-12-14
 
 ## ACTIVE RUN — Loktak Lake
 - Run identifier/date: 2026-12-13.
-- Current state: SCRIPT_LOCKED.
-- Current stage: Part 2 — complete production instructions and assets handover.
+- Current state: COVER_LOCKED.
+- Current stage: Part 4 — platform metadata preparation.
 - Topic: Loktak Lake — its floating Phumdis, Keibul Lamjao National Park and the Sangai deer.
 - Primary genre: Indian Nature, Wildlife & Environment.
 - Secondary genre: Incredible India & Interesting Facts.
 - Exact angle: Explain in simple language how Phumdis form from vegetation, soil and organic matter; how the floating wetland supports Keibul Lamjao National Park; how the endangered Sangai deer is adapted to move across this habitat; and why the lake's natural water-level cycle matters to the Phumdi ecosystem. Distinguish documented facts from interpretation and avoid unsupported current population claims.
 - Topic approval: Owner explicitly approved and locked on 2026-12-13 (exact phrase: “Topic approved and locked”).
 - Script approval: Owner explicitly approved and locked on 2026-12-13 (exact phrase: “Script approved and locked”). Locked narration: the shorter Loktak Lake script approved in this conversation.
-- Production approval: PENDING. Production handover is now authorized for preparation; owner approval is still required.
-- Cover approval: NOT STARTED.
-- Metadata approval: NOT STARTED.
+- Production approval: Owner explicitly approved on 2026-12-14 (exact phrase: “Production instructions and assets approved”).
+- Cover approval: Owner explicitly approved and locked on 2026-12-14 (exact phrase: “Cover approved and locked”). Cover artifact: `loktak_lake_cover_9x16.png` (created in conversation; final revised alignment version).
+- Metadata approval: PENDING. Preparation of Instagram caption, YouTube Shorts title and YouTube description is authorized.
 - Logging: NOT AUTHORIZED.
-- Current action: Prepare the complete Loktak Lake production instructions and assets handover using `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md`. Do not create the cover until the owner approves the production handover.
+- Current action: Prepare and present all three platform metadata items using `04_CAPTIONS_AND_METADATA.md`. Do not log or publish.
 
 ## PARKED TOPIC — Dholavira
 - Topic: Dholavira — the Harappan city's ancient water-management system.
