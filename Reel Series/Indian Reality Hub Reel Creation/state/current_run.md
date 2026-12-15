@@ -1,11 +1,11 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-Active state: SCRIPT_LOCKED
+Active state: PRODUCTION_APPROVED
 Last updated: 2026-12-14
 
 ## ACTIVE RUN — India's Hidden Business Backbone
 - Run identifier/date: 2026-12-14.
-- Current state: SCRIPT_LOCKED.
-- Current stage: Part 2 — production instructions and verified asset handover; production planning authorized.
+- Current state: PRODUCTION_APPROVED.
+- Current stage: Stage 3 — cover creation authorized.
 - Topic: India's Hidden Business Backbone.
 - Primary genre: Indian Business, Brands & Companies.
 - Secondary genre: Money, Finance & Indian Economy; Indian Society & Ground Reality.
@@ -14,10 +14,10 @@ Last updated: 2026-12-14
 - Script approval: Owner explicitly approved and locked on 2026-12-14 (exact phrase: “Script approved and locked”).
 - Locked script artifact: `locked_scripts/2026-12-14_indias_hidden_business_backbone.md`.
 - Script artifact commit: `e2ac090bf74a09d1732dd7368fd66e17874be0b0`.
-- Production approval: Not yet granted. The next stage may prepare the complete production instructions and verified asset handover, but must wait for exact “Production instructions and assets approved”.
-- Cover approval: Not authorized.
+- Production approval: Owner explicitly approved and locked on 2026-12-14 (exact phrase: “Production instructions approved and locked”). Production handover approved and locked; storyboard workflow gate records this approval.
+- Cover approval: Not yet granted. Cover creation is now authorized under `03_COVER_AND_BRANDING.md`.
 - Metadata approval: Not authorized.
-- Outstanding action: Prepare the complete production handover under `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md`, preserving the locked narration and all current mobile-first, zero-cost and asset-verification safeguards.
+- Outstanding action: Create the actual 9:16 cover under `03_COVER_AND_BRANDING.md`, using the approved locked script, official logo and latest branding/cover rules.
 - Publication: Not confirmed; no publishing or scheduling authorized.
 
 ## ACTIVE RUN — Loktak Lake
