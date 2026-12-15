@@ -249,3 +249,16 @@ This section records the owner's direction after reviewing the Flow-generated GV
 - If a fact is interesting but not necessary to understand or answer the central question, leave it out and consider it for a separate Reel.
 - Before presenting any script, state its central question and check every line against it. Remove or rewrite any line that does not serve it.
 - This rule applies to every future IRH script, not only the current Padmanabhaswamy Temple series.
+
+
+## 24. GOOGLE FLOW SETTINGS, PROMPT AND OUTPUT QC — OWNER-APPROVED 15 DECEMBER 2026
+- Never assume prompt wording controls Flow settings. Verify model, generation mode, orientation, raw duration, resolution, output count and current displayed cost in the current UI before generation.
+- Every shot records final Reel timecode, final edit duration, raw generation duration and VN trim segment separately.
+- Never refer to a reference image unless it is actually supplied/selected. No reference means Text to Video or a non-AI visual alternative; disclose uncertainty for exact landmarks.
+- Use actual verified references for accuracy-sensitive landmarks/objects when available. Without them, label AI output as illustrative reconstruction; never invent inaccessible interiors or represent AI as evidence.
+- One scene, one principal action, one coherent camera move; specify opening and ending composition. Avoid contradictory or overloaded prompts.
+- Native 9:16 must be selected in settings and specified in each prompt; verify actual output dimensions and safe-area framing.
+- Default silent output for later narration in VN. Preserve Flow's own watermark; never remove or hide it. Owner accepts Flow watermark if applied; no paid/forced-watermark export workflows.
+- Identify shot-specific likely failures and address them. Inspect the actual clip for duration, resolution, framing, subject accuracy, motion, cuts, morphing, extra objects, text, audio and narration alignment before lock.
+- ₹0 only, one output/generation by default, no automatic retries. A replacement generation requires fresh approval; use no-credit alternatives first.
+- Follow the detailed standard in `06_VISUAL_STORYTELLING_LIBRARY/07_TOOLKIT_PROMPTS_AND_QC.md` and dated record in `DAILY_IMPROVEMENTS.md`.
