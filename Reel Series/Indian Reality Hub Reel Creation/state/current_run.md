@@ -1,6 +1,6 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
 Active state: LOGGED
-Last updated: 2026-12-14
+Last updated: 2026-12-15
 
 ## ACTIVE RUN — India's Hidden Business Backbone
 - Run identifier/date: 2026-12-14.
@@ -18,7 +18,7 @@ Last updated: 2026-12-14
 - Cover approval: Owner explicitly approved and locked on 2026-12-15 (exact phrase: “Cover approved and locked”). Cover artifact: `IRH_cover_9x16_grid_safe.png` (generated in conversation; 1080×1920, with central 3:4 grid-safe artwork).
 - Metadata approval: Owner explicitly approved all three metadata items on 2026-12-15 (reply: “Yee”, interpreted in context as yes to the immediately preceding approval question).
 - Final QC: Topic, locked Telugu-English script, approved cover, Instagram caption, YouTube Shorts title and YouTube description align on India's Hidden Business Backbone. Statistical wording retains ASUSE 2025 survey-scope caveat; GVA is not presented as sales or profit. Caption/description credit MoSPI ASUSE 2025. Standalone Reel; no series/part number. Cover grid-safe layout approved by owner; generated logo is an approximation (limitation disclosed before approval).
-- Logging authorization: Owner explicitly said “Log it” on 2026-12-15. Logging is authorized and in progress.
+- Logging authorization: Owner explicitly said “Log it” on 2026-12-15.
 - Logging: Completed and verified by GitHub readback on 2026-12-15; exactly one matching topic-history row is present (status `packaged`).
 - Final status: LOGGED — packaged workflow complete. Publication has not been confirmed; no publishing or scheduling was performed.
 - Publication: Not confirmed; no publishing or scheduling authorized.
