@@ -1066,3 +1066,29 @@ WATERMARK CLARIFICATION
 The project budget remains absolutely ₹0. Paid tools, paid assets, subscriptions, payment-required trials, paid credits and paid exports are prohibited. Forced watermarks are prohibited generally. The only owner-approved exception is the visible Google Flow watermark on Google Flow-generated clips; preserve it and comply with Google's current terms. This narrow exception does not authorize paid Flow credits or any other forced-watermark tool.
 
 END OF OWNER-APPROVED CORRECTION
+
+
+============================================================
+OWNER-APPROVED ADDENDUM — 15 DECEMBER 2026
+GOOGLE FLOW PROMPT ENGINEERING AND FAILURE PREVENTION v2.0
+============================================================
+
+This dated addendum is authoritative for all future Google Flow prompts and generations. It supplements the existing credit-protection, prompt-approval, 9:16, duration, Indian-context and visual-honesty rules. If earlier wording suggests that prompt text alone can enforce a generation setting, this addendum takes precedence.
+
+1. **Settings are separate from prompt text.** Before each generation, verify in the current Android Flow UI the generation type, model, mode, orientation, raw generation length, output count, resolution and displayed credit cost. A duration sentence inside a prompt does not override the generation-length setting. Never claim an option is selected or available unless verified.
+2. **Duration must have four fields:** final Reel timecode; final edit duration; raw Flow generation duration selected in the UI; and exact VN trim/retained segment if needed. If the requested raw duration is unavailable, stop, disclose the available choice and proposed trim, and obtain approval before generation.
+3. **Never assume a reference image exists.** Use Text to Video when no reference is attached/selected. Use Ingredients/References only with actual, verified references; Frames only when actual start/end frames are supplied and supported. Do not write "use the supplied reference" when none exists.
+4. **Real-world accuracy:** For named landmarks, historical objects, architecture or inaccessible interiors, use a verified reference where accuracy matters. Without one, label the result as an AI-generated illustrative reconstruction in the production plan. Never fabricate unseen interiors or present AI visuals as evidence.
+5. **One coherent shot:** specify subject, one principal action, opening and ending composition, one camera move, environment, lighting, audio, portrait composition and scene-specific negative constraints. Avoid contradictory directions and overloading a short clip with multiple actions.
+6. **Vertical control:** choose native 9:16 in settings and repeat the established 9:16/safe-area requirements in every standalone prompt. Verify actual output dimensions/resolution; do not promise 1080x1920 if the selected model does not produce it.
+7. **Audio and watermark:** default to silent visuals for Telugu narration in VN unless otherwise approved. Never remove or conceal Flow's watermark/provenance marker. The owner accepts Flow's own watermark if applied; this does not permit paid/forced-watermark third-party export workflows.
+8. **Failure prevention:** identify 2–4 likely failures for the specific shot and address only those. Common checks include duration, aspect ratio, inaccurate landmark, static camera, unexpected cuts, morphing, extra objects/people, wrong Indian context, text/logos, unwanted audio and conflicting references.
+9. **Credit discipline:** one output and one carefully planned generation by default. ₹0 only; no paid credits, upgrades, trials or automatic retries. Diagnose failures and offer no-credit alternatives before proposing another generation. Any replacement generation requires fresh explicit approval.
+10. **Inspect before lock:** verify actual duration, resolution, orientation, subject accuracy, action, camera movement, cuts, distortions, unwanted objects/text/audio, safe-area framing and narration alignment. Owner approval is required to lock a clip.
+11. **Prompt handover:** show the exact locked narration line, why Flow is preferable to genuine footage/stills/graphics, selected generation mode, settings, final edit timing, copy-ready prompt, expected output, shot-specific risks, simulated eight-persona review, ₹0 fallback and approval gate.
+12. **Official documentation:** re-check current Google Flow guidance each production run because model support, features, regions, settings and credit costs can change:
+    - https://support.google.com/flow/answer/16353334
+    - https://support.google.com/flow/answer/16352836
+    - https://support.google.com/flow/answer/16935718
+
+The detailed operational checklist and reusable prompt handover are maintained in `06_VISUAL_STORYTELLING_LIBRARY/07_TOOLKIT_PROMPTS_AND_QC.md`. The dated owner feedback is recorded in `DAILY_IMPROVEMENTS.md`. This addendum does not approve any specific prompt or authorize generation.
