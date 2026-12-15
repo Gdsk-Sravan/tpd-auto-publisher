@@ -1,11 +1,11 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-Active state: PRODUCTION_APPROVED
+Active state: COVER_LOCKED
 Last updated: 2026-12-14
 
 ## ACTIVE RUN — India's Hidden Business Backbone
 - Run identifier/date: 2026-12-14.
-- Current state: PRODUCTION_APPROVED.
-- Current stage: Stage 3 — cover creation authorized.
+- Current state: COVER_LOCKED.
+- Current stage: Stage 4 — platform metadata authorized.
 - Topic: India's Hidden Business Backbone.
 - Primary genre: Indian Business, Brands & Companies.
 - Secondary genre: Money, Finance & Indian Economy; Indian Society & Ground Reality.
@@ -15,9 +15,9 @@ Last updated: 2026-12-14
 - Locked script artifact: `locked_scripts/2026-12-14_indias_hidden_business_backbone.md`.
 - Script artifact commit: `e2ac090bf74a09d1732dd7368fd66e17874be0b0`.
 - Production approval: Owner explicitly approved and locked on 2026-12-14 (exact phrase: “Production instructions approved and locked”). Production handover approved and locked; storyboard workflow gate records this approval.
-- Cover approval: Not yet granted. Cover creation is now authorized under `03_COVER_AND_BRANDING.md`.
-- Metadata approval: Not authorized.
-- Outstanding action: Create the actual 9:16 cover under `03_COVER_AND_BRANDING.md`, using the approved locked script, official logo and latest branding/cover rules.
+- Cover approval: Owner explicitly approved and locked on 2026-12-15 (exact phrase: “Cover approved and locked”). Cover artifact: `IRH_cover_9x16_grid_safe.png` (generated in conversation; 1080×1920, with central 3:4 grid-safe artwork).
+- Metadata approval: Not yet granted. Metadata preparation is now authorized under `04_CAPTIONS_AND_METADATA.md`.
+- Outstanding action: Prepare Instagram caption, YouTube Shorts title and description; wait for owner approval of all three.
 - Publication: Not confirmed; no publishing or scheduling authorized.
 
 ## ACTIVE RUN — Loktak Lake
