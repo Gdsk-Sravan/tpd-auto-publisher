@@ -1,24 +1,24 @@
 # CURRENT IRH IMAGE POST RUN
-Active state: CREATION_BLOCKED_ASSET_TRANSFER
-Last updated: 2026-12-14
+Active state: LOG_PENDING
+Last updated: 2026-12-15
 
 ## ACTIVE RUN — India's postal network
 - Run identifier/date: 2026-12-14.
-- Current state: CREATION_BLOCKED_ASSET_TRANSFER.
-- Current stage: Panel-led topic selection and factual research completed; ready to create one 4:5 image and caption once the exact official logo file is available in the image workspace.
+- Final approval date: 2026-12-15.
+- Current state: LOG_PENDING.
+- Current stage: Owner approved and locked the poster and caption; owner explicitly authorized logging. GitHub history write and readback verification in progress.
 - Selected topic: India's postal network — 90.5% of India's 164,999 post offices were in rural areas as of 31 March 2025.
 - Primary category: Public Services & Indian Society.
-- Exact single-image angle: Show the scale of India Post's network and its rural reach: 164,999 total offices, 149,385 rural (90.5%) and 15,614 urban (9.5%). Add a small service strip showing that India Post also provides small savings, postal life insurance, bill collection, MGNREGS wage disbursement and pension payments.
-- Simulated panel result: Winner among 12 candidates. Average interest 8.8/10; average usefulness 9.0/10; combined 8.9/10. The topic ranked highest on one-image clarity, audience curiosity and usefulness. The panel wanted to know rural/urban distribution, what post offices do beyond letters, and the people/area served.
+- Exact single-image angle: Show the scale of India Post's network and its rural reach: 164,999 total offices, 149,385 rural (90.5%) and 15,614 urban (9.5%). Include selected services beyond letters.
+- Simulated panel result: Winner among 12 candidates. Average interest 8.8/10; average usefulness 9.0/10; combined 8.9/10. These are simulated audience hypotheses, not real survey data.
 - Evidence:
-  - India Post, Postal Network: 164,999 offices; as of 31 March 2025, 15,614 urban and 149,385 rural; average 7,339 people served; average area 19.92 sq. km. https://www.indiapost.gov.in/po-network
-  - India Post, About Us: small savings, PLI/RPLI, retail services, MGNREGS wage disbursement and old-age pension payments. https://www.indiapost.gov.in/ministry/aboutus
-- Claim caveat: The 90.5% rural share is calculated from India Post's published 149,385 rural / 164,999 total figures. Date must appear as 31 March 2025. Do not imply every post office offers every service.
-- Topic approval: Not required under updated panel-led workflow.
-- Research: Complete.
-- Image/caption approval: Not yet granted.
-- Logging: Not authorized; wait for exact “Log it” after final post approval.
-- Outstanding action: Place the exact official logo in the image. The logo was fetched and visually inspected from GitHub, but the binary asset could not be transferred into the image-creation workspace. Request the owner to attach the same PNG so it can be placed unchanged.
+  - India Post, Postal Network: https://www.indiapost.gov.in/po-network
+  - India Post, About Us: https://www.indiapost.gov.in/ministry/aboutus
+- Claim caveat: Rural share is calculated from India Post's published 149,385 rural / 164,999 total figures. Data date: 31 March 2025. Do not imply every post office offers every service.
+- Poster: Owner approved and locked on 2026-12-15.
+- Caption: Owner approved and locked on 2026-12-15.
+- Asset note: The generated poster was delivered and approved. The previous review noted that its logo rendering may not be the exact original logo asset; no post-approval alteration was made.
+- Logging: Owner explicitly said “Log it” on 2026-12-15. History write and readback verification in progress.
 - Publication: Not published; no publishing or scheduling authorized.
 
 ## PREVIOUS PROPOSAL — SUPERSEDED
