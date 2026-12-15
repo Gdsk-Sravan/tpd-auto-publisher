@@ -262,3 +262,11 @@ This section records the owner's direction after reviewing the Flow-generated GV
 - Identify shot-specific likely failures and address them. Inspect the actual clip for duration, resolution, framing, subject accuracy, motion, cuts, morphing, extra objects, text, audio and narration alignment before lock.
 - ₹0 only, one output/generation by default, no automatic retries. A replacement generation requires fresh approval; use no-credit alternatives first.
 - Follow the detailed standard in `06_VISUAL_STORYTELLING_LIBRARY/07_TOOLKIT_PROMPTS_AND_QC.md` and dated record in `DAILY_IMPROVEMENTS.md`.
+
+## 25. VISUAL PROMPT PANEL GATE AND AUTOMATIC IMPROVEMENT LOGGING (15 DECEMBER 2026)
+- Before writing any visual prompt, obtain and show independent visual-direction input from all eight simulated IRH editorial personas for the exact locked narration line/script beat. Their suggestions must materially shape the final visual. Show distinct opinions and dissent; do not represent the simulation as real audience research.
+- Only after panel input and factual/production synthesis may a complete, consolidated, copy-ready prompt be presented. No patchwork add-ons; incorporate all approved visual, timing, camera, framing, audio and restriction details in the prompt itself.
+- Obtain owner approval before generation. Follow the existing one-prompt/one-generation-at-a-time and inspect-before-next-shot gates.
+- Automatically record every owner production correction and every concrete quality issue observed in generated clips. Do not wait for a separate “log it” reminder. Update DAILY_IMPROVEMENTS.md and the relevant permanent prompt/QC rules; preserve history and distinguish owner instructions from observed defects and simulated opinions. Read back and verify every GitHub write before reporting it.
+- Action 2 lesson: six chamber entrances must be unmistakably separate and countable, visible together in opening and ending compositions. The previous clip's single dominant door and ambiguous recesses failed to communicate six. Use clear layout/framing and no-credit fallback if needed. Treat the visual as symbolic, not an authentic reconstruction of the actual underground layout.
+- For every shot, choose natural, restrained, scene-appropriate environmental audio/effects where useful; avoid automatic silent defaults and generic dramatic effects.
