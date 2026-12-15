@@ -297,3 +297,23 @@ Do not present a prompt as ready to generate if the settings or key factual cons
 ### O. Approval and change control
 The existing IRH prompt approval gate remains mandatory. Present one shot at a time. Wait for explicit approval before the owner spends credits. Approval locks that exact prompt. Any material change to the prompt/settings after approval requires explaining the change and asking to unlock/reapprove. Inspect each generated result before preparing the next shot.
 
+============================================================
+OWNER-APPROVED ADDENDUM — 15 DECEMBER 2026
+PANEL-FIRST VISUAL PROMPT DESIGN + CLIP-LEARNINGS LOOP
+============================================================
+Before writing ANY visual prompt for an IRH Reel, run a visual-direction review with all eight permanent simulated editorial personas using the exact locked narration line/script beat. Ask each persona what they want viewers to see, why that visual communicates the line, and what could confuse viewers. Show distinct suggestions, concerns and dissent; never portray the simulated panel as real audience research.
+
+Prompt creation order:
+1. Exact locked narration line and visual purpose.
+2. Eight independent persona visual suggestions.
+3. Synthesis against verified facts, historical/architectural accuracy, story clarity, continuity, generation feasibility, mobile workflow, ₹0 and sound requirements.
+4. State the selected visual direction and key trade-offs.
+5. Produce one fully consolidated, copy-ready prompt incorporating panel input. Do not provide patchwork prompt fragments or require the owner to merge corrections.
+6. Keep Flow UI settings separate from prompt text and verify them in the live UI. Prompt wording cannot force unavailable duration, aspect ratio, resolution, model or cost.
+7. Obtain owner approval before generation. Generate one output by default; inspect it before preparing/using the next shot.
+
+Every generated clip is a feedback loop. Inspect actual output and record specific successes/failures. Convert recurring or generalizable lessons into prompt/QC rules and record clip-specific defects as such. Do not wait for the owner to request logging. After changing GitHub, read back and verify each update.
+
+Action 2 failure-prevention lesson (Padmanabhaswamy Temple chambers): the generated 4-second 9:16 corridor clip showed one prominent closed door and ambiguous recesses rather than six clearly countable entrances. For the replacement, explicitly require six visually distinct, simultaneously visible, individually countable chamber entrances in both opening and ending compositions; ensure camera angle and framing do not obscure, merge or crop any entrance. If Flow cannot satisfy this reliably, change to a clearer symbolic layout or use a no-credit fallback. This is a symbolic illustration only, not the real underground layout; do not depict unseen interiors as fact.
+
+Audio must be considered for every scene and specified according to the actual environment. Use natural, restrained, scene-relevant ambience and effects where useful; keep them intelligible beneath later narration. Do not default to silence automatically, and do not force generic booms/whooshes. Identify illustrative sound design as such, not authenticated field recording.
