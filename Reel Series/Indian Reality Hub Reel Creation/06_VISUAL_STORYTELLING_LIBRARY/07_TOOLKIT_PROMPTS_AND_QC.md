@@ -156,3 +156,144 @@ For every Reel, build the visual plan from the approved narration—not the othe
 9. Deliver the complete action breakdown and all corresponding prompts/instructions in the production handover. Then execute credit-consuming generation sequentially, one action at a time, with separate approvals and inspection after each result.
 
 **Never create a fixed 20-shot or 60-second template and force a script into it. Twenty is a maximum action count, not a target count or runtime.**
+
+
+## GOOGLE FLOW PROMPT ENGINEERING + FAILURE-PREVENTION STANDARD
+Version 2.0 | Owner-directed update: 15 December 2026
+Applies to every future Indian Reality Hub Google Flow prompt and generation.
+
+### A. Core operating principle
+A prompt is not a substitute for generation settings, model capability, references or post-generation inspection. Never imply that wording alone can force an exact duration, resolution, aspect ratio, camera movement, factual architecture or perfect output. Control settings in Flow's UI wherever available; use the prompt to direct the visual content; inspect the generated clip before acceptance.
+
+### B. Verify the live Flow UI before each generation
+On the owner's Android Flow app, confirm the actual options shown for:
+- Generation type: Image or Video.
+- Video model.
+- Mode: Text to Video, Ingredients/References to Video, Frames to Video, or Video-to-Video where available.
+- Orientation/aspect ratio.
+- Generation length.
+- Number of outputs (default one).
+- Resolution and current credit/usage cost, if displayed.
+- Sound/silent output setting, if available.
+Record the selected values in the prompt handover. Do not assume settings from an earlier run remain selected. Do not claim a model, mode, duration, resolution or feature is available in the owner's account until verified in the current UI or current official documentation.
+
+Google's official Help currently describes standard video creation as supporting separate choices for aspect ratio, number of outputs, model and generation length. It also describes Text to Video, Ingredients/References to Video and Frames to Video. Feature availability can vary by model, subscription, region and interface. Official references (re-check at each production run):
+- https://support.google.com/flow/answer/16353334
+- https://support.google.com/flow/answer/16352836
+- https://support.google.com/flow/answer/16935718
+
+### C. Duration control — critical correction
+- Every shot must separately list: (1) final Reel timecode, (2) final edit duration, (3) raw Flow generation duration selected in the UI, and (4) exact VN trim/retained section where needed.
+- Set raw generation length in Flow's generation settings. A sentence such as "exactly 4 seconds" inside the prompt does NOT override the UI setting and is not a duration guarantee.
+- Before generation, explicitly tell the owner which duration to select and verify it is actually visible/selected. If the required duration is unavailable, stop and state the nearest available option and planned VN trim; obtain approval before generation.
+- Do not infer that a model offers a particular duration increment. Read the current UI/model documentation. Never claim "4 seconds selected" unless the setting is confirmed.
+- The clip may contain slow or static action even when its duration is correct. Plan one simple action that can visibly develop within the selected time.
+- If Flow generates a longer clip than the final allocation, specify the intended retained portion and trim in VN. Do not discard useful context or change the locked narration to fit the clip.
+
+### D. Choose the correct generation mode
+1. Text to Video: use when a reference is unavailable or not necessary and the subject can be described reliably. Be explicit that exact real-world likeness may not be guaranteed.
+2. Ingredients/References to Video: use when identity, object, location, costume, product or visual continuity must follow supplied reference assets. Use only references that are genuine, relevant, verified and available to the owner.
+3. Frames to Video: use when a specific start frame, end frame or transition is important and the feature is available in the owner's current interface.
+4. Video to Video / editing: use only when an existing clip is supplied and the requested transformation is supported in the current UI.
+Never write a prompt that says "use the supplied reference image" when no image has actually been attached/selected. Never assume an image exists. If no reference exists, write a complete Text-to-Video prompt or recommend a genuine stock/archival visual instead.
+
+### E. Reference and factual accuracy rules
+- For real landmarks, temples, monuments, named buildings, historical objects, identifiable products, people or exact locations, first assess whether an authentic reference is necessary to avoid a misleading reconstruction.
+- If no reference is available, describe the known visible features carefully and label the result as an AI-generated illustrative reconstruction in the production plan/caption where relevant. Do not call it exact or authentic documentary footage.
+- Never invent architectural details, room interiors, treasure contents, inscriptions, maps, borders, logos, uniforms, historical clothing, machinery or scientific anatomy.
+- For inaccessible or unknown interiors (for example, a sealed chamber), do not generate an imagined interior as if it were observed. Use a clearly external/symbolic shot of the closed entrance, or use a different verified visual.
+- If exact accuracy is essential and Text to Video cannot reasonably deliver it, do not spend credits. Use genuine licensed footage/stills or an approved explanatory graphic.
+- AI visuals illustrate an explanation; they are not evidence of the event, object or historical claim.
+
+### F. Prompt structure — one coherent shot
+Every prompt must be self-contained and specify only details that matter:
+1. Subject and exact scene.
+2. One principal action and its beginning/end state.
+3. Environment and authentic location/period.
+4. Camera framing, angle, movement direction, speed and intended end composition.
+5. Subject placement and vertical-safe composition.
+6. Lighting, visual style and continuity.
+7. Audio: explicitly silent/no dialogue/no music unless approved otherwise; sound effects only if specifically planned.
+8. Format and safe-area requirements.
+9. Negative constraints for likely failure modes.
+Avoid contradictory camera instructions (for example, "locked camera" and "fast dolly"), too many actions, long lists of unrelated adjectives, unnecessary repeated descriptions, or generic "make it cinematic" instructions without concrete camera/lighting guidance.
+Prefer positive, observable instructions over long negative-prompt lists. Include only exclusions that address a real risk for that scene.
+
+### G. Camera and temporal planning
+- Describe the opening composition, one camera move, subject action and ending composition.
+- Use one movement only unless a complex move is genuinely essential and feasible.
+- Distinguish camera movement from subject movement.
+- Avoid asking for a slow movement over a very short clip if it will be imperceptible; choose a meaningful, feasible movement.
+- Do not expect a prompt to guarantee exact camera physics. Inspect the result for visible movement, stability, unwanted cuts, zoom jumps and subject deformation.
+- Avoid multiple unrelated actions or scene changes in one short generation.
+
+### H. Vertical composition and platform safety
+- Select native 9:16 portrait in Flow settings when available; do not rely only on prompt text.
+- Include the established 9:16/1080x1920 target and central safe-area instructions in every individual prompt, while acknowledging actual resolution depends on model/settings.
+- Keep the subject/action inside the central safe area and leave top/bottom clearance for Instagram interface and VN captions. Tailor framing to the subject; do not crop important landmarks, faces, hands or objects.
+- Do not generate landscape and assume later cropping will preserve the composition.
+- Inspect the actual output dimensions and orientation; do not label 720x1280 as 1080x1920.
+- Check the final crop and legibility on a phone.
+
+### I. Indian context
+For India-based scenes, specify the actual Indian location/region and scene-appropriate Indian architecture, people, clothing, vehicles, objects and surroundings when relevant. Avoid generic Western/foreign defaults and invented regional stereotypes. Do not force Indian context into a foreign or historical scene where it would be inaccurate.
+
+### J. Audio and watermark handling
+- State whether the clip should be silent. Default to silent visuals when the owner will add Telugu narration in VN.
+- Do not request generated speech, dialogue, music or sound effects unless the approved shot plan calls for them.
+- Never ask Flow to remove, conceal or alter its own watermark or invisible provenance markers.
+- The owner accepts the visible Google Flow watermark if Flow applies it. Leave it untouched. An IRH logo/watermark may be added later only where it does not obscure Google's mark or essential content.
+- "No forced export watermark" means do not choose a paid/forced-watermark third-party export workflow; it does not mean removing or hiding Flow's own watermark.
+
+### K. Common failure-mode checklist
+Before presenting the prompt, predict the 2–4 most likely failures for this particular shot and address them explicitly. Typical risks:
+- Wrong duration: verify UI setting.
+- Wrong orientation/crop: set native 9:16 in UI and inspect.
+- Generic or inaccurate landmark: use verified reference or clearly mark reconstruction.
+- Static/imperceptible camera: simplify and specify one visible movement.
+- Unwanted cuts/scene changes: request one continuous shot.
+- Distorted faces/hands/architecture: reduce complexity and inspect.
+- Extra objects/people/props: define only essential elements.
+- Incorrect text/logos/labels: do not generate text; add verified text in VN/Canva.
+- Wrong Indian/foreign context: specify the actual location and scene details.
+- Unwanted audio: set/ask for silent output.
+- Contradictory reference/prompt: ensure prompt complements the selected ingredient/frame.
+- Too many actions: reduce to one principal action.
+Do not paste every possible negative into every prompt. Select scene-specific safeguards.
+
+### L. Credit and generation discipline
+- Default to one output and one carefully planned generation per shot.
+- Before asking for approval, state current model, mode, duration, resolution, output count and current displayed credit cost where available.
+- No paid credits, subscriptions, trials or upgrades without separate explicit owner authorization. Keep the workflow ₹0.
+- Never trigger or imply a generation has happened. The owner generates in Flow unless a supported generation tool is explicitly available and authorized.
+- No automatic retries. After a poor result, diagnose the actual failure and recommend a no-credit correction (VN trim, stock footage, still, alternate approved source) first. A replacement Flow generation requires fresh explicit approval.
+
+### M. Post-generation inspection — required before lock
+Inspect the actual clip, not merely the prompt:
+- Actual duration, resolution and aspect ratio.
+- Subject, location and architectural/visual accuracy.
+- One intended action is visible and understandable.
+- Camera movement matches the plan and is not static, erratic or contradictory.
+- No unexpected cuts, morphing, distortions, extra subjects or invented details.
+- No generated text, incorrect labels, logos or unwanted audio.
+- Safe-area composition and crop are usable on a phone.
+- Flow watermark remains untouched if present.
+- Does it clearly communicate the narration line without misleading the viewer?
+Record pass/fail and any limitation. A clip is not approved/locked until the owner accepts it.
+
+### N. Required prompt handover format
+For every proposed Flow shot, show:
+- Shot ID and exact locked narration line(s) supported.
+- Why Flow is the best choice versus genuine footage/still/diagram.
+- Generation mode and why it is appropriate.
+- Current UI settings to select: model, orientation, raw duration, resolution, one output and displayed cost.
+- Final Reel timecode and final edit duration.
+- One complete copy-ready prompt.
+- Expected output and 2–4 shot-specific failure risks.
+- Eight-persona simulated review (not real audience research).
+- ₹0 fallback and explicit approval gate.
+Do not present a prompt as ready to generate if the settings or key factual constraints remain unverified.
+
+### O. Approval and change control
+The existing IRH prompt approval gate remains mandatory. Present one shot at a time. Wait for explicit approval before the owner spends credits. Approval locks that exact prompt. Any material change to the prompt/settings after approval requires explaining the change and asking to unlock/reapprove. Inspect each generated result before preparing the next shot.
+
