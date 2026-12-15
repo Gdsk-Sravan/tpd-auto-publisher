@@ -569,3 +569,26 @@ The owner specified a repeatable production method for every future Indian Reali
 - In the post-script-lock production handover, provide a matching self-contained prompt/instruction for every action, up to 20 total. Not every action should be AI-generated; select the most accurate and genuinely zero-cost source/method for each.
 - AI generation remains sequential and separately gated: verify references and model capability, check current cost, obtain prompt approval and explicit generation authorization, inspect the result, then proceed to the next action.
 - This rule is universal for every Reel and must be followed together with the existing 9:16, exact per-prompt duration, authentic Indian-context, zero-cost and visual-honesty requirements.
+
+
+## 15 December 2026 — Owner-directed Google Flow prompt failure-prevention standard v2.0
+The owner requested that future Google Flow prompts explicitly prevent recurring generation issues, after a prompt requested a four-second temple shot but Flow produced an eight-second clip and the workflow incorrectly assumed a reference image existed.
+
+Permanent requirements:
+- Separate prompt wording from Flow generation settings. The raw duration, model, mode, orientation, output count and resolution must be selected/verified in the current UI; prompt text cannot override settings.
+- Every shot separately records final Reel timecode, final edit duration, raw Flow generation duration and VN trim/retained segment.
+- Never refer to a reference image unless it is actually attached/selected. If no reference exists, use Text to Video or choose a genuine visual source; disclose that text-only generation may approximate a real landmark.
+- Choose generation mode intentionally: Text to Video for text-only scenes; Ingredients/References for verified visual references; Frames for planned start/end frames where available; Video-to-Video only for supported editing of an existing clip.
+- For factual landmarks, historical objects and inaccessible interiors, use verified references or clearly disclose AI reconstruction. Never fabricate unknown interiors or claim AI illustration is evidence.
+- Design one coherent scene, one principal action and one camera move. Specify opening composition, movement, end composition, audio and vertical framing. Avoid contradictory or overloaded instructions.
+- Select native 9:16 in Flow settings; include the established safe-area instruction in each prompt; verify actual dimensions and resolution after generation.
+- Default to silent visuals for later Telugu narration in VN. Preserve Google's own Flow watermark; do not hide/remove it. The owner's acceptance of Flow's watermark does not authorize paid or forced-watermark export workflows.
+- Before each prompt, identify the most likely shot-specific failure modes and add only relevant safeguards. Do not overload every prompt with irrelevant negative instructions.
+- Default to one output and one generation; no paid credits, automatic retries or speculative variations. Diagnose failures and prefer zero-cost alternatives before proposing another generation.
+- Inspect the actual clip for duration, resolution, framing, subject accuracy, camera movement, cuts, distortion, unwanted objects/text/audio and narration alignment before lock.
+- Present one prompt at a time with settings, expected output, risks, eight-persona simulated review, ₹0 fallback and approval gate.
+- Official Google references to re-check on every run:
+  https://support.google.com/flow/answer/16353334
+  https://support.google.com/flow/answer/16352836
+  https://support.google.com/flow/answer/16935718
+This update is a standing future-production rule; it does not approve or authorize generation of any particular clip.
