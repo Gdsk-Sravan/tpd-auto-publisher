@@ -1,24 +1,26 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-Active state: TOPIC_APPROVED
+Active state: TOPIC_APPROVED — TEMPORARY THREE-REEL SERIES
 Last updated: 2026-12-15
 
-## ACTIVE RUN — Sree Padmanabhaswamy Temple
-- Run identifier/date: 2026-12-15.
-- Current state: TOPIC_APPROVED.
-- Current stage: Part 1 — script development only.
-- Topic: Sree Padmanabhaswamy Temple, Thiruvananthapuram, Kerala.
-- Primary genre: Indian History, Heritage & Temples.
-- Secondary genres: Incredible India & Interesting Facts; Indian Architecture & Culture.
-- Exact angle: Tell one connected short story about what makes the whole temple remarkable: the reclining 18-foot Vishnu idol viewed through three doors, the temple's distinctive architecture and reported 365¼-pillar corridor, its connection to Travancore and Marthanda Varma's 1750 dedication, and the documented temple-vault story with clear separation between recorded facts and beliefs. Do not make Vault B myths the central story; do not state an official treasure valuation.
-- Topic approval: Owner replied “Okay proceed” on 2026-12-15 after being asked whether to lock the broad whole-temple angle and move to script development. Interpreted in context as explicit approval; not represented as the exact phrase “Topic approved and locked”.
-- Script approval: Pending.
-- Locked script artifact: None.
-- Production approval: Not authorized.
-- Cover approval: Not authorized.
-- Metadata approval: Not authorized.
-- Logging authorization: Not received.
+## ACTIVE PROJECT — Sree Padmanabhaswamy Temple (3-Reel mini-series)
+- Project record: `state/TEMP_PROJECT_PADMANABHASWAMY_TEMPLE_SERIES.md` (temporary project source of truth).
+- Project status: TOPIC_APPROVED / RESEARCH AND CONTENT-SCOPE REVIEW.
+- Owner decision: On 2026-12-15, owner chose to divide the three selected subjects into three separate Reels.
+- Reel 1: Temple vaults and treasure mystery.
+- Reel 2: The extraordinary 18-foot reclining Vishnu idol.
+- Reel 3: Murajapam and Lakshadeepam (one-lakh-lamps tradition).
+- Sequence: Work on Reel 1 first, then Reel 2, then Reel 3, unless owner changes sequence.
+- Editorial rule: One central story per Reel; viewer understanding takes priority over fixed duration or number of facts. Do not force 30 seconds; use the duration required for a clear explanation.
+- Panel process: Research and explain every candidate content point before asking the established eight simulated personas to vote independently. Record individual reasons, tally and dissent. These are simulated editorial perspectives, not real audience polling or analytics.
+- Scope approval: Pending separately for each Reel after research and point-by-point panel voting.
+- Script approval: No script drafted, approved or locked for any of the three Reels.
+- Production approval: Not authorized for any Reel.
+- Cover approval: Not authorized for any Reel.
+- Metadata approval: Not authorized for any Reel.
+- Logging authorization: Not received for any Reel.
 - Publication: Not confirmed; no publishing or scheduling authorized.
-- Outstanding action: Complete script-relevant research, simulated eight-persona review and record-ready voiceover; wait for exact “Script approved and locked.”
+- Superseded decision: The earlier broad single-Reel temple angle is replaced by this three-Reel structure. Previous informal panel vote tables are provisional only and are not final content decisions.
+- Detailed rules and candidate modules: See the temporary project record linked above.
 
 ## PREVIOUS COMPLETED RUN — India's Hidden Business Backbone
 - Run identifier/date: 2026-12-14.
