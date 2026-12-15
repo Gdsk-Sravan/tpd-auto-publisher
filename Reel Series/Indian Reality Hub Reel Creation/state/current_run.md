@@ -10,10 +10,10 @@ Last updated: 2026-12-15
 - Reel 2: The extraordinary 18-foot reclining Vishnu idol.
 - Reel 3: Murajapam and Lakshadeepam (one-lakh-lamps tradition).
 - Sequence: Work on Reel 1 first, then Reel 2, then Reel 3, unless owner changes sequence.
-- Editorial rule: One central story per Reel; viewer understanding takes priority over fixed duration or number of facts. Do not force 30 seconds; use the duration required for a clear explanation.
+- Editorial rule: One central story per Reel; viewer understanding takes priority over fixed duration or number of facts. Do not force 30 seconds; use the duration required for a clear explanation. Permanent owner rule: every sentence, fact, transition and ending must serve one connected central question; no tangents or unrelated fact-jumping. See CRITICAL_RULES.md section 12.
 - Panel process: Research and explain every candidate content point before asking the established eight simulated personas to vote independently. Record individual reasons, tally and dissent. These are simulated editorial perspectives, not real audience polling or analytics.
 - Scope approval: Pending separately for each Reel after research and point-by-point panel voting.
-- Script approval: No script drafted, approved or locked for any of the three Reels.
+- Script approval: Reel 1 working draft presented on 2026-12-15; NOT approved or locked. Reels 2 and 3 have no scripts yet.
 - Production approval: Not authorized for any Reel.
 - Cover approval: Not authorized for any Reel.
 - Metadata approval: Not authorized for any Reel.
