@@ -1092,3 +1092,19 @@ This dated addendum is authoritative for all future Google Flow prompts and gene
     - https://support.google.com/flow/answer/16935718
 
 The detailed operational checklist and reusable prompt handover are maintained in `06_VISUAL_STORYTELLING_LIBRARY/07_TOOLKIT_PROMPTS_AND_QC.md`. The dated owner feedback is recorded in `DAILY_IMPROVEMENTS.md`. This addendum does not approve any specific prompt or authorize generation.
+
+============================================================
+OWNER-APPROVED ADDENDUM — 15 DECEMBER 2026
+VISUAL PANEL GATE AND AUTOMATIC QUALITY-IMPROVEMENT LOGGING
+============================================================
+VISUAL PROMPT PANEL GATE
+Before presenting any visual-generation prompt, first show the exact locked narration line/script beat and ask all eight simulated editorial personas what they want viewers to see. Capture each distinct visual suggestion, reason, concern and dissent. Synthesize panel input against factual accuracy, historical/architectural honesty, storytelling clarity, generation feasibility, continuity, approved mobile toolkit, ₹0 constraints and scene-specific sound design. Only then write one complete consolidated copy-ready prompt. Never provide a prompt first and seek panel input afterwards. The personas are simulated, not real audience research. Owner approval remains mandatory before generation.
+
+AUTOMATIC IMPROVEMENT LOOP
+Do not wait for the owner to ask for GitHub logging. Whenever the owner gives a production correction/preference or a concrete issue is observed in an uploaded/generated clip, promptly append a dated record to DAILY_IMPROVEMENTS.md and update the relevant permanent prompt/QC instructions and critical rules where applicable. Preserve history; distinguish owner instructions, observed output, assistant diagnosis and simulated panel suggestions. Record the prevention rule for future videos. Read back and verify every GitHub update before claiming completion.
+
+ACTION 2 QUALITY LESSON — SIX SECRET CHAMBERS
+The prior 4-second portrait corridor clip did not clearly communicate six chambers: one closed door dominated and other recesses were ambiguous. Any corrected visual must show six distinct, simultaneously visible, individually countable entrances in both opening and ending compositions, with camera/framing that does not hide, merge or crop them. If Flow cannot reliably achieve this, choose a clearer symbolic arrangement or no-credit fallback. Do not claim the arrangement represents the actual underground layout or show unseen interiors as fact.
+
+SOUND DESIGN
+Do not default to silent generation. Consider the actual scene and include natural, restrained, scene-relevant ambience/effects where useful; keep them subtle beneath later narration. Avoid generic dramatic booms/whooshes and do not imply illustrative sound cues are authenticated location recordings.
