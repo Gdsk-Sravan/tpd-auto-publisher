@@ -1,11 +1,11 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-Active state: METADATA_APPROVED
+Active state: LOG_PENDING
 Last updated: 2026-12-14
 
 ## ACTIVE RUN — India's Hidden Business Backbone
 - Run identifier/date: 2026-12-14.
-- Current state: METADATA_APPROVED.
-- Current stage: Stage 5 — final package QC and logging authorization.
+- Current state: LOG_PENDING.
+- Current stage: Logging authorized and in progress; final QC completed.
 - Topic: India's Hidden Business Backbone.
 - Primary genre: Indian Business, Brands & Companies.
 - Secondary genre: Money, Finance & Indian Economy; Indian Society & Ground Reality.
@@ -17,7 +17,9 @@ Last updated: 2026-12-14
 - Production approval: Owner explicitly approved and locked on 2026-12-14 (exact phrase: “Production instructions approved and locked”). Production handover approved and locked; storyboard workflow gate records this approval.
 - Cover approval: Owner explicitly approved and locked on 2026-12-15 (exact phrase: “Cover approved and locked”). Cover artifact: `IRH_cover_9x16_grid_safe.png` (generated in conversation; 1080×1920, with central 3:4 grid-safe artwork).
 - Metadata approval: Owner explicitly approved all three metadata items on 2026-12-15 (reply: “Yee”, interpreted in context as yes to the immediately preceding approval question).
-- Outstanding action: Perform final package QC; exact “Log it” authorization already received in this conversation.
+- Final QC: Topic, locked Telugu-English script, approved cover, Instagram caption, YouTube Shorts title and YouTube description align on India's Hidden Business Backbone. Statistical wording retains ASUSE 2025 survey-scope caveat; GVA is not presented as sales or profit. Caption/description credit MoSPI ASUSE 2025. Standalone Reel; no series/part number. Cover grid-safe layout approved by owner; generated logo is an approximation (limitation disclosed before approval).
+- Logging authorization: Owner explicitly said “Log it” on 2026-12-15. Logging is authorized and in progress.
+- Outstanding action: Check topic history for duplicate, append one packaged row if absent, verify GitHub readback, then set LOGGED.
 - Publication: Not confirmed; no publishing or scheduling authorized.
 
 ## ACTIVE RUN — Loktak Lake
