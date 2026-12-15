@@ -1,12 +1,12 @@
 # CURRENT IRH IMAGE POST RUN
-Active state: LOG_PENDING
+Active state: LOGGED
 Last updated: 2026-12-15
 
-## ACTIVE RUN — India's postal network
+## COMPLETED RUN — India's postal network
 - Run identifier/date: 2026-12-14.
 - Final approval date: 2026-12-15.
-- Current state: LOG_PENDING.
-- Current stage: Owner approved and locked the poster and caption; owner explicitly authorized logging. GitHub history write and readback verification in progress.
+- Logging authorization date: 2026-12-15.
+- Current state: LOGGED.
 - Selected topic: India's postal network — 90.5% of India's 164,999 post offices were in rural areas as of 31 March 2025.
 - Primary category: Public Services & Indian Society.
 - Exact single-image angle: Show the scale of India Post's network and its rural reach: 164,999 total offices, 149,385 rural (90.5%) and 15,614 urban (9.5%). Include selected services beyond letters.
@@ -18,7 +18,7 @@ Last updated: 2026-12-15
 - Poster: Owner approved and locked on 2026-12-15.
 - Caption: Owner approved and locked on 2026-12-15.
 - Asset note: The generated poster was delivered and approved. The previous review noted that its logo rendering may not be the exact original logo asset; no post-approval alteration was made.
-- Logging: Owner explicitly said “Log it” on 2026-12-15. History write and readback verification in progress.
+- History: Appended one row to `state/topic_history.csv` and fetched it back from GitHub. Exact row and LOGGED status verified.
 - Publication: Not published; no publishing or scheduling authorized.
 
 ## PREVIOUS PROPOSAL — SUPERSEDED
