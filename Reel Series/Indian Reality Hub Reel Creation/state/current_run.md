@@ -1,8 +1,26 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-Active state: LOGGED
+Active state: TOPIC_APPROVED
 Last updated: 2026-12-15
 
-## ACTIVE RUN — India's Hidden Business Backbone
+## ACTIVE RUN — Sree Padmanabhaswamy Temple
+- Run identifier/date: 2026-12-15.
+- Current state: TOPIC_APPROVED.
+- Current stage: Part 1 — script development only.
+- Topic: Sree Padmanabhaswamy Temple, Thiruvananthapuram, Kerala.
+- Primary genre: Indian History, Heritage & Temples.
+- Secondary genres: Incredible India & Interesting Facts; Indian Architecture & Culture.
+- Exact angle: Tell one connected short story about what makes the whole temple remarkable: the reclining 18-foot Vishnu idol viewed through three doors, the temple's distinctive architecture and reported 365¼-pillar corridor, its connection to Travancore and Marthanda Varma's 1750 dedication, and the documented temple-vault story with clear separation between recorded facts and beliefs. Do not make Vault B myths the central story; do not state an official treasure valuation.
+- Topic approval: Owner replied “Okay proceed” on 2026-12-15 after being asked whether to lock the broad whole-temple angle and move to script development. Interpreted in context as explicit approval; not represented as the exact phrase “Topic approved and locked”.
+- Script approval: Pending.
+- Locked script artifact: None.
+- Production approval: Not authorized.
+- Cover approval: Not authorized.
+- Metadata approval: Not authorized.
+- Logging authorization: Not received.
+- Publication: Not confirmed; no publishing or scheduling authorized.
+- Outstanding action: Complete script-relevant research, simulated eight-persona review and record-ready voiceover; wait for exact “Script approved and locked.”
+
+## PREVIOUS COMPLETED RUN — India's Hidden Business Backbone
 - Run identifier/date: 2026-12-14.
 - Current state: LOGGED.
 - Current stage: Complete — packaged workflow logged; publication not confirmed.
