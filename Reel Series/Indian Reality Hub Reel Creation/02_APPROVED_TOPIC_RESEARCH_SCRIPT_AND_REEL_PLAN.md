@@ -205,3 +205,42 @@ Use the eight-part delivery format already defined above, with this additional d
 8. Script-only quality checklist.
 
 End by asking for the exact phrase **“Script approved and locked.”** A request for changes keeps the run in TOPIC_APPROVED and the same script-development stage. Do not proceed to production until the owner gives that exact approval. The script approval gate does not authorize cover creation; production handover is a separate later gate controlled by the workflow controller.
+
+
+---
+
+## OWNER-REQUIRED PERMANENT RULE — ONE CONNECTED STORY
+Every script must have one clear central question/discovery. The hook, context, facts, transitions and ending must all serve that same core. No unrelated fact-jumping, tangents or interesting-but-irrelevant additions. Each sentence must establish necessary context, answer part of the question, explain evidence, clarify a needed term, build justified curiosity or move naturally to the next point. The ending must answer or return to the opening question. Any interesting fact that does not serve the central story should be saved for another Reel. Before presenting a draft, state the central question and audit every line against it. This is a permanent rule for every future IRH script.
+
+## Current working draft — Reel 1: Temple vaults and treasure mystery
+Status: DRAFT — NOT APPROVED OR LOCKED.
+Central question: **What do we actually know about the treasure in Padmanabhaswamy Temple, and why did Kallara B become such a mystery?**
+
+### Claim-to-source notes
+- The Supreme Court judgment records the 2 May 2011 order for a detailed inventory of articles/valuables/ornaments in six Kallaras (a) to (f), with named observers and documentation procedures: Supreme Court judgment, paragraphs reproducing the 2 May 2011 order, lines 1081–1103 in the opened PDF extract.
+- The later 21 July 2011 directions required detailed inventory of Kallaras A and C to F under an Expert Committee and asked the committee to examine whether Kallara B needed to be opened at that stage: lines 1149–1152 and 1197–1200.
+- The judgment records that the purpose of the inventory was to ascertain what was available, not disposal or sale, and therefore valuation was not required: lines 1140–1143.
+- The judgment records at line 1447 that an inventory of Kallara B was yet to be prepared and would be prepared only after express direction of the Court. This is a statement in the 2020 judgment about the status then; do not present it as a verified current-2026 status.
+- The judgment reproduces the State's 2011 affidavit referring to gold ornaments, precious stones and antiques among articles in the Kallaras: lines 1105–1113. Do not imply this is a complete published item-by-item inventory or a final valuation.
+- The original litigation had broader temple-administration and management issues; do not portray it as a treasure hunt alone. See the judgment opening and its description of the writ petitions and suit, lines 43–78.
+
+### Panel-reviewed working voiceover (revision 1)
+ఒక దేవాలయంలో దొరికిన నిధుల విలువ ఎంత అని చాలామంది మాట్లాడుకున్నారు. కానీ అసలు కథ ఏంటో తెలుసా?
+
+పద్మనాభస్వామి ఆలయంలో ఉన్న ఆరు Kallaras — అంటే భద్రపరిచే గదుల గురించి — కోర్టులో కేసులు నడిచాయి. ఇది కేవలం treasure కోసం జరిగిన కేసు కాదు; ఆలయ నిర్వహణ, ఆస్తుల సంరక్షణ వంటి విషయాలు కూడా ఇందులో ఉన్నాయి.
+
+2011లో Supreme Court ఈ ఆరు Kallarasలో ఉన్న వస్తువుల వివరాలు నమోదు చేయాలని ఆదేశించింది. తర్వాతి ఆదేశాల్లో A, C నుంచి F వరకు ఉన్న గదుల inventoryని experts పర్యవేక్షణలో చేయాలని చెప్పింది. Kallara Bని ఆ దశలో తెరవాలా వద్దా అని కూడా committee అభిప్రాయం చెప్పాలని కోరింది.
+
+2020లో ఇచ్చిన తీర్పు ప్రకారం, అప్పటికి Kallara B inventory ఇంకా తయారు కాలేదు; దానికి Court ప్రత్యేక ఆదేశం అవసరమని పేర్కొంది.
+
+ఇంకో ముఖ్యమైన విషయం — Court చెప్పింది inventory అంటే అక్కడ ఏమున్నాయో నమోదు చేయడం మాత్రమే. వాటిని అమ్మడం కాదు. అందుకే ఆ ప్రక్రియలో వాటి మొత్తం విలువ కట్టాల్సిన అవసరం లేదని స్పష్టం చేసింది.
+
+అంటే ఈ కథలో నిజమైన ఆసక్తి, ఒక భారీ amountలో కాదు… ఏం నమోదు చేశారు, ఏం ఇంకా స్పష్టంగా తెలియదు అన్నదాంట్లో ఉంది.
+
+Rumoursకి gold coating వేయకుండా factsనే follow అవుదాం! ఇలాంటి నిజమైన stories కోసం Like చేసి Subscribe చేయండి.
+
+### Draft safeguards
+- Do not insert a treasure value, estimated billions figure, curse story, supernatural claim or unsupported claim about the present-day status of Kallara B.
+- The 2020 judgment's statement about Kallara B is time-bound to the record before the Court then; never phrase it as "it is still unopened today" without new authoritative verification.
+- The 2011 State affidavit's references to types of articles are not a complete itemized inventory or valuation.
+- This draft is not approved/locked. Owner feedback and any requested revisions remain pending.
