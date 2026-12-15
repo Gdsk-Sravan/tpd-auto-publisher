@@ -614,3 +614,31 @@ The owner approved an eight-action Google Flow-led visual plan for the locked Sr
 - Prepare and present only Action 1 now. Do not prepare/generate Actions 2–8 until Action 1 has been generated, inspected and approved, then proceed sequentially.
 - For every action, use the current Flow settings verification, shot-specific failure analysis, 9:16 safe-area rules, ₹0 credit discipline, watermark preservation and post-generation QC in Google Flow Prompt Standard v2.0.
 - This log records the approved plan and does not authorize any generation, spend or automatic retries.
+
+## 15 December 2026 — Visual-panel-first prompt design and automatic quality-improvement logging
+The owner gave a standing instruction: before presenting any visual-generation prompt for an IRH Reel, first ask the eight simulated editorial panel personas what they want viewers to see for the exact locked script line/visual beat. Their input must shape the prompt; do not write the prompt first and seek panel approval afterwards.
+
+### Mandatory sequence for every visual prompt
+1. Identify and quote the exact locked narration line or script beat the visual must support.
+2. Ask all eight permanent simulated personas independently what they want to see on screen, including what would make the idea immediately understandable, memorable and accurate.
+3. Capture each persona's concrete visual suggestion and any concerns or dissent. Do not invent consensus or describe the simulation as real audience research.
+4. Synthesize the suggestions against verified facts, historical/architectural accuracy, the actual purpose of the shot, generation feasibility, continuity, mobile-first production constraints and the ₹0 rule.
+5. Explain the selected visual direction and any rejected/modified suggestions with reasons.
+6. Only then prepare one complete, consolidated, copy-ready prompt. Incorporate the panel-informed direction, exact narration alignment, timeline/duration, camera, composition, environment, scene-specific audio, restrictions, Flow settings kept separate from prompt text, expected result and shot-specific failure checks.
+7. Present the complete prompt for owner approval. Do not generate or proceed to the next shot until the owner approves and the current shot is generated, inspected and approved under the existing workflow.
+
+### Automatic improvement logging — standing owner instruction
+- Do not wait for the owner to say “log this” or remind the assistant to update the production improvement records.
+- Whenever the owner gives a production preference/correction, or the assistant observes a concrete quality issue in an uploaded/generated clip, record it promptly in this file and update the relevant permanent prompt/QC instructions and critical rules where applicable.
+- Preserve the distinction between owner instruction, observed output evidence, assistant diagnosis and simulated-panel suggestion.
+- Record the practical lesson and the specific prevention/check to apply to future prompts and videos. Keep historical entries; append dated entries rather than silently replacing prior history.
+- After each GitHub change, read the updated file back and verify the new entry is present. Never claim an update unless the write and verification succeeded.
+- Do not turn a single clip-specific defect into a universal rule unless the lesson genuinely generalizes; label clip-specific findings clearly.
+
+### Padmanabhaswamy Temple Action 2 — observed quality correction
+- The generated corridor clip was 4 seconds, portrait 9:16 (720 × 1280), with stone architecture, atmospheric lighting and subtle forward camera movement.
+- The key communication failure: the output did not clearly show six separate, countable chamber entrances; one prominent closed door dominated the ending, while other recesses were ambiguous.
+- Corrective prompt requirement: make all six distinct chamber entrances simultaneously visible and individually countable in the opening and ending composition; use a camera angle/layout that does not hide, merge or crop any entrance. If Flow cannot reliably render six distinct entrances, use a clearer visual arrangement or a no-credit fallback rather than accepting an ambiguous corridor.
+- Keep the scene explicitly symbolic. Do not claim it reconstructs the actual underground layout or reveal the real chambers' unseen interiors.
+- This Action 2 correction is approved by the owner. The replacement prompt must follow the panel-first process above; do not reuse the earlier ambiguous prompt unchanged.
+
