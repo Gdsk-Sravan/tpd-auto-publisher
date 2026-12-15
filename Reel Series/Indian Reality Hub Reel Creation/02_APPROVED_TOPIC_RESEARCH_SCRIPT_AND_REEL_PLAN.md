@@ -224,20 +224,22 @@ Central question: **What do we actually know about the treasure in Padmanabhaswa
 - The judgment reproduces the State's 2011 affidavit referring to gold ornaments, precious stones and antiques among articles in the Kallaras: lines 1105–1113. Do not imply this is a complete published item-by-item inventory or a final valuation.
 - The original litigation had broader temple-administration and management issues; do not portray it as a treasure hunt alone. See the judgment opening and its description of the writ petitions and suit, lines 43–78.
 
-### Panel-reviewed working voiceover (revision 1)
-ఒక దేవాలయంలో దొరికిన నిధుల విలువ ఎంత అని చాలామంది మాట్లాడుకున్నారు. కానీ అసలు కథ ఏంటో తెలుసా?
+### Panel-reviewed working voiceover (revision 2)
+పద్మనాభస్వామి ఆలయ treasure గురించి కోట్ల విలువల కథలు విన్నారా? కానీ అసలు official record చెబుతున్నది ఇంకో interesting విషయం.
 
-పద్మనాభస్వామి ఆలయంలో ఉన్న ఆరు Kallaras — అంటే భద్రపరిచే గదుల గురించి — కోర్టులో కేసులు నడిచాయి. ఇది కేవలం treasure కోసం జరిగిన కేసు కాదు; ఆలయ నిర్వహణ, ఆస్తుల సంరక్షణ వంటి విషయాలు కూడా ఇందులో ఉన్నాయి.
+ఈ ఆలయంలోని ఆరు Kallaras — అంటే భద్రపరిచే గదులు — గురించి కోర్టులో వివాదం వచ్చింది. అది treasure మాత్రమే కాదు; ఆలయ నిర్వహణ, ఆస్తుల సంరక్షణ కూడా ఇందులో భాగం.
 
-2011లో Supreme Court ఈ ఆరు Kallarasలో ఉన్న వస్తువుల వివరాలు నమోదు చేయాలని ఆదేశించింది. తర్వాతి ఆదేశాల్లో A, C నుంచి F వరకు ఉన్న గదుల inventoryని experts పర్యవేక్షణలో చేయాలని చెప్పింది. Kallara Bని ఆ దశలో తెరవాలా వద్దా అని కూడా committee అభిప్రాయం చెప్పాలని కోరింది.
+2011 మే 2న Supreme Court ఈ ఆరు గదుల్లోని వస్తువుల detailed inventory చేయాలని ఆదేశించింది. అంటే లోపల ఏమేమి ఉన్నాయో, అధికారుల సమక్షంలో జాబితా తయారు చేయాలి.
 
-2020లో ఇచ్చిన తీర్పు ప్రకారం, అప్పటికి Kallara B inventory ఇంకా తయారు కాలేదు; దానికి Court ప్రత్యేక ఆదేశం అవసరమని పేర్కొంది.
+తర్వాతి ఆదేశాల్లో A, C నుంచి F వరకు inventoryని experts పర్యవేక్షణలో చేయాలని, Kallara Bని అప్పుడే తెరవాల్సిన అవసరం ఉందా అని committee అభిప్రాయం చెప్పాలని కోరింది.
 
-ఇంకో ముఖ్యమైన విషయం — Court చెప్పింది inventory అంటే అక్కడ ఏమున్నాయో నమోదు చేయడం మాత్రమే. వాటిని అమ్మడం కాదు. అందుకే ఆ ప్రక్రియలో వాటి మొత్తం విలువ కట్టాల్సిన అవసరం లేదని స్పష్టం చేసింది.
+2020 తీర్పులో, అప్పటి వరకు Kallara B inventory ఇంకా తయారు కాలేదని, దానికి Court ప్రత్యేక ఆదేశం అవసరమని నమోదు చేసింది.
 
-అంటే ఈ కథలో నిజమైన ఆసక్తి, ఒక భారీ amountలో కాదు… ఏం నమోదు చేశారు, ఏం ఇంకా స్పష్టంగా తెలియదు అన్నదాంట్లో ఉంది.
+మరి treasure విలువ ఎంత? Court చెప్పింది — ఈ inventory ఉద్దేశం అక్కడ ఏమున్నాయో నమోదు చేయడం; అమ్మడం కాదు. అందుకే ఆ ప్రక్రియలో valuation అవసరం లేదని.
 
-Rumoursకి gold coating వేయకుండా factsనే follow అవుదాం! ఇలాంటి నిజమైన stories కోసం Like చేసి Subscribe చేయండి.
+అందుకే అసలు ప్రశ్న “ఎంత కోట్లు?” కాదు. “ఏం అధికారికంగా నమోదు చేశారు, Kallara B గురించి అప్పటి రికార్డు ఏం చెబుతోంది?” అన్నదే.
+
+Rumoursకి gold polish వేయకుండా factsనే follow అవుదాం! ఇలాంటి stories కోసం Like చేసి Subscribe చేయండి.
 
 ### Draft safeguards
 - Do not insert a treasure value, estimated billions figure, curse story, supernatural claim or unsupported claim about the present-day status of Kallara B.
