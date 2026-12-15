@@ -89,7 +89,9 @@ Use this table as the control sheet during editing. Fill exact audio/video in/ou
 9. Never batch prompts, generate clips in parallel, or ask Gemini to make a montage.
 
 ## Current workflow gate
-- State: SCRIPT_LOCKED.
-- Production handover: pending owner review and approval.
-- Next step: complete the production handover, then wait for exact approval: “Production instructions and assets approved.”
-- Current next generation: NONE. No prompt is approved and no generation is authorized.
+- State: PRODUCTION_INSTRUCTIONS_AND_ASSETS_APPROVED_AND_LOCKED.
+- Owner approval received: “Production instructions approved and locked.”
+- Production handover: APPROVED AND LOCKED.
+- This approval locks the production instructions and assets; it does not automatically authorize any Flow generation or paid/credit-consuming action.
+- Continue one action at a time. For each new generation, obtain separate prompt approval and separate generation authorization after the owner verifies the current in-product cost is ₹0 and the output is true 9:16.
+- Current next generation: NONE until the owner approves the specific prompt and separately authorizes generation.
