@@ -592,3 +592,25 @@ Permanent requirements:
   https://support.google.com/flow/answer/16352836
   https://support.google.com/flow/answer/16935718
 This update is a standing future-production rule; it does not approve or authorize generation of any particular clip.
+
+
+## 15 December 2026 — Padmanabhaswamy Temple Reel: approved 8-action visual plan (production tracking)
+The owner approved an eight-action Google Flow-led visual plan for the locked Sree Padmanabhaswamy Temple treasure / sealed Vault B Reel. This section is the persistent checklist for the current production so the sequence is not lost between conversations. The eight actions are a planning structure, not permission to generate all clips at once. Each Flow prompt remains individually gated and must pass the current Google Flow Prompt Standard v2.0.
+
+### Locked sequence (8 actions; planned total approximately 40 seconds)
+1. **Temple reveal — planned 4s.** Establish the real Sree Padmanabhaswamy Temple in Thiruvananthapuram, Kerala. Text-to-Video if no verified reference image is available. If generated without a reference, treat as an illustrative AI reconstruction, not verified footage of the exact temple. One continuous, purposeful camera move.
+2. **Six secret chambers — planned 4s.** Explain the temple's six chambers using a clear, factual visual treatment. Do not fabricate a real floor plan, chamber layout or unseen interiors. Prefer an accurate simple explanatory visual or verified footage; AI only if it can communicate the idea without inventing architectural facts.
+3. **Inventory discovery — planned 5s.** Show the inventory process in a respectful, documentary-style way. Do not depict invented officials, claim to show the actual 2011 inventory, or fabricate identifiable historical evidence. Use an illustrative reconstruction or genuine sourced imagery with clear provenance.
+4. **Golden Vishnu idol — planned 5s.** Visualize the reported approximately 3.5-foot gold Vishnu idol. Treat the visual as an illustration of media-reported descriptions, not an authenticated photograph of the actual item. Avoid inventing exact ornament details.
+5. **18-foot gold chain — planned 5s.** Communicate the reported approximately 18-foot chain with a clear scale cue. Do not generate fake measurements, labels or text; add any verified scale annotation later in VN.
+6. **Rare treasure collection — planned 6s.** Illustrate the reported range of ornaments, gems and gold objects with one coherent composition or a carefully selected genuine source. Do not imply the AI-generated objects are the exact inventoried items or add invented quantities.
+7. **Vault B / Naga Bandham — planned 6s.** Show the sealed exterior/closed doorway only, with a restrained symbolic serpent motif if needed. Do not invent or reveal Vault B's interior, claim the serpent mechanism is real, or present traditional beliefs as proven fact.
+8. **Smartphone CTA — planned 5s.** Show a believable Indian viewer holding a smartphone with a generic, non-branded social-media interface. Do not generate Instagram UI, readable text, fake buttons or logos; add the actual Follow CTA in VN. Keep it light and connected to the locked Telugu punchline.
+
+### Timing and production controls
+- Planned durations total approximately 40 seconds (4 + 4 + 5 + 5 + 5 + 6 + 6 + 5). These are storyboard estimates, not verified voiceover timings. Reconcile against the actual approved narration recording before final edit; do not rush or rewrite the locked script.
+- Every action must have exact narration coverage, final Reel timecode, final edit duration, raw Flow generation duration selected in the current UI, and VN trim segment.
+- The above order is locked as the approved visual sequence. The exact source/method for each action can be changed only with owner approval if accuracy or zero-cost feasibility requires it.
+- Prepare and present only Action 1 now. Do not prepare/generate Actions 2–8 until Action 1 has been generated, inspected and approved, then proceed sequentially.
+- For every action, use the current Flow settings verification, shot-specific failure analysis, 9:16 safe-area rules, ₹0 credit discipline, watermark preservation and post-generation QC in Google Flow Prompt Standard v2.0.
+- This log records the approved plan and does not authorize any generation, spend or automatic retries.
