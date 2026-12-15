@@ -317,3 +317,25 @@ Every generated clip is a feedback loop. Inspect actual output and record specif
 Action 2 failure-prevention lesson (Padmanabhaswamy Temple chambers): the generated 4-second 9:16 corridor clip showed one prominent closed door and ambiguous recesses rather than six clearly countable entrances. For the replacement, explicitly require six visually distinct, simultaneously visible, individually countable chamber entrances in both opening and ending compositions; ensure camera angle and framing do not obscure, merge or crop any entrance. If Flow cannot satisfy this reliably, change to a clearer symbolic layout or use a no-credit fallback. This is a symbolic illustration only, not the real underground layout; do not depict unseen interiors as fact.
 
 Audio must be considered for every scene and specified according to the actual environment. Use natural, restrained, scene-relevant ambience and effects where useful; keep them intelligible beneath later narration. Do not default to silence automatically, and do not force generic booms/whooshes. Identify illustrative sound design as such, not authenticated field recording.
+
+============================================================
+OWNER-APPROVED PRODUCTION PRINCIPLE — 15 DECEMBER 2026
+GOOGLE FLOW: ONE FOCUSED ACTION PER CLIP
+============================================================
+
+The owner clarified after reviewing the generated chamber clip that Google Flow can create a beautiful, coherent visual when it is asked to perform ONE clear action at a time. Do not overload a short clip by asking it to communicate several separate facts, objects, actions or story beats simultaneously.
+
+MANDATORY METHOD
+- Give each Flow clip one primary visual purpose and one principal action. Keep the subject and composition simple enough for the viewer to understand immediately.
+- Break multi-fact narration into separate visual beats/clips, or use genuine footage, stills, diagrams and VN text overlays for information that does not need generated motion.
+- Do not force a literal count, complex layout or several simultaneous objects into one generated shot merely because the narration mentions them. Choose the clearest truthful visual for that one beat.
+- Preserve the strength of a successful single-action shot: coherent atmosphere, clear focal subject, controlled camera movement and a visually readable beginning-to-end action.
+- For the six-chambers narration, a single symbolic corridor/closed-door shot may communicate mystery or a sealed chamber; it must NOT be represented as visually proving six chambers. Communicate the number six separately with verified on-screen text, a simple graphic, or another distinct visual beat in VN.
+- Keep each clip tied to its exact locked narration line. If one line contains multiple facts, decide whether it needs multiple sequential visuals rather than compressing them into one Flow generation.
+- The eight-persona visual panel gate still applies before each prompt, but panel suggestions must not turn one shot into a crowded checklist. Synthesize them into one clear action.
+- Keep all existing ₹0, one-output, approval-before-generation, watermark-preservation, settings verification and clip-inspection rules.
+
+OBSERVED EXAMPLE
+The owner-uploaded 4-second 9:16 corridor clip (96 frames at 24 fps) showed one coherent stone corridor, a single prominent closed door, torch lighting and a gentle forward push-in. It was visually atmospheric and focused. The earlier failure was not that Flow could not create a good shot; it was that the prompt expected one shot to communicate six distinct chamber entrances. The correction is to use Flow for the single mystery/corridor action and communicate the count separately, not to keep forcing six doors into the same shot.
+
+END OF OWNER-APPROVED PRODUCTION PRINCIPLE
