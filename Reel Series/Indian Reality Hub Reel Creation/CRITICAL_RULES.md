@@ -237,3 +237,15 @@ This section records the owner's direction after reviewing the Flow-generated GV
 - **Owner makes the final decision.** Present the panel's recommendation and the strongest alternative briefly; do not generate, spend credits or lock a visual direction until the owner approves it. If the panel cannot reach a clear recommendation, explain the uncertainty and ask the owner rather than pretending there is consensus.
 - **Keep production constraints:** ₹0 only, native 9:16, one action per generation, no automatic retries, and minimal VN rework. Choose a better concept before generation rather than repairing it afterwards.
 - This is a decision process, not a fixed style guide. Choose the visual language that best explains each subject.
+
+
+12. ONE CONNECTED STORY — PERMANENT SCRIPT RULE (OWNER-REQUIRED)
+- Every script must have one clear central question, discovery or point. The entire narration must serve that core.
+- The hook, context, facts, examples, transitions and ending must connect logically to one another and move the same story forward.
+- Do not jump from one interesting fact to an unrelated fact, topic or tangent. Do not add information merely because it is surprising or popular.
+- Each sentence must do at least one of these: establish necessary context, answer part of the central question, explain evidence/mechanism, clarify a necessary term, build justified curiosity, or lead naturally to the next point.
+- Use transitions that make the relationship between facts explicit. The story must feel like one continuous explanation, not a list of disconnected facts.
+- The ending must answer, resolve or meaningfully return to the opening question.
+- If a fact is interesting but not necessary to understand or answer the central question, leave it out and consider it for a separate Reel.
+- Before presenting any script, state its central question and check every line against it. Remove or rewrite any line that does not serve it.
+- This rule applies to every future IRH script, not only the current Padmanabhaswamy Temple series.
