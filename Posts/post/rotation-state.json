@@ -534,9 +534,9 @@
     "brand": "Indian Railways / Ministry of Railways",
     "category": 18,
     "subtype": "rail — confirmed reserved ticket cancellation and refund process",
-    "date": "2026-12-14",
-    "status": "research_complete_poster_blocked_exact_logo_asset_unavailable_no_raster",
-    "note": "Panel-first run. Category 18 was selected from live next_category_to_select=18. Editorial-panel topic selection compared Indian Railways cancellation/refund rules, airline baggage charges, and hotel cancellation terms; selected the 2026 confirmed train ticket cancellation rule change for broad passenger usefulness and strong official evidence. Panel expectations: explain the 48/12/4 to 72/24/8 hour change; show deductions (>72h class-wise flat charge; 72–24h 25% fare deduction; 24–8h 50% deduction; under 8h no refund); explain earlier chart preparation (9–18h); clarify confirmed-ticket scope and separate treatment for Tatkal/RAC/WL/disruption cases; highlight the conflict between the official PIB/New India Samachar announcement of implementation and IRCTC's still-live help page showing older 48/12/4 timings and TDR instructions; tell passengers to verify the current refund shown in the booking portal before confirming cancellation. Research used Ministry of Railways PIB release 24 Mar 2026; official New India Samachar (PIB) 16–30 Apr 2026 confirming implementation; Indian Express 26 Mar 2026; Economic Times 25 Mar 2026; IRCTC e-ticket cancellation page accessed 14 Dec 2026; IRCTC refund rules PDF (19 Jan 2026); Railway Board Commercial Circular listing; other reporting. Core finding: official PIB New India Samachar says revised confirmed-ticket windows implemented; however IRCTC's current help page still displays older 48/12/4 rules and TDR process. Do not hide this conflict. No poster raster generated because canonical instruction requires the exact repository logo PNG and prohibits saved-reference substitution; raw asset could not be accessed/materialized in this run. poster_generated=false, poster_qa_passed=false, poster_attached=false, poster_delivered=false, rotation_advanced=false. Keep next_category_to_select=18."
+    "date": "2026-12-15",
+    "status": "poster_blocked_exact_logo_base64_read_local_materialization_failed_no_raster",
+    "note": "The repository PNG is readable as Base64 metadata/content through GitHub, but its bytes are not available as a local image file for exact compositing. W1–W6 and G1–G19 cannot be audited without a final raster. Previous 2026-12-14 panel brief and verified research remain in the earlier last_attempt record; this run did not claim new research or repeat that panel selection."
   },
   "state_note": "Canonical afternoon-job files are directly inside BM/post/ on main. Category 16 PhonePe UPI Payments App poster raster generated and attached on 2026-12-07; QA incomplete because approved logo provenance, W1/W4 and W3 crop audit are not verified, exact P2P limit detail is absent from panel 04, and full 25-fact/10-question/G1–G19/native-resolution audit is incomplete. Category 16 consumed; next normal category is 17 — Telecom, Internet & Utilities. Preserve all prior history and cooldowns.",
   "fallback_policy_version": "1.0",
@@ -571,6 +571,20 @@
     ]
   },
   "fallback_log": [
+    {
+      "date": "2026-12-15",
+      "failed_gate_or_tool": "Mandatory exact approved logo PNG could be fetched from the canonical repository path as Base64, but could not be materialized as a real local PNG for final-raster compositing. The current controlling logo policy prohibits saved-reference or approximate-logo substitution. No poster raster generated.",
+      "retries_and_searches": "Fetched the complete canonical instruction file and parsed the complete live rotation-state.json from main. Retrieved Posts/brand-assets/indian-reality-hub-logo.png from main in Base64-safe mode. Tried raw GitHub URL handoff through the container download route and a direct local network retrieval; both failed (URL not accessible / DNS resolution failure). No alternate repository paths were searched.",
+      "fallback_level": "No evidence fallback attempted because the mandatory exact-logo asset handoff is a hard pre-render blocker. Category 18 remains locked; prior live last_attempt topic is Indian Railways confirmed-ticket cancellation/refund rules.",
+      "selected_subject": "No new subject selected; no panel-first stage or research started because exact-logo materialization failed before rendering.",
+      "remaining_limitation": "The repository PNG is readable as Base64 metadata/content through GitHub, but its bytes are not available as a local image file for exact compositing. W1–W6 and G1–G19 cannot be audited without a final raster.",
+      "poster_generated": false,
+      "poster_qa_passed": false,
+      "poster_attached": false,
+      "poster_delivered": false,
+      "rotation_advanced": false,
+      "deliverable_status": "POSTER NOT GENERATED — exact approved logo PNG could not be materialized. Category 18 NOT consumed; next_category_to_select remains 18."
+    },
     {
       "date": "2026-12-07",
       "failed_gate_or_tool": "Approved logo route not supplied to ImageGen and exact repository PNG not composited; W1/W4 not conclusively verified; complete 25-fact/10-buyer-question sheet, panel-fit table, G1–G19 audit and exact final-text/footer scan not completed. Installation fee/advance-payment wording differs between current Airtel terms and FAQ and needs checkout confirmation.",
@@ -1265,6 +1279,20 @@
     }
   ],
   "recent_logs": [
+    {
+      "date": "2026-12-15",
+      "failed_gate_or_tool": "Mandatory exact approved logo PNG could be fetched from the canonical repository path as Base64, but could not be materialized as a real local PNG for final-raster compositing. The current controlling logo policy prohibits saved-reference or approximate-logo substitution. No poster raster generated.",
+      "retries_and_searches": "Fetched the complete canonical instruction file and parsed the complete live rotation-state.json from main. Retrieved Posts/brand-assets/indian-reality-hub-logo.png from main in Base64-safe mode. Tried raw GitHub URL handoff through the container download route and a direct local network retrieval; both failed (URL not accessible / DNS resolution failure). No alternate repository paths were searched.",
+      "fallback_level": "No evidence fallback attempted because the mandatory exact-logo asset handoff is a hard pre-render blocker. Category 18 remains locked; prior live last_attempt topic is Indian Railways confirmed-ticket cancellation/refund rules.",
+      "selected_subject": "No new subject selected; no panel-first stage or research started because exact-logo materialization failed before rendering.",
+      "remaining_limitation": "The repository PNG is readable as Base64 metadata/content through GitHub, but its bytes are not available as a local image file for exact compositing. W1–W6 and G1–G19 cannot be audited without a final raster.",
+      "poster_generated": false,
+      "poster_qa_passed": false,
+      "poster_attached": false,
+      "poster_delivered": false,
+      "rotation_advanced": false,
+      "deliverable_status": "POSTER NOT GENERATED — exact approved logo PNG could not be materialized. Category 18 NOT consumed; next_category_to_select remains 18."
+    },
     {
       "date": "2026-12-14",
       "failed_gate_or_tool": "Exact approved Indian Reality Hub repository logo PNG could not be materialized for the mandatory image compositor; canonical latest logo override prohibits the saved-reference fallback. No poster raster generated.",
