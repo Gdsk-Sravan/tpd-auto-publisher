@@ -93,3 +93,24 @@ Work on Reel 1 first. Do not start scripting Reel 2 or Reel 3 while Reel 1 is st
 - The earlier broad single-Reel temple angle is superseded by this three-Reel structure.
 - Previous assistant-generated vote tables are provisional simulated discussion only, not locked decisions and not a substitute for fresh, point-by-point panel voting after research.
 - No prior script draft is approved or locked.
+
+
+## Permanent connected-story rule — owner instruction (2026-12-15)
+This rule applies to every future IRH script, not only this temple series:
+- One script must tell one connected story around one central question/discovery.
+- Every sentence, fact, transition and ending must directly serve that core.
+- No unrelated fact-jumping, tangents or interesting-but-irrelevant additions.
+- Each line must establish necessary context, answer part of the question, explain evidence, clarify a needed term, build justified curiosity or move naturally to the next point.
+- The ending must answer or return to the opening question.
+- Save interesting but irrelevant facts for another Reel.
+- State the central question and audit every line against it before presenting a script.
+
+## Reel 1 script development update — 2026-12-15
+- Research and point-by-point simulated panel review completed for candidate content.
+- Owner approved proceeding to script development after the content discussion.
+- Working draft saved in `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md`.
+- Central question: What do we actually know about the treasure in Padmanabhaswamy Temple, and why did Kallara B become such a mystery?
+- Evidence base: Supreme Court of India judgment dated 13 July 2020, including the reproduced 2 May 2011 inventory order, later directions for Kallaras A and C–F, committee's question about Kallara B, the 2020 record that Kallara B inventory was yet to be prepared, and the explanation that inventory was to ascertain what was available, not disposal/sale, so valuation was not required.
+- Critical caveat: The judgment's Kallara B status is a statement about the record at that time, not verified current status in 2026.
+- Script status: DRAFT PRESENTED FOR OWNER REVIEW — NOT APPROVED OR LOCKED.
+- Production, cover, metadata, logging and publication remain unauthorized.
