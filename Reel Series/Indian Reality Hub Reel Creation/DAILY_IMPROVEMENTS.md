@@ -665,3 +665,26 @@ OBSERVED EXAMPLE
 The owner-uploaded 4-second 9:16 corridor clip (96 frames at 24 fps) showed one coherent stone corridor, a single prominent closed door, torch lighting and a gentle forward push-in. It was visually atmospheric and focused. The earlier failure was not that Flow could not create a good shot; it was that the prompt expected one shot to communicate six distinct chamber entrances. The correction is to use Flow for the single mystery/corridor action and communicate the count separately, not to keep forcing six doors into the same shot.
 
 END OF OWNER-APPROVED PRODUCTION PRINCIPLE
+
+
+## OWNER-APPROVED VISUAL MOTION STANDARD — SUBJECT ACTION OVER CAMERA-ONLY MOVEMENT
+
+**Owner feedback (2026-12-16):** Repeated zoom-in, zoom-out, or camera movement around a stationary object makes a Reel feel like a slideshow/product still rather than an engaging video. The owner wants visible, meaningful activity comparable to product/shop videos where people physically interact with objects.
+
+### Mandatory rule for future IRH shots
+- Every Flow shot should contain at least one meaningful on-screen action or environmental movement beyond camera-only zoom/pan/tracking.
+- Prefer subject-driven action: a person carefully lifts, opens, unrolls, arranges, turns, examines, carries, or handles an object; an artefact may rotate to reveal its details; environmental movement may be used when appropriate to the scene.
+- A 360-degree view is a useful option when it suits the subject, but is not mandatory for every shot. Use a controlled turntable-style rotation or natural human handling; avoid rotation that looks physically impossible or misrepresents the object.
+- Keep the established one-clip/one-principal-action principle. Do not overload a generation with multiple unrelated actions. The action itself should be visually interesting and clearly change the subject's state or position.
+- Camera movement is supporting composition only, not a substitute for subject action. Avoid relying on zoom-in/zoom-out as the entire visual event.
+- Before writing each prompt, the eight simulated panel personas must review the exact narration beat and suggest what viewers should see. Select an action that is factual, feasible in Flow, visually engaging, and respectful.
+- For historical/religious artefacts, do not imply generated handling, rotation, display arrangements, or human interaction actually happened unless verified. Label as illustrative reconstruction when appropriate. Never invent unseen interiors or present generated footage as documentary evidence.
+- If Flow struggles with a complex action, simplify to one achievable physical action (for example, one object slowly turning, or one chain being unrolled) rather than reverting automatically to a static object plus zoom. Inspect the generated clip for genuine subject movement.
+- Preserve ₹0-only, one-output-by-default, no automatic retry and explicit approval rules.
+
+### Applied learning from the current Padmanabhaswamy Reel
+- The first gold-chain clip relied on a stationary chain and camera movement; the owner correctly identified that it lacked engaging action.
+- The revised chain clip used hands physically extending/unrolling the chain. This was a stronger result because the subject visibly moved. Retain this as a positive example of subject-driven action, while keeping the visual clearly illustrative rather than claiming it depicts actual handling of the discovered chain.
+- For Action 6 (rare treasure collection), the proposed visual is one ornate gold coconut-shaped object with ruby/emerald decoration being carefully turned by hands to reveal its sides/details. Use one continuous physical action; no static product-style display or camera-only zoom. This remains an illustrative representation, not an authenticated depiction of the actual artefact.
+
+END OF OWNER-APPROVED VISUAL MOTION STANDARD
