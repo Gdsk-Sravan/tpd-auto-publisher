@@ -688,3 +688,27 @@ END OF OWNER-APPROVED PRODUCTION PRINCIPLE
 - For Action 6 (rare treasure collection), the proposed visual is one ornate gold coconut-shaped object with ruby/emerald decoration being carefully turned by hands to reveal its sides/details. Use one continuous physical action; no static product-style display or camera-only zoom. This remains an illustrative representation, not an authenticated depiction of the actual artefact.
 
 END OF OWNER-APPROVED VISUAL MOTION STANDARD
+
+
+## 16 December 2026 — Action-by-action script-line and panel gate reaffirmed
+
+The owner explicitly reaffirmed that every new Google Flow prompt must be preceded by a fresh check of the applicable GitHub instructions and a complete eight-persona review of the exact locked narration beat. Do not jump directly from “next action” to a prompt.
+
+MANDATORY PRE-PROMPT SEQUENCE FOR EVERY ACTION
+1. Re-read the applicable current GitHub instructions before each prompt: controller/current run where relevant, CRITICAL_RULES.md, the latest applicable DAILY_IMPROVEMENTS.md entries, the canonical master sections governing visual-panel-first design, one action per clip, meaningful subject/environment movement, factual reconstruction limits, ₹0/cost, Flow settings, watermark and sequential approval/QC; also consult the relevant toolkit prompt/QC guidance.
+2. Quote or identify the exact narration line(s) from the owner-approved script. Do not invent, paraphrase into a different claim, or create a visual unsupported by that line.
+3. State the one thing a first-time viewer should understand from this clip.
+4. Ask all eight permanent simulated audience personas independently what they want viewers to see for this exact beat. Record each concrete suggestion, vote/preference and reason, including dissent and potential confusion. These are simulated perspectives, not real agents or audience research.
+5. Synthesize the panel input against the script, factual evidence, historical/religious sensitivity, continuity, feasibility and ₹0 constraints. The selected idea must have ONE principal physical action or meaningful environmental movement; camera-only zoom/pan/tracking is not sufficient.
+6. Before drafting a prompt, explain the selected action and why it communicates the narration. If the panel's ideas overload the shot, simplify to one clear action rather than adding multiple activities.
+7. Only then present one complete, self-contained, copy-ready prompt with settings separate, timeline, subject action, camera, framing, environment, audio, relevant negative constraints and expected result. One output by default; no automatic retries.
+8. Obtain explicit approval for the prompt and separate generation authorization as required by the current workflow. Verify the current Flow UI mode, aspect ratio, duration, output count and displayed cost before generation. Preserve the Flow watermark.
+9. Inspect the actual full-motion output before moving to the next action. Do not claim success from a prompt or still frame alone.
+
+CURRENT APPLICATION — PADMANABHASWAMY TEMPLE REEL, ACTION 9
+- Exact narration anchor: “రత్నాలు పొదిగిన బంగారు నాణేల గొలుసులు…”
+- Intended meaning: viewers should recognise an ornate gold coin necklace decorated with gemstones as one of the reported treasure categories.
+- Candidate physical action for panel review: one pair of hands carefully lifts one coin necklace and lets the linked coins settle/move naturally. Do not imply this is the actual discovered necklace or authenticated handling; it is an illustrative reconstruction.
+- Do not write the Action 9 prompt until the fresh eight-persona review and synthesis are complete.
+
+This entry reiterates and operationalises the existing owner-approved visual-panel-first and subject-action standards; it does not weaken or replace any canonical rule.
