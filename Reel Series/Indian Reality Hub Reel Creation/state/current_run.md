@@ -1,26 +1,19 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-Active state: TOPIC_APPROVED — TEMPORARY THREE-REEL SERIES
-Last updated: 2026-12-15
+Active state: METADATA_APPROVED — FINAL QC PENDING
+Last updated: 2026-12-16
 
-## ACTIVE PROJECT — Sree Padmanabhaswamy Temple (3-Reel mini-series)
-- Project record: `state/TEMP_PROJECT_PADMANABHASWAMY_TEMPLE_SERIES.md` (temporary project source of truth).
-- Project status: TOPIC_APPROVED / RESEARCH AND CONTENT-SCOPE REVIEW.
-- Owner decision: On 2026-12-15, owner chose to divide the three selected subjects into three separate Reels.
-- Reel 1: Temple vaults and treasure mystery.
-- Reel 2: The extraordinary 18-foot reclining Vishnu idol.
-- Reel 3: Murajapam and Lakshadeepam (one-lakh-lamps tradition).
-- Sequence: Work on Reel 1 first, then Reel 2, then Reel 3, unless owner changes sequence.
-- Editorial rule: One central story per Reel; viewer understanding takes priority over fixed duration or number of facts. Do not force 30 seconds; use the duration required for a clear explanation. Permanent owner rule: every sentence, fact, transition and ending must serve one connected central question; no tangents or unrelated fact-jumping. See CRITICAL_RULES.md section 12.
-- Panel process: Research and explain every candidate content point before asking the established eight simulated personas to vote independently. Record individual reasons, tally and dissent. These are simulated editorial perspectives, not real audience polling or analytics.
-- Scope approval: Pending separately for each Reel after research and point-by-point panel voting.
-- Script approval: Reel 1 working draft presented on 2026-12-15; NOT approved or locked. Reels 2 and 3 have no scripts yet.
-- Production approval: Not authorized for any Reel.
-- Cover approval: Not authorized for any Reel.
-- Metadata approval: Not authorized for any Reel.
-- Logging authorization: Not received for any Reel.
-- Publication: Not confirmed; no publishing or scheduling authorized.
-- Superseded decision: The earlier broad single-Reel temple angle is replaced by this three-Reel structure. Previous informal panel vote tables are provisional only and are not final content decisions.
-- Detailed rules and candidate modules: See the temporary project record linked above.
+## ACTIVE RUN — Sree Padmanabhaswamy Temple: Kallara B and the official records
+- Run identifier/date: 2026-12-16.
+- Format: ONE standalone Indian Reality Hub Reel. No multi-Reel series, no Reel 1/2/3 labels, and no part number.
+- Topic: Sree Padmanabhaswamy Temple — what the official court record says about its vaults, the inventory process and Kallara B.
+- Exact angle: Distinguish popular treasure stories from what is actually recorded in the Supreme Court proceedings; explain the inventory directions and the time-bound statement in the 2020 judgment about Kallara B.
+- Script/production: Owner proceeded through production and confirmed that the cover was uploaded and locked. Do not reopen or alter the locked script, production assets or cover during metadata/QC.
+- Cover approval: Owner explicitly confirmed “Cover approved and locked” in this conversation. Cover is uploaded; no series/part numbering.
+- Metadata approval: Owner approved the revised Instagram caption, YouTube Shorts title and YouTube description on 2026-12-16. Instagram caption opening: “ఆలయంలో అంతులేని నిధులా? 😮”. The caption body explains the six vaults, Supreme Court directions and Kallara B, with hashtags. The YouTube title and description are the Telugu drafts presented in this conversation.
+- Current state: METADATA_APPROVED. Final package QC is the next step.
+- Logging authorization: Earlier “Log it” instruction was given before the YouTube title and description were explicitly approved. Do not treat that earlier instruction as the post-approval logging authorization; obtain a fresh exact “Log it” after final QC.
+- Publication: Not confirmed. No publishing or scheduling performed.
+
 
 ## PREVIOUS COMPLETED RUN — India's Hidden Business Backbone
 - Run identifier/date: 2026-12-14.
