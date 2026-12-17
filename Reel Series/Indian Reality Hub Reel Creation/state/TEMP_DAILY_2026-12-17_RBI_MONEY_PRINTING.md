@@ -565,7 +565,7 @@ Show an ordinary Indian shopkeeper's hand beside a small, simple hinged price bo
 
 The shopkeeper performs one clear physical action: the hand grips the edge of the hinged board and flips it once from its old side to its reverse side. Make the board rotate visibly and settle facing the camera. The flip must be smooth, decisive and physically believable. The camera stays steady at counter height; the hand and board provide the main movement.
 
-Use a completely blank board surface, or simple non-readable placeholder marks only. Do not ask AI to render Telugu, numbers, rupee symbols or legible price text. Add the exact values later in VN: old price “₹50/kg”, new price “₹200/kg”, and a clearly visible qualifier “ఉదాహరణ మాత్రమే”. Keep all three labels large enough for a mobile viewer and inside the central safe area. The numbers illustrate the hypothetical script example and must not be presented as today's actual rice price.
+Show the old price “₹50/kg” clearly on the first side of the board and “₹200/kg” clearly on the reverse side. Include a small but legible “ILLUSTRATIVE EXAMPLE” qualifier on the board. The exact characters, rupee symbol and numbers must be clean, correctly spelled, stable and readable to a mobile viewer. These figures illustrate the hypothetical script example and must not be presented as today's actual rice price. Do not add any other text, labels, captions or graphic overlays.
 
 End with the new side of the board facing the camera for a short readable hold after the editing overlay is applied. One hand. One board flip. One continuous take.
 
@@ -576,11 +576,20 @@ Avoid buyers entering, bidding, cash exchanges, rice weighing, multiple board fl
 ### Shot-specific quality checks
 
 1. The board must physically flip once; a static price card with zoom is not acceptable.
-2. The final side must face the camera and remain readable long enough for the VN overlay.
-3. “₹50/kg” and “₹200/kg” must be added in editing, with “ఉదాహరణ మాత్రమే” clearly visible.
+2. The final side must face the camera long enough for the generated “₹200/kg” and “ILLUSTRATIVE EXAMPLE” text to be read.
+3. Both price values must be visibly printed on their respective board sides, with the qualifier clearly visible.
 4. Reuse the Indian shop/counter continuity from Actions 03–05 where possible.
 5. Do not imply these are actual current rice prices or an official price announcement.
 
-**Editing note:** Keep the flip itself as the only action. Use a clear before/after overlay timed to the board movement. Do not add a second action or an extra price chart.
+**Editing note:** No post-production text, VN overlay, caption or graphic is required for this action. The price information must be present in the generated footage itself.
 
 **Approval gate:** Await the owner's approval of this exact recording approach and prompt. Do not record or generate until explicitly approved. This preparation does not authorize production and does not waive the pending Action 02/03/04/05 approvals.
+
+
+---
+
+## PERMANENT OWNER INSTRUCTION — GOOGLE FLOW PROMPTS MUST BE SELF-CONTAINED
+
+Effective 2026-12-17. For every future IRH visual action, provide one complete, copy-ready prompt intended to be pasted directly into Google Flow. Do not put instructions outside the prompt that ask the owner to add, fix, replace or create text overlays, labels, prices, captions, graphics or other visual elements later in VN or another editor. Do not include post-prompt editing suggestions or a separate “what to add in VN” section.
+
+Every visual requirement needed for the shot must be handled inside the Google Flow prompt itself. If readable text is essential, explicitly request the exact text inside the generated scene and make it clear, correctly spelled and legible. If Flow is unlikely to render the text reliably, redesign the shot so the visual communicates the idea without relying on text; do not offload the missing information to VN. Audio/narration editing can remain a separate production matter only when the owner asks for it. Keep the response focused on the review, the single complete Flow prompt, approval status and GitHub verification.
