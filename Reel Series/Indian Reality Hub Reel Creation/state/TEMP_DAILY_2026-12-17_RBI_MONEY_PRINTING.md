@@ -1,6 +1,6 @@
 # TEMPORARY DAILY WORKSPACE — RBI MONEY PRINTING REEL
 Date: 17 December 2026
-Status: OWNER SCRIPT LOCKED — 60-SECOND ACTION STORYBOARD PROPOSED; OWNER APPROVAL PENDING
+Status: OWNER SCRIPT LOCKED — 13-ACTION / 60-SECOND STORYBOARD OWNER-APPROVED
 Repository: Gdsk-Sravan/tpd-auto-publisher
 Branch: main
 
@@ -69,7 +69,7 @@ The following script is the owner's final version. Do not rewrite, add, remove o
 
 ## 3. Replanned action-by-action storyboard — maximum 60 seconds
 
-**New proposal: 13 actions | 60 seconds maximum.** The previous 12-action draft is superseded because some clips combined multiple unrelated movements. This version gives every clip one principal physical action and tighter 4–6 second beats.
+**Owner-approved storyboard: 13 actions | 60 seconds maximum.** The previous 12-action draft is superseded because some clips combined multiple unrelated movements. This version gives every clip one principal physical action and tighter 4–6 second beats.
 
 The time allocations below total 60 seconds exactly. They are a ceiling/rough edit map, not a claim about the supplied audio's exact waveform. Align cuts to the actual compressed voice recording; if it ends at 54 or 57 seconds, the Reel ends there. Never stretch the audio or add narration to fill time.
 
