@@ -992,3 +992,98 @@ Confirm that this is a middle segment with no opening title; only one worn note 
 - [ ] Owner approval of exact prompt and actual settings — pending.
 
 **Approval gate:** Await the owner's approval. Do not generate, retry or spend credits until the actual Flow settings and cost are visible and the owner explicitly approves them.
+
+
+---
+
+## ACTION 11 — RBI COORDINATES THE ANNUAL BANKNOTE REQUIREMENT
+
+**Status: PROMPT PREPARED — AWAITING OWNER APPROVAL.** No Flow generation has started. Do not spend credits until the owner approves the exact prompt and the actual Flow settings have been checked. Action 10 remains separately pending its own approval; preparing Action 11 does not approve or bypass that gate.
+
+**Reel allocation:** 0:46–0:50 (4 seconds; provisional; align to the approved voiceover waveform).
+
+**Locked narration anchor:**
+“కేంద్ర ప్రభుత్వంతో సంప్రదించి కొత్త నోట్ల ముద్రణకు ఏర్పాట్లు…”
+
+**Verified source basis:** RBI's official Indian Currency FAQ, Question 6, updated 15 April 2025. It says RBI, in consultation with the Central Government and other stakeholders, estimates the denomination-wise quantity of banknotes likely to be needed during the year and places indents with currency printing presses for supply. The source does not say that the Government itself independently decides the annual quantity. Source page: https://rbi.org.in/Commonman/English/Scripts/FAQs.aspx?Id=3158 . Source PDF: https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/INDIANCURRENCY15042025.pdf .
+
+**One visual purpose:** Communicate a simple, accurate relationship: RBI estimates the requirement, consults the Central Government, and places supply requirements with currency printing presses. This is an independent educational diagram, not an official RBI process diagram or a depiction of a real meeting.
+
+### Eight-persona simulated visual review
+
+This is simulated editorial feedback, not real audience research or viewer analytics.
+
+- **YE — Young Explorer:** Needs to understand the three-part relationship immediately: RBI, Government consultation, printing presses.
+- **DN — Digital Native:** Wants a quick, modern visual flow, not a slow website scroll or tiny document text.
+- **CB — Career Builder:** Wants the roles represented accurately; RBI estimates and places indents, while consultation is with the Central Government and other stakeholders.
+- **PDM — Practical Decision-Maker:** Wants three clearly separated visual stages and simple arrows.
+- **FSV — Family & Society Viewer:** Wants a familiar, non-technical explanation without political imagery.
+- **EV — Experienced Viewer:** Rejects any visual implying a fabricated official meeting, signature, government approval stamp or a government-only decision.
+- **HKE — Heritage & Knowledge Explorer:** Wants the official RBI source identified, but not imitated as a fake website or official document.
+- **CGV — Curious General Viewer:** Wants one simple left-to-right process that can be understood in four seconds.
+
+**Panel synthesis:** Use one stable, clean educational infographic with three large symbolic stations arranged horizontally in the central safe area: a neutral central-bank building icon, a neutral government-building icon, and a currency-printing-press icon. Connect them with two clear arrows. A restrained light pulse travels along the arrows from the RBI station, through the consultation station, to the printing-press station. Do not show people meeting, a signature, a government seal, a fake order, a real press facility or an invented document.
+
+### Copy-ready Google Flow prompt
+
+Create one 4-second educational infographic animation in native vertical 9:16 format. This is a short MIDDLE segment of an existing educational Instagram Reel. It is NOT an opening scene, NOT a title card and NOT a chapter introduction.
+
+The visual must explain one simple factual relationship from the Reserve Bank of India's official Indian Currency FAQ, Question 6, updated 15 April 2025: RBI estimates the quantity of banknotes likely to be needed during the year in consultation with the Central Government and other stakeholders, then places supply requirements with currency printing presses.
+
+COMPOSITION:
+- Keep the top 20% of the frame completely empty, dark and free of all text, headings, titles, banners, numbers and graphics.
+- Place the complete infographic horizontally across the CENTRE of the vertical frame, sized large enough to read on a mobile screen.
+- Show exactly three large, simple symbolic stations, arranged from LEFT to RIGHT:
+  1. A neutral central-bank building symbol representing RBI.
+  2. A neutral government-building symbol representing consultation with the Central Government.
+  3. A clearly recognisable industrial currency-printing press symbol representing the printing presses.
+- Connect station 1 to station 2 with one clear arrow, and station 2 to station 3 with one clear arrow. Both arrows must be visible at the same time.
+- Keep all three stations and both arrows visible together throughout the entire clip. Do not animate them entering or leaving the frame.
+- At the bottom, reserve a clean footer area and display exactly these two lines:
+  “SOURCE: RBI INDIAN CURRENCY FAQ, Q6”
+  “UPDATED: 15 APRIL 2025”
+- Make the three station labels and source footer correctly spelled, stable, high-contrast and comfortably readable on a mobile screen. Use simple typography and generous spacing.
+
+THE ONLY PERMITTED ON-SCREEN TEXT:
+“RBI”
+“CENTRAL GOVERNMENT”
+“CURRENCY PRESSES”
+“SOURCE: RBI INDIAN CURRENCY FAQ, Q6”
+“UPDATED: 15 APRIL 2025”
+
+Do not display any other text, title, heading, action number, chapter label, paragraph, subtitle, banner, invented quantity, denomination, date other than the source update date, signature, approval stamp or document text. Do not put any text or graphics in the top 20% of the frame.
+
+ANIMATION:
+Use one stable, continuous composition. The only animation is a single restrained light pulse travelling along the two connecting arrows from the RBI symbol, through the government consultation symbol, to the currency printing press symbol. Keep all three symbols stationary and visible. No camera cuts, no scene changes, no montage, no zoom into text and no extra movements.
+
+ACCURACY AND AUTHENTICITY:
+This is an independent educational infographic based on RBI's published FAQ. It is not an official RBI-produced graphic and must not look like one. Do not use the RBI logo, Government of India emblem, Ashoka emblem, official seals, real official buildings presented as a specific institution, fake RBI website, browser interface, fabricated meeting, people shaking hands, signatures, approval stamps, official orders, invented statistics or counterfeit official documents. Use generic symbolic building icons only.
+
+VISUAL STYLE:
+Premium, clean, modern educational infographic. Deep navy background, crisp white labels, restrained teal connector highlights, simple realistic 3D icons and generous negative space. Avoid clutter, tiny text, decorative particles, excessive glow, political imagery and complicated flowcharts.
+
+AUDIO:
+No dialogue, no narration, no music. Use only very subtle neutral ambient sound, if any.
+
+FINAL VALIDATION BEFORE GENERATING:
+Confirm that the top 20% is completely empty; all three labelled stations and both arrows remain visible together; the only motion is one light pulse travelling from RBI through Central Government consultation to currency printing presses; the exact five permitted text lines are the only text; the source attribution is readable; no fake official material or logos appear; and the output is exactly 4 seconds in vertical 9:16 format.
+
+### Mandatory master-prompt benchmark — Action 11
+
+- [x] Prompt begins with output/context, not a production heading or action label.
+- [x] Exact duration, vertical orientation and middle-segment role stated.
+- [x] Explicitly says not an opening scene/title card/chapter introduction.
+- [x] Top empty zone, central composition and footer zone explicitly defined.
+- [x] Every permitted on-screen word quoted exactly; all other text prohibited.
+- [x] Three visual stations, labels, order, arrows and hierarchy specified.
+- [x] One restrained, achievable animation; all stations remain visible together.
+- [x] Factual claim checked against RBI FAQ Q6; roles are not misrepresented.
+- [x] No fake website, official logo, seal, meeting, signature, order or fabricated document.
+- [x] Audio requirements specified.
+- [x] Final validation instructions included inside the prompt.
+- [x] No post-prompt VN overlays or repair instructions.
+- [x] Prompt is self-contained and copy-ready.
+- [ ] Actual Google Flow model, mode, duration, resolution/aspect ratio, output count and credit cost verified — must be checked in Flow before owner approval.
+- [ ] Owner approval of exact prompt and actual settings — pending.
+
+**Approval gate:** Await the owner's approval. Do not generate, retry or spend credits until the actual Flow settings and cost are visible and the owner explicitly approves them.
