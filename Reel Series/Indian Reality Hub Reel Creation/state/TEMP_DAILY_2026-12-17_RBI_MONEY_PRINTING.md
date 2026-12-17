@@ -699,46 +699,74 @@ Official PDF: https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/INDIANCU
 
 ### Revised copy-ready Google Flow prompt
 
-Create one premium, clean 3D educational infographic animation, exactly 4 seconds long, in native vertical 9:16 format (720×1280 composition or higher).
+Create a 4-second vertical 9:16 video that will be inserted into the MIDDLE of an already-existing educational Instagram Reel.
 
-This clip explains how the Reserve Bank of India estimates the annual quantity and value of banknotes required. Base the information only on RBI’s official “Indian Currency” FAQ, Question 12, updated 15 April 2025.
+IMPORTANT: This is NOT an opening scene, NOT a title card, and NOT a chapter introduction. It must look like a continuous visual explanation within an existing video.
 
-COMPOSITION — FOLLOW THIS LAYOUT EXACTLY:
-- Keep the top 15% of the frame completely empty and dark. It is intentional negative space. Do not put any text, title, heading, number, banner, title bar or graphic in this top area.
-- Place one neat, realistic but non-detailed stack of Indian rupee banknotes in the centre of the frame.
-- Arrange exactly three large, simple factor illustrations around the central stack, balanced left, right and lower-left/lower-right. All three factor illustrations and their labels must be visible together in the same frame for the full clip. Do not place them in a top title row.
-- The three labels must be large, high-contrast, correctly spelled and readable on a phone. Use only these exact labels:
-  “CASH DEMAND”
-  “OLD / DAMAGED NOTES”
-  “ECONOMIC FACTORS”
-- CASH DEMAND illustration: a simple, recognisably Indian everyday cash transaction between two ordinary people.
-- OLD / DAMAGED NOTES illustration: a few worn notes clearly separated from a small neat group of fit notes.
-- ECONOMIC FACTORS illustration: one clean group of simple symbols — an upward economic growth chart, a price/inflation symbol, an interest-rate symbol and a digital/non-cash payment symbol. Do not add numerical values or claims.
-- Use thin, elegant connector lines from each factor illustration towards the central banknote stack. Keep the central stack and all three groups visually balanced and unobstructed.
-- At the bottom, within the lower safe area, display one clear source line in readable text:
-  “SOURCE: RBI FAQ Q12 • 15 APR 2025”
-  Keep this source line large enough to read on a mobile screen. Do not add any second footer line.
+COMPOSITION — FOLLOW EXACTLY
 
-ABSOLUTE TEXT AND LAYOUT RESTRICTIONS:
-- Do not display the words “ACTION 09” anywhere.
-- Do not display “HOW RBI DECIDES HOW MANY NOTES ARE NEEDED” or any similar scene title.
-- Do not generate a title, heading, intro card, top banner, chapter label, section number, subtitle, explanatory paragraph or extra text.
-- The only permitted text anywhere in the video is the three factor labels and the exact source line supplied above.
-- Do not place any text at the top of the frame.
-- Do not shrink labels or source text to fit. If necessary, simplify the icons and spacing while preserving the specified large text.
-- Do not add a logo, RBI emblem, government seal, fake official webpage, browser interface, fabricated official document, invented statistics or fabricated quotation.
-- This is an independent educational explainer based on public RBI information, not an official RBI-produced video.
+- Keep the top 25% of the frame completely empty, dark and clean. Do not put any text, title, heading, number, logo or graphic in this area.
+- Place the main visual composition in the CENTRE of the frame.
+- Keep the source attribution in the BOTTOM 12% of the frame, clearly separated from the main visual.
+- Do not place any visual element outside these designated areas.
 
-ANIMATION:
-Use one continuous composition with only subtle motion: the three factor icons gently illuminate one after another while the central note stack remains steady. Do not move the groups into a title area, rearrange the layout, zoom into text, cut, transition to another scene or create a montage. The composition must remain stable and readable for the full four seconds.
+MAIN VISUAL
 
-STYLE:
-Premium, modern, restrained educational 3D infographic. Deep navy background, clean white typography, restrained teal highlights, realistic soft lighting and generous spacing. No clutter, tiny details, decorative particles behind text, excessive glow or distracting effects.
+Show one realistic, neat stack of Indian rupee banknotes in the centre of a premium dark educational infographic environment.
 
-AUDIO:
-No dialogue, no narration, no music. Only very soft neutral ambient sound, if any.
+Around the central banknote stack, show exactly three clear visual groups:
 
-Before rendering, ensure the top 15% is empty, the three factor labels are large and legible, and the source line is readable. If any production heading or extra text appears, the result is incorrect.
+1. CASH DEMAND: A simple, recognisable visual of ordinary people using cash to make everyday purchases. This represents the public's expected need for currency.
+
+2. REPLACEMENT OF OLD NOTES: Show visibly worn Indian banknotes being separated from clean, usable banknotes. This represents the need to replace soiled and damaged notes.
+
+3. ECONOMIC CONDITIONS: Show a compact group of simple, recognisable symbols: a growing factory representing GDP growth, a rising price indicator representing inflation, an interest-rate symbol, and a digital payment phone representing growth in non-cash payments.
+
+Connect all three groups visually to the central banknote stack using subtle illuminated lines.
+
+The visual must communicate that RBI estimates the annual banknote requirement by considering public cash demand, replacement of old notes and wider economic conditions.
+
+TEXT RULES — EXTREMELY IMPORTANT
+
+Do NOT display:
+- Any opening title.
+- Any heading or chapter heading.
+- Any action number.
+- The words "ACTION" or "ACTION 09".
+- Any explanatory paragraphs.
+- Any numbered lists.
+- Any floating labels around the icons.
+- Any invented figures or statistics.
+
+The ONLY text permitted anywhere in the video is this exact source attribution at the bottom:
+
+SOURCE: RBI — INDIAN CURRENCY FAQ, Q12
+UPDATED: 15 APRIL 2025
+
+Display these two lines in clean, correctly spelled, high-contrast typography. Keep them large enough to read on a mobile screen. They must remain visible and stable for the entire video.
+
+This is an independent educational visual based on RBI's published Indian Currency FAQ, Question 12. It is NOT an official RBI-produced communication.
+
+Do not show the RBI logo, government seal, fake RBI website, fake official documents or fabricated quotations.
+
+VISUAL STYLE
+
+Premium, polished, photorealistic 3D educational infographic. Clean infographic design, restrained cyan highlights, realistic Indian currency, subtle lighting and smooth motion.
+
+Use one continuous composition. Do not create a montage, multiple scenes, opening animation or camera cuts.
+
+AUDIO
+
+Only very subtle educational ambient sound. No speech, no music and no dramatic sound effects.
+
+FINAL VALIDATION BEFORE GENERATING
+
+The top 25% must remain completely empty.
+There must be no title or heading anywhere.
+The central banknote stack must be in the middle, not at the top.
+All three visual factors must be visible.
+The two-line RBI source attribution must be at the bottom and readable.
+The output must be exactly 4 seconds, vertical 9:16.
 
 ### Pre-generation checks
 1. The production heading and action number are completely absent from the prompt body and expressly prohibited on screen.
@@ -751,3 +779,70 @@ Before rendering, ensure the top 15% is empty, the three factor labels are large
 8. Await explicit owner approval of this exact prompt and settings. Do not generate or spend credits until approved.
 
 **Approval gate:** Await owner approval. The first output remains rejected. This revised prompt is not approval to generate.
+
+
+## PERMANENT MASTER BENCHMARK — GOOGLE FLOW PROMPT QUALITY & CREDIT-SAFETY GATE
+Effective 17 December 2026. This benchmark is mandatory for every future Indian Reality Hub Google Flow generation prompt. The corrected Action 09 prompt above is the reference example. Treat it as a production standard, not merely a one-off correction.
+
+### A. Define the clip's role before describing its visuals
+- State at the very beginning that the clip is an INSERT/MIDDLE segment in an existing Reel, unless the storyboard explicitly requires an opening or ending.
+- Explicitly prohibit an opening scene, title card, chapter introduction, production heading and action number when the clip is not intended to open the Reel.
+- Never put production metadata such as "ACTION 09", scene names or internal headings inside the copy-ready prompt where Flow may render them.
+- The prompt itself must be copy-ready. Keep commentary, action labels, review notes and production metadata outside the prompt block.
+
+### B. Lock the composition spatially
+- Specify the frame layout in measurable zones (top, centre, bottom) and state what is permitted and forbidden in each zone.
+- Reserve intentional negative space where required; describe it as empty, dark/clean and explicitly free of text, titles, graphics and logos.
+- Place the primary subject in the intended screen area and say where it must NOT appear.
+- Keep all important elements within mobile-safe areas and avoid ambiguous placements such as "near the top" or "around the frame."
+
+### C. Strictly control on-screen text
+- Provide an explicit allowlist: exact text that may appear, where it appears and how long it remains visible.
+- Provide a matching denylist: no other titles, headings, action numbers, labels, paragraphs, captions, subtitles, banners, logos, watermarks added by the scene or invented figures.
+- If text is not essential, prohibit all generated text.
+- Do not overload short clips with many labels. Simplify visuals before reducing text size.
+- Require correct spelling, high contrast, stable rendering and mobile readability for every permitted text element.
+- Never depend on Flow to independently browse a website, reproduce a verified page or invent source wording. Supply verified facts and exact approved text in the prompt.
+
+### D. One clip, one visual idea
+- Identify the single viewer takeaway before writing the prompt.
+- Use one primary composition and one principal physical/environmental action, unless the storyboard explicitly calls for a single connected infographic animation.
+- Avoid multiple scenes, montage, cuts, unrelated actions, competing focal points and excessive decorative detail.
+- For short clips, prefer a stable composition with restrained movement over a sequence of tiny reveals.
+
+### E. Ground facts and protect authenticity
+- Distinguish verified source facts from illustrative metaphors and hypothetical examples.
+- Cite/identify the exact authoritative source in the production notes; include a source attribution in the visual only when it is useful and can be rendered legibly.
+- Do not fabricate official websites, interfaces, documents, seals, logos, meetings, signatures, quotations, statistics or named officials.
+- Never make generated/staged footage look like documentary evidence. Label illustrative reconstructions where necessary.
+- Use authentic Indian people, currency, locations and props for Indian scenes; do not default to generic Western settings.
+
+### F. Audio, duration and technical settings
+- Specify exact intended duration, vertical 9:16 format, continuous-shot/cut requirements and audio requirements.
+- Do not assume the prompt controls Flow settings. Before owner approval, separately inspect the actual selected model, mode, duration, orientation/resolution, output count and displayed credit cost.
+- Never initiate generation or spend credits without explicit owner approval of both the exact prompt and the actual settings.
+- One output by default. No automatic retries. If the preview/settings are unclear or differ from the plan, stop and ask.
+
+### G. Mandatory pre-delivery prompt audit
+Before giving any Flow prompt to the owner, run and record all checks:
+1. **Sequence check:** Does the prompt clearly say whether this is an opening, middle insert or ending? Does it prohibit the wrong role?
+2. **Title-leak check:** Could any production heading, action number or prompt label be mistaken for on-screen content? Remove it from the prompt body and explicitly prohibit it.
+3. **Spatial check:** Are top, centre and bottom placements explicit, with forbidden zones stated?
+4. **Text allowlist check:** Is every permitted on-screen word supplied exactly? Is all other text prohibited?
+5. **Mobile-legibility check:** Can the amount of text fit the clip duration and phone screen? If not, simplify.
+6. **Visual-purpose check:** Is the single takeaway immediately understandable without relying on tiny text?
+7. **Action check:** Is there one clear physical/environmental action or one connected infographic movement?
+8. **Authenticity check:** Are Indian details accurate? Are official sources, logos and documents genuine and not fabricated?
+9. **Source check:** Are factual claims supported by verified sources and accurately represented?
+10. **Technical check:** Are duration, 9:16 format, cuts and audio explicit?
+11. **Settings-and-cost check:** Have the actual Flow model, mode, duration, orientation/resolution, output count and credit cost been checked outside the prompt?
+12. **Copy-paste check:** Is the prompt self-contained, with no post-prompt editing instructions, no missing assets and no requests for the owner to fix text later?
+13. **Approval check:** Has the owner explicitly approved this exact prompt and settings? If not, generation is prohibited.
+
+If any check fails, revise the prompt before presenting it. Do not ask the owner to spend credits to discover an avoidable prompt defect.
+
+### H. Output format for future prompt handoffs
+- First provide a short explanation of the clip's intended role and the main risk the prompt prevents.
+- Then provide exactly one complete copy-ready Google Flow prompt.
+- Keep simulated eight-persona feedback and technical/cost verification outside the prompt.
+- End by clearly stating whether the prompt is awaiting approval. Never imply that generation is authorised before explicit approval.
