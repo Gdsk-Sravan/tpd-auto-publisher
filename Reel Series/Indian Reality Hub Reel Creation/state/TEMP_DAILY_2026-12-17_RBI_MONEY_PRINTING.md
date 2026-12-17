@@ -523,3 +523,64 @@ Avoid identifiable customers, private shop records, bank branding, fake transact
 **Editing note:** Reuse the same shop counter and rice stock used in Actions 03–04 where possible. This clip illustrates competition for limited goods; do not add the price increase yet.
 
 **Approval gate:** Await the owner's approval of this exact recording approach and prompt. Do not record or generate until explicitly approved. This preparation does not authorize production and does not waive the pending Action 02/03/04 approvals.
+
+
+---
+
+## ACTION 06 — THE PRICE BOARD CHANGES
+
+**Status: PROMPT PREPARED — AWAITING OWNER APPROVAL.** Preparation only; no recording or generation has started. Actions 02–05 remain pending their own owner approvals. Preparing Action 06 does not approve or bypass those gates.
+
+**Final Reel allocation:** 0:22–0:27 (5 seconds; provisional, align to the actual approved audio waveform).
+
+**Exact locked narration anchor:**
+“అప్పుడు వ్యాపారులు బియ్యం ధర పెంచుతారు. నిన్న ₹50 ఉన్న కిలో బియ్యం, ఇప్పుడు ₹200 లేదా అంతకంటే ఎక్కువ కావచ్చు.”
+
+**Visual purpose:** Show the shopkeeper physically changing the displayed price from ₹50 to ₹200. This is an explicitly hypothetical illustration for the script, not a claim about current or actual rice prices.
+
+### Eight-persona simulated visual review
+
+- **YE — Young Explorer:** Wants the price change to be instantly understandable; the old and new values should be large and legible.
+- **DN — Digital Native:** Prefers a physical flip/reveal rather than a static graphic or camera zoom.
+- **CB — Career Builder:** Wants the ₹50-to-₹200 comparison to land as the consequence of competing demand.
+- **PDM — Practical Decision-Maker:** Wants the unit “per kg” clear so viewers do not misread the price.
+- **FSV — Family & Society Viewer:** Wants the scene to remain an ordinary Indian shop and not suggest a real current price hike.
+- **EV — Experienced Viewer:** Insists the figures are clearly marked as an illustrative example, not a factual market-price claim.
+- **HKE — Heritage & Knowledge Explorer:** Prefers a simple shop price board, not a fabricated official notice or complex graphic.
+- **CGV — Curious General Viewer:** Wants one obvious physical flip that visually pays off the competition beat.
+
+**Panel synthesis:** In the same Indian kirana-shop setup, the shopkeeper flips a simple hinged handwritten price board from the old side to the new side. The actual ₹50/kg and ₹200/kg values, plus a visible “ఉదాహరణ మాత్రమే” label, are added in VN during editing. The board flip is the one principal action. Do not show buyers bidding, money changing hands or rice being weighed in this clip. Simulated editorial review only, not real audience research.
+
+### Recommended production approach
+
+**Owner-recorded staged footage** is recommended. A real hinged board and a deliberate hand flip will look clearer and more reliable than AI-generated Telugu or rupee text. Reuse the same counter/shop environment from Actions 03–05 where possible. The owner can add all exact text in VN.
+
+### Copy-ready recording prompt
+
+**ACTION 06 — THE PRICE BOARD CHANGES**
+
+Record one continuous vertical 9:16 close shot, approximately 5 seconds long, at the same authentic ordinary Indian neighbourhood kirana-shop counter used in the preceding rice example, or a carefully recreated Indian shop counter.
+
+Show an ordinary Indian shopkeeper's hand beside a small, simple hinged price board placed on the counter. Keep the same modest rice sack/container visible somewhere in the background for continuity. The shop environment, props and any visible person must look authentically Indian and ordinary. Do not use foreign/Western-looking people, generic foreign supermarkets, foreign shop fittings, luxury retail settings or culturally mismatched props.
+
+The shopkeeper performs one clear physical action: the hand grips the edge of the hinged board and flips it once from its old side to its reverse side. Make the board rotate visibly and settle facing the camera. The flip must be smooth, decisive and physically believable. The camera stays steady at counter height; the hand and board provide the main movement.
+
+Use a completely blank board surface, or simple non-readable placeholder marks only. Do not ask AI to render Telugu, numbers, rupee symbols or legible price text. Add the exact values later in VN: old price “₹50/kg”, new price “₹200/kg”, and a clearly visible qualifier “ఉదాహరణ మాత్రమే”. Keep all three labels large enough for a mobile viewer and inside the central safe area. The numbers illustrate the hypothetical script example and must not be presented as today's actual rice price.
+
+End with the new side of the board facing the camera for a short readable hold after the editing overlay is applied. One hand. One board flip. One continuous take.
+
+Capture subtle natural Indian shop ambience and the soft physical sound of the board flipping/settling. No dialogue, no music and no dramatic sound effects.
+
+Avoid buyers entering, bidding, cash exchanges, rice weighing, multiple board flips, shopkeeper acting to camera, cuts, montage, generated text, fake official notices, brand logos and camera-only movement.
+
+### Shot-specific quality checks
+
+1. The board must physically flip once; a static price card with zoom is not acceptable.
+2. The final side must face the camera and remain readable long enough for the VN overlay.
+3. “₹50/kg” and “₹200/kg” must be added in editing, with “ఉదాహరణ మాత్రమే” clearly visible.
+4. Reuse the Indian shop/counter continuity from Actions 03–05 where possible.
+5. Do not imply these are actual current rice prices or an official price announcement.
+
+**Editing note:** Keep the flip itself as the only action. Use a clear before/after overlay timed to the board movement. Do not add a second action or an extra price chart.
+
+**Approval gate:** Await the owner's approval of this exact recording approach and prompt. Do not record or generate until explicitly approved. This preparation does not authorize production and does not waive the pending Action 02/03/04/05 approvals.
