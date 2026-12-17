@@ -659,49 +659,74 @@ End with the small measured portion settled in the weighing pan while the buyer'
 **Approval gate:** Await the owner's approval of this exact Google Flow prompt. Do not generate until explicitly approved. This preparation does not authorize generation and does not waive the pending Action 02/03/04/05/06 approvals.
 
 
-## ACTION 09 — RBI'S OFFICIAL CURRENCY-MANAGEMENT EXPLANATION
+## ACTION 09 — HOW RBI ESTIMATES BANKNOTE REQUIREMENTS
 
-**Status: SOURCE VERIFIED — SCREEN-RECORDING PLAN PREPARED — AWAITING OWNER APPROVAL.** This action uses a genuine RBI webpage, not Google Flow generation. No screen recording has been made.
+**Status: RBI SOURCE VERIFIED — GOOGLE FLOW PROMPT PREPARED — AWAITING OWNER APPROVAL.** No generation has started.
 
 **Final Reel allocation:** 0:38–0:42 (4 seconds; provisional, align to the actual approved audio waveform).
 
 **Exact locked narration anchor:**
 “అందుకే RBI ఇష్టం వచ్చినట్లు డబ్బు ముద్రించదు. మరి ఎన్ని కొత్త నోట్లు అవసరమో…”
 
-**Verified official source:** RBI, “Indian Currency” FAQ, updated 15 April 2025:
-https://rbi.org.in/Commonman/English/Scripts/FAQs.aspx?Id=3158
+**Verified official source:** RBI, “Indian Currency” FAQ, updated 15 April 2025, Question 12: “Who decides on the volume and value of banknotes to be printed and on what basis?”
+Official page: https://rbi.org.in/Commonman/English/Scripts/FAQs.aspx?Id=3158
+Official PDF: https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/INDIANCURRENCY15042025.pdf
 
-Relevant on-page section:
-- Question 6, “What is the role of the Reserve Bank of India in currency management?” explains that RBI, in consultation with the Central Government and other stakeholders, estimates the quantity of banknotes likely to be needed denomination-wise in a year and places indents with currency presses.
-- Question 12 explains the factors used to estimate annual banknote printing requirements. Reserve this deeper explanation for Action 11 if needed; Action 09 should only establish that RBI has a formal currency-management process.
+**RBI-supported facts for the visual:**
+- Annual banknote volume/value depends on expected growth in Notes in Circulation to meet public needs and replacement of soiled/mutilated notes.
+- Expected growth in currency in circulation is estimated using statistical models considering macro-economic factors, including GDP growth, inflation, interest rates and growth in non-cash payment modes.
+- Replacement needs depend on notes already in circulation and their average life.
+- RBI also considers feedback from its Regional Offices and banks about expected cash demand, and finalises printing requirements in consultation with the Government of India and printing presses.
+
+Short exact RBI phrase (within quotation limits): “The volume and value of banknotes to be printed in a year depends on various factors”.
 
 **Eight-persona simulated visual review:**
-- **YE — Young Explorer:** Wants the RBI identity and relevant heading visible immediately.
-- **DN — Digital Native:** Wants a real, quick screen scroll, not a static screenshot.
-- **CB — Career Builder:** Wants the source to look credible and directly connected to the narration.
-- **PDM — Practical Decision-Maker:** Wants the viewer to see the actual official explanation, not an invented summary.
-- **FSV — Family & Society Viewer:** Wants clean, readable mobile framing.
-- **EV — Experienced Viewer:** Insists the actual RBI page URL/domain is visible and no outdated or unrelated figures are highlighted.
-- **HKE — Heritage & Knowledge Explorer:** Prefers primary-source evidence from RBI itself.
-- **CGV — Curious General Viewer:** Wants the relevant currency-management heading to be easy to spot in four seconds.
+- **YE — Young Explorer:** Wants a simple answer to how RBI estimates note requirements.
+- **DN — Digital Native:** Wants a dynamic visual that reveals the key factors quickly.
+- **CB — Career Builder:** Wants the economic indicators to be factually meaningful, not decorative.
+- **PDM — Practical Decision-Maker:** Wants public cash demand and worn-note replacement made clear.
+- **FSV — Family & Society Viewer:** Wants readable, simple wording with no dense paragraph.
+- **EV — Experienced Viewer:** Requires exact alignment with RBI Q12 and no claim that RBI prints unlimited money.
+- **HKE — Heritage & Knowledge Explorer:** Wants the source clearly attributed to RBI, with no fake RBI website or logo.
+- **CGV — Curious General Viewer:** Wants the main idea understood in one glance: demand, old notes, economic conditions and official coordination all matter.
 
-**Panel synthesis:** Use a genuine screen recording of the RBI FAQ page. Begin with the page identity/title and smoothly scroll to Question 6, stopping with the question heading and first explanatory paragraph visible. Keep the actual RBI domain/source identity visible wherever the phone/browser layout allows. No generated webpage, fabricated RBI logo, simulated official interface or added explanatory graphics. Simulated editorial review only, not real audience research.
+**Panel synthesis:** Use a clean, premium educational explainer graphic, not a fake browser or official RBI webpage. A central stack of banknotes is visually balanced by three clearly readable factor groups: “Cash demand”, “Old/damaged notes”, and “Economic conditions”. A small footer attributes the information to “Source: RBI — Indian Currency FAQ, Q12 (15 Apr 2025)”. Use restrained motion to reveal the three factors. Simulated editorial review only, not real audience research.
 
-### Copy-ready screen-recording instructions
+### Copy-ready Google Flow prompt
 
-1. Open the official RBI FAQ URL above on a phone browser before recording.
-2. Confirm the address bar/domain is **rbi.org.in** and the page heading reads **Indian Currency**.
-3. Use the phone's built-in screen recorder. Record in vertical orientation.
-4. Start on the genuine RBI page heading, then make one smooth, deliberate scroll to Question 6: **“What is the role of the Reserve Bank of India in currency management?”**
-5. Stop with the question heading and the first paragraph visible. The paragraph should visibly include RBI consulting the Central Government and estimating the quantity of banknotes likely to be needed.
-6. Keep the recording continuous and steady. Do not add browser mockups, recreated text, fake cursor movements, artificial highlights or overlays.
-7. Capture approximately 4 seconds of usable footage. If the page takes longer to reach the relevant paragraph, prepare the page at the correct scroll position before recording, then capture a short continuous scroll/reveal that still shows the real page and source identity.
+**ACTION 09 — HOW RBI DECIDES HOW MANY NOTES ARE NEEDED**
 
-**Shot-specific quality checks:**
-1. The page must be the genuine RBI website, with the actual rbi.org.in domain.
-2. “Indian Currency” and the Question 6 currency-management heading must be readable.
-3. The relevant first paragraph must be visible long enough to substantiate the narration.
-4. Do not show the detailed estimation factors here; keep those for Action 11 to avoid repeating the same information.
-5. Do not imply RBI independently decides every aspect: the official FAQ explicitly describes consultation with the Central Government and other stakeholders.
+Create a polished, photorealistic 3D educational explainer animation in native vertical 9:16 format, approximately 4 seconds long.
 
-**Approval gate:** Await the owner's approval of this exact source and screen-recording plan. Do not record or proceed to Action 10 until explicitly approved.
+The visual must explain how the Reserve Bank of India estimates the quantity and value of banknotes required. Base the information strictly on the Reserve Bank of India's official “Indian Currency” FAQ, Question 12, updated 15 April 2025. The source information is supplied below; do not invent additional RBI rules or statistics.
+
+Show a neat stack of Indian rupee banknotes in the centre of a clean, modern educational infographic environment. Around the stack, reveal three simple visual factor groups in a clear sequence:
+
+1. **CASH DEMAND** — a small group of ordinary people using cash in everyday transactions, representing the expected increase in currency needed by the public.
+2. **OLD / DAMAGED NOTES** — a few visibly worn banknotes being separated from clean notes, representing replacement requirements.
+3. **ECONOMIC CONDITIONS** — a simple rising production/economy symbol and a digital payment symbol, representing macro-economic factors such as GDP growth, inflation, interest rates and growth in non-cash payments.
+
+Connect these three factor groups visually towards the central banknote stack, showing that the annual printing requirement is estimated by considering multiple factors, rather than chosen arbitrarily.
+
+At the end, display a small, clean source attribution:
+“SOURCE: RBI — INDIAN CURRENCY FAQ, Q12”
+“UPDATED: 15 APRIL 2025”
+
+All displayed English text must be spelled exactly as provided, stable, high-contrast and readable on a mobile screen. Do not create a fake RBI webpage, browser interface, official RBI logo, government seal, official document, invented statistics or fabricated quotation. This is an independent educational explainer based on the cited public RBI FAQ, not an official RBI communication.
+
+Use restrained, smooth animation with a clear visual hierarchy. Keep all essential objects and text within the central mobile-safe area. One continuous composition, no cuts or montage.
+
+Audio: subtle, restrained educational ambience and soft transition sounds only. No dialogue, no music and no dramatic effects.
+
+Strictly avoid clutter, tiny unreadable text, random numbers, extra labels, incorrect currency symbols, fake official branding, political imagery and exaggerated financial graphics.
+
+### Shot-specific quality checks
+
+1. The three factors must be factually consistent with RBI FAQ Question 12.
+2. Cash demand and replacement of soiled/mutilated notes must both be represented.
+3. Economic conditions must not be described as the only factors.
+4. The source attribution must read exactly “RBI — INDIAN CURRENCY FAQ, Q12” and show the update date.
+5. Do not imitate the RBI website or imply this is an official RBI-produced video.
+6. The clip must communicate that note requirements are estimated through a process, not selected arbitrarily.
+
+**Approval gate:** Await the owner's approval of this exact Google Flow prompt. Do not generate until explicitly approved.
