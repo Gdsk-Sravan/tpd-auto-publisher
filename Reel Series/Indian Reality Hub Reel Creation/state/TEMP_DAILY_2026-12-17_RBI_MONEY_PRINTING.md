@@ -281,3 +281,63 @@ The owner asked whether every visual must use Indian people and Indian-related b
 **Correction applied to Action 01:** Its recording prompt now explicitly requires an authentic contemporary Indian home, an ordinary Indian adult's hand/person where visible, believable Indian household details, and excludes foreign/Western-looking people, generic foreign homes, foreign architecture and culturally mismatched props. The action remains one physical phone-lift-and-rotate reveal. No stereotype, costume or unnecessary flag/religious decoration is to be added.
 
 This is an application of existing canonical rules, not a new or conflicting rule. The same India-context check must be applied separately to every future India-based action prompt.
+
+
+---
+
+## ACTION 02 — THE ₹1 CRORE SHOCK REACTION
+
+**Status: PROMPT PREPARED — AWAITING OWNER APPROVAL.** No recording or generation has started.
+
+**Final Reel allocation:** 0:04–0:08 (4 seconds; provisional, align to the actual approved audio waveform).
+
+**Exact locked narration anchor:**
+“రేపు ఉదయం ప్రతి భారతీయుడి బ్యాంక్ అకౌంట్‌లో ₹1 కోటి పడితే? అప్పుడు దేశంలో పేదరికం మొత్తం పోతుందా?”
+
+**Visual purpose:** Show the immediate disbelief of an ordinary person imagining an unexpected ₹1 crore bank credit. The shot is a hypothetical illustration, not a real transaction or testimonial.
+
+### Eight-persona simulated visual review
+
+- **YE — Young Explorer:** Wants a clear, immediate reaction; avoid a long setup.
+- **DN — Digital Native:** Wants a quick facial response that reads on a small phone screen; avoid ad-like acting.
+- **CB — Career Builder:** Prefers an ordinary working-age Indian adult; make clear this is hypothetical, not a real financial success story.
+- **PDM — Practical Decision-Maker:** Wants the phone and face to be readable; keep the action simple.
+- **FSV — Family & Society Viewer:** Prefers a familiar Indian household; avoid luxury-home stereotypes.
+- **EV — Experienced Viewer:** Wants restrained disbelief rather than exaggerated shock; no claim that a real account received money.
+- **HKE — Heritage & Knowledge Explorer:** Wants a direct visual supporting the question, without unrelated symbolism.
+- **CGV — Curious General Viewer:** Wants a relatable “what would I do?” reaction that lands immediately.
+
+**Panel synthesis:** One ordinary Indian adult, one phone, one continuous reaction. The person looks at the phone, their eyes widen, and their upper body instinctively leans back slightly in disbelief. No crowd, celebration, dancing, multiple reactions or extra actions. This is a simulated editorial panel, not real audience research.
+
+### Recommended production approach
+
+**Owner-recorded staged footage** is recommended over AI generation for this beat. A natural human reaction is easier to control and avoids Flow face/hand distortions. If the owner does not have a suitable person available to record, reassess the approach before choosing AI; do not silently switch methods.
+
+### Copy-ready recording prompt
+
+**ACTION 02 — THE ₹1 CRORE SHOCK REACTION**
+
+Record one continuous vertical 9:16 close-medium shot, approximately 4 seconds long, inside an authentic contemporary Indian home.
+
+Show one ordinary Indian adult seated naturally in a modest, believable Indian living-room or dining-room setting. Use natural everyday Indian clothing and ordinary household details appropriate to the setting. Do not use a luxury mansion, foreign/Western-looking person, generic foreign home, foreign architecture or culturally mismatched props.
+
+The person is already holding a smartphone and looking down at its screen as the shot begins. Keep the screen turned away from the camera or softly out of focus; do not show readable generated text, a real bank logo, account information or transaction details.
+
+The person notices the imagined amount on the phone. In one natural, continuous reaction, their eyes widen, eyebrows rise, and their upper body leans slightly backwards in disbelief. Keep the reaction subtle and believable, as if they are silently thinking, “ఇది నిజమేనా?”
+
+Frame the person's face and phone together inside the central mobile-safe area. Use a steady camera at eye level, with no zoom-only movement. The visible change must come from the person's physical reaction, not from camera movement.
+
+End with a brief hold on the surprised expression. One person, one phone, one reaction, one continuous take. No dialogue, no lip-sync, no music. Capture natural indoor room tone; add a very soft, generic phone notification cue in editing only if it helps, without imitating any bank alert.
+
+Avoid exaggerated comedy, shouting, jumping, celebration, multiple people entering, extra gestures, cuts, montage, fake banking UI, readable AI-generated text, brand logos and personal data.
+
+### Shot-specific quality checks
+
+1. The reaction must be visible and readable within four seconds.
+2. The person and home must look authentically Indian, not generic Western.
+3. The phone screen must not display fabricated banking details.
+4. The shot must contain genuine subject movement; a static face with camera zoom is not acceptable.
+
+**Editing note:** If needed, add only a small “ఊహించండి…” cue in VN. Do not show a fake bank notification in this reaction shot; Action 01 carries the fictional credit-alert reveal.
+
+**Approval gate:** Await the owner's approval of this exact recording approach and prompt. Do not record, generate, or move to Action 03 until the owner approves Action 02 and the preceding action workflow permits progression.
