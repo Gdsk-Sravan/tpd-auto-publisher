@@ -1352,3 +1352,81 @@ Confirm the video is exactly 5 seconds and vertical 9:16; it is a middle segment
 - [ ] Owner approval of exact prompt and actual settings — pending.
 
 **Approval gate:** Await the owner's approval. Do not generate, retry or spend credits until actual Flow settings and cost are visible and the owner explicitly approves them.
+
+
+---
+
+## ACTION 13 — FINAL TAKEAWAY AND FOLLOW CTA
+
+**Status: PROMPT PREPARED — AWAITING OWNER APPROVAL.** No Flow generation has started. Do not spend credits until the owner approves the exact prompt and actual Flow settings are checked. This does not approve any other action.
+
+**Reel allocation:** 0:55–1:00 (5 seconds; provisional; align to the approved voiceover waveform).
+
+**Locked narration anchor:**
+“డబ్బు ముద్రిస్తే… ఉత్పత్తి పెరగాలి!” followed by the approved funny CTA:
+“దేశంలో డబ్బుల కొరత తీర్చడానికి RBI ఉంది… మా దగ్గర Followers కొరత తీర్చడానికి మీరున్నారు! 😂 మరి ఆలస్యం ఎందుకు? Follow చేసేయండి!”
+
+**One visual purpose:** End with one clear, physical follow action on a generic phone interface. The narration delivers the economic takeaway and funny CTA. To avoid unreliable AI-generated Telugu text and a fabricated IRH logo, the Flow visual itself contains no text, no logo and no branding.
+
+### Eight-persona simulated visual review
+
+This is simulated editorial feedback, not real audience research or viewer analytics.
+
+- **YE — Young Explorer:** A clear follow action is an obvious end cue.
+- **DN — Digital Native:** The phone interface should look familiar but generic, not imitate Instagram pixel-for-pixel.
+- **CB — Career Builder:** The takeaway should remain in the narration; avoid visual clutter at the end.
+- **PDM — Practical Decision-Maker:** One decisive tap is enough; no confusing extra interactions.
+- **FSV — Family & Society Viewer:** Keep the phone and hand natural, with no personal data visible.
+- **EV — Experienced Viewer:** No fake follower counts, analytics, notifications or claims of popularity.
+- **HKE — Heritage & Knowledge Explorer:** No invented IRH emblem or incorrect logo rendering.
+- **CGV — Curious General Viewer:** Finish with a satisfying, unmistakable tap and a clean hold.
+
+**Panel synthesis:** Close-up of a hand holding a smartphone with a generic, neutral creator-profile interface. The index finger taps one clearly visible generic “Follow” control once. No other buttons are tapped. No follower count, account name, logo or readable interface text is generated. This avoids asking Flow to invent the IRH brand identity or exact UI text.
+
+### Copy-ready Google Flow prompt
+
+Create a 5-second video in native vertical 9:16 format. This is the FINAL closing visual segment of an existing educational Instagram Reel. It is not an opening scene, not a title card and not a chapter introduction.
+
+Show a close-up of an ordinary Indian adult's hand holding a modern smartphone upright in a natural Indian home setting. The phone screen faces the camera clearly and occupies the central area of the vertical frame. Use a clean, generic social-media creator profile interface with a simple, prominent rounded follow control near the centre of the screen.
+
+ONE PRINCIPAL PHYSICAL ACTION:
+The person's index finger moves naturally toward the follow control, taps it exactly once, and then moves away. The screen gives a subtle, simple visual confirmation that the control has been activated. The finger tap must be clearly visible. Do not show any other interaction.
+
+Keep the phone, screen and tapping finger visible in one continuous close-up shot for the entire five seconds. The camera remains steady. No cuts, montage, scene changes, zooms or transitions. The physical finger tap is the main action.
+
+SCREEN AND TEXT RULES:
+The phone interface must be generic and fictional. Do not copy Instagram's exact interface, logo, colours or branding. Do not show any account name, username, profile photo, follower count, post count, notifications, comments, analytics, personal information or readable text. The follow control may be represented by a simple unlabelled rounded button shape. Do not generate the word “Follow” or any other text.
+
+Do not display any title, heading, action number, subtitle, caption, CTA text, economic message, logo, watermark added by the scene or any readable writing anywhere in the video. Keep the top 20% of the frame free of text and graphics.
+
+INDIAN CONTEXT AND REALISM:
+Use a believable Indian home environment with natural, understated background details softly out of focus. Show a realistic adult hand with natural proportions and correct finger anatomy. Avoid jewellery or distinctive personal identifiers. Do not show a real person's account, personal messages or private information.
+
+VISUAL STYLE:
+Premium photorealistic social-media closing shot. Natural indoor lighting, sharp focus on the phone screen and finger, realistic glass reflections, restrained depth of field and a clean uncluttered composition. The phone interface must remain simple and stable, without morphing or random screen changes.
+
+AUDIO:
+No speech, narration or music generated by the scene. Use only a very subtle natural finger-tap sound if appropriate. The existing Telugu voiceover will carry the conclusion and funny CTA; do not generate additional dialogue.
+
+FINAL VALIDATION BEFORE GENERATING:
+Confirm the output is exactly 5 seconds and vertical 9:16; this is the final closing segment, not an opening; one hand taps one generic unlabelled follow control exactly once; the phone screen remains stable and readable as a generic interface; no text, username, follower count, logo, Instagram branding or personal data appears; and the shot remains one continuous close-up.
+
+### Mandatory master-prompt benchmark — Action 13
+
+- [x] Prompt begins with output/context, not a production heading or action label.
+- [x] Exact duration, vertical orientation and final-segment role stated.
+- [x] Explicitly says not an opening scene/title card/chapter introduction.
+- [x] Screen composition and safe-area requirements specified.
+- [x] No on-screen text is permitted; all generated text and branding prohibited.
+- [x] Phone, generic follow control, hand and action hierarchy specified.
+- [x] One physical tap, achievable within five seconds.
+- [x] No fabricated account, follower count, analytics, private data or brand identity.
+- [x] Indian setting, human realism and exclusions specified.
+- [x] Audio requirements specified; existing Telugu voiceover remains authoritative.
+- [x] Final validation instructions included inside the prompt.
+- [x] No post-prompt VN overlays or repair instructions.
+- [x] Prompt is self-contained and copy-ready.
+- [ ] Actual Google Flow model, mode, duration, resolution/aspect ratio, output count and credit cost verified — must be checked in Flow before owner approval.
+- [ ] Owner approval of exact prompt and actual settings — pending.
+
+**Approval gate:** Await the owner's approval. Do not generate, retry or spend credits until actual Flow settings and cost are visible and the owner explicitly approves them.
