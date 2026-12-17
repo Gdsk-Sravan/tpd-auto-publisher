@@ -1180,3 +1180,90 @@ Confirm the clip is a middle segment, exactly 4 seconds and vertical 9:16; the t
 - [ ] Owner approval of exact prompt and actual settings — pending.
 
 **Approval gate:** Await the owner's approval. Do not generate, retry or spend credits until actual Flow settings and cost are visible and the owner explicitly approves them.
+
+
+---
+
+## ACTION 12 — MORE PRODUCTION CREATES REAL VALUE
+
+**Status: PROMPT PREPARED — AWAITING OWNER APPROVAL.** No Flow generation has started. Do not spend credits until the owner approves the exact prompt and actual Flow settings are checked. This does not approve any other action.
+
+**Reel allocation:** 0:50–0:55 (5 seconds; provisional; align to the approved voiceover waveform).
+
+**Locked narration anchor:**
+“బియ్యం ఉత్పత్తి పెరగాలి. కొత్త ఫ్యాక్టరీలు రావాలి. ఉద్యోగాలు పెరగాలి… ఉత్పత్తి కూడా పెరగాలి.”
+
+**One visual purpose:** Show real-world production activity: a factory worker handles a finished product as goods move through a production line. This supports the explanation that increasing production creates more real goods and economic value.
+
+### Eight-persona simulated visual review
+
+This is simulated editorial feedback, not real audience research or viewer analytics.
+
+- **YE — Young Explorer:** A finished carton moving along a conveyor makes “production” easy to understand.
+- **DN — Digital Native:** Needs visible action immediately; avoid a slow factory establishing shot.
+- **CB — Career Builder:** A real worker and active production line connect manufacturing with jobs.
+- **PDM — Practical Decision-Maker:** The worker must visibly lift and place the carton; camera movement alone is not enough.
+- **FSV — Family & Society Viewer:** Use a believable Indian factory environment and safe, ordinary working conditions.
+- **EV — Experienced Viewer:** Do not imply one carton or one factory alone proves national growth; this is an illustrative example.
+- **HKE — Heritage & Knowledge Explorer:** Avoid foreign-looking industrial stock imagery, fake company branding or misleading documentary claims.
+- **CGV — Curious General Viewer:** One simple, satisfying action — a worker places a finished carton onto a growing stack while the conveyor continues moving.
+
+**Panel synthesis:** A single continuous shot in a clean Indian manufacturing facility. An Indian factory worker lifts one sealed, unbranded finished carton from a moving conveyor and places it onto an outgoing stack. The conveyor continues moving slowly. No montage, no multiple workers performing unrelated actions, no logos and no readable text. Clearly an illustrative reconstruction, not documentary footage of a named factory.
+
+### Copy-ready Google Flow prompt
+
+Create a 5-second video in native vertical 9:16 format. This is a short MIDDLE segment of an existing educational Instagram Reel, not an opening scene, not a title card and not a chapter introduction.
+
+Show one believable Indian manufacturing facility with an active production line. The scene should look like a real, clean, medium-sized Indian factory floor, with practical industrial lighting, ordinary machinery, a moving conveyor belt and finished cardboard cartons. Avoid an overly futuristic or foreign-looking factory aesthetic.
+
+ONE PRIMARY PHYSICAL ACTION:
+An Indian factory worker wearing ordinary, appropriate factory work clothes and basic safety equipment stands beside the conveyor. The worker reaches forward, lifts exactly ONE sealed finished cardboard carton from the slowly moving conveyor, turns slightly and places it securely onto a nearby stack of finished cartons.
+
+The carton must visibly leave the moving conveyor, be carried by the worker's hands and be placed onto the stack. This full physical movement must be clearly visible within the five-second clip. The conveyor continues moving slowly in the background throughout. The stack remains stable.
+
+COMPOSITION:
+- Use one continuous medium-wide vertical shot, framed so the worker, the carton, the conveyor and the finished-goods stack are all visible together.
+- Keep the primary action in the central and lower-middle part of the frame.
+- Keep the top 20% visually quiet, with no text, headings, banners or distracting machinery details.
+- Do not crop the worker's hands, the carton or the point where the carton is placed.
+- Keep enough space around the worker to make the lifting and placing action easy to follow on a phone screen.
+
+AUTHENTICITY:
+The worker should look like an ordinary Indian adult employee in a realistic Indian industrial setting. Use natural, respectful representation and safe working practices. The carton must be plain, sealed and unbranded. The facility must have no identifiable company name, product brand, government identity or recognisable real-world factory signage.
+
+This is an illustrative reconstruction of manufacturing activity used to explain how greater production creates more goods and economic value. It is not documentary footage of a specific factory, company or worker.
+
+TEXT RULES:
+There must be NO on-screen text of any kind. Do not generate titles, headings, action numbers, captions, subtitles, labels, numbers, logos, brand names, signs, watermarks added by the scene or decorative lettering. Keep all visible carton surfaces blank and unmarked.
+
+CAMERA AND MOTION:
+Keep the camera steady. The worker's lift-and-place action and the slow conveyor movement provide the motion. Do not use camera movement as a substitute for physical action. No cuts, montage, speed ramps, slow motion, dramatic zooms or transitions.
+
+VISUAL STYLE:
+Premium photorealistic educational footage. Natural industrial colours, realistic human movement, believable carton weight, accurate hand contact, clean but lived-in factory details. Avoid exaggerated sparks, smoke, hazardous machinery, unsafe behaviour, dramatic cinematic effects, clutter or artificial-looking CGI.
+
+AUDIO:
+Only subtle, realistic factory ambience: low conveyor hum and soft carton handling. No speech, narration, music, alarms or dramatic sound effects.
+
+FINAL VALIDATION BEFORE GENERATING:
+Confirm the clip is exactly 5 seconds and vertical 9:16; it is a middle segment with no opening title; an Indian factory worker visibly lifts one finished unbranded carton from a moving conveyor and places it onto a stack; the conveyor continues moving; the worker's hands and full action remain visible; no on-screen text or logos appear; and the scene is clearly illustrative rather than documentary footage of a named factory.
+
+### Mandatory master-prompt benchmark — Action 12
+
+- [x] Prompt begins with output/context, not a production heading or action label.
+- [x] Exact duration, vertical orientation and middle-segment role stated.
+- [x] Explicitly says not an opening scene/title card/chapter introduction.
+- [x] Screen composition, quiet top zone and action visibility specified.
+- [x] No on-screen text permitted; all text/logos/signage prohibited.
+- [x] Primary subject, carton, conveyor, stack and framing specified.
+- [x] One clear physical action, feasible within five seconds.
+- [x] Economic point is illustrative; no unsupported numerical or documentary claim.
+- [x] Indian setting, worker, props, safe working conditions and exclusions specified.
+- [x] Audio requirements specified.
+- [x] Final validation instructions included inside the prompt.
+- [x] No post-prompt VN overlays or repair instructions.
+- [x] Prompt is self-contained and copy-ready.
+- [ ] Actual Google Flow model, mode, duration, resolution/aspect ratio, output count and credit cost verified — must be checked in Flow before owner approval.
+- [ ] Owner approval of exact prompt and actual settings — pending.
+
+**Approval gate:** Await the owner's approval. Do not generate, retry or spend credits until actual Flow settings and cost are visible and the owner explicitly approves them.
