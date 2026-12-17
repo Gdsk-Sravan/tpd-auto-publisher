@@ -462,3 +462,64 @@ Avoid readable personal information, visible customer faces, private shop record
 **Editing note:** If Action 03 uses a particular rice sack/container and counter, reuse the same setup for continuity. Do not imply the cash itself creates more rice; the unchanged stock is the point of this shot.
 
 **Approval gate:** Await the owner's approval of this exact recording approach and prompt. Do not record or generate until explicitly approved. This preparation does not authorize production and does not waive the pending Action 02/03 approvals.
+
+
+---
+
+## ACTION 05 — BUYERS COMPETE FOR THE SAME RICE
+
+**Status: PROMPT PREPARED — AWAITING OWNER APPROVAL.** Preparation only; no recording or generation has started. Actions 02, 03 and 04 remain pending their own owner approvals. Preparing Action 05 does not approve or bypass those gates.
+
+**Final Reel allocation:** 0:17–0:22 (5 seconds; provisional, align to the actual approved audio waveform).
+
+**Exact locked narration anchor:**
+“ఇప్పుడు అందరి దగ్గర డబ్బు ఎక్కువైంది కాబట్టి, అందరూ బియ్యం కొనడానికి ఎక్కువ ధర కూడా చెల్లించడానికి సిద్ధపడతారు.”
+
+**Visual purpose:** Show multiple buyers competing to buy the same limited rice stock by offering more money. This is a staged hypothetical illustration, not a real auction or a claim about a real shop.
+
+### Eight-persona simulated visual review
+
+- **YE — Young Explorer:** Wants the competition to be obvious at a glance; two or three buyers are enough.
+- **DN — Digital Native:** Wants one quick, energetic moment with simultaneous offers, not a slow queue.
+- **CB — Career Builder:** Wants the limited rice stock to remain visible so the reason for competition is clear.
+- **PDM — Practical Decision-Maker:** Wants natural buyer behaviour and no confusing hand movements.
+- **FSV — Family & Society Viewer:** Wants a familiar Indian shop scene without aggression, pushing or crowd chaos.
+- **EV — Experienced Viewer:** Wants the shot to read as a simplified example, not a real bidding practice or actual market footage.
+- **HKE — Heritage & Knowledge Explorer:** Wants ordinary Indian market details and no stereotyped rural staging.
+- **CGV — Curious General Viewer:** Wants a clear visual escalation from the cash-filled-wallet beat to buyers competing for the same goods.
+
+**Panel synthesis:** Show two or three ordinary Indian buyers at the same kirana counter. In one coordinated moment, they each extend a cash offer toward the shopkeeper for the same visible rice stock. Keep the rice sack/container in view. The buyers' arms and cash move forward together; the shopkeeper remains mostly still and does not yet change the price board. No pushing, arguing, grabbing, shouting or chaotic crowd. Simulated editorial review only, not real audience research.
+
+### Recommended production approach
+
+**Owner-recorded staged footage** is recommended. Two or three people can perform the coordinated offer naturally, while a real rice sack and shop counter preserve continuity with Actions 03 and 04. If filming in a real kirana shop, obtain permission and avoid identifiable customers or private business information. A simple recreated counter at home is acceptable if it looks authentic.
+
+### Copy-ready recording prompt
+
+**ACTION 05 — BUYERS COMPETE FOR THE SAME RICE**
+
+Record one continuous vertical 9:16 medium-close shot, approximately 5 seconds long, at an authentic ordinary Indian neighbourhood kirana-shop counter or a carefully recreated Indian shop counter.
+
+Show two or three ordinary Indian adult buyers standing close enough to the same counter to make it clear they want the same limited rice stock. Use natural everyday Indian clothing and believable Indian shop surroundings. Keep the same modest, visibly finite sack or container of rice from the previous rice-supply shots in the frame or clearly visible behind the counter. Do not use foreign/Western-looking people, generic foreign supermarkets, foreign shop fittings, luxury retail settings or culturally mismatched props.
+
+The buyers perform one coordinated physical action: in the same brief moment, they each extend their cash offer toward the shopkeeper, showing that they are willing to pay more to secure the same rice. Make the forward movement of their hands and cash clearly visible. Keep the cash ordinary and understated; do not focus on readable banknote details. The shopkeeper stays mostly still, looking toward the offers. The rice stock remains visibly limited and unchanged.
+
+Frame the buyers' hands, the shopkeeper's counter and the rice stock so the viewer can understand that several people want the same goods. Use a steady camera at counter height. The main motion must come from the buyers extending their offers, not from camera movement.
+
+End with the offers held forward for a brief beat. One coordinated bidding moment, one continuous take. No pushing, fighting, grabbing, shouting, exaggerated expressions, money throwing, shopkeeper price change, price-board flip, rice weighing, cuts or montage.
+
+Capture natural Indian shop ambience and subtle overlapping market room tone. No intelligible dialogue, no music and no dramatic sound effects. Add a short editing label in VN if needed: “ఒకే బియ్యం కోసం ఎక్కువ పోటీ”. Do not add actual price amounts here; the illustrative ₹50-to-₹200 change belongs to Action 06.
+
+Avoid identifiable customers, private shop records, bank branding, fake transaction screens, excessive cash piles, stereotypical costumes, staged poverty cues and any camera-only movement.
+
+### Shot-specific quality checks
+
+1. At least two buyers must visibly extend offers in the same moment; a single person holding cash is not enough.
+2. The rice stock must remain visible and limited.
+3. The action must look competitive but calm, not aggressive or chaotic.
+4. Keep the shot distinct from Action 04 (one buyer opens a wallet) and Action 06 (shopkeeper flips the price board).
+5. The Indian people, shop and props must look authentic and ordinary.
+
+**Editing note:** Reuse the same shop counter and rice stock used in Actions 03–04 where possible. This clip illustrates competition for limited goods; do not add the price increase yet.
+
+**Approval gate:** Await the owner's approval of this exact recording approach and prompt. Do not record or generate until explicitly approved. This preparation does not authorize production and does not waive the pending Action 02/03/04 approvals.
