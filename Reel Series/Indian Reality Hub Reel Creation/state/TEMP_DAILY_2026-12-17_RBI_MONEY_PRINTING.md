@@ -916,3 +916,79 @@ Before presenting any Flow prompt for owner approval, check every item:
 **Release rule:** If any applicable check fails, do not present the prompt as ready and do not generate. Fix it first. The owner must approve the final complete prompt and actual Flow settings. After generation, inspect the resulting clip against the same benchmark before moving to the next action.
 
 **Learning from the rejected Action 09 output:** The model can treat headings and action labels in a prompt as visible text. Therefore production metadata must remain outside the copy-ready prompt, and negative instructions must explicitly ban title cards, headings, action numbers and top-of-frame text. The first clip remains rejected; this master standard does not approve another generation.
+
+
+---
+
+## ACTION 10 — WORN NOTES ARE IDENTIFIED FOR REPLACEMENT
+
+**Status: PROMPT PREPARED — AWAITING OWNER APPROVAL.** No Flow generation has started. Do not spend credits until the owner approves the exact prompt and the actual Flow settings have been checked. This does not approve or change the status of any other action.
+
+**Reel allocation:** 0:42–0:46 (4 seconds; provisional; align to the approved voiceover waveform).
+
+**Locked narration anchor:**
+“ప్రజలకు ఎంత నగదు అవసరం… పాత నోట్లలో ఎన్ని పాడయ్యాయి…”
+
+**One visual purpose:** Illustrate that worn/damaged notes are identified separately as part of currency replacement needs.
+
+### Eight-persona simulated visual review
+
+This is simulated editorial feedback, not real audience research or viewer analytics.
+
+- **YE — Young Explorer:** The viewer should immediately understand that one worn note is being separated from usable notes.
+- **DN — Digital Native:** Four seconds needs one decisive sorting movement, not a sequence of inspection close-ups.
+- **CB — Career Builder:** The visual should support the replacement-needs point without implying that this is the only factor RBI considers.
+- **PDM — Practical Decision-Maker:** The worn note and separate tray must be easy to distinguish on a phone.
+- **FSV — Family & Society Viewer:** Use a familiar, neutral work surface and realistic hands; avoid dramatic or distressing imagery.
+- **EV — Experienced Viewer:** Do not imply that every old note is automatically destroyed or that this is an exact depiction of RBI's internal process.
+- **HKE — Heritage & Knowledge Explorer:** Avoid fake RBI branding, official uniforms, seals, serial numbers or fabricated currency documents.
+- **CGV — Curious General Viewer:** One clear movement — a visibly worn note is placed apart from a small stack of fit notes.
+
+**Panel synthesis:** Keep a tight, stable close-up of a worker's hands sorting a small stack of generic Indian banknotes. The single principal action is moving one visibly worn note into a separate tray. Keep the remaining notes together and visibly cleaner. The visual is an illustrative reconstruction of the replacement concept, not documentary footage of an RBI facility or an exact official procedure.
+
+### Copy-ready Google Flow prompt
+
+Create a 4-second video in native vertical 9:16 format. This is a short MIDDLE segment of an existing educational Instagram Reel, not an opening scene, not a title card and not a chapter introduction.
+
+Show a realistic, close-up view of a worker's hands at a clean, ordinary currency-sorting worktable. The hands, a small stack of Indian banknotes and one shallow separate sorting tray must be visible together in the central area of the frame.
+
+The banknotes should be recognisable as Indian rupee notes from their general visual character and colour palette, but do not reproduce exact note artwork. Do not show readable denominations, serial numbers, signatures, portraits, official seals, RBI logos or any other precise currency details.
+
+The worker performs exactly ONE clear physical action in one continuous take: pick up one visibly worn and creased banknote from the small stack and place it into the separate tray. The worn note should look noticeably more used than the remaining notes. The cleaner notes stay together in the original stack. Make the movement deliberate, natural and easy to understand within four seconds.
+
+Keep the camera steady in a close, slightly elevated angle. The hands and the sorting action provide the movement; camera movement must not be the main action. Keep the stack, worn note and separate tray visible in the same composition. Use realistic hand anatomy, natural paper movement and believable contact with the table and tray.
+
+The setting must be neutral and professional, with no identifiable institution, office, government facility or official identity. This is an illustrative reconstruction of the general idea that soiled or damaged notes create replacement needs. It is not documentary footage, not a depiction of an actual RBI sorting facility and not a claim about the exact internal RBI procedure.
+
+TEXT RULES:
+The ONLY permitted on-screen text is one small but clearly readable label near the bottom:
+“ILLUSTRATIVE RECONSTRUCTION”
+
+Do not display any title, heading, action number, chapter label, subtitle, paragraph, denomination, serial number, bank name, RBI name, logo, government seal, official document, watermark added by the scene or any other text. Do not put text at the top of the frame. Keep the top 20% free of text and graphics. Keep the bottom label inside the mobile-safe area and visible for the full clip.
+
+Visual style: premium photorealistic educational footage, restrained neutral lighting, clean composition, natural skin texture and realistic paper detail. Avoid dramatic cinematic effects, excessive motion blur, clutter, piles of cash, money-counting machines, printing presses, crowds or unrelated objects.
+
+Audio: very subtle natural paper-handling sound only. No speech, narration, music or dramatic sound effects.
+
+FINAL VALIDATION BEFORE GENERATING:
+Confirm that this is a middle segment with no opening title; only one worn note is moved into a separate tray; the cleaner notes remain together; the action is visible in one continuous shot; the exact label “ILLUSTRATIVE RECONSTRUCTION” is the only on-screen text; no RBI branding or fake official setting appears; and the output is exactly 4 seconds in vertical 9:16 format.
+
+### Mandatory master-prompt benchmark — Action 10
+
+- [x] Prompt starts with output/context, not a production heading or action label.
+- [x] Exact duration, vertical orientation and middle-segment role stated.
+- [x] Explicitly says not an opening scene/title card/chapter introduction.
+- [x] Top safe area and bottom label placement specified.
+- [x] Only permitted on-screen text quoted exactly; all other text prohibited.
+- [x] Main subject, props, composition and hierarchy specified.
+- [x] One clear physical action, feasible within four seconds.
+- [x] Factual scope is limited to an illustrative replacement-needs concept; it does not claim to show the exact RBI process.
+- [x] Authenticity and exclusions specified; no fake official identity or currency details.
+- [x] Audio requirements specified.
+- [x] Final validation instructions included inside the prompt.
+- [x] No post-prompt VN overlays or repair instructions.
+- [x] Prompt is self-contained and copy-ready.
+- [ ] Actual Google Flow model, mode, duration, resolution/aspect ratio, output count and credit cost verified — must be checked in Flow before owner approval.
+- [ ] Owner approval of exact prompt and actual settings — pending.
+
+**Approval gate:** Await the owner's approval. Do not generate, retry or spend credits until the actual Flow settings and cost are visible and the owner explicitly approves them.
