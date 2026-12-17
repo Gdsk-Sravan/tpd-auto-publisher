@@ -6,7 +6,7 @@ PRECEDENCE / HISTORICAL-ENTRY RULE
 - Entries are chronological. A later explicit owner-approved clarification supersedes an earlier conflicting entry; do not try to execute both.
 - The current executable workflow is FIVE checkpoints, as defined in the latest five-checkpoint entry below, the canonical master Section 16 and `00_APPROVALS_AND_WORKFLOW_CONTROL.md`. The active stage files are `01_TOPIC_SELECTION.md`, `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md`, `03_COVER_AND_BRANDING.md`, `04_CAPTIONS_AND_METADATA.md` and `05_FINAL_QC_AND_STATE.md`. The former `00_WORKFLOW_AND_GOVERNANCE.md` and earlier three-/four-stage descriptions are historical only.
 - Earlier three-stage and four-checkpoint descriptions below are historical records only. They must not be executed.
-- The latest 10 December 2026 eight-persona/two-stage panel update and 100th rule govern all current panel work. Earlier age-only or equal-scoring assumptions are superseded.
+- The latest 17 December 2026 Instagram feed-viewer panel addendum governs how the eight permanent personas assess scroll-stop, curiosity gaps, watch-through, payoff, trust and sharing. The 10 December 2026 eight-persona/two-stage panel update and 100th rule remain in force; earlier age-only or equal-scoring assumptions are superseded.
 - Preserve every non-conflicting owner-approved preference from earlier entries.
 
 ## 9 December 2026 — Kailasa Temple Reel feedback
@@ -712,3 +712,24 @@ CURRENT APPLICATION — PADMANABHASWAMY TEMPLE REEL, ACTION 9
 - Do not write the Action 9 prompt until the fresh eight-persona review and synthesis are complete.
 
 This entry reiterates and operationalises the existing owner-approved visual-panel-first and subject-action standards; it does not weaken or replace any canonical rule.
+
+
+## 17 December 2026 — Owner-approved Instagram feed-viewer panel and Curiosity + Information Gap test
+
+The owner approved a change to HOW the eight-persona panel evaluates topics. The eight permanent personas and their distinct ages, interests and mindsets remain unchanged. Do not replace them with eight generic evaluator roles. Instead, every permanent persona must imagine the Reel appearing in their Instagram feed and independently assess whether they would stop scrolling, keep watching and share it.
+
+For every candidate, each persona must explain:
+- Scroll or stop, with an honest first reaction.
+- The exact first 1–3-second hook or visual that would make them pause; if none, say so.
+- The question/curiosity gap that makes them want the answer.
+- Whether enough verified material exists to sustain progressive reveals, and where they might get bored and leave.
+- Whether the final answer/payoff is satisfying and worth waiting for.
+- Whether the framing feels trustworthy or clickbait, and what evidence is needed.
+- Whether they would share it, with a reason.
+- A clear verdict: scroll away, pause briefly, watch most, watch to end, or share.
+
+Use Curiosity + Information Gap across all 13 genres. Seek subjects people are likely to wonder about where reliable information is scattered, hard to access, misunderstood, incomplete or rarely explained clearly. The Padmanabhaswamy vaults example illustrates the type of information gap the owner values; it is not a restriction to temples or mysteries. Do not claim information is absent unless verified. The Reel must have enough reliable material to answer responsibly and reward the viewer.
+
+A rare discovery, research paper or unusual fact alone does not qualify. Reject topics that fail the feed-scroll, sustained-curiosity or payoff test, even if they are factually interesting. Reject sensational topics whose information gap cannot be answered with credible evidence. Keep the existing weighted rubric and two-stage interest-aware scoring; the feed-viewer reasoning is mandatory qualitative support for scores and votes. All reactions are simulated editorial hypotheses—not actual audience research, real Instagram behaviour, retention analytics or performance predictions. Preserve dissent and recommend exactly one topic after internal comparison.
+
+This entry records the owner's approved panel instruction. It does not approve any particular topic, script, visual, production asset or publication.
