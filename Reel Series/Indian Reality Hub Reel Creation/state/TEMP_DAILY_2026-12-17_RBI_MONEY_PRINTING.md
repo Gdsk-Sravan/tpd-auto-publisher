@@ -202,7 +202,7 @@ Persona key:
 ## 6. Approval status
 - Final script: owner-approved and locked.
 - 60-second cap: owner instruction.
-- 13-action storyboard: proposed; owner approval pending.
+- 13-action storyboard: owner approved on 17 December 2026.
 - Panel review: completed as simulated editorial review and recorded above.
 - Action 01 prompt: drafted and awaiting owner approval; generation not authorised.
 - Actions 02–13 prompts: not yet written; each will receive its own fresh panel review.
