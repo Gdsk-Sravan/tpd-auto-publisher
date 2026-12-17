@@ -846,3 +846,73 @@ If any check fails, revise the prompt before presenting it. Do not ask the owner
 - Then provide exactly one complete copy-ready Google Flow prompt.
 - Keep simulated eight-persona feedback and technical/cost verification outside the prompt.
 - End by clearly stating whether the prompt is awaiting approval. Never imply that generation is authorised before explicit approval.
+
+
+---
+
+## PERMANENT MASTER STANDARD — GOOGLE FLOW PROMPT BENCHMARK (OWNER-LOCKED 2026-12-17)
+
+**Owner instruction:** Use the corrected Action 09 prompt approach as the master benchmark for every future Google Flow prompt in Indian Reality Hub. The first Action 09 output wasted 15 credits because Flow interpreted a production/action heading as an on-screen title and placed it at the top. Prevent this class of failure by designing prompts as production-ready instructions, not loosely formatted descriptions.
+
+### A. Master prompt construction rules
+
+1. **Never put a production heading or action label at the beginning of the copy-ready prompt.** Do not include strings such as “ACTION 09 — …” inside the prompt body. Keep action names, review notes and status outside the copyable prompt.
+2. Begin with the intended output and context in plain language: exact duration, native vertical 9:16 format, and that the clip is a middle segment of an existing Reel when applicable.
+3. Explicitly state what the clip is NOT: not an opening scene, not a title card, not a chapter introduction, where relevant.
+4. Specify a precise screen layout using reserved zones: what must remain empty, where the primary visual belongs, and where any essential text/footer belongs. State the empty area as an explicit percentage when useful.
+5. Explicitly prohibit titles, headings, action numbers, banners, title bars, chapter labels, extra captions and any other unintended text. List the ONLY permitted on-screen text verbatim.
+6. Keep the composition achievable within the clip duration. Prefer one stable composition and one clear visual purpose. Do not overload a 4–5 second clip with many tiny labels, paragraphs, or sequential scenes.
+7. If text is essential, specify exact wording, placement, size/readability, contrast, spelling and duration on screen. Never assume Flow will infer text hierarchy correctly.
+8. If text is not essential, prohibit all generated text. Avoid unnecessary labels and reduce the chance of gibberish.
+9. Keep the visual hierarchy explicit: primary subject, supporting elements, their positions, scale, and what must remain visible simultaneously.
+10. State the factual basis and source accurately. Do not ask Flow to independently browse or reproduce a real website. Never invent official pages, documents, logos, seals, data, quotations or interfaces.
+11. State motion precisely: one continuous composition or take where intended; specify exactly what moves and what remains still. Camera motion alone is not an action.
+12. Include scene-specific authenticity, setting, people, props, cultural context, safety, audio and exclusions.
+13. End with a concise **final validation instruction inside the prompt** covering the most failure-prone requirements. Do not add post-prompt VN fixes, overlay instructions or editing suggestions. The owner pastes the prompt directly into Flow.
+14. Keep the prompt self-contained and copy-ready. No ambiguous references such as “same as above” or “as discussed”; include all required details in the prompt itself.
+
+### B. Action 09 benchmark — required layout and text hierarchy
+
+For the corrected Action 09 RBI explainer, the benchmark is:
+- Exactly 4 seconds; vertical 9:16.
+- Top 25% of frame remains completely empty and dark, with absolutely no title, heading, action number, banner, text or graphic.
+- Main infographic composition is centred in the frame.
+- Only the approved factor visuals are shown: (1) cash demand, (2) old/damaged notes, (3) economic conditions.
+- Central Indian banknote stack is the focal point; three factor groups are clearly visible together and connect visually to it.
+- Bottom 12% is reserved for the source attribution.
+- The ONLY permitted on-screen text is:
+  “CASH DEMAND”
+  “OLD / DAMAGED NOTES”
+  “ECONOMIC FACTORS”
+  “SOURCE: RBI — INDIAN CURRENCY FAQ, Q12”
+  “UPDATED: 15 APRIL 2025”
+- No action title, action number, opening card, floating labels beyond the three approved labels, explanatory paragraphs, invented figures, fake RBI branding, fake official website or fabricated official material.
+- This is an independent educational explainer, not an official RBI communication.
+- The visual must be readable on a phone; simplify icons and remove decorative clutter rather than shrinking the approved text.
+- The three factors and central stack remain in one stable composition for the full clip; restrained motion only.
+
+**Important:** The exact Action 09 benchmark above supersedes earlier conflicting Action 09 layout/text instructions in this workspace. For future actions, adapt the layout zones and permitted text to that action's purpose, but retain the master construction and validation rules.
+
+### C. Mandatory pre-generation benchmark — PASS/FAIL gate
+
+Before presenting any Flow prompt for owner approval, check every item:
+- [ ] Prompt begins with output/context, not an action heading or production label.
+- [ ] Exact duration, orientation and intended placement in the Reel are stated.
+- [ ] It clearly says whether this is a middle segment, opening scene or other intended role.
+- [ ] Screen zones and empty-space requirements are explicit.
+- [ ] Every permitted on-screen word is quoted exactly; all other text is expressly prohibited.
+- [ ] Primary subject, supporting visuals, placement, size and visual hierarchy are unambiguous.
+- [ ] One clear visual purpose and achievable motion for the clip duration.
+- [ ] Physical/environmental action is specified where required; camera movement is not the only motion.
+- [ ] Source/factual claims are grounded; no invented official material or unsupported data.
+- [ ] Authenticity, Indian context (where applicable), props, people and exclusions are specified.
+- [ ] Audio instructions and unwanted audio are specified.
+- [ ] Final validation instruction is included inside the copy-ready prompt.
+- [ ] No VN overlay, post-prompt correction or “add this later” dependency.
+- [ ] Prompt is self-contained, copy-ready and free of ambiguous references.
+- [ ] Actual Flow model, mode, duration, aspect ratio/resolution, output count and credit cost are checked separately before generation; prompt text cannot guarantee these settings.
+- [ ] One output by default; no automatic retries; owner explicitly approves the exact prompt and settings before any credits are spent.
+
+**Release rule:** If any applicable check fails, do not present the prompt as ready and do not generate. Fix it first. The owner must approve the final complete prompt and actual Flow settings. After generation, inspect the resulting clip against the same benchmark before moving to the next action.
+
+**Learning from the rejected Action 09 output:** The model can treat headings and action labels in a prompt as visible text. Therefore production metadata must remain outside the copy-ready prompt, and negative instructions must explicitly ban title cards, headings, action numbers and top-of-frame text. The first clip remains rejected; this master standard does not approve another generation.
