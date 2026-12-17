@@ -593,3 +593,67 @@ Avoid buyers entering, bidding, cash exchanges, rice weighing, multiple board fl
 Effective 2026-12-17. For every future IRH visual action, provide one complete, copy-ready prompt intended to be pasted directly into Google Flow. Do not put instructions outside the prompt that ask the owner to add, fix, replace or create text overlays, labels, prices, captions, graphics or other visual elements later in VN or another editor. Do not include post-prompt editing suggestions or a separate “what to add in VN” section.
 
 Every visual requirement needed for the shot must be handled inside the Google Flow prompt itself. If readable text is essential, explicitly request the exact text inside the generated scene and make it clear, correctly spelled and legible. If Flow is unlikely to render the text reliably, redesign the shot so the visual communicates the idea without relying on text; do not offload the missing information to VN. Audio/narration editing can remain a separate production matter only when the owner asks for it. Keep the response focused on the review, the single complete Flow prompt, approval status and GitHub verification.
+
+
+---
+
+## ACTION 07 — MORE MONEY, SAME SMALL PORTION
+
+**Status: PROMPT PREPARED — AWAITING OWNER APPROVAL.** Preparation only; no recording or generation has started. Actions 02–06 remain pending their own owner approvals. Preparing Action 07 does not approve or bypass those gates.
+
+**Final Reel allocation:** 0:27–0:32 (5 seconds; provisional, align to the actual approved audio waveform).
+
+**Exact locked narration anchor:**
+“ఇక్కడ ఏమైంది? మీ దగ్గర డబ్బు నాలుగు రెట్లు పెరిగింది. కానీ బియ్యం కొనడానికి అయ్యే ఖర్చు కూడా పెరిగింది.”
+
+**Visual purpose:** Show that the buyer is holding more money, but the rice portion being measured remains small. The viewer should understand that extra cash does not create extra rice. This remains a staged hypothetical example, not a claim about a real transaction or actual market price.
+
+### Eight-persona simulated visual review
+
+- **YE — Young Explorer:** Wants the mismatch between the visible cash and the small rice portion to register immediately.
+- **DN — Digital Native:** Wants a real physical weighing action, not a static comparison graphic.
+- **CB — Career Builder:** Wants continuity with the same shop, rice sack and weighing scale from earlier actions.
+- **PDM — Practical Decision-Maker:** Wants the rice quantity to be visibly modest and the scale behaviour believable.
+- **FSV — Family & Society Viewer:** Wants an ordinary Indian buyer/shopkeeper interaction, calm and relatable.
+- **EV — Experienced Viewer:** Wants the shot to communicate reduced purchasing power without implying that the buyer is literally receiving less rice for a fixed price in a real shop.
+- **HKE — Heritage & Knowledge Explorer:** Wants authentic Indian shop details and no artificial poverty cues.
+- **CGV — Curious General Viewer:** Wants one clear visual: more cash in the buyer's hand, but only a small measured portion of rice.
+
+**Panel synthesis:** In the same Indian kirana shop, show a buyer holding a visibly thick but natural bundle of Indian currency notes in one hand while the shopkeeper uses a metal scoop to put a modest amount of rice into the weighing pan. Keep the rice sack visible behind the scale. The shopkeeper's single scoop-and-pour action is the principal movement; the buyer's cash is already visible and stays still. Do not show cash exchange, price-board text, bargaining or a second action. Simulated editorial review only, not real audience research.
+
+### Recommended production approach
+
+**Google Flow generation is suitable to test**, provided the model can maintain natural hands, rice movement and the Indian shop environment. The prompt below is designed as one continuous shot with a single principal action. If Flow distorts currency or hands, do not present the result as authentic documentary footage; review the generated clip before approval.
+
+### Copy-ready Google Flow prompt
+
+**ACTION 07 — MORE MONEY, SAME SMALL PORTION**
+
+Create a photorealistic 5-second video in native vertical 9:16 format, as one continuous uninterrupted shot inside the same kind of authentic ordinary Indian neighbourhood kirana shop established in the previous scenes.
+
+Show an ordinary Indian adult buyer standing at a wooden shop counter. The buyer wears natural everyday Indian clothing and holds a visibly thick but believable bundle of Indian rupee notes in one hand, near the counter. The notes should look like genuine Indian currency in general colour and format, but do not show readable serial numbers, exact denominations or close-up currency details. The buyer's hand and cash remain mostly still throughout the shot.
+
+Beside the buyer, an ordinary Indian shopkeeper stands behind a traditional shop counter. A modest sack of uncooked rice remains visible behind a realistic metal weighing scale. The shopkeeper performs one clear physical action: uses a small metal scoop to take a modest quantity of rice from the sack and pours it into the weighing pan. Show the grains falling naturally, accumulating and settling. The weighing pan responds with believable physical movement.
+
+The measured portion must look visibly small compared with the rice sack. Keep the buyer's substantial bundle of cash and the small measured portion of rice visible together in the same composition, so the contrast is immediately understandable: the buyer has more money, but the available rice portion remains limited and does not magically increase.
+
+Use a steady medium-close camera angle at counter height, framing the buyer's cash hand, the shopkeeper's scooping hand, the weighing pan and the rice sack together within the central mobile-safe area. The scoop-and-pour movement is the only principal action. No camera zoom, pan or movement as a substitute for subject action.
+
+The setting, people, clothing, shop fittings, scale and props must look authentically Indian and ordinary. Use natural Indian skin tones and realistic human anatomy. Do not use foreign/Western-looking people, foreign supermarkets, luxury retail interiors, culturally mismatched props or stereotypical poverty imagery.
+
+Use natural ambient sound from an Indian neighbourhood shop and a subtle realistic sound of rice falling into a metal pan. No dialogue, no music, no voiceover and no dramatic sound effects.
+
+Do not include readable text, price boards, captions, labels, subtitles, logos, watermarks added by the scene, cash exchange, bargaining, buyer gestures, multiple scoops, multiple cuts, montage, exaggerated acting, extra people entering, or any additional action.
+
+End with the small measured portion settled in the weighing pan while the buyer's bundle of cash remains visible in the same frame.
+
+### Shot-specific quality checks
+
+1. The shopkeeper must physically scoop and pour rice; a static scale shot is not acceptable.
+2. The measured rice portion must look modest, with the larger rice sack still visible.
+3. The buyer's bundle of cash and the small rice portion must be visible together.
+4. The cash should read as Indian rupees without relying on legible denomination text or close-up banknote details.
+5. Keep the Indian shop environment and props consistent with the earlier rice scenes.
+6. Do not introduce any price text or suggest this is a real documented transaction.
+
+**Approval gate:** Await the owner's approval of this exact Google Flow prompt. Do not generate until explicitly approved. This preparation does not authorize generation and does not waive the pending Action 02/03/04/05/06 approvals.
