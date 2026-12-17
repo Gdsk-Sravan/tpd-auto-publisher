@@ -341,3 +341,63 @@ Avoid exaggerated comedy, shouting, jumping, celebration, multiple people enteri
 **Editing note:** If needed, add only a small “ఊహించండి…” cue in VN. Do not show a fake bank notification in this reaction shot; Action 01 carries the fictional credit-alert reveal.
 
 **Approval gate:** Await the owner's approval of this exact recording approach and prompt. Do not record, generate, or move to Action 03 until the owner approves Action 02 and the preceding action workflow permits progression.
+
+
+---
+
+## ACTION 03 — THE LIMITED RICE SUPPLY
+
+**Status: PROMPT PREPARED — AWAITING OWNER APPROVAL.** This is preparation only; no recording or generation has started. The owner explicitly requested preparation of Action 03 while Action 02 remains awaiting approval. Do not treat this as approval of Action 02 or permission to record/generate Action 03.
+
+**Final Reel allocation:** 0:08–0:13 (5 seconds; provisional, align to the actual approved audio waveform).
+
+**Exact locked narration anchor:**
+“ఒక ఊరిలో 100 మంది ఉన్నారు. ఆ ఊరిలో మొత్తం 100 కిలోల బియ్యం మాత్రమే అమ్మకానికి ఉంది అనుకుందాం.”
+
+**Visual purpose:** Establish a limited amount of rice available for sale. The viewer should immediately understand that the stock is finite. This is an illustrative everyday-market example, not a claim about a real village or shop.
+
+### Eight-persona simulated visual review
+
+- **YE — Young Explorer:** Wants to see rice being weighed, not just a still sack; the action should explain the example without extra narration.
+- **DN — Digital Native:** Wants the rice pour and scale movement to happen quickly and clearly in a vertical frame; avoid a cluttered shop.
+- **CB — Career Builder:** Wants the limited stock to be obvious, because scarcity is the foundation of the later price example.
+- **PDM — Practical Decision-Maker:** Prefers a familiar kirana-shop weighing process; the quantity and scale should look believable.
+- **FSV — Family & Society Viewer:** Wants an ordinary Indian neighbourhood shop and familiar everyday details, not a staged foreign grocery store.
+- **EV — Experienced Viewer:** Wants a plausible weighing setup and no misleading claim that this is actual footage of a named village.
+- **HKE — Heritage & Knowledge Explorer:** Wants the visual to remain simple and factual; avoid stereotypical rural decoration.
+- **CGV — Curious General Viewer:** Wants one unmistakable action: rice is measured from a limited stock.
+
+**Panel synthesis:** Use one shopkeeper's hand scooping rice from a modest, visibly finite stock sack/container and pouring it into the weighing pan of a practical shop scale. Let the scale settle. Keep the remaining rice stock visible in the same frame. Add “100 మంది” and “100 kg బియ్యం” in VN as explanatory labels; do not rely on generated text or try to show 100 people.
+
+### Recommended production approach
+
+**Owner-recorded staged footage** is recommended. A real rice pour and a real scale will look more convincing and avoid AI-generated grain, hand and weighing-scale errors. Record at an ordinary Indian kirana shop only with the shopkeeper's permission, or recreate the setup at home using familiar Indian shop items. Do not show identifiable customers or private business information.
+
+### Copy-ready recording prompt
+
+**ACTION 03 — THE LIMITED RICE SUPPLY**
+
+Record one continuous vertical 9:16 close shot, approximately 5 seconds long, in an authentic ordinary Indian neighbourhood kirana shop or a carefully recreated Indian shop counter.
+
+Show a modest, visibly finite sack or container of uncooked rice beside a practical weighing scale. Use believable Indian shop details and ordinary Indian surroundings appropriate to a local kirana shop. If a person is visible, show an ordinary Indian shopkeeper in natural everyday clothing. Do not use foreign/Western-looking people, a generic foreign supermarket, foreign shop fittings, mismatched products or artificial rural stereotypes.
+
+The shot begins with the weighing pan visible and a small metal scoop held above the rice stock. The shopkeeper's hand performs one clear continuous action: scoop rice from the stock and pour it into the weighing pan. Let the rice visibly fall, accumulate and settle; the scale reacts naturally. Keep the remaining rice stock visible beside the scale throughout, so the viewer can see that the available supply is limited.
+
+Frame the hand, falling rice, weighing pan and remaining stock clearly inside the central mobile-safe area. Use a steady close camera angle slightly above counter height. Do not rely on zoom or camera movement; the rice and scale must provide the visible motion.
+
+End with the rice settled in the pan and the remaining stock still visible. One scoop and one pour only. No montage, no second action, no crowd, no price negotiation and no price-board reveal.
+
+Capture natural shop ambience and the soft sound of rice pouring into the metal pan. No dialogue, no music and no artificial dramatic sound effects. Add “100 మంది” and “100 kg బియ్యం” later in VN as simple, legible explanatory overlays. These numbers describe the script's hypothetical example, not measured stock at the recording location.
+
+Avoid generated text, visible customer faces, personal/business records, brand logos, excessive stock that contradicts the limited-supply idea, a scale that behaves unnaturally, and any camera-only movement.
+
+### Shot-specific quality checks
+
+1. Rice must visibly move from the scoop into the weighing pan; a static sack/scale shot is not acceptable.
+2. The remaining stock must stay visible, so the finite supply is understandable.
+3. The scale and shop setting must look plausible and authentically Indian.
+4. The overlays “100 మంది” and “100 kg బియ్యం” must be added in editing and understood as hypothetical example labels.
+
+**Editing note:** Use restrained Telugu labels, placed away from the rice and scale. Do not add “₹” pricing in this action; the price-rise example belongs to Action 06.
+
+**Approval gate:** Await the owner's approval of this exact recording approach and prompt. Preparing Action 03 does not authorize recording/generation and does not waive the pending Action 02 approval gate for production progression.
