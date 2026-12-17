@@ -100,6 +100,7 @@ Added 13 December 2026 | This section consolidates the applicable script require
 
 ### E3. Opening hook — short, immediate and topic-specific
 1. The first spoken line must be one short, powerful, immediately understandable line directly connected to the topic's central surprise or curiosity.
+1a. **Owner-approved hard limit: the opening hook must be 3–5 words maximum.** Prefer 3–4 words when possible. It must still be immediately understandable, topic-specific and curiosity-building. Do not use a longer hook; move any needed context into the next spoken line.
 2. Put the central surprise, contrast or question up front. Prefer a relatable contrast or surprising question when it genuinely fits.
 3. Quickly identify the subject after the hook and raise one clear central question/discovery.
 4. Do not begin with a greeting, channel introduction, slow background paragraph, generic filler, unrelated joke or multiple setup sentences.
@@ -143,6 +144,7 @@ This rhythm is flexible. Do not add artificial questions or extra beats when the
 
 ### E6. Ending and Like + Subscribe CTA
 1. Keep the factual explanation serious and respectful. Put humour in the ending unless the owner asks for another tone or the topic is too sensitive.
+1a. **Owner-approved permanent CTA style:** create a fresh, funny, natural Telugu movie-comedy-style dialogue directly built from that Reel's topic or central discovery. Playfully involve the viewer and lead into the requested action (for Instagram, explicitly ask them to Follow; for YouTube, use Like + Subscribe). The action request must be part of the joke/punchline, not a detached generic CTA. For example, on an RBI/money Reel, contrast RBI printing notes with the viewer not pressing Follow. This is only an illustration of the comedic mechanism: never copy it or reuse the same joke. Invent a new topic-specific version each time. Avoid generic lines such as “Follow for more information.”
 2. The default ending should sound like a funny, relatable Telugu movie-comedy dialogue—not a plain documentary conclusion, generic pun or ordinary comparison.
 3. Build the punchline directly from the topic's central discovery or a familiar situation associated with it.
 4. Prefer a natural comedic mechanism where the subject/topic is the active character doing something remarkable and the viewer is playfully involved.
