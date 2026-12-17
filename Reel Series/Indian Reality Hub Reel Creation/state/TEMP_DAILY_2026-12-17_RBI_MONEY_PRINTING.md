@@ -401,3 +401,64 @@ Avoid generated text, visible customer faces, personal/business records, brand l
 **Editing note:** Use restrained Telugu labels, placed away from the rice and scale. Do not add “₹” pricing in this action; the price-rise example belongs to Action 06.
 
 **Approval gate:** Await the owner's approval of this exact recording approach and prompt. Preparing Action 03 does not authorize recording/generation and does not waive the pending Action 02 approval gate for production progression.
+
+
+---
+
+## ACTION 04 — MORE MONEY, SAME RICE SUPPLY
+
+**Status: PROMPT PREPARED — AWAITING OWNER APPROVAL.** Preparation only; no recording or generation has started. Action 02 and Action 03 remain pending their own owner approvals. Preparing Action 04 does not approve or bypass those gates.
+
+**Final Reel allocation:** 0:13–0:17 (4 seconds; provisional, align to the actual approved audio waveform).
+
+**Exact locked narration anchor:**
+“ఇప్పుడు ప్రభుత్వం అందరికీ భారీగా డబ్బు ఇచ్చింది. కానీ బియ్యం మాత్రం 100 కిలోలే ఉంది.”
+
+**Visual purpose:** Make the contrast immediately visible: the buyer now has a lot of cash, but the available rice stock has not increased. This is a staged hypothetical illustration, not a real government payment or a claim about an actual shop.
+
+### Eight-persona simulated visual review
+
+- **YE — Young Explorer:** Wants the contrast understood instantly; cash and rice should be visible together.
+- **DN — Digital Native:** Wants one strong, quick physical gesture rather than a slow wallet close-up.
+- **CB — Career Builder:** Wants the same limited stock clearly retained from the previous rice-supply beat.
+- **PDM — Practical Decision-Maker:** Prefers a familiar buyer-at-counter situation and an easily readable wallet.
+- **FSV — Family & Society Viewer:** Wants an ordinary Indian shop context without showing identifiable customers.
+- **EV — Experienced Viewer:** Wants the shot to communicate “more money, same goods” without implying that the government literally handed out cash in a real event.
+- **HKE — Heritage & Knowledge Explorer:** Prefers a simple visual comparison, with no extra symbols or decorative props.
+- **CGV — Curious General Viewer:** Wants the cash reveal and unchanged rice stock in the same frame so the point is self-evident.
+
+**Panel synthesis:** Use one buyer at an ordinary Indian kirana counter. The buyer opens a visibly cash-filled wallet toward the counter in one clear movement. Keep the same modest rice stock visible and unchanged in the background throughout. Do not show the shopkeeper raising prices or buyers bidding; those belong to later actions. Simulated editorial review only, not real audience research.
+
+### Recommended production approach
+
+**Owner-recorded staged footage** is recommended. A real wallet opening and a real rice sack will be more convincing than AI-generated cash, hands or shop details. Reuse the same shop/counter and rice-stock setup as Action 03 if possible, so the supply appears continuous across the edit. Obtain the shopkeeper's permission if filming in a real shop.
+
+### Copy-ready recording prompt
+
+**ACTION 04 — MORE MONEY, SAME RICE SUPPLY**
+
+Record one continuous vertical 9:16 close-medium shot, approximately 4 seconds long, at an authentic ordinary Indian neighbourhood kirana-shop counter or a carefully recreated Indian shop counter.
+
+Show one ordinary Indian adult buyer standing or seated at the counter. Use natural everyday Indian clothing and believable local-shop surroundings. Keep a modest, visibly finite sack or container of rice in the background, matching the limited-stock look established in Action 03. Do not use a foreign/Western-looking person, generic foreign supermarket, foreign shop fittings, luxury retail setting or culturally mismatched props.
+
+The buyer performs one clear physical action: opens a visibly cash-filled wallet and holds it toward the counter. Make the wallet opening and the cash visible without turning the shot into a close-up of individual banknote details. The rice stock remains in the same position and visibly unchanged throughout the shot. Keep both the opened wallet in the foreground and the unchanged rice stock in the background readable in the same composition.
+
+Use a steady camera at counter height, with a slight diagonal angle that shows the wallet and rice stock together. The buyer's hand and wallet provide the main movement; do not rely on zoom, pan or camera movement. End with the wallet held open for a brief beat while the rice stock remains unchanged.
+
+One buyer. One wallet-opening action. One continuous take. No shopkeeper movement, no rice pouring, no price-board change, no bidding, no crowd, no cuts and no montage.
+
+Capture natural Indian shop ambience at a low level. No dialogue, no music and no dramatic sound effects. Add a small editing label in VN if needed: “డబ్బు ఎక్కువైంది” and a restrained second label near the rice: “బియ్యం మాత్రం అదే”. Do not add a real government announcement, fake bank alert or claim that an actual payment occurred.
+
+Avoid readable personal information, visible customer faces, private shop records, bank branding, fabricated transaction screens, exaggerated stacks of cash, counterfeit-looking close-up banknotes, and any camera-only movement.
+
+### Shot-specific quality checks
+
+1. The wallet must physically open during the shot; a static wallet/cash display is not acceptable.
+2. The rice stock must remain visible and unchanged from start to finish.
+3. Both cash and rice must be understandable in the same vertical frame.
+4. The Indian person, shop and props must look authentic and ordinary.
+5. Keep the action distinct from Action 05 (buyers competing with offers) and Action 06 (shopkeeper flipping the price board).
+
+**Editing note:** If Action 03 uses a particular rice sack/container and counter, reuse the same setup for continuity. Do not imply the cash itself creates more rice; the unchanged stock is the point of this shot.
+
+**Approval gate:** Await the owner's approval of this exact recording approach and prompt. Do not record or generate until explicitly approved. This preparation does not authorize production and does not waive the pending Action 02/03 approvals.
