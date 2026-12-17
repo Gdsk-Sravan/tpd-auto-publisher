@@ -657,3 +657,51 @@ End with the small measured portion settled in the weighing pan while the buyer'
 6. Do not introduce any price text or suggest this is a real documented transaction.
 
 **Approval gate:** Await the owner's approval of this exact Google Flow prompt. Do not generate until explicitly approved. This preparation does not authorize generation and does not waive the pending Action 02/03/04/05/06 approvals.
+
+
+## ACTION 09 — RBI'S OFFICIAL CURRENCY-MANAGEMENT EXPLANATION
+
+**Status: SOURCE VERIFIED — SCREEN-RECORDING PLAN PREPARED — AWAITING OWNER APPROVAL.** This action uses a genuine RBI webpage, not Google Flow generation. No screen recording has been made.
+
+**Final Reel allocation:** 0:38–0:42 (4 seconds; provisional, align to the actual approved audio waveform).
+
+**Exact locked narration anchor:**
+“అందుకే RBI ఇష్టం వచ్చినట్లు డబ్బు ముద్రించదు. మరి ఎన్ని కొత్త నోట్లు అవసరమో…”
+
+**Verified official source:** RBI, “Indian Currency” FAQ, updated 15 April 2025:
+https://rbi.org.in/Commonman/English/Scripts/FAQs.aspx?Id=3158
+
+Relevant on-page section:
+- Question 6, “What is the role of the Reserve Bank of India in currency management?” explains that RBI, in consultation with the Central Government and other stakeholders, estimates the quantity of banknotes likely to be needed denomination-wise in a year and places indents with currency presses.
+- Question 12 explains the factors used to estimate annual banknote printing requirements. Reserve this deeper explanation for Action 11 if needed; Action 09 should only establish that RBI has a formal currency-management process.
+
+**Eight-persona simulated visual review:**
+- **YE — Young Explorer:** Wants the RBI identity and relevant heading visible immediately.
+- **DN — Digital Native:** Wants a real, quick screen scroll, not a static screenshot.
+- **CB — Career Builder:** Wants the source to look credible and directly connected to the narration.
+- **PDM — Practical Decision-Maker:** Wants the viewer to see the actual official explanation, not an invented summary.
+- **FSV — Family & Society Viewer:** Wants clean, readable mobile framing.
+- **EV — Experienced Viewer:** Insists the actual RBI page URL/domain is visible and no outdated or unrelated figures are highlighted.
+- **HKE — Heritage & Knowledge Explorer:** Prefers primary-source evidence from RBI itself.
+- **CGV — Curious General Viewer:** Wants the relevant currency-management heading to be easy to spot in four seconds.
+
+**Panel synthesis:** Use a genuine screen recording of the RBI FAQ page. Begin with the page identity/title and smoothly scroll to Question 6, stopping with the question heading and first explanatory paragraph visible. Keep the actual RBI domain/source identity visible wherever the phone/browser layout allows. No generated webpage, fabricated RBI logo, simulated official interface or added explanatory graphics. Simulated editorial review only, not real audience research.
+
+### Copy-ready screen-recording instructions
+
+1. Open the official RBI FAQ URL above on a phone browser before recording.
+2. Confirm the address bar/domain is **rbi.org.in** and the page heading reads **Indian Currency**.
+3. Use the phone's built-in screen recorder. Record in vertical orientation.
+4. Start on the genuine RBI page heading, then make one smooth, deliberate scroll to Question 6: **“What is the role of the Reserve Bank of India in currency management?”**
+5. Stop with the question heading and the first paragraph visible. The paragraph should visibly include RBI consulting the Central Government and estimating the quantity of banknotes likely to be needed.
+6. Keep the recording continuous and steady. Do not add browser mockups, recreated text, fake cursor movements, artificial highlights or overlays.
+7. Capture approximately 4 seconds of usable footage. If the page takes longer to reach the relevant paragraph, prepare the page at the correct scroll position before recording, then capture a short continuous scroll/reveal that still shows the real page and source identity.
+
+**Shot-specific quality checks:**
+1. The page must be the genuine RBI website, with the actual rbi.org.in domain.
+2. “Indian Currency” and the Question 6 currency-management heading must be readable.
+3. The relevant first paragraph must be visible long enough to substantiate the narration.
+4. Do not show the detailed estimation factors here; keep those for Action 11 to avoid repeating the same information.
+5. Do not imply RBI independently decides every aspect: the official FAQ explicitly describes consultation with the Central Government and other stakeholders.
+
+**Approval gate:** Await the owner's approval of this exact source and screen-recording plan. Do not record or proceed to Action 10 until explicitly approved.
