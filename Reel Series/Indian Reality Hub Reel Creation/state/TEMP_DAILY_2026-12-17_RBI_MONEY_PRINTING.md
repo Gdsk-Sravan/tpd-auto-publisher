@@ -8,7 +8,7 @@ Branch: main
 The owner confirmed that the recorded voiceover has already been edited to fit within one minute by increasing playback speed and removing unnecessary material. This storyboard must therefore fit the existing audio. Do not expand the narration, add new voiceover, or plan a 2-minute Reel.
 
 **Target edit duration: 60 seconds maximum.**
-**Proposed structure: 12 separate moving clips/actions.**
+**Approved structure: 13 separate moving clips/actions.**
 The per-action timings below are provisional allocation totaling exactly 60 seconds. During assembly, align each clip to the actual waveform and spoken phrase; if the supplied audio is shorter than 60 seconds, shorten clips to match it. Do not slow or stretch the approved audio to fit the storyboard.
 
 Each clip has ONE principal visible physical/environmental action. Camera movement may support it but cannot be the only movement. Do not generate any clip until its own prompt has passed the required panel review and the owner has explicitly approved it.
@@ -75,19 +75,19 @@ The time allocations below total 60 seconds exactly. They are a ceiling/rough ed
 
 | Action | Time | Narration anchor | One principal visible action | Viewer takeaway |
 |---|---:|---|---|---|
-| 01 | 0:00–0:04 (4s) | “అందరినీ కోటీశ్వరుల్ని చేయొచ్చుగా?” | A person turns their phone screen toward camera, showing an editor-added fictional ₹1 crore credit alert. | The provocative hypothetical. |
-| 02 | 0:04–0:08 (4s) | “ప్రతి భారతీయుడి బ్యాంక్ అకౌంట్‌లో ₹1 కోటి… పేదరికం…?” | One family member reacts in disbelief to the huge balance; use a quick cut to imply the nationwide hypothetical, not a montage of many unrelated actions. | Would money alone end poverty? |
-| 03 | 0:08–0:13 (5s) | “ఒక ఊరిలో 100 మంది… 100 కిలోల బియ్యం…” | A shopkeeper weighs rice and places the measured sack beside a visibly limited stock. Add “100 మంది / 100 kg” in editing. | Fixed supply of rice. |
-| 04 | 0:13–0:17 (4s) | “ప్రభుత్వం అందరికీ భారీగా డబ్బు ఇచ్చింది. కానీ బియ్యం మాత్రం 100 కిలోలే…” | A buyer opens a wallet full of cash and looks back at the unchanged rice stock. | More money, same goods. |
-| 05 | 0:17–0:22 (5s) | “అందరూ బియ్యం కొనడానికి ఎక్కువ ధర కూడా చెల్లించడానికి సిద్ధపడతారు…” | Buyers raise their hands/offers toward the shopkeeper in one coordinated bidding moment. Keep the crowd calm and readable. | Competition for limited goods. |
-| 06 | 0:22–0:27 (5s) | “వ్యాపారులు బియ్యం ధర పెంచుతారు. నిన్న ₹50… ఇప్పుడు ₹200…” | The shopkeeper flips one price board from ₹50 to ₹200. Add “ఉదాహరణ” as an edit label; these are script-example prices, not current market data. | The price rises. |
-| 07 | 0:27–0:32 (5s) | “డబ్బు నాలుగు రెట్లు… కొనగలిగే బియ్యం మాత్రం పెరగలేదు.” | The shopkeeper measures the same small quantity of rice into the buyer's bag, despite the buyer holding more cash. | Purchasing power has not improved. |
-| 08 | 0:32–0:38 (6s) | “డబ్బు మాత్రమే పెరిగితే ధరలు పెరిగి… డబ్బు విలువ తగ్గిపోయే ప్రమాదం…” | Signature explanation: in one connected educational animation, money tokens multiply while the rice pile stays fixed and one price marker rises. No extra symbols or sub-actions. | More money chasing the same supply can push prices up. |
-| 09 | 0:38–0:42 (4s) | “అందుకే RBI ఇష్టం వచ్చినట్లు డబ్బు ముద్రించదు. మరి ఎన్ని కొత్త నోట్లు అవసరమో…” | A phone screen recording scrolls through a genuine RBI official information page about currency management/cash demand. Keep the actual source identity visible. | RBI manages currency based on assessed needs. |
-| 10 | 0:42–0:46 (4s) | “ప్రజలకు ఎంత నగదు అవసరం… పాత నోట్లలో ఎన్ని పాడయ్యాయి…” | A bank/currency worker sorts worn notes into a separate reject pile. Use genuine licensed footage or clearly label as illustrative reconstruction. | Worn notes and cash needs are considered. |
-| 11 | 0:46–0:50 (4s) | “కేంద్ర ప్రభుత్వంతో సంప్రదించి కొత్త నోట్ల ముద్రణకు ఏర్పాట్లు…” | A screen recording scrolls a genuine official RBI/government source that explains the institutional currency-issuance framework. Do not fabricate a meeting, official document or signature. | Official coordination, shown through verifiable source material. |
-| 12 | 0:50–0:55 (5s) | “బియ్యం ఉత్పత్తి పెరగాలి. కొత్త ఫ్యాక్టరీలు రావాలి. ఉద్యోగాలు పెరగాలి… ఉత్పత్తి కూడా పెరగాలి.” | Factory workers actively package finished goods on a moving production line. Choose one clear Indian-context licensed video clip. | More production and jobs create real economic value. |
-| 13 | 0:55–1:00 (5s) | “డబ్బు ముద్రిస్తే… ఉత్పత్తి పెరగాలి!” + funny Followers CTA | A person taps Follow on a generic phone UI; overlay the takeaway first, then reveal the IRH logo and funny CTA. | Memorable conclusion and channel follow. |
+| 01 | 0:00–0:04 (4s) | “అందరినీ కోటీశ్వరుల్ని చేయొచ్చుగా?” | A phone rests on a table; an ordinary Indian person quickly reaches in, lifts it and turns the screen directly toward the camera in one continuous reveal. Keep the generated screen blank/neutral; add the fictional ₹1 crore alert in VN. | The provocative hypothetical. |
+| 02 | 0:04–0:08 (4s) | “ప్రతి భారతీయుడి బ్యాంక్ అకౌంట్‌లో ₹1 కోటి… పేదరికం…?” | One Indian family member sees the revealed amount and visibly recoils in disbelief, eyes widening and body leaning back. Keep it to one clear reaction; no crowd montage. | Would money alone end poverty? |
+| 03 | 0:08–0:13 (5s) | “ఒక ఊరిలో 100 మంది… 100 కిలోల బియ్యం…” | A shopkeeper actively scoops rice into a hanging weighing scale; the scale swings and settles beside a visibly small, finite stock. Add “100 మంది / 100 kg” in VN. | Fixed supply of rice. |
+| 04 | 0:13–0:17 (4s) | “ప్రభుత్వం అందరికీ భారీగా డబ్బు ఇచ్చింది. కానీ బియ్యం మాత్రం 100 కిలోలే…” | A buyer opens a visibly cash-filled wallet toward the counter while the same small rice stock remains unchanged in the background; make the unchanged supply easy to compare. | More money, same goods. |
+| 05 | 0:17–0:22 (5s) | “అందరూ బియ్యం కొనడానికి ఎక్కువ ధర కూడా చెల్లించడానికి సిద్ధపడతారు…” | Several buyers simultaneously thrust their cash offers forward toward the shopkeeper in one coordinated, readable bidding moment. No pushing, fighting or chaotic crowd movement. | Competition for limited goods. |
+| 06 | 0:22–0:27 (5s) | “వ్యాపారులు బియ్యం ధర పెంచుతారు. నిన్న ₹50… ఇప్పుడు ₹200…” | The shopkeeper physically flips a hinged price board from its old side to its new side. Add the ₹50 → ₹200 values and “ఉదాహరణ” in VN; do not rely on generated text. | The price rises. |
+| 07 | 0:27–0:32 (5s) | “డబ్బు నాలుగు రెట్లు… కొనగలిగే బియ్యం మాత్రం పెరగలేదు.” | The shopkeeper completes one measured scoop and pours it into the buyer's open bag; the buyer's extra cash stays visible, but the rice portion remains small and unchanged. | Purchasing power has not improved. |
+| 08 | 0:32–0:38 (6s) | “డబ్బు మాత్రమే పెరిగితే ధరలు పెరిగి… డబ్బు విలువ తగ్గిపోయే ప్రమాదం…” | One connected educational animation: identical money tokens visibly multiply and spread outward; the rice pile remains exactly the same size; one simple price marker rises. Keep the movement continuous and easy to read. | More money chasing the same supply can push prices up. |
+| 09 | 0:38–0:42 (4s) | “అందుకే RBI ఇష్టం వచ్చినట్లు డబ్బు ముద్రించదు. మరి ఎన్ని కొత్త నోట్లు అవసరమో…” | A real screen recording shows a finger actively scrolling a verified RBI official page to the relevant currency-management information. Capture the actual page and source identity; do not generate or imitate the website. | RBI manages currency based on assessed needs. |
+| 10 | 0:42–0:46 (4s) | “ప్రజలకు ఎంత నగదు అవసరం… పాత నోట్లలో ఎన్ని పాడయ్యాయి…” | A currency worker's hands rapidly inspect a small stack of worn notes and place one visibly damaged note into a separate reject tray. Use genuine licensed footage or label a staged reconstruction. | Worn notes and cash needs are considered. |
+| 11 | 0:46–0:50 (4s) | “కేంద్ర ప్రభుత్వంతో సంప్రదించి కొత్త నోట్ల ముద్రణకు ఏర్పాట్లు…” | A real screen recording scrolls a verified RBI/government source and stops on the passage explaining the currency-issuance framework. Use the actual page only; no fabricated meeting, document or signature. | Official coordination, shown through verifiable source material. |
+| 12 | 0:50–0:55 (5s) | “బియ్యం ఉత్పత్తి పెరగాలి. కొత్త ఫ్యాక్టరీలు రావాలి. ఉద్యోగాలు పెరగాలి… ఉత్పత్తి కూడా పెరగాలి.” | On a moving production line, an Indian factory worker lifts one finished carton from the conveyor and places it onto the outgoing stack. Keep the conveyor and carton movement visible; use licensed footage. | More production and jobs create real economic value. |
+| 13 | 0:55–1:00 (5s) | “డబ్బు ముద్రిస్తే… ఉత్పత్తి పెరగాలి!” + funny Followers CTA | A hand decisively taps the Follow control on a generic phone screen; overlay the economic takeaway first, then reveal the IRH logo and funny CTA in VN. | Memorable conclusion and channel follow. |
 
 **Total allocation: 60 seconds.** If the audio is shorter, remove time from the relevant visual holds, not from the spoken audio. Do not cram two actions into one Flow clip to preserve the table's timing.
 
@@ -141,12 +141,71 @@ Persona key:
 - Follow the current production rules: ₹0-only, check actual free access/credits before relying on Flow, one output by default, no automatic retries, preserve required watermark, and obtain owner approval of each complete prompt before generation.
 - Inspect each generated clip before moving to the next action.
 
+
+## 6A. Action 01 — fresh visual panel review and prompt draft
+
+**Owner direction:** The owner approved starting Action 01 and reiterated that the visual must contain meaningful physical movement, not a stationary phone with camera zooming. Prompts are prepared one action at a time.
+
+**Exact narration anchor:** “అందరినీ కోటీశ్వరుల్ని చేయొచ్చుగా?”
+
+**Viewer takeaway:** This is a hypothetical: imagine an ordinary person suddenly seeing a ₹1 crore credit in their account. The phone reveal should create the curiosity; the amount itself will be added in VN, not generated by Flow.
+
+**Eight-persona independent simulated visual review** (editorial hypotheses only; not real audience research):
+- **YE — Young Explorer:** A hand quickly grabs the phone and turns it toward the viewer; the sudden reveal creates an immediate question.
+- **DN — Digital Native:** Make it a fast, natural phone reveal, not a slow product shot; keep the screen clean so the ₹1 crore overlay can be added sharply in editing.
+- **CB — Career Builder:** Use a believable everyday Indian home and an ordinary smartphone; avoid a real bank brand or a misleading genuine transaction screen.
+- **PDM — Practical Decision-Maker:** The phone must move clearly from table level to a front-facing screen position; the amount must be readable after VN overlay.
+- **FSV — Family & Society Viewer:** Use a relatable Indian household setting and natural human movement, not a glossy foreign-looking commercial.
+- **EV — Experienced Viewer:** Do not fabricate bank branding, account details, transaction IDs or a realistic bank app; the notification must be an obvious fictional overlay added in post.
+- **HKE — Heritage & Knowledge Explorer:** Keep the visual literal and uncluttered; no unrelated money graphics or decorative props.
+- **CGV — Curious General Viewer:** Start with the phone on the table, then a quick hand reaches in, lifts it and turns the screen toward camera in one continuous reveal.
+
+**Panel synthesis:** 8/8 support a fast physical phone reveal. The selected action is one continuous reach–lift–turn gesture. Do not add unlocking, typing, money flying, a family montage or extra camera tricks. The screen remains blank/neutral in generated footage; VN adds the fictional ₹1 crore alert and any necessary “hypothetical” cue. This avoids unreliable AI text and avoids implying a real bank transaction.
+
+**Why Flow is being considered:** A short, realistic Indian-person/phone interaction may provide more natural hand and body movement than a static graphic. However, the phone reveal can also be filmed directly on the owner's phone at ₹0. Flow remains optional; use it only if the current UI confirms a genuinely free generation route and the owner accepts the credit/cost shown. If not, use a real phone recording plus VN overlay.
+
+### Action 01 — prompt draft (not yet generation-authorised)
+
+**Final Reel timecode:** 00:00–00:04  
+**Final edit duration:** 4 seconds  
+**Raw generation duration:** Must be checked against the current Google Flow UI before generation; do not assume a selectable duration. If the available raw clip is longer, trim the chosen 4-second segment in VN without slowing it.  
+**Output count:** One only  
+**Generation mode:** Text-to-video unless an actual reference is supplied; no reference image is currently specified.  
+**Audio:** Silent; voiceover will be added in VN.
+
+**Copy-ready prompt:**
+
+> Create one continuous, photorealistic video shot for an Indian educational Instagram Reel.
+>
+> FORMAT: Native vertical portrait 9:16, target 1080 × 1920 or the highest available true 9:16 resolution. Do not create landscape, square or 4:3 footage. Compose for a full-screen phone display with the phone and hand in the central safe area; leave clear space at the top and bottom for Instagram interface overlays and captions.
+>
+> FINAL EDIT USE: 4 seconds, corresponding to Reel timecode 00:00–00:04. The raw generation duration must be selected separately in the Flow UI and verified before generation; do not assume a duration.
+>
+> SETTING: An ordinary, contemporary Indian home in daylight, with believable Indian interior details. One ordinary Indian adult is beside a small table. Natural everyday clothing and appearance; no foreign/Western-looking person or generic foreign home.
+>
+> ACTION: Begin with a modern, unbranded smartphone lying flat on the table, screen dark. In one quick, natural, uninterrupted gesture, the person's hand enters frame, firmly picks up the phone and rotates the wrist so the phone screen faces directly toward the camera. The phone travels visibly from table height to the centre of the frame. End with the phone held steady, screen facing the viewer and clearly visible. The hand, phone and wrist must move naturally and continuously; the reveal is the main event.
+>
+> CAMERA: Medium close-up from a slightly low tabletop angle, framing the hand and phone clearly. Use a restrained, short follow movement to keep the phone centred as it is lifted. The camera movement only supports the physical phone action; do not use zooming as the main movement. One shot, no cuts.
+>
+> SCREEN: Keep the phone display plain, clean and neutral with no readable text, no bank interface, no logos, no numbers and no personal information. The fictional ₹1 crore credit alert will be added separately in VN.
+>
+> LIGHTING AND STYLE: Natural daylight, realistic skin and hand anatomy, believable phone reflections, grounded contemporary Indian setting, documentary-style realism rather than a glossy advertisement.
+>
+> STRICT RESTRICTIONS: No bank names or logos, no real account information, no transaction IDs, no generated text, no floating cash, no coins, no money explosion, no extra people, no extra hands or fingers, no morphing phone, no duplicated phone, no cuts, no slow motion, no camera-only zoom, no watermark removal or concealment. Preserve any Google Flow watermark.
+>
+> EXPECTED RESULT: A clear 4-second visual in which an Indian person physically picks up a phone and turns its screen toward the viewer in one smooth, energetic reveal. The viewer should immediately understand that a surprising notification is about to be shown; the exact ₹1 crore message is added in VN.
+
+**Shot-specific failure checks:** malformed fingers; phone bending/morphing; screen turning away or becoming unreadable; fake banking UI/text; foreign-looking setting/person; phone barely moving; camera zoom replacing the hand action; important content cropped by the 9:16 safe area.
+
+**Approval status:** Action 01 visual concept and prompt draft presented to owner. Not approved/locked yet. No Flow generation has been authorised or started. Before generation, verify the current mobile Flow mode, true 9:16 option, available raw duration, highest output resolution, output count and displayed cost. If the route is not ₹0, stop and use the phone-recorded VN alternative.
+
 ## 6. Approval status
 - Final script: owner-approved and locked.
 - 60-second cap: owner instruction.
 - 13-action storyboard: proposed; owner approval pending.
 - Panel review: completed as simulated editorial review and recorded above.
-- Google Flow prompts: not written.
+- Action 01 prompt: drafted and awaiting owner approval; generation not authorised.
+- Actions 02–13 prompts: not yet written; each will receive its own fresh panel review.
 - Asset generation/download: not started.
 - Video generation: not started.
 - Cover/caption/metadata: not started.
