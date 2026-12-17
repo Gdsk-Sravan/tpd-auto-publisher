@@ -1430,3 +1430,15 @@ Confirm the output is exactly 5 seconds and vertical 9:16; this is the final clo
 - [ ] Owner approval of exact prompt and actual settings — pending.
 
 **Approval gate:** Await the owner's approval. Do not generate, retry or spend credits until actual Flow settings and cost are visible and the owner explicitly approves them.
+
+---
+
+## OWNER APPROVAL LOG — PRODUCTION INSTRUCTIONS
+
+**17 December 2026 — OWNER CONFIRMATION**
+
+The owner explicitly confirmed: **“Production instructions approved and locked.”**
+
+The production instructions and the established production safeguards in this workspace are now treated as approved and locked. Follow them as the controlling production standard for this Reel. Do not silently alter, relax or bypass them.
+
+This approval locks the production instructions; it does **not** by itself approve an unapproved individual Flow prompt, verify Flow settings or credit cost, authorize generation, or mark any generated clip as approved. Individual prompt and generation gates remain in force wherever their status is still pending.
