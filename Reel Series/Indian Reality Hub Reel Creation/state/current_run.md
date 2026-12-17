@@ -1,6 +1,6 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-Active state: METADATA_APPROVED — FINAL QC PENDING
-Last updated: 2026-12-16
+Active state: LOG_PENDING — FINAL QC PASSED; LOGGING AUTHORIZED
+Last updated: 2026-12-17
 
 ## ACTIVE RUN — Sree Padmanabhaswamy Temple: Kallara B and the official records
 - Run identifier/date: 2026-12-16.
@@ -10,8 +10,9 @@ Last updated: 2026-12-16
 - Script/production: Owner proceeded through production and confirmed that the cover was uploaded and locked. Do not reopen or alter the locked script, production assets or cover during metadata/QC.
 - Cover approval: Owner explicitly confirmed “Cover approved and locked” in this conversation. Cover is uploaded; no series/part numbering.
 - Metadata approval: Owner approved the revised Instagram caption, YouTube Shorts title and YouTube description on 2026-12-16. Instagram caption opening: “ఆలయంలో అంతులేని నిధులా? 😮”. The caption body explains the six vaults, Supreme Court directions and Kallara B, with hashtags. The YouTube title and description are the Telugu drafts presented in this conversation.
-- Current state: METADATA_APPROVED. Final package QC is the next step.
-- Logging authorization: Earlier “Log it” instruction was given before the YouTube title and description were explicitly approved. Do not treat that earlier instruction as the post-approval logging authorization; obtain a fresh exact “Log it” after final QC.
+- Current state: LOG_PENDING. Final QC passed; topic-history logging is authorized and in progress.
+- Final QC: Passed on 2026-12-17. Topic, central angle, benchmark narration, approved Instagram caption, YouTube Shorts title and YouTube description are consistent. Standalone Reel; no part number. Court-record caveat about Kallara B remains time-bound to the 2020 judgment. The benchmark and current-run record preserve the approved narration and metadata. Audit limitation: a separate run-specific locked-script path and standalone cover file path were not verified in the accessible GitHub files; owner approval is recorded in this state, and the benchmark notes the cover was uploaded and locked. No locked assets were altered.
+- Logging authorization: Owner explicitly said “Log it” on 2026-12-17, after final QC.
 - Publication: Not confirmed. No publishing or scheduling performed.
 
 
