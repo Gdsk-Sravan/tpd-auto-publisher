@@ -211,3 +211,61 @@ Persona key:
 - Cover/caption/metadata: not started.
 
 Next gate: owner reviews and approves or requests changes to this 13-action, maximum-60-second storyboard. Only after approval should Action 01 receive its separate fresh eight-persona prompt review.
+
+
+## 7. Action 01 — first-action development (2026-12-17)
+
+**Owner instruction:** “Okay, let's start with the first action.” Treated as approval to begin Action 01. This does not authorize recording, Flow generation or lock the proposed shot.
+
+### Exact narration anchor
+“అందరినీ కోటీశ్వరుల్ని చేయొచ్చుగా?”
+
+### Viewer understanding
+A sudden, fictional ₹1 crore bank-credit alert is the provocative hypothetical that makes the viewer wonder whether giving everyone money could make everyone rich.
+
+### Eight-persona visual-direction review
+Simulated editorial feedback only; not real audience research or measured viewer behaviour.
+
+| Persona | Independent visual suggestion | Concern / vote |
+|---|---|---|
+| YE — Young Explorer | Start with a phone lying face-down, then a hand quickly picks it up and turns the screen toward the viewer. | **Vote: owner-recorded phone shot.** The reveal is instantly understandable and creates curiosity. |
+| DN — Digital Native | Use a quick, natural hand movement; keep the phone screen clean and add the fictional alert in editing rather than asking AI to render text. | **Vote: owner-recorded phone shot.** AI text/UI may look fake or garbled. |
+| CB — Career Builder | Show a generic phone, not a real bank app; the ₹1 crore alert should be clearly hypothetical. | **Vote: owner-recorded/staged shot.** Credibility matters; no real bank branding. |
+| PDM — Practical Decision-Maker | A real hand lifting and rotating the phone is more relatable than a floating graphic. | **Vote: owner-recorded phone shot.** Make the amount legible in post. |
+| FSV — Family & Society Viewer | Use a familiar home/table setting and one person's hand; avoid a staged crowd reaction. | **Vote: owner-recorded phone shot.** Simple and relatable. |
+| EV — Experienced Viewer | Avoid fabricated banking interfaces, account names, balances, transaction IDs or real customer data. Use a generic screen with a clearly fictional overlay added later. | **Vote: owner-recorded phone shot.** Better visual honesty. |
+| HKE — Heritage & Knowledge Explorer | The phone reveal is sufficient for this modern hypothetical; no elaborate animation is needed. | **Vote: owner-recorded phone shot.** Save generated visuals for concepts that need them. |
+| CGV — Curious General Viewer | Make the phone enter the frame through a decisive lift-and-turn movement; reveal the large amount only after the screen faces camera. | **Vote: owner-recorded phone shot.** Strong hook with one clear action. |
+
+**Panel result: 8/8 prefer a real owner-recorded/staged phone shot over Flow for this action.** Simulated creative vote only.
+
+### Approach comparison and decision
+- **Owner-recorded staged footage — selected.** The phone and hand are ordinary, easy-to-film subjects. The physical reveal can be controlled, the fictional ₹1 crore alert can be added accurately in VN/Canva, and no Flow credit is needed.
+- **Google Flow — not selected for Action 01.** It adds little value here, may produce unreliable screen text/UI, and is unnecessary when the owner can record the action directly.
+- **Stock footage — not selected.** A generic phone shot is unlikely to match the exact hand movement and can be filmed more precisely by the owner.
+
+### Action 01 recording prompt — copy-ready
+**A01 | Vertical phone reveal | Owner-recorded staged footage | Target final edit: approximately 4 seconds**
+
+Record one continuous, close, vertical shot. Place a smartphone face-down on a clean table in a normal Indian home setting. Keep the camera close to table height, angled slightly from the front so the phone and the hand remain clearly visible. A person's hand enters frame with a quick, natural movement, picks up the phone, rotates it in one smooth motion so the screen faces the camera, and brings it slightly closer to the lens. The movement should feel spontaneous and confident, not slow or robotic. Let the screen settle facing the viewer for a brief readable hold at the end. Use a plain, bright, blank or generic screen with no real bank logo, no personal information, no real account details and no generated lettering. Keep the phone and hand inside the central mobile-safe area. Shoot in native 9:16 portrait. The camera may make a subtle handheld follow to keep the phone framed, but the main movement must come from the hand physically lifting and rotating the phone. No zoom-only shot, no static phone beauty shot, no montage, no second action, no fake bank branding.
+
+**Editing note:** Add a clearly fictional notification/overlay after recording: “₹1,00,00,000 credited” (or a concise Telugu equivalent), with a small “ఊహించండి” / hypothetical cue if needed. Do not show a real bank name, account number, customer name or transaction ID. Add no claim that a real payment occurred.
+
+### Pre-recording quality check
+- One visible action: hand lifts and rotates the phone to reveal its screen.
+- Subject-driven motion is the main movement; camera follow is secondary.
+- No readable text is delegated to the camera or AI.
+- Fictional ₹1 crore overlay is added in editing and must not resemble a real bank's branded interface.
+- No generation credits, paid tools or extra apps are needed.
+- This is a staged illustrative hook, not documentary footage.
+- Final duration is provisional; align it to the actual recorded voiceover. Do not stretch audio.
+
+### Action 01 status
+- Eight-persona review: complete (8/8 owner-recorded recommendation).
+- Visual approach: proposed owner-recorded staged shot.
+- Recording prompt: presented for owner review.
+- Google Flow prompt: not required/recommended for this action.
+- Owner approval of this shot direction/prompt: pending.
+- Recording: not started.
+- Flow generation: not authorized and not planned.
+- Next step: owner approves or requests changes to Action 01. Only after approval should Action 02 be reviewed.
