@@ -151,4 +151,4 @@ Persona key:
 - Video generation: not started.
 - Cover/caption/metadata: not started.
 
-Next gate: owner reviews and approves or requests changes to this 12-action, 60-second storyboard. Only after approval should Action 01 receive its separate fresh eight-persona prompt review.
+Next gate: owner reviews and approves or requests changes to this 13-action, maximum-60-second storyboard. Only after approval should Action 01 receive its separate fresh eight-persona prompt review.
