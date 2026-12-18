@@ -310,3 +310,43 @@ Keep rejected benchmark examples as lessons; do not repeat the previously identi
 
 ### A01 status correction
 The first A01 prompt shown earlier did NOT satisfy this full benchmark (among other things, it did not define the complete layout/safe area and overlay clearance, exact final-edit timecode, currently supported raw generation duration, and a complete exact-text policy; it was also shown before the required benchmark gate was completed). It is withdrawn and is NOT approved. Its 8.37/10 checklist average does not qualify it as benchmark PASS. Do not generate it. Rebuild A01 from the beginning under this benchmark after verifying the current Flow model/UI settings and assembling the reference board. Do not ask the owner to approve the withdrawn draft.
+
+
+---
+
+## 9. Owner-approved Google Images-first change — 18 December 2026
+
+The owner has directed that all future IRH Flow prompts use real Google Images references instead of asking Flow to invent the appearance of a real subject.
+
+### Permanent rule now in force
+- Search Google Images for the exact real subject before drafting any prompt.
+- Open and inspect the image itself and its source page.
+- Prefer multiple independent reliable visual references where reasonably available; disclose when only one genuine photo is available.
+- Record the image source URL, what it visibly proves, and what it does not prove.
+- Build a specific visual-ground-truth description from the inspected references.
+- Add the chosen reference image(s) to Google Flow as ingredients and explicitly instruct Flow to reproduce the real subject's defining appearance faithfully.
+- This is mandatory for every action and every future IRH Reel, not only the Hundi reel.
+
+### Important Google Flow capability clarification
+Official Google Flow Help documents adding visual references by uploading images from the device or selecting assets from the project library. It does not establish that a text prompt alone makes Flow search Google Images and automatically fetch the result. Therefore, the workflow is: assistant searches and inspects Google Images, supplies source links and Android steps, then the selected image is added to Flow as an ingredient. Do not promise automatic Google Images retrieval inside Flow unless current official documentation and the owner's UI verify it.
+
+### A01 rework status
+- The previously shown A01 generated clip has been inspected. It depicts a rounded white cloth-covered container on a pedestal with an opening at the top. It does not match the documented Tirumala Srivari Hundi's distinctive tall, suspended brass/copper vessel and long white cloth cover. It is rejected for this scene and must not be used.
+- A01 is reopened for a fresh reference-led prompt. The earlier A01 prompt remains withdrawn and unapproved.
+- Newly inspected primary description: TTD's official article describes a high brass vessel with white cloth tied to the ceiling at four corners (https://news.tirumala.org/brahmotsavam-special_-tirumala-hundi-akshya-patra/).
+- Newly inspected visual/text source: Andhra Jyothy's Tirumala Srivari Hundi feature, image and description (https://www.andhrajyothy.com/2022/prathyekam/tirumala-srivari-hundimrgsprathyekam-735670.html). The article describes a large copper vessel lowered inside a tall, straight, sack-shaped white cloth cover, with the upper cloth tied by ropes; the inspected photo shows the white hanging Hundi, chains and temple context.
+- Flow reference-ingredient limitation: official Google Flow Help says references are added by uploading from the device or selecting project-library assets. It does not confirm automatic Google Images retrieval from prompt text. The owner must add the selected reference image to Flow; the assistant will provide exact source links and mobile steps.
+- No new A01 prompt has been approved. No generation is authorized. No credits may be spent until the live UI cost is confirmed as ₹0 and the owner separately authorizes generation.
+
+### A01 updated status
+| Item | Status |
+|---|---|
+| Previous generated clip | INSPECTED — REJECTED for inaccurate Hundi appearance |
+| Previous A01 prompt | WITHDRAWN — NOT APPROVED |
+| New reference-led A01 prompt | TO BE REVIEWED |
+| Google Images reference | FOUND — source links provided in current conversation |
+| Reference added to Flow | NOT YET CONFIRMED |
+| Prompt approval | NO |
+| ₹0 cost in current UI | NOT VERIFIED |
+| Separate generation authorization | NO |
+| Generation | NOT AUTHORIZED |
