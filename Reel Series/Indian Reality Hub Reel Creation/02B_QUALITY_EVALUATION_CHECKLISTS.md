@@ -165,7 +165,7 @@ Use this checklist for each individual AI-generation prompt. One prompt must req
 
 1. **Script development:** Prepare the script and conduct the full eight-persona, 19-criterion evaluation.
 2. **Script approval and lock:** The creator explicitly approves and locks the script.
-3. **Visual action planning:** Derive proposed actions from the locked script. The panel evaluates each action using the 14-criterion Action Evaluation Checklist.
+3. **Visual action planning:** Derive proposed actions from the locked script. The panel evaluates each action using the 15-criterion Action Evaluation Checklist, including explicit duration and whole-Reel runtime feasibility.
 4. **Action-plan approval:** Present the reviewed action plan, individual persona feedback, ratings, disagreements and unresolved concerns. Wait for creator approval.
 5. **Individual prompt preparation:** For each approved action, prepare one prompt and have the panel evaluate it using the 18-criterion Prompt Evaluation Checklist.
 6. **Prompt approval:** Show the final prompt, ratings, expected output, risks and confirmed cost route. Wait for explicit creator approval of that prompt.
@@ -203,3 +203,19 @@ For a real, identifiable subject, Google Images research can improve visual fide
 - [ ] Is the result clearly treated as an illustrative reconstruction rather than genuine footage?
 
 **Scoring rule:** Lack of a Google Images reference alone must not cause a prompt to FAIL or block production. Evaluate the prompt on the remaining 18 criteria and disclose likely fidelity limitations honestly.
+
+## 9. Duration and total-runtime gate (added 18 December 2026)
+
+Duration is a mandatory action-planning decision, not something to estimate after clips are generated.
+
+For every Reel:
+- Confirm the creator's maximum total runtime before preparing action prompts.
+- Allocate an exact intended final-edit duration to every action/scene before prompt writing.
+- The eight simulated personas must assess whether each duration is sufficient for the visual to be understood and whether narration can be delivered naturally within it.
+- Sum all scene durations, transitions, pauses and visual holds. The complete final edit must not exceed the creator's cap.
+- Check narration word count and natural speaking pace against the allocated timeline. If it does not fit, propose a script edit or a revised allocation and obtain approval; never rush narration to force the runtime.
+- Specify both final-edit duration and raw generation duration for every generated clip. Do not assume the raw generation duration equals final-edit duration; verify supported options in the current tool UI.
+- Once the owner approves the timeline, treat it as locked. Any timing change must be explained and re-approved.
+- No prompt preparation or generation until the full timeline passes this gate.
+
+**Critical fail:** Missing per-action timing, a total above the runtime cap, or narration that cannot naturally fit means the action plan is not ready for prompt production.
