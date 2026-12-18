@@ -272,3 +272,41 @@ This does not prove that this user's current Flow UI offers a ₹0 generation. T
 - Generation authorization: NOT GIVEN.
 - Cost: NOT VERIFIED; do not generate.
 - Next step: wait for the owner's explicit decision on this exact prompt. If approved, separately check the current Flow UI and obtain separate ₹0 generation authorization before one generation.
+
+
+---
+
+## 8. Recovered owner-approved Google Flow benchmark prompt standard (mandatory)
+
+This is a separate, previously approved benchmark standard and is mandatory in addition to Sections 1–7 and the canonical 02A/02B files. It was agreed in the IRH Flow prompt discussion on 17 December 2026. Do not treat the general production checklist as a substitute.
+
+### Benchmark target and process
+- Target quality: 100/100. The prompt should make a result meeting at least 70–80% of the intended output realistically achievable; do not promise the model will deliver it.
+- Before writing: review the locked script and exact narration anchor; resolve panel objections; research and verify the visual subject; inspect reference visuals; compare Flow with genuine footage, Google Earth or other already-approved tools; explain why Flow is the appropriate choice.
+- All eight simulated personas must review the concept and prompt. Preserve dissent and make required improvements before showing the final prompt.
+- Protect credits. Check model capability and current settings/cost. No speculative experiments, casual revisions, retries or credit use without separate explicit approval.
+- After approval, lock the prompt. Do not casually rewrite it. Any material change requires explaining why and obtaining permission to reopen it.
+
+### Required prompt construction
+1. The prompt itself must be fully self-contained and paste-ready. It must not rely on separate post-prompt instructions.
+2. Do not put action numbers, IDs, section headings or commentary inside the prompt text. Put labels and review notes outside the copy-ready prompt.
+3. Specify the purpose/meaning of the clip and exact duration. Include both:
+   - exact intended final-edit duration/timecode; and
+   - raw generation duration supported by the currently selected Flow model/UI.
+   Never invent timing or assume a model duration option; check the current UI.
+4. Specify native vertical 9:16 output.
+5. Define composition and layout precisely: subject position, framing, camera, background, empty/negative areas, safe area and clearance for platform interface/overlays. Keep critical subject details and any required text inside the central phone-safe area.
+6. Where relevant, specify authentic Indian people, clothing, objects, architecture and settings. Do not default to foreign-looking people, generic Western environments or culturally mismatched props.
+7. Text discipline: list the exact text permitted to appear, specify its exact placement and styling, and explicitly prohibit every other word, letter, number, logo, watermark-like label, subtitle or pseudo-text. If reliable text rendering is unlikely, redesign the visual as text-free; do not rely on post-prompt VN instructions to repair it.
+8. Request one clear, physically achievable visible action and one continuous clip only. No montage, multiple shots, separate activities, scene changes or hidden extra actions.
+9. Include factual/visual grounding and negative constraints based on inspected references. Don't use negative prompts as a substitute for proving model capability.
+10. Specify motion, camera movement, lighting, continuity, start/end state and audio/silence requirements as appropriate. The prompt must be complete enough to paste and generate without an external instruction list.
+11. Before presenting it, run a final validation checklist: purpose is obvious; exact action is singular and achievable; subject matches references; Indian context is authentic where relevant; composition and safe areas are defined; text is exact or absent; timing and aspect ratio match current UI; model capability is evidenced; no factual invention; one clip only; no external repair instructions; zero-cost route is confirmed or explicitly unresolved; expected output and failure risks are stated.
+12. The owner must approve the exact final prompt before generation. Prompt approval and generation authorization remain separate. Immediately before generation, check actual Flow model/settings, resolution, raw duration, exact cost displayed, credits at risk and refund status if shown. Generate only when ₹0 is confirmed and the owner separately authorizes that one generation.
+
+### Benchmark PASS/FAIL gate
+Mark a prompt FAIL and do not present it as ready for approval if any mandatory element is missing, if the visual meaning is indirect, if subject fidelity/capability is unproven, if timing/settings are guessed, or if the zero-cost route is unverified. A numerical score cannot override a FAIL.
+Keep rejected benchmark examples as lessons; do not repeat the previously identified Action 09 failure pattern. The benchmark is an instruction quality gate, not a claim that Flow output will be perfect.
+
+### A01 status correction
+The first A01 prompt shown earlier did NOT satisfy this full benchmark (among other things, it did not define the complete layout/safe area and overlay clearance, exact final-edit timecode, currently supported raw generation duration, and a complete exact-text policy; it was also shown before the required benchmark gate was completed). It is withdrawn and is NOT approved. Its 8.37/10 checklist average does not qualify it as benchmark PASS. Do not generate it. Rebuild A01 from the beginning under this benchmark after verifying the current Flow model/UI settings and assembling the reference board. Do not ask the owner to approve the withdrawn draft.
