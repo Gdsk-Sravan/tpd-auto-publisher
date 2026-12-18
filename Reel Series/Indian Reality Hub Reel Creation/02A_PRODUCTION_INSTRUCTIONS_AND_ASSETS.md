@@ -421,3 +421,20 @@ This section records the owner's direction after reviewing the Flow-generated GV
 - **Owner makes the final decision.** Present the panel's recommendation and the strongest alternative briefly; do not generate, spend credits or lock a visual direction until the owner approves it. If the panel cannot reach a clear recommendation, explain the uncertainty and ask the owner rather than pretending there is consensus.
 - **Keep production constraints:** ₹0 only, native 9:16, one action per generation, no automatic retries, and minimal VN rework. Choose a better concept before generation rather than repairing it afterwards.
 - This is a decision process, not a fixed style guide. Choose the visual language that best explains each subject.
+
+
+## 16. Mandatory Google Images visual-reference workflow (owner-approved 18 December 2026)
+
+For every AI-generated scene whose subject has a real-world, identifiable appearance — especially a named temple object, monument, building, machine, animal, person, artefact or place — Google Images research is a required first step before prompt writing.
+
+1. Search Google Images using the exact subject name and useful local-language/alternate names. Search official sources, reputable news/photo publishers, specialist sources and genuine on-location photographs.
+2. Open and inspect the actual image and its source page. Do not rely on thumbnails, captions, AI summaries or search snippets alone.
+3. Select the clearest subject-specific visual references. Prefer two or more independent reliable visual sources where reasonably available. If only one genuine image is available, disclose that limitation and supplement it with official primary descriptions; never pretend text is a second photograph.
+4. Build a visual-ground-truth note: exact silhouette/shape, materials, construction, proportions, distinctive markings, how the object relates to its surroundings, and details that must not be invented. Distinguish what is directly visible from what is only described in text.
+5. Use the selected real images as visual ingredients/references in Google Flow whenever the scene requires faithful replication. The prompt must explicitly tell Flow to reproduce the referenced subject's defining visual features, not substitute a generic imagined version. Do not let the model redesign the object.
+6. Google Flow's documented reference workflow uses images/videos added as ingredients from the device or project library. Do not assume a text prompt makes Flow independently browse or fetch Google Images. The production assistant must find and inspect the Google Images references, provide their source links and clear Android steps to add the selected reference image(s) to Flow. If a future Flow feature explicitly supports direct web-image retrieval, verify it in current official documentation and the user's UI before relying on it.
+7. Keep source identity and rights clear. A Google Images result is not automatically public domain or reusable. Record the original publisher/creator, source URL and licence/permission status. Treat reference use separately from publishing the source image/video itself. Never present an AI reconstruction as genuine footage.
+8. If the reference image cannot be added to Flow, do not silently fall back to text-only generation for a visually distinctive subject. Explain the limitation and offer a no-credit alternative or ask whether the owner wants to proceed with the reduced-fidelity route.
+9. This Google Images-first rule applies to every future IRH Reel and every action in a multi-action Reel, not just the current Tirumala Hundi project. It supplements the existing 18-criterion prompt checklist and visual-ground-truth gate.
+
+**Hard rule: Real subject first; Google Images research and inspection; visual reference added to Flow; prompt second. Never ask Flow to imagine a real named subject from text alone when reference images can reasonably be obtained.**
