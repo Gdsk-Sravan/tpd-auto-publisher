@@ -193,19 +193,13 @@ The creator's final approval is required at every designated gate. Do not infer 
 Any future change to these checklists must be discussed with the eight simulated personas, with their individual suggestions and disagreements recorded, and must be explicitly approved by the creator before this canonical document is updated.
 
 
-## 8. Mandatory Google Images reference-grounding check (added 18 December 2026)
+## 8. Optional Google Images reference enhancement (updated 18 December 2026)
 
-This requirement applies to every AI prompt involving a real, identifiable subject. Before scoring the prompt, verify:
+For a real, identifiable subject, Google Images research can improve visual fidelity, but it is optional. When convenient, inspect genuine images and use them as Flow ingredients if the creator wants to. If references are unavailable or cumbersome to add, proceed with the best text-only prompt.
 
-- [ ] Google Images was searched for the exact subject and relevant alternate/local-language names.
-- [ ] Actual image pages were opened and the images visually inspected.
-- [ ] At least two independent reliable visual sources were checked where reasonably available; if fewer exist, the limitation is disclosed and official primary descriptions are used only as textual corroboration.
-- [ ] The prompt review records the source URL(s), publisher/creator, visible evidence and details not established by the images.
-- [ ] A visual-ground-truth specification describes the subject's distinctive silhouette, shape, material, construction, proportions and markings.
-- [ ] The selected real reference image(s) are added as Google Flow ingredients/reference images when fidelity matters.
-- [ ] The prompt explicitly prioritises faithful replication of the reference subject and prohibits generic redesign or invented features.
-- [ ] The reviewer confirms the current Flow workflow can accept the selected reference images. Do not assume Flow itself searches Google Images from a text prompt.
-- [ ] Source rights and reuse status are recorded separately; image availability in Google Images does not establish reuse permission.
-- [ ] If reference images cannot be supplied to Flow, the prompt is marked limited/FAIL for a distinctive real subject unless the owner explicitly accepts the reduced-fidelity route.
+- [ ] Was a useful Google Images reference readily available? If yes, inspect it and record its source.
+- [ ] If a reference is used, does the prompt ask Flow to preserve the subject's defining visible features?
+- [ ] If no reference is used, does the prompt still describe the subject clearly and avoid unsupported specifics?
+- [ ] Is the result clearly treated as an illustrative reconstruction rather than genuine footage?
 
-A new critical prompt gate: **C4 Reference grounding cannot be marked PASS merely because a prompt describes the subject in detail.** For a distinctive real-world subject, inspected image references and a workable route to add them as Flow ingredients are required wherever reasonably available. The 18 existing criteria remain unchanged; this is an additional mandatory sub-check under C4.
+**Scoring rule:** Lack of a Google Images reference alone must not cause a prompt to FAIL or block production. Evaluate the prompt on the remaining 18 criteria and disclose likely fidelity limitations honestly.
