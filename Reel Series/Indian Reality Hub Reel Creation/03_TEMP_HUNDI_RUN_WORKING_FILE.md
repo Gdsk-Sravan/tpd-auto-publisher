@@ -418,3 +418,26 @@ The owner uploaded three clips for review and confirmed the following decisions:
 - **A04:** Owner agreed to keep the uploaded CCTV clip pending. It shows CCTV cameras, but the activity underneath appears to involve flowers/puja materials rather than Hundi-offering sorting. It is not accepted for final use. Uploaded file reviewed: 4 seconds, 720×1280, vertical 9:16. A better-fitting replacement or revised visual is required before acceptance.
 - Do not mark A04 accepted, and do not proceed to A05 until the A04 decision is resolved, unless the owner explicitly changes the sequence.
 - These clip acceptances do not authorize any new generation or credit spending.
+
+
+---
+
+## 13. Owner approval — A13 temple-backdrop production direction (18 December 2026)
+
+The owner approved and locked the continuing A13 production direction.
+
+### Locked visual requirements
+- A13 must communicate the four budget-allocation areas in the narration: temple maintenance, hospitals, education and pilgrim facilities.
+- The temple must remain the consistent visual backdrop/context throughout the sequence. Do not switch to unrelated generic hospital, school or facility locations with no temple context.
+- Show each activity clearly while retaining a coherent temple-campus / TTD institutional ecosystem visual identity.
+- Do not falsely depict a hospital, school or other institution as physically inside a temple. The temple backdrop/context must not create a fabricated architectural or location claim.
+- The final beat must visually connect the service areas as part of the wider institutional system and reinforce that Hundi offerings are one important component of TTD's larger financial system—not the sole funding source for every service.
+- The sequence may use multiple connected beats within the planned eight-second edit, but beat count, timing, transitions, visual continuity and feasibility must still pass the applicable checklist. Do not mark the multi-beat checklist PASS without evaluation.
+- Generated visuals remain illustrative, not documentary evidence of actual TTD buildings, staff, facilities or internal budget processes.
+
+### Approval boundary
+- A13 production direction / temple-backdrop requirement: APPROVED AND LOCKED.
+- The previously supplied A13 Flow prompt: NOT YET APPROVED; it must be revised to satisfy this locked direction and the full prompt benchmark before it is presented for approval.
+- Full 18-criterion prompt evaluation: NOT COMPLETED.
+- Flow model capability, supported raw duration, current UI settings and exact ₹0 cost: NOT VERIFIED.
+- Prompt approval does not equal generation authorization. No generation or credit spending is authorized.
