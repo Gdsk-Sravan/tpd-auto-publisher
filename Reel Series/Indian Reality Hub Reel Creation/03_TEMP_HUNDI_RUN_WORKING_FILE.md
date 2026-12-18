@@ -178,3 +178,97 @@ Global status:
 | A14 | Not started | No | No | No | No | No | No |
 
 After each meaningful decision, update this same temporary file and verify the GitHub write. Do not create a separate action or prompt file for this Hundi run unless the owner requests it.
+
+
+---
+
+## 7. A01 — Individual Flow prompt review (first review)
+
+Status: PROMPT REVIEW PRESENTED — OWNER APPROVAL PENDING
+Generation status: NOT AUTHORIZED
+Cost status: NOT VERIFIED IN OWNER'S CURRENT FLOW UI
+Suggested Flow mode for owner to inspect: Omni Flash 1.2, Ingredients/References to Video if available, otherwise Text to Video. Official Flow help currently lists native portrait/landscape options and 3–10 second clips without a Google AI subscription for Omni Flash 1.2; the live UI must still confirm model availability and exact credit cost. Do not assume this means zero credits or a free generation. See sources below.
+
+### Exact narration anchor
+“మనం హుండీలో వేసిన డబ్బునంతా TTD వెంటనే ఖర్చు చేయదు!”
+
+### What the viewer should understand
+The scene establishes the devotional act that starts the story: a devotee places an offering into the Srivari Hundi. It does not, by itself, explain the later handling or investment of the money; subsequent actions carry that explanation.
+
+### Visual-ground-truth / references
+1. Direct visual reference inspected: Andhra Jyothy article image showing the Tirumala Srivari Hundi, cloth-covered vessel and devotee/temple context. Image result: `turn113060image1`; article URL: https://www.andhrajyothy.com/2022/prathyekam/tirumala-srivari-hundimrgsprathyekam-735670.html . This is a research reference only, not permission to reuse the photo or present generated output as actual footage.
+2. TTD official publication, *Sanctorum of Lord Venkateswara*, section “Lord’s Hundi” (PDF page 364–365; search reference `turn113060search25`), describes a large canvas Hundi with a copper vessel inside and Vaishnava markings. This is an official textual description, not a second inspected photograph.
+3. TTD official special article `turn309103view0`, lines 17–19, describes the Tirumala Hundi as a brass vessel with white cloth and says devotees deposit offerings after darshan.
+4. TTD official website temple history `turn113060search1` describes the location of Srivari Hundi and the practice of devotees depositing offerings.
+
+Grounded visual features for this illustrative close-up: a substantial temple Hundi; white cloth covering/draping around the vessel; an opening where an offering is placed; respectful temple context. Avoid asserting exact current Hundi hardware or architecture beyond what the reference establishes. Do not reproduce visible lettering, logos, or unique details inaccurately. One directly inspected photo is available; a second independent visual photograph has not yet been verified. This is a simple close-up, so avoid adding unsupported architectural details.
+
+### Evidence supporting the action
+- TTD official description confirms devotees deposit offerings in Srivari Hundi after darshan: `turn309103view0`.
+- TTD official 2025 inspection confirms the Hundi contains coins, notes, gold, silver and other gifts: `turn944414view0`.
+- TTD official book describes the cloth/copper-vessel Hundi construction: `turn113060search25`.
+
+### Alternatives considered
+- Genuine Tirumala footage: owner searched but reported no usable footage.
+- Owner-recorded scene: would require access to an appropriate Hundi and may not be possible or appropriate.
+- Simple graphic/Canva animation: zero-cost, but less convincing for a devotional human action.
+- Flow illustrative reconstruction: strongest fit for a natural moving close-up, provided the model can follow the grounded Hundi appearance and the user's current UI confirms ₹0 cost. It must be labelled/treated as illustrative, not documentary footage.
+
+### Eight-persona simulated panel — concept review
+These are simulated editorial viewpoints, not actual audience testing.
+- Young Explorer: Supports a simple hand-and-Hundi close-up; it immediately establishes what the story is about. Avoid a visually complicated temple background.
+- Digital Native: Supports realistic motion over a static graphic; keep the action quick and visually clear, with no artificial glow or overdone cinematic effects.
+- Career Builder: Supports the scene as an opening context, but notes it does not explain “not immediately spent”; the following actions must deliver that information.
+- Practical Decision-Maker: Wants the Hundi to look like a real offering vessel, not a generic small donation box; no implied TTD documentary authenticity.
+- Family & Society Viewer: Supports a respectful, simple shot; no visible faces or distracting ritual elements are needed.
+- Experienced Viewer: Emphasises resemblance to the documented cloth-covered Srivari Hundi and cautions against inventing the current vessel's design.
+- Heritage & Knowledge Explorer: Supports a restrained temple context and authentic Hundi form; avoid fabricated sacred markings or temple architecture.
+- Curious General Viewer: Supports the clear, immediate action; the viewer should understand “a devotee is making an offering” even with sound muted.
+
+Panel direction: 8/8 support the basic visual concept with the authenticity and cost caveats above. The panel does not certify model capability or authorize generation.
+
+### AI Prompt Evaluation — 18 criteria
+Score order for each persona is C1–C18, each out of 10, following the canonical checklist:
+C1 intended meaning; C2 one visible action; C3 subject accuracy; C4 reference grounding; C5 action clarity; C6 scene visibility; C7 realism; C8 factual safeguards; C9 visual simplicity; C10 narration alignment; C11 camera/movement; C12 vertical composition; C13 model capability; C14 continuity; C15 text reliability; C16 misinterpretation prevention; C17 zero-cost feasibility; C18 final output usefulness.
+
+| Persona | C1–C18 scores | Average |
+|---|---|---:|
+| Young Explorer | 9,9,8,7,9,9,9,9,9,9,8,9,7,9,9,9,4,9 | 8.39 |
+| Digital Native | 9,9,8,7,9,9,9,9,9,9,9,9,7,9,9,9,4,9 | 8.44 |
+| Career Builder | 8,9,8,7,8,9,9,9,9,9,8,9,7,9,9,9,4,9 | 8.28 |
+| Practical Decision-Maker | 9,9,8,7,8,9,9,9,9,9,8,9,7,9,9,9,4,9 | 8.33 |
+| Family & Society Viewer | 9,9,8,7,9,9,9,9,9,9,8,9,7,9,9,9,4,9 | 8.39 |
+| Experienced Viewer | 8,9,8,7,8,9,9,9,9,9,8,9,7,9,9,9,4,9 | 8.28 |
+| Heritage & Knowledge Explorer | 9,9,9,7,9,9,9,9,9,9,8,9,7,9,9,9,4,9 | 8.44 |
+| Curious General Viewer | 9,9,8,7,9,9,9,9,9,9,8,9,7,9,9,9,4,9 | 8.39 |
+
+Criterion averages C1–C18: 8.75, 9.00, 8.13, 7.00, 8.63, 9.00, 9.00, 9.00, 9.00, 9.00, 8.13, 9.00, 7.00, 9.00, 9.00, 9.00, 4.00, 9.00.
+Overall simulated prompt-review average: 8.37/10.
+
+Critical unresolved gates despite the average:
+- C4 reference grounding is limited: one inspected photo plus official textual descriptions; no second inspected independent photograph yet.
+- C13 model capability is not proven for this exact subject/camera action; official Flow documentation confirms portrait video support, not exact Hundi fidelity.
+- C17 zero-cost feasibility is unverified. The current UI must show the exact generation cost and available credits. A ₹0 route is mandatory.
+These are hard stops; the score does not approve the prompt or generation.
+
+### Proposed single-action prompt — A01 (for owner review only)
+Create one continuous, realistic illustrative reconstruction in native vertical 9:16, approximately 6 seconds long.
+
+A respectful close-up inside a South Indian Hindu temple. One devotee's hand gently places a single folded Indian currency note into the visible opening of a substantial temple Hundi. The Hundi is a large vessel with white cloth draped around it, visually informed by the supplied Tirumala Srivari Hundi research reference. Keep the Hundi and the hand clearly visible throughout the action. The note goes in once; the hand withdraws. One continuous shot, steady close camera, natural hand movement, realistic proportions, soft practical temple lighting, restrained background softly out of focus.
+
+Keep the composition simple and respectful. Do not show a recognisable face, deity, identifiable sanctum, TTD logo, readable signage, invented religious marks, invented temple architecture, extra offerings, a second action, scene transition, montage, glowing effects, floating particles or piles of cash. Do not add text, subtitles, music or voiceover. Silent clip. This is an illustrative reconstruction, not genuine Tirumala documentary footage.
+
+Expected output: one 6-second native 9:16 clip showing only the hand placing one offering into a cloth-covered temple Hundi. No generated text is required.
+
+Main risks: the model may invent the Hundi's exact design, make the hand/rupee note anatomically or visually inaccurate, or create an opening that does not match the reference. If the result is not recognisably close to the reference, reject it; do not retry automatically.
+
+### Current Flow capability note
+Official Google Flow Help currently says Omni Flash 1.2 supports text-to-video and ingredients/references-to-video in both aspect ratios, with 3–10 second lengths without a Google AI subscription. It instructs users to check the active model, resolution and latest credit costs in the prompt settings before generating: https://support.google.com/flow/answer/16352836 . Google's official Veo 3.1 update also confirms native 9:16 video generation: https://blog.google/innovation-and-ai/technology/ai/veo-3-1-ingredients-to-video/ .
+This does not prove that this user's current Flow UI offers a ₹0 generation. The exact model, resolution, current credit cost, credits at risk and mobile workflow must be checked in the user's UI immediately before generation.
+
+### Owner approval status
+- A01 visual concept: reviewed by simulated panel; owner has approved the 14-action plan, but has NOT yet approved this individual prompt.
+- A01 prompt: PENDING OWNER APPROVAL.
+- Generation authorization: NOT GIVEN.
+- Cost: NOT VERIFIED; do not generate.
+- Next step: wait for the owner's explicit decision on this exact prompt. If approved, separately check the current Flow UI and obtain separate ₹0 generation authorization before one generation.
