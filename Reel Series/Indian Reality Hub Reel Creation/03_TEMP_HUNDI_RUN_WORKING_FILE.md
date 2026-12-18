@@ -95,26 +95,48 @@ Indian Reality Hubని Follow అవ్వండి!
 
 ---
 
-## 3. Approved visual action plan — 14 actions
+## 3. Revised visual action plan — 10 actions, 60 seconds maximum
 
-The owner approved this consolidated plan. The descriptions below are the working visual direction, not approved Flow prompts. Each action must still pass its individual prompt gate if Flow is selected.
+Owner's duration instruction (18 December 2026): Actions 1–2 together occupy 8 seconds. Actions 3–10 must fit within the remaining 52 seconds. This is a proposed final-edit timeline; exact raw generation durations must be checked separately in the current tool UI.
 
-| ID | Exact narration anchor | Single visible action / intended visual |
-|---|---|---|
-| A01 | “మనం హుండీలో వేసిన డబ్బునంతా TTD వెంటనే ఖర్చు చేయదు!” | A devotee places an offering into a traditional temple Hundi. Illustrative reconstruction only; do not imply actual TTD footage. |
-| A02 | “ముందుగా హుండీలను tight security మధ్య Parakamani అనే ప్రత్యేక buildingకి తీసుకెళ్తారు.” | A sealed Hundi container is securely handled/transported, or a verified Parakamani exterior shot. Do not invent route, vehicle or security procedure. |
-| A03 | “అక్కడ నోట్లు, coins, బంగారం, వెండి… అన్నింటినీ వేరు చేస్తారు.” | Signature Explanation: one coherent visual event in which mixed offerings are clearly separated into notes, coins, gold and silver. Ground all objects in references; no invented machinery or sequence. |
-| A04 | “ఈ process అంతా CCTV cameras మధ్య జరుగుతుంది. అక్కడ పనిచేసే వాళ్లను కూడా check చేస్తారు.” | General CCTV monitoring / personnel-check visual. No fabricated TTD CCTV interface or sensitive operational detail. |
-| A05 | “బంగారం, వెండి విలువను experts పరిశీలిస్తారు.” | An expert examines a gold or silver offering. Must not present generic jewellery-shop footage as actual TTD footage. |
-| A06 | “తర్వాత అన్నింటినీ లెక్కపెట్టి…” | Currency counting, with other offering categories not falsely shown as being counted by the same currency machine. |
-| A07 | “వివరాలను TTD official recordsలో నమోదు చేస్తారు.” | Accounting details are entered into a record. Never fabricate an official TTD document or interface; use a clearly illustrative, text-free record visual if suitable. |
-| A08 | “కొంత మొత్తాన్ని కొత్త buildings లాంటి పెద్ద పనుల కోసం ఉపయోగిస్తారు.” | Building/infrastructure construction. Do not imply a specific project was exclusively funded by Hundi money. |
-| A09 | “వెంటనే అవసరం లేని మొత్తాన్ని నిబంధనల ప్రకారం పెట్టుబడిగా ఉంచుతారు.” | Simple, accurate visual explanation of eligible funds being invested. Do not show an individual offering moving directly into a named bank account. |
-| A10 | “TTD 2026–27 Budgetలో, మొత్తం Bank deposits మీద వచ్చే Interestని ₹1,205 కోట్లుగా అంచనా వేసింది.” | Clear visual explanation of the ₹1,205 crore budget estimate for interest on total TTD bank deposits. Preserve total-deposit scope; not Hundi-only interest. Avoid AI-generated text; verified number may be added separately if needed. |
-| A11 | “TTDకి హుండీతో పాటు దర్శనం, లడ్డూలు, ఇతర మార్గాల ద్వారా కూడా ఆదాయం వస్తుంది.” | Distinguish multiple income sources: Hundi, darshan, laddu sales and other sources. No invented percentages or equal contribution. |
-| A12 | “ఆ Budgetలో ఆలయాల నిర్వహణ, hospitals, education, భక్తులకు అవసరమైన facilities కోసం డబ్బు కేటాయిస్తుంది.” | Budget-supported areas represented clearly: temple maintenance, hospitals, education and pilgrim facilities. Do not imply all are funded exclusively by Hundi. |
-| A13 | “మన ఒక్కరి కానుక చిన్నదే కావచ్చు… కానీ లక్షలాది మంది భక్తుల కానుకలు కలిస్తే ఎన్నో పనులకు పెద్ద అండగా మారతాయి!” | Individual offerings accumulate into a larger collective contribution, realistically and without exaggerated cash piles. |
-| A14 | “తిరుమలకి వెళ్లి హుండీలో కానుక వేస్తారు… ఇక్కడ ఒక్క Like కొట్టడానికి మాత్రం ఇంత ఆలోచనా?” | One humorous action: a finger hesitates, then taps Like. Do not equate a Like with the religious significance of an offering. |
+| ID | Narration coverage | Single coherent visual treatment | Final-edit duration |
+|---|---|---|---:|
+| A01 | Opening: “మనం హుండీలో వేసిన డబ్బునంతా TTD వెంటనే ఖర్చు చేయదు!” | Devotee places one offering into a temple Hundi. Illustrative reconstruction. | 4 sec |
+| A02 | “ముందుగా హుండీలను tight security మధ్య Parakamani అనే ప్రత్యేక buildingకి తీసుకెళ్తారు.” | Hundi is securely transported towards a generic counting-facility entrance; no invented route/security procedure. | 4 sec |
+| A03 | “అక్కడ నోట్లు, coins, బంగారం, వెండి… అన్నింటినీ వేరు చేస్తారు.” | Signature Explanation: mixed offerings visibly separate into four clear categories—notes, coins, gold and silver. One connected explanatory sequence. | 12 sec |
+| A04 | “ఈ process అంతా CCTV cameras మధ్య జరుగుతుంది. అక్కడ పనిచేసే వాళ్లను కూడా check చేస్తారు.” | One restrained oversight scene: CCTV cameras visibly monitor the work area while staff undergo a general personnel check. No real security layout, sensitive detail or fabricated interface. | 6 sec |
+| A05 | “బంగారం, వెండి విలువను experts పరిశీలిస్తారు.” | Expert carefully examines a gold/silver offering using a simple inspection action. | 5 sec |
+| A06 | “తర్వాత అన్నింటినీ లెక్కపెట్టి, వివరాలను TTD official recordsలో నమోదు చేస్తారు.” | One coherent accounting scene: counted offerings are reconciled with a person entering the resulting figures into a generic, text-free record. Do not fabricate an official TTD form/interface. | 6 sec |
+| A07 | “కొంత మొత్తాన్ని కొత్త buildings లాంటి పెద్ద పనుల కోసం ఉపయోగిస్తారు.” | Construction/infrastructure work as an example of capital expenditure; do not imply a named project is exclusively Hundi-funded. | 5 sec |
+| A08 | “వెంటనే అవసరం లేని మొత్తాన్ని నిబంధనల ప్రకారం పెట్టుబడిగా ఉంచుతారు. … Interestని ₹1,205 కోట్లుగా అంచనా వేసింది.” | Simple financial explainer: eligible funds held as approved investments and interest represented as a return. ₹1,205 crore refers to interest on total TTD bank deposits, not Hundi-only interest. Add verified figure in edit, not generated text. | 7 sec |
+| A09 | “TTDకి హుండీతో పాటు దర్శనం, లడ్డూలు, ఇతర మార్గాల ద్వారా కూడా ఆదాయం వస్తుంది… ఆ Budgetలో ఆలయాల నిర్వహణ, hospitals, education, భక్తులకు అవసరమైన facilities కోసం డబ్బు కేటాయిస్తుంది.” | One connected budget overview showing several revenue streams feeding an annual budget, then budget allocations across the stated service areas. No invented proportions or Hundi-only attribution. | 5 sec |
+| A10 | “మన ఒక్కరి కానుక చిన్నదే కావచ్చు…” through the humorous Like CTA and follow line. | Individual offerings accumulate into a realistic collective contribution; finish with a finger hesitating, then tapping Like. Keep the two ideas visually connected but do not equate Like with a religious offering. | 6 sec |
+| | **TOTAL** | **Maximum final-edit runtime** | **60 sec** |
+
+### Duration arithmetic and narration fit
+
+- A01 + A02 = 4 + 4 = **8 seconds**.
+- A03–A10 = 12 + 6 + 5 + 6 + 5 + 7 + 5 + 6 = **52 seconds**.
+- Complete Reel = **60 seconds maximum**.
+
+The durations above are final-edit allocations, not a claim that Google Flow currently supports those exact raw clip lengths. For any Flow scene, check the current model's supported raw duration and exact cost in the user's UI. Trim only if the visual remains understandable. Do not speed up narration unnaturally.
+
+**Timing risk:** The locked narration is information-dense. In particular, A08 and A09 cover several financial concepts, and A10 carries the emotional conclusion plus CTA. Before prompt production, perform a spoken read-through against the timeline. If the narration does not fit naturally, return with a proposed shorter narration or a revised timeline for owner approval; do not silently omit facts or accelerate speech.
+
+### Simulated panel duration review
+
+These are simulated editorial perspectives, not actual audience testing:
+- Young Explorer: 12 seconds for the central sorting explanation is justified; short supporting shots should not become confusing flashes.
+- Digital Native: 60 seconds is a clear hard ceiling; the financial explanation needs readable visual transitions.
+- Career Builder: counting/recording and revenue/budget concepts can be grouped if the visual clearly communicates their relationship.
+- Practical Decision-Maker: do not sacrifice clarity on the ₹1,205 crore qualification to save seconds.
+- Family & Society Viewer: the final collective-contribution idea needs a moment to land before the Like CTA.
+- Experienced Viewer: avoid making the CCTV/personnel-check shot look like a claim about exact security procedures.
+- Heritage & Knowledge Explorer: keep Hundi handling respectful and visually credible.
+- Curious General Viewer: the 12-second sorting sequence should be the main memorable visual; avoid overloading later shots.
+
+**Panel recommendation:** Keep this 10-action structure as the proposed compact version. The main risk is narration density in A08–A10. The owner must approve this timeline before Action 3 prompt writing begins.
+
 
 ---
 
@@ -376,3 +398,8 @@ The owner's latest decision supersedes the earlier mandatory Google Images-first
 - A02 remains one continuous illustrative transport scene, one visible action, native vertical 9:16, silent, no text.
 - Present one best-effort prompt; no repeated draft cycle.
 - Prompt approval and generation authorization remain separate. Check the current Flow settings and cost before any generation; do not spend credits without separate explicit authorization.
+
+
+## 11. Owner runtime instruction and revised 10-action plan (18 December 2026)
+
+The creator set a maximum complete Reel duration of 60 seconds. A01 and A02 together are allocated 8 seconds (4 seconds each); A03–A10 are allocated the remaining 52 seconds. The revised 10-action plan and duration arithmetic are recorded in Section 3 above. This supersedes the earlier 14-action breakdown for this run. No Action 3 prompt is to be prepared until the owner approves the revised timeline and the narration read-through confirms natural fit.
