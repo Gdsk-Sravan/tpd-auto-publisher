@@ -84,25 +84,26 @@ Use this checklist to evaluate every proposed visual action against its exact lo
 
 1. **Instant understanding:** Can viewers understand what they are seeing?
 2. **Topic-appropriate setting and devotional/cultural context:** Does the background belong to the actual topic and reinforce its real-world, cultural or devotional context? For temple-related or devotional subjects, use a recognisably temple-related setting or an appropriate temple-associated environment—not a generic office, studio or unrelated workplace. For every other topic, choose a background that genuinely belongs to that subject. The setting must remain factually defensible; do not invent a specific real location or procedure.
-3. **Narration connection:** Does the visual match the exact spoken idea?
-3. **Explanation value:** Does it teach or explain something rather than merely decorate?
-4. **Factual authenticity:** Is the subject and process represented correctly?
-5. **Visual interest:** Is there something worth watching?
-6. **Curiosity:** Does it make viewers want to see what comes next?
-7. **Simplicity:** Can a first-time viewer follow it?
-8. **Important detail visibility:** Can viewers actually see the detail that matters?
-9. **Misinterpretation risk:** Could the visual create a wrong impression?
-10. **Story continuity:** Does it connect naturally with surrounding scenes?
-11. **Memorability:** Is there something worth remembering?
-12. **Phone-screen readability:** Does it work on a normal mobile screen?
-13. **Authenticity of representation:** Are real footage, stock footage, AI illustrations and reconstructions represented honestly?
-14. **Audience relevance:** Does this visual matter to the intended audience?
+3. **Purposeful multi-beat visual storytelling (only when required):** Would showing two or three closely related visual elements or actions within the short clip make the narration clearer or more impactful? Use this approach only when the narration genuinely contains multiple elements that benefit from being shown together. Keep each beat visually distinct, connected, readable on a phone screen and paced so viewers can recognise it. Do not add extra actions merely for visual variety; use one clear action when that explains the narration better.
+4. **Narration connection:** Does the visual match the exact spoken idea?
+5. **Explanation value:** Does it teach or explain something rather than merely decorate?
+6. **Factual authenticity:** Is the subject and process represented correctly?
+7. **Visual interest:** Is there something worth watching?
+8. **Curiosity:** Does it make viewers want to see what comes next?
+9. **Simplicity:** Can a first-time viewer follow it?
+10. **Important detail visibility:** Can viewers actually see the detail that matters?
+11. **Misinterpretation risk:** Could the visual create a wrong impression?
+12. **Story continuity:** Does it connect naturally with surrounding scenes?
+13. **Memorability:** Is there something worth remembering?
+14. **Phone-screen readability:** Does it work on a normal mobile screen?
+15. **Authenticity of representation:** Are real footage, stock footage, AI illustrations and reconstructions represented honestly?
+16. **Audience relevance:** Does this visual matter to the intended audience?
 
 ### Action review and scoring method
 
 - Review each action separately, not only the action plan as a whole.
 - Show the action ID, exact locked narration anchor, intended learning/meaning, proposed visual treatment and relevant evidence/reference basis.
-- All eight personas independently assess all 15 criteria, each out of 10, and explain their ratings.
+- All eight personas independently assess all 16 criteria, each out of 10, and explain their ratings.
 - Show individual persona feedback and scores, criterion averages, each action's overall average, and the action-plan average.
 - Identify majority recommendations, disagreements, minority concerns and concrete revisions.
 - A critical factual, clarity or misinterpretation issue must be resolved regardless of the average.
@@ -114,7 +115,7 @@ Use this checklist to evaluate every proposed visual action against its exact lo
 
 ## 4. AI Prompt Evaluation Checklist
 
-Use this checklist for each individual AI-generation prompt. One prompt must request one identifiable visible action and one clip, not a montage or multiple unrelated actions.
+Use this checklist for each individual AI-generation prompt. One prompt requests one coherent clip. Normally it should show one identifiable action. When the narration genuinely requires multiple closely related elements, it may use two or three connected visual beats in the same short clip, provided each is clear, readable and necessary. Do not turn this into a montage of unrelated actions.
 
 1. **Intended meaning:** Is the prompt clear about what the viewer must understand?
 2. **One visible action:** Does it describe one identifiable action?
@@ -166,7 +167,7 @@ Use this checklist for each individual AI-generation prompt. One prompt must req
 
 1. **Script development:** Prepare the script and conduct the full eight-persona, 19-criterion evaluation.
 2. **Script approval and lock:** The creator explicitly approves and locks the script.
-3. **Visual action planning:** Derive proposed actions from the locked script. The panel evaluates each action using the 15-criterion Action Evaluation Checklist, including explicit duration and whole-Reel runtime feasibility.
+3. **Visual action planning:** Derive proposed actions from the locked script. The panel evaluates each action using the 16-criterion Action Evaluation Checklist, including explicit duration and whole-Reel runtime feasibility.
 4. **Action-plan approval:** Present the reviewed action plan, individual persona feedback, ratings, disagreements and unresolved concerns. Wait for creator approval.
 5. **Individual prompt preparation:** For each approved action, prepare one prompt and have the panel evaluate it using the 18-criterion Prompt Evaluation Checklist.
 6. **Prompt approval:** Show the final prompt, ratings, expected output, risks and confirmed cost route. Wait for explicit creator approval of that prompt.
