@@ -1,0 +1,193 @@
+# INDIAN REALITY HUB — QUALITY EVALUATION CHECKLISTS
+Version 1.0 | Approved quality-control standard | 18 December 2026
+
+## Purpose and authority
+
+This document is the canonical quality-evaluation standard for Indian Reality Hub (IRH) Reels. It contains three approved checklists:
+1. Script Evaluation Checklist
+2. Visual Action Evaluation Checklist
+3. AI Prompt Evaluation Checklist
+
+The Visual Action and AI Prompt checklists were proposed from the independent perspectives of the eight simulated IRH audience personas and approved by the creator on 18 December 2026. The Script Evaluation Checklist was previously approved by the creator.
+
+These personas are simulated editorial perspectives, not real people, audience surveys, actual analytics or independently recruited reviewers. Their assessments must never be represented as real-world audience research.
+
+The creator has final approval authority. A high score does not automatically approve a script, action, prompt or generated clip. Preserve disagreement; do not manufacture consensus or inflate scores.
+
+---
+
+## 1. The eight simulated audience personas
+
+1. **Young Explorer (16–20):** student/young learner; education, colleges, entertainment, discoveries, unusual facts and opportunities.
+2. **Digital Native (21–25):** technology, trends, entertainment, money, digital life and opportunities.
+3. **Career Builder (26–30):** jobs, companies, salaries, skills, professional growth and financial decisions.
+4. **Practical Decision-Maker (31–35):** finance, consumer issues, family decisions and practical information.
+5. **Family & Society Viewer (36–45):** education, safety, social realities, history and family-relevant subjects.
+6. **Experienced Viewer (46–55):** finance, consumer rights, culture, history and public awareness.
+7. **Heritage & Knowledge Explorer (25–60):** temples, heritage, history, architecture, traditions and unexplored places.
+8. **Curious General Viewer (18–60):** broad curiosity, surprising facts, mysteries and unusual discoveries.
+
+For every panel review:
+- Each persona evaluates independently before the perspectives are combined.
+- Record individual feedback, scores, reasons, suggestions and objections.
+- Identify common ground and genuine disagreements.
+- Preserve minority concerns and dissent.
+- Do not claim that simulated feedback predicts actual views, retention, shares or audience behaviour.
+
+---
+
+## 2. Script Evaluation Checklist
+
+Every script is evaluated against both standards below. The two standards have equal weight.
+
+### Standard A — Content Quality (11 criteria)
+
+1. **Topic curiosity:** Is the subject inherently interesting and worth explaining?
+2. **Hook clarity:** Does the opening quickly and clearly create curiosity?
+3. **Simple language:** Can a broad audience, including a 10th-class student unfamiliar with the subject, understand it?
+4. **Discovery and information value:** Does the viewer learn something useful, surprising or meaningful?
+5. **Story flow:** Do the ideas progress naturally and logically?
+6. **Money/fact/process clarity (where relevant):** Are figures, money flows, rules, mechanisms and processes explained accurately and clearly?
+7. **Credibility and factual accuracy:** Are claims correct, verifiable and appropriately qualified?
+8. **Emotional connection:** Does the subject connect with viewers without manufactured emotion?
+9. **Ending and takeaway:** Does the script deliver a satisfying, memorable conclusion?
+10. **Overall watchability:** Does the complete script feel worth watching?
+11. **Pacing:** Does each sentence add value without repetition, filler or unnecessary delay?
+
+### Standard B — Audience Engagement (8 criteria)
+
+1. **Scroll-stopping power:** Does the first 1–3 seconds give viewers a reason to stop?
+2. **Surprise factor:** Does the script offer an unexpected or interesting discovery?
+3. **Curiosity gap:** Does it create a clear reason to continue watching?
+4. **Engagement throughout:** Does interest remain alive through the middle?
+5. **Informative value:** Does the viewer gain worthwhile knowledge?
+6. **Worth watching until the end:** Does the script build toward a meaningful payoff?
+7. **Ending impact and memorability:** Does the ending leave a lasting impression?
+8. **Shareability:** Is there a natural reason someone might share this with another person?
+
+### Script scoring and review method
+
+- All eight personas score all 19 criteria independently, each out of 10.
+- Each persona provides reasons and concrete improvement suggestions, including specific feedback on the hook and ending.
+- Show individual persona scores, criterion-level averages, the Content Quality average, the Audience Engagement average and the combined score.
+- Calculate the combined score with equal weighting: (Content Quality average + Audience Engagement average) / 2.
+- Do not inflate scores to show improvement. Do not manufacture perfect scores.
+- Refine the script and repeat the full 19-criterion review when revisions materially change it.
+- A score is diagnostic, not an approval. The creator explicitly approves and locks the script.
+- Once locked, do not change it unless the creator explicitly reopens it.
+
+---
+
+## 3. Visual Action Evaluation Checklist
+
+Use this checklist to evaluate every proposed visual action against its exact locked narration anchor and intended viewer understanding.
+
+1. **Instant understanding:** Can viewers understand what they are seeing?
+2. **Narration connection:** Does the visual match the exact spoken idea?
+3. **Explanation value:** Does it teach or explain something rather than merely decorate?
+4. **Factual authenticity:** Is the subject and process represented correctly?
+5. **Visual interest:** Is there something worth watching?
+6. **Curiosity:** Does it make viewers want to see what comes next?
+7. **Simplicity:** Can a first-time viewer follow it?
+8. **Important detail visibility:** Can viewers actually see the detail that matters?
+9. **Misinterpretation risk:** Could the visual create a wrong impression?
+10. **Story continuity:** Does it connect naturally with surrounding scenes?
+11. **Memorability:** Is there something worth remembering?
+12. **Phone-screen readability:** Does it work on a normal mobile screen?
+13. **Authenticity of representation:** Are real footage, stock footage, AI illustrations and reconstructions represented honestly?
+14. **Audience relevance:** Does this visual matter to the intended audience?
+
+### Action review and scoring method
+
+- Review each action separately, not only the action plan as a whole.
+- Show the action ID, exact locked narration anchor, intended learning/meaning, proposed visual treatment and relevant evidence/reference basis.
+- All eight personas independently assess all 14 criteria, each out of 10, and explain their ratings.
+- Show individual persona feedback and scores, criterion averages, each action's overall average, and the action-plan average.
+- Identify majority recommendations, disagreements, minority concerns and concrete revisions.
+- A critical factual, clarity or misinterpretation issue must be resolved regardless of the average.
+- Do not use a high average to conceal a serious failure.
+- The creator approves the action plan before any prompt is prepared.
+- Only approved actions may proceed to prompt preparation.
+
+---
+
+## 4. AI Prompt Evaluation Checklist
+
+Use this checklist for each individual AI-generation prompt. One prompt must request one identifiable visible action and one clip, not a montage or multiple unrelated actions.
+
+1. **Intended meaning:** Is the prompt clear about what the viewer must understand?
+2. **One visible action:** Does it describe one identifiable action?
+3. **Subject accuracy:** Are the subject's important physical details correct?
+4. **Reference grounding:** Have reliable, relevant visual references been inspected?
+5. **Action clarity:** Is the movement or change described precisely?
+6. **Scene visibility:** Will the important subject and detail remain visible?
+7. **Realism:** Can the described scene plausibly happen?
+8. **Factual safeguards:** Does it prevent invented or misleading details?
+9. **Visual simplicity:** Is the scene free of unnecessary complexity?
+10. **Narration alignment:** Does the prompt support the exact narration?
+11. **Camera and movement:** Are camera and subject movements appropriate and achievable?
+12. **Vertical composition:** Is the important content suitable for 9:16 viewing?
+13. **Model capability:** Can the selected model realistically create the requested result?
+14. **Continuity:** Does it match connected scenes where necessary?
+15. **Text reliability:** Does it avoid relying on AI-generated text that may be incorrect?
+16. **Misinterpretation prevention:** Could the output communicate something unintended?
+17. **Zero-cost feasibility:** Can it be generated, downloaded and exported without payment or paid credits?
+18. **Final output usefulness:** Will the generated clip actually help explain the topic?
+
+### Prompt review and scoring method
+
+- Evaluate each prompt individually, using its approved action and exact narration anchor.
+- All eight personas independently assess all 18 criteria, each out of 10, with reasons and suggested improvements.
+- Show individual persona feedback and scores, criterion averages, prompt average and (when applicable) the prompt-set average.
+- Resolve critical factual, clarity, model-capability, licensing, cost or misleading-output concerns before presenting the prompt for approval.
+- A high score does not guarantee that a model will produce the intended clip.
+- Show the complete, self-contained prompt and explain the expected output and material risks.
+- The creator must explicitly approve each prompt before generation.
+- Prompt approval and generated-clip approval are separate gates. Inspect the actual generated clip at normal speed and phone size before accepting it.
+- No automatic retries or unapproved credit spending. If a clip fails, explain the issue and offer a free fallback before proposing another generation.
+
+---
+
+## 5. Common rating rules for actions and prompts
+
+- Each persona rates every applicable criterion out of 10.
+- Show all eight individual perspectives; do not show only a combined score.
+- Show criterion averages and the relevant overall average.
+- Explain what a low or high rating means with concrete evidence or reasoning.
+- Preserve disagreement. A majority view is not proof that a minority concern is unimportant.
+- Critical factual, safety, clarity, authenticity, cost or feasibility failures cannot be averaged away.
+- Scores support decisions; they do not replace the creator's approval.
+- Never claim the simulated panel represents actual audience testing or predicts platform performance.
+
+---
+
+## 6. Mandatory production approval sequence
+
+1. **Script development:** Prepare the script and conduct the full eight-persona, 19-criterion evaluation.
+2. **Script approval and lock:** The creator explicitly approves and locks the script.
+3. **Visual action planning:** Derive proposed actions from the locked script. The panel evaluates each action using the 14-criterion Action Evaluation Checklist.
+4. **Action-plan approval:** Present the reviewed action plan, individual persona feedback, ratings, disagreements and unresolved concerns. Wait for creator approval.
+5. **Individual prompt preparation:** For each approved action, prepare one prompt and have the panel evaluate it using the 18-criterion Prompt Evaluation Checklist.
+6. **Prompt approval:** Show the final prompt, ratings, expected output, risks and confirmed cost route. Wait for explicit creator approval of that prompt.
+7. **Generation authorization:** Separately confirm the current in-product generation cost/free route and obtain explicit authorization before generating.
+8. **Clip inspection:** Generate one clip only, inspect the complete motion at normal speed and phone size, and obtain acceptance before proceeding to another clip.
+9. **No automatic retries:** Do not spend further credits or retry without explaining the failure, proposing a free fallback and obtaining permission.
+
+The creator's final approval is required at every designated gate. Do not infer approval from silence, a previous approval, or a general instruction to proceed past a gate.
+
+---
+
+## 7. Current application status
+
+- These three checklists are the approved permanent IRH quality-evaluation standards as of 18 December 2026.
+- The Tirumala Hundi script, Version 19, is approved and locked.
+- The Tirumala Hundi production action plan has not yet received creator approval.
+- No AI prompt for that production has been approved.
+- No generation is authorised by this document.
+- Do not add a middle Subscribe CTA to the already locked Tirumala Hundi Version 19 script. The middle Subscribe CTA applies to future scripts unless the creator explicitly reopens this script.
+
+---
+
+## Change control
+
+Any future change to these checklists must be discussed with the eight simulated personas, with their individual suggestions and disagreements recorded, and must be explicitly approved by the creator before this canonical document is updated.
