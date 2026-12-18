@@ -10,7 +10,8 @@ Last updated: 2026-12-18
 - Production instructions/assets: Owner explicitly approved and locked on 2026-12-17 (“Production instructions approved and locked”). The current A13 temple-backdrop production direction was additionally approved on 2026-12-18 and recorded in the working file.
 - Current stage: COVER_APPROVED — proceed to metadata preparation.
 - Cover: Owner explicitly confirmed “Cover approved and locked” on 2026-12-18. The approved cover is the latest generated A13-style multi-panel design in this conversation: headline “TTD హుండీ డబ్బు ఏమవుతుంది?”, temple/Hundi hero visual, four service panels (temple maintenance, hospitals, education, pilgrim facilities), and IRH branding. Approval is recorded; do not alter or regenerate the cover unless the owner reopens it. The generated image is in the conversation; a separate repository asset upload/path has not been verified.
-- Next gate: Prepare Instagram caption, YouTube Shorts title and YouTube description in accordance with the locked script and metadata instructions; present for owner approval.
+- Next gate: Present exactly two metadata deliverables for owner approval: (1) one shared Instagram caption / YouTube Shorts description, beginning with a clear 3–4-word hook; and (2) one YouTube Shorts title. Do not create a separate YouTube description.
+- Metadata format update: Owner requested and approved the workflow change on 2026-12-18. The canonical rules now define two deliverables only. Current caption and title drafts are presented for approval in this conversation.
 - Metadata: NOT YET APPROVED. Do not publish or schedule.
 - Logging/publication: NOT AUTHORIZED; no publication or scheduling claim.
 
