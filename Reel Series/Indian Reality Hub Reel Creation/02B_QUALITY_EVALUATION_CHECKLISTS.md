@@ -83,7 +83,8 @@ Every script is evaluated against both standards below. The two standards have e
 Use this checklist to evaluate every proposed visual action against its exact locked narration anchor and intended viewer understanding.
 
 1. **Instant understanding:** Can viewers understand what they are seeing?
-2. **Narration connection:** Does the visual match the exact spoken idea?
+2. **Topic-appropriate setting and devotional/cultural context:** Does the background belong to the actual topic and reinforce its real-world, cultural or devotional context? For temple-related or devotional subjects, use a recognisably temple-related setting or an appropriate temple-associated environment—not a generic office, studio or unrelated workplace. For every other topic, choose a background that genuinely belongs to that subject. The setting must remain factually defensible; do not invent a specific real location or procedure.
+3. **Narration connection:** Does the visual match the exact spoken idea?
 3. **Explanation value:** Does it teach or explain something rather than merely decorate?
 4. **Factual authenticity:** Is the subject and process represented correctly?
 5. **Visual interest:** Is there something worth watching?
@@ -101,7 +102,7 @@ Use this checklist to evaluate every proposed visual action against its exact lo
 
 - Review each action separately, not only the action plan as a whole.
 - Show the action ID, exact locked narration anchor, intended learning/meaning, proposed visual treatment and relevant evidence/reference basis.
-- All eight personas independently assess all 14 criteria, each out of 10, and explain their ratings.
+- All eight personas independently assess all 15 criteria, each out of 10, and explain their ratings.
 - Show individual persona feedback and scores, criterion averages, each action's overall average, and the action-plan average.
 - Identify majority recommendations, disagreements, minority concerns and concrete revisions.
 - A critical factual, clarity or misinterpretation issue must be resolved regardless of the average.
