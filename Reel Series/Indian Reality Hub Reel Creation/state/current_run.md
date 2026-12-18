@@ -1,5 +1,5 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-Active state: PRODUCTION_APPROVED — COVER STAGE
+Active state: COVER_APPROVED — METADATA STAGE
 Last updated: 2026-12-18
 
 ## ACTIVE RUN — Tirumala Hundi: What happens to devotees' offerings?
@@ -8,10 +8,10 @@ Last updated: 2026-12-18
 - Locked script: Version 19, owner-approved and locked; retained in `03_TEMP_HUNDI_RUN_WORKING_FILE.md`.
 - Visual action plan: 14 actions; owner-approved. Runtime ceiling 60 seconds; per-action allocations remain subject to the run file and owner timing decisions.
 - Production instructions/assets: Owner explicitly approved and locked on 2026-12-17 (“Production instructions approved and locked”). The current A13 temple-backdrop production direction was additionally approved on 2026-12-18 and recorded in the working file.
-- Current stage: PRODUCTION_APPROVED — cover creation only.
-- Cover: NOT YET CREATED OR APPROVED. Must follow `03_COVER_AND_BRANDING.md`, master Section 13 and latest owner feedback. Required 1080×1920 (9:16) with essential headline and branding inside central 1080×1440 grid-safe area.
-- Next gate: Present actual cover and wait for exact “Cover approved and locked.”
-- Metadata: NOT STARTED; do not prepare until cover is locked.
+- Current stage: COVER_APPROVED — proceed to metadata preparation.
+- Cover: Owner explicitly confirmed “Cover approved and locked” on 2026-12-18. The approved cover is the latest generated A13-style multi-panel design in this conversation: headline “TTD హుండీ డబ్బు ఏమవుతుంది?”, temple/Hundi hero visual, four service panels (temple maintenance, hospitals, education, pilgrim facilities), and IRH branding. Approval is recorded; do not alter or regenerate the cover unless the owner reopens it. The generated image is in the conversation; a separate repository asset upload/path has not been verified.
+- Next gate: Prepare Instagram caption, YouTube Shorts title and YouTube description in accordance with the locked script and metadata instructions; present for owner approval.
+- Metadata: NOT YET APPROVED. Do not publish or schedule.
 - Logging/publication: NOT AUTHORIZED; no publication or scheduling claim.
 
 ## PREVIOUS COMPLETED RUN — Sree Padmanabhaswamy Temple: Kallara B and the official records
