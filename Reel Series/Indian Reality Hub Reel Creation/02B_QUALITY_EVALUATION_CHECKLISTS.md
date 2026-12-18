@@ -191,3 +191,21 @@ The creator's final approval is required at every designated gate. Do not infer 
 ## Change control
 
 Any future change to these checklists must be discussed with the eight simulated personas, with their individual suggestions and disagreements recorded, and must be explicitly approved by the creator before this canonical document is updated.
+
+
+## 8. Mandatory Google Images reference-grounding check (added 18 December 2026)
+
+This requirement applies to every AI prompt involving a real, identifiable subject. Before scoring the prompt, verify:
+
+- [ ] Google Images was searched for the exact subject and relevant alternate/local-language names.
+- [ ] Actual image pages were opened and the images visually inspected.
+- [ ] At least two independent reliable visual sources were checked where reasonably available; if fewer exist, the limitation is disclosed and official primary descriptions are used only as textual corroboration.
+- [ ] The prompt review records the source URL(s), publisher/creator, visible evidence and details not established by the images.
+- [ ] A visual-ground-truth specification describes the subject's distinctive silhouette, shape, material, construction, proportions and markings.
+- [ ] The selected real reference image(s) are added as Google Flow ingredients/reference images when fidelity matters.
+- [ ] The prompt explicitly prioritises faithful replication of the reference subject and prohibits generic redesign or invented features.
+- [ ] The reviewer confirms the current Flow workflow can accept the selected reference images. Do not assume Flow itself searches Google Images from a text prompt.
+- [ ] Source rights and reuse status are recorded separately; image availability in Google Images does not establish reuse permission.
+- [ ] If reference images cannot be supplied to Flow, the prompt is marked limited/FAIL for a distinctive real subject unless the owner explicitly accepts the reduced-fidelity route.
+
+A new critical prompt gate: **C4 Reference grounding cannot be marked PASS merely because a prompt describes the subject in detail.** For a distinctive real-world subject, inspected image references and a workable route to add them as Flow ingredients are required wherever reasonably available. The 18 existing criteria remain unchanged; this is an additional mandatory sub-check under C4.
