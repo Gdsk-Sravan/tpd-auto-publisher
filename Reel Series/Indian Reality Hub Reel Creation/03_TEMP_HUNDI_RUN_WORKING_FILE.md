@@ -95,48 +95,47 @@ Indian Reality Hubని Follow అవ్వండి!
 
 ---
 
-## 3. Revised visual action plan — 10 actions, 60 seconds maximum
+## 3. Owner-approved visual action plan — 14 actions, 60 seconds maximum
 
-Owner's duration instruction (18 December 2026): Actions 1–2 together occupy 8 seconds. Actions 3–10 must fit within the remaining 52 seconds. This is a proposed final-edit timeline; exact raw generation durations must be checked separately in the current tool UI.
+Owner-approved visual action count: **14 actions**. The owner subsequently set a runtime ceiling of 60 seconds and allocated 8 seconds to A01–A02 together, leaving 52 seconds for A03–A14. This changes only the timing; it does not authorize combining, deleting, or renumbering actions.
 
 | ID | Narration coverage | Single coherent visual treatment | Final-edit duration |
 |---|---|---|---:|
 | A01 | Opening: “మనం హుండీలో వేసిన డబ్బునంతా TTD వెంటనే ఖర్చు చేయదు!” | Devotee places one offering into a temple Hundi. Illustrative reconstruction. | 4 sec |
 | A02 | “ముందుగా హుండీలను tight security మధ్య Parakamani అనే ప్రత్యేక buildingకి తీసుకెళ్తారు.” | Hundi is securely transported towards a generic counting-facility entrance; no invented route/security procedure. | 4 sec |
-| A03 | “అక్కడ నోట్లు, coins, బంగారం, వెండి… అన్నింటినీ వేరు చేస్తారు.” | Signature Explanation: mixed offerings visibly separate into four clear categories—notes, coins, gold and silver. One connected explanatory sequence. | 12 sec |
-| A04 | “ఈ process అంతా CCTV cameras మధ్య జరుగుతుంది. అక్కడ పనిచేసే వాళ్లను కూడా check చేస్తారు.” | One restrained oversight scene: CCTV cameras visibly monitor the work area while staff undergo a general personnel check. No real security layout, sensitive detail or fabricated interface. | 6 sec |
-| A05 | “బంగారం, వెండి విలువను experts పరిశీలిస్తారు.” | Expert carefully examines a gold/silver offering using a simple inspection action. | 5 sec |
-| A06 | “తర్వాత అన్నింటినీ లెక్కపెట్టి, వివరాలను TTD official recordsలో నమోదు చేస్తారు.” | One coherent accounting scene: counted offerings are reconciled with a person entering the resulting figures into a generic, text-free record. Do not fabricate an official TTD form/interface. | 6 sec |
-| A07 | “కొంత మొత్తాన్ని కొత్త buildings లాంటి పెద్ద పనుల కోసం ఉపయోగిస్తారు.” | Construction/infrastructure work as an example of capital expenditure; do not imply a named project is exclusively Hundi-funded. | 5 sec |
-| A08 | “వెంటనే అవసరం లేని మొత్తాన్ని నిబంధనల ప్రకారం పెట్టుబడిగా ఉంచుతారు. … Interestని ₹1,205 కోట్లుగా అంచనా వేసింది.” | Simple financial explainer: eligible funds held as approved investments and interest represented as a return. ₹1,205 crore refers to interest on total TTD bank deposits, not Hundi-only interest. Add verified figure in edit, not generated text. | 7 sec |
-| A09 | “TTDకి హుండీతో పాటు దర్శనం, లడ్డూలు, ఇతర మార్గాల ద్వారా కూడా ఆదాయం వస్తుంది… ఆ Budgetలో ఆలయాల నిర్వహణ, hospitals, education, భక్తులకు అవసరమైన facilities కోసం డబ్బు కేటాయిస్తుంది.” | One connected budget overview showing several revenue streams feeding an annual budget, then budget allocations across the stated service areas. No invented proportions or Hundi-only attribution. | 5 sec |
-| A10 | “మన ఒక్కరి కానుక చిన్నదే కావచ్చు…” through the humorous Like CTA and follow line. | Individual offerings accumulate into a realistic collective contribution; finish with a finger hesitating, then tapping Like. Keep the two ideas visually connected but do not equate Like with a religious offering. | 6 sec |
-| | **TOTAL** | **Maximum final-edit runtime** | **60 sec** |
+| A03 | “అక్కడ నోట్లు, coins, బంగారం, వెండి… అన్నింటినీ వేరు చేస్తారు.” | Staff separate offerings into four distinct categories: notes, coins, gold and silver. | 6 sec |
+| A04 | “ఈ process అంతా CCTV cameras మధ్య జరుగుతుంది.” | CCTV cameras visibly monitor the work area; avoid depicting a real or sensitive security layout. | 4 sec |
+| A05 | “అక్కడ పనిచేసే వాళ్లను కూడా check చేస్తారు.” | A general personnel-check scene, without inventing a specific procedure or security detail. | 4 sec |
+| A06 | “బంగారం, వెండి విలువను experts పరిశీలిస్తారు.” | Experts carefully examine gold and silver offerings. | 4 sec |
+| A07 | “తర్వాత అన్నింటినీ లెక్కపెట్టి…” | Offerings are counted in a clear, credible counting scene. | 4 sec |
+| A08 | “…వివరాలను TTD official recordsలో నమోదు చేస్తారు.” | A staff member records the counted totals in a generic, text-free record; no fabricated official form/interface. | 4 sec |
+| A09 | “కొంత మొత్తాన్ని కొత్త buildings లాంటి పెద్ద పనుల కోసం ఉపయోగిస్తారు.” | Construction/infrastructure work as an example of capital expenditure; no exclusive Hundi-funding claim. | 4 sec |
+| A10 | “వెంటనే అవసరం లేని మొత్తాన్ని నిబంధనల ప్రకారం పెట్టుబడిగా ఉంచుతారు.” | A simple, grounded visual explaining approved investment of funds. | 4 sec |
+| A11 | “ఆ పెట్టుబడులపై వచ్చే Interest… ₹1,205 కోట్లుగా అంచనా వేసింది.” | Interest/return visual with verified ₹1,205 crore figure added in editing, not generated text. This is interest on total TTD bank deposits, not Hundi-only interest. | 5 sec |
+| A12 | “TTDకి హుండీతో పాటు దర్శనం, లడ్డూలు, ఇతర మార్గాల ద్వారా కూడా ఆదాయం వస్తుంది.” | Distinct revenue sources represented clearly: Hundi, darshan, laddu sales and other income. | 4 sec |
+| A13 | “ఈ ఆదాయాలన్నింటినీ పరిగణనలోకి తీసుకుని TTD ప్రతి సంవత్సరం Budget తయారు చేస్తుంది. ఆ Budgetలో ఆలయాల నిర్వహణ, hospitals, education, భక్తులకు అవసరమైన facilities కోసం డబ్బు కేటాయిస్తుంది.” | Annual budget allocation shown across temple operations, hospitals, education and pilgrim facilities; no invented proportions or Hundi-only attribution. | 5 sec |
+| A14 | “అంటే మన హుండీ కానుకలు కూడా TTD పెద్ద ఆర్థిక వ్యవస్థలో ఒక ముఖ్యమైన భాగం. మన ఒక్కరి కానుక చిన్నదే కావచ్చు… కానీ లక్షలాది మంది భక్తుల కానుకలు కలిస్తే ఎన్నో పనులకు పెద్ద అండగా మారతాయి!” followed by the humorous Like CTA and follow line. | Collective contributions build into a meaningful whole, then a distinct Like-tap ending and follow line. Keep the visual transition understandable. | 4 sec |
+| | **TOTAL** | **14 separate actions; no consolidation or deletion** | **60 sec** |
 
-### Duration arithmetic and narration fit
+### Duration arithmetic
 
 - A01 + A02 = 4 + 4 = **8 seconds**.
-- A03–A10 = 12 + 6 + 5 + 6 + 5 + 7 + 5 + 6 = **52 seconds**.
+- A03–A14 = 6 + 4 + 4 + 4 + 4 + 4 + 4 + 4 + 5 + 4 + 5 + 4 = **52 seconds**.
 - Complete Reel = **60 seconds maximum**.
 
-The durations above are final-edit allocations, not a claim that Google Flow currently supports those exact raw clip lengths. For any Flow scene, check the current model's supported raw duration and exact cost in the user's UI. Trim only if the visual remains understandable. Do not speed up narration unnaturally.
+These are final-edit allocations, not raw generation lengths. Check the current Flow UI for supported raw durations and exact cost before any generation. Do not combine actions merely to fit the runtime. If narration cannot fit naturally, report the timing conflict and ask the owner whether to shorten narration or revise the timing; do not silently remove actions or facts.
 
-**Timing risk:** The locked narration is information-dense. In particular, A08 and A09 cover several financial concepts, and A10 carries the emotional conclusion plus CTA. Before prompt production, perform a spoken read-through against the timeline. If the narration does not fit naturally, return with a proposed shorter narration or a revised timeline for owner approval; do not silently omit facts or accelerate speech.
+### Simulated panel duration considerations
 
-### Simulated panel duration review
+These are simulated editorial perspectives, not real audience testing:
+- Keep the four-category sorting action visually clear; it is the central process explanation.
+- Keep CCTV oversight and personnel checks as two separate actions because they communicate different facts.
+- Keep counting and official record entry separate.
+- Keep investment and interest separate; the ₹1,205 crore qualification must remain clear.
+- Keep revenue sources and budget allocations separate.
+- Preserve the collective-contribution conclusion and Like CTA as distinct beats within the final action only if the visual remains legible; do not merge unrelated earlier actions to save time.
 
-These are simulated editorial perspectives, not actual audience testing:
-- Young Explorer: 12 seconds for the central sorting explanation is justified; short supporting shots should not become confusing flashes.
-- Digital Native: 60 seconds is a clear hard ceiling; the financial explanation needs readable visual transitions.
-- Career Builder: counting/recording and revenue/budget concepts can be grouped if the visual clearly communicates their relationship.
-- Practical Decision-Maker: do not sacrifice clarity on the ₹1,205 crore qualification to save seconds.
-- Family & Society Viewer: the final collective-contribution idea needs a moment to land before the Like CTA.
-- Experienced Viewer: avoid making the CCTV/personnel-check shot look like a claim about exact security procedures.
-- Heritage & Knowledge Explorer: keep Hundi handling respectful and visually credible.
-- Curious General Viewer: the 12-second sorting sequence should be the main memorable visual; avoid overloading later shots.
-
-**Panel recommendation:** Keep this 10-action structure as the proposed compact version. The main risk is narration density in A08–A10. The owner must approve this timeline before Action 3 prompt writing begins.
-
+**Owner approval required:** This table restores the original 14-action structure and proposes timing only. Do not treat these revised per-action durations as owner-approved until the owner confirms them.
 
 ---
 
@@ -400,6 +399,6 @@ The owner's latest decision supersedes the earlier mandatory Google Images-first
 - Prompt approval and generation authorization remain separate. Check the current Flow settings and cost before any generation; do not spend credits without separate explicit authorization.
 
 
-## 11. Owner runtime instruction and revised 10-action plan (18 December 2026)
+## 11. Owner runtime instruction — preserve 14 actions (18 December 2026)
 
-The creator set a maximum complete Reel duration of 60 seconds. A01 and A02 together are allocated 8 seconds (4 seconds each); A03–A10 are allocated the remaining 52 seconds. The revised 10-action plan and duration arithmetic are recorded in Section 3 above. This supersedes the earlier 14-action breakdown for this run. No Action 3 prompt is to be prepared until the owner approves the revised timeline and the narration read-through confirms natural fit.
+The owner set a maximum complete Reel duration of 60 seconds and allocated 8 seconds to A01–A02 together, leaving 52 seconds for A03–A14. This was a runtime instruction only; it did not authorize reducing the approved 14-action plan. The 10-action consolidation was an assistant-initiated change and is withdrawn. Section 3 now restores all 14 distinct actions and proposes a timing allocation. The owner must approve the per-action timing before it is treated as locked. Do not combine, delete, renumber or skip actions without explicit owner approval.
