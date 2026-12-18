@@ -4,10 +4,10 @@
 - Stage 2 — Script development ONLY: after topic approval, conduct script-relevant research, develop the hook and story, write the complete voiceover and obtain the eight-persona full-script review. Do not include production suggestions, scene plans, visuals, asset research, maps, footage, photographs, AI prompts or editing instructions. Wait for “Script approved and locked”.
 - Stage 3 — Production planning and assets: only after script lock, prepare the complete scene-by-scene production handover, visual suggestions, footage/photos/maps/diagrams, AI prompts where useful, asset sources/licences, recurring laptop-research shot, unique final artwork, VN instructions and ₹0 fallbacks. Wait for “Production instructions and assets approved”.
 - Stage 4 — Actual cover: only after production approval, create and present the actual 9:16 cover. Wait for “Cover approved and locked”.
-- Stage 5 — Platform metadata: only after cover lock, prepare Instagram caption, YouTube Shorts title and description. Wait until the owner approves all three.
+- Stage 5 — Platform metadata: only after cover lock, prepare exactly TWO deliverables: (1) one Instagram caption, which is also used verbatim as the YouTube Shorts description; and (2) one separate YouTube Shorts title. The caption's first line must be a clear 3–4-word hook, followed by the useful explanation, supported sources where appropriate and a few relevant hashtags. Wait for the owner's explicit approval of both deliverables.
 - Stage 6 — Final QC and logging: verify the complete package. Do not update the topic-history CSV until the owner separately says “Log it”.
 - Stop after every checkpoint. Never deliver later-stage work early or infer approval from general positive feedback.
-- Exact gate phrases: “Topic approved and locked”; “Script approved and locked”; “Production instructions and assets approved”; “Cover approved and locked”; approval of all three metadata items; and “Log it”.
+- Exact gate phrases: “Topic approved and locked”; “Script approved and locked”; “Production instructions and assets approved”; “Cover approved and locked”; explicit approval of both metadata deliverables (Instagram caption/YouTube description combined, plus YouTube Shorts title); and “Log it”.
 - On “Log it”, set LOG_PENDING first, append/verify one topic-history row, then set LOGGED only after GitHub readback succeeds.
 - Never publish or schedule automatically. “Log it” means packaged-workflow logging only, not publication.
 
