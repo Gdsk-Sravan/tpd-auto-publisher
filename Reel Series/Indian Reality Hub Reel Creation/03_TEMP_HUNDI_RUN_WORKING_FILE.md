@@ -350,3 +350,29 @@ Official Google Flow Help documents adding visual references by uploading images
 | ₹0 cost in current UI | NOT VERIFIED |
 | Separate generation authorization | NO |
 | Generation | NOT AUTHORIZED |
+
+
+---
+
+## 10. Owner clarification — Google Images is optional; A01 accepted; proceed to A02 (18 December 2026)
+
+The owner's latest decision supersedes the earlier mandatory Google Images-first instruction in Sections 9 and the production/checklist appendices.
+
+### Google Images policy
+- Google Images research/reference use is optional, not mandatory.
+- If a genuine useful image is readily available, it may be used to guide the Flow generation.
+- If it is not available or inconvenient, proceed with the best text-only prompt and accept Flow's interpretation.
+- Do not block production, ask the owner to manually hunt for images, or repeatedly revise prompts solely to chase reference images.
+- Do not claim Flow automatically fetches Google Images from a text prompt.
+- Continue to disclose that generated scenes are illustrative reconstructions, not documentary footage.
+
+### A01 decision
+- Owner accepted the generated A01 clip as an illustrative reconstruction despite the Hundi not being an exact visual match to the real Tirumala Srivari Hundi.
+- A01 is LOCKED / ACCEPTED for this Reel. No further revisions or retries unless the owner explicitly reopens it.
+- This acceptance does not mean the clip is authentic documentary footage.
+
+### A02
+- Owner has instructed to proceed with Action 2.
+- A02 remains one continuous illustrative transport scene, one visible action, native vertical 9:16, silent, no text.
+- Present one best-effort prompt; no repeated draft cycle.
+- Prompt approval and generation authorization remain separate. Check the current Flow settings and cost before any generation; do not spend credits without separate explicit authorization.
