@@ -628,32 +628,32 @@ Working numbering rule: only a genuinely multi-part subject receives a series na
 The owner previously indicated that the series approach can be revisited after approximately 10 days of initial content work. Do not automatically introduce series before the owner decides to do so.
 
 ============================================================
-15. INSTAGRAM AND YOUTUBE PACKAGING
+15. INSTAGRAM AND YOUTUBE PACKAGING — TWO DELIVERABLES ONLY
 ============================================================
 
-INSTAGRAM CAPTION
-- Write in simple, natural English.
-- Start with a catchy but truthful opening.
-- Add useful context or an additional fact where it helps.
-- Include a relevant question when appropriate.
-- Use a small number of relevant hashtags; avoid hashtag stuffing.
+DELIVERABLE 1 — ONE SHARED INSTAGRAM CAPTION / YOUTUBE SHORTS DESCRIPTION
+- Prepare one caption only. The owner will paste this exact same text as the YouTube Shorts description; do not create a separate YouTube description.
+- The very first line must be a clear, catchy hook of exactly 3–4 words. It should immediately communicate the subject/question in simple language. Avoid vague, cryptic or misleading hooks.
+- After the hook, explain the Reel's key information in simple, natural language. Use the language style appropriate to the channel and the locked script (natural everyday Telugu mixed with familiar English where appropriate).
+- Add useful context or a verified additional fact only when it genuinely helps. Preserve important qualifications: estimates must be called estimates; do not imply Hundi alone funds all TTD expenditure.
+- Include a relevant question only when it adds value.
 - Include series name and part number only for a genuine multi-part series.
 - CTA is optional, natural and topic-specific.
-- Include source references or links when useful and supported by platform capabilities. Do not overload the caption.
+- Include relevant source references/credits or links where useful and supported by platform capabilities. Do not overload the caption.
+- Finish with a small number of relevant hashtags; avoid hashtag stuffing.
+- The shared caption must stand on its own as both an Instagram caption and a YouTube description.
 
-YOUTUBE SHORTS TITLE
+DELIVERABLE 2 — YOUTUBE SHORTS TITLE
 - Use a natural Telugu-English mix.
 - Make it clear, catchy and easy to understand.
 - Avoid misleading clickbait.
-- Match the actual content.
+- Match the actual locked content.
+- Include series name and part number only for a genuine multi-part series.
 
-YOUTUBE DESCRIPTION
-- Give a short, useful explanation of what the video covers.
-- Include relevant source references/credits where appropriate.
-- Include a few relevant hashtags, not a long block.
-- Do not add unsupported claims or generic filler.
-
-Provide all three platform deliverables for every approved Reel package.
+APPROVAL GATE
+- Present exactly these two deliverables: (1) shared Instagram caption / YouTube description; and (2) YouTube Shorts title.
+- Do not create a third, separate YouTube description.
+- Wait for explicit owner approval of both deliverables before final QC or logging.
 
 ============================================================
 16. MODULAR APPROVAL-GATED EXECUTION WORKFLOW — OWNER APPROVED
