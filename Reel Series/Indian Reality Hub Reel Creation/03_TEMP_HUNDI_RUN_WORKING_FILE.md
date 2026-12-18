@@ -162,8 +162,11 @@ Important qualifications:
 
 | Action | Status | Notes |
 |---|---|---|
-| A01 | PROMPT NOT APPROVED | An earlier rough draft was shown before the full mandatory prompt review. It is superseded and must not be treated as approved. Prepare a fresh compliant review and prompt. |
-| A02–A14 | NOT STARTED | Prepare one at a time, only after the previous clip is reviewed and accepted. |
+| A01 | LOCKED / ACCEPTED | Owner accepted the uploaded illustrative Hundi-offering clip. Actual clip: 6 sec, 720×1280, 9:16. Proposed timeline allocation remains 4 sec; resolve in final edit/timeline approval. |
+| A02 | NOT STARTED / UNRESOLVED | Keep sequence intact; do not skip without owner instruction. |
+| A03 | CLIP ACCEPTED | Owner explicitly accepted the uploaded sorting clip. Actual clip: 6 sec, 720×1280, 9:16. Matches notes, coins, gold and silver separation. Proposed allocation: 6 sec. |
+| A04 | PENDING / REPLACEMENT OR REVISION NEEDED | Uploaded CCTV clip is not accepted: cameras are visible, but the activity appears to involve flowers/puja materials rather than Hundi-offering sorting. Keep pending; do not lock or use as final. Actual clip: 4 sec, 720×1280, 9:16. |
+| A05–A14 | NOT STARTED | Prepare sequentially only after prior actions are resolved and accepted. |
 
 Global status:
 - Topic: APPROVED / LOCKED.
@@ -183,10 +186,11 @@ Global status:
 
 | Action | Prompt review | Owner prompt approval | ₹0 cost verified in current UI | Separate generation authorization | Generated | Clip inspected | Owner accepted |
 |---|---|---|---|---|---|---|---|
-| A01 | Pending | No | No | No | No | No | No |
+| A01 | Earlier prompt withdrawn; uploaded clip accepted | N/A for accepted clip | N/A | N/A | Yes (uploaded) | Yes | Yes |
 | A02 | Not started | No | No | No | No | No | No |
-| A03 | Not started | No | No | No | No | No | No |
-| A04 | Not started | No | No | No | No | No | No |
+| A03 | Existing clip reviewed | N/A for uploaded clip | N/A | N/A | Yes (uploaded) | Yes | Yes |
+| A04 | Prompt/reference discussed; clip rejected for mismatch | No | No | No | Yes (uploaded, not accepted) | Yes | No |
+
 | A05 | Not started | No | No | No | No | No | No |
 | A06 | Not started | No | No | No | No | No | No |
 | A07 | Not started | No | No | No | No | No | No |
@@ -402,3 +406,15 @@ The owner's latest decision supersedes the earlier mandatory Google Images-first
 ## 11. Owner runtime instruction — preserve 14 actions (18 December 2026)
 
 The owner set a maximum complete Reel duration of 60 seconds and allocated 8 seconds to A01–A02 together, leaving 52 seconds for A03–A14. This was a runtime instruction only; it did not authorize reducing the approved 14-action plan. The 10-action consolidation was an assistant-initiated change and is withdrawn. Section 3 now restores all 14 distinct actions and proposes a timing allocation. The owner must approve the per-action timing before it is treated as locked. Do not combine, delete, renumber or skip actions without explicit owner approval.
+
+---
+
+## 12. Owner decision — uploaded clips A01, A03 and A04 (18 December 2026)
+
+The owner uploaded three clips for review and confirmed the following decisions:
+
+- **A01:** Keep the previously accepted illustrative Hundi-offering clip. Uploaded file reviewed: 6 seconds, 720×1280, vertical 9:16. The approved final-edit allocation in Section 3 is 4 seconds; this discrepancy must be handled transparently in final editing/timeline reconciliation, not by silently changing the approved plan.
+- **A03:** Owner accepted the uploaded sorting clip. It clearly shows notes, coins, gold and silver separated into distinct groups. Uploaded file reviewed: 6 seconds, 720×1280, vertical 9:16. This matches the proposed 6-second final-edit allocation.
+- **A04:** Owner agreed to keep the uploaded CCTV clip pending. It shows CCTV cameras, but the activity underneath appears to involve flowers/puja materials rather than Hundi-offering sorting. It is not accepted for final use. Uploaded file reviewed: 4 seconds, 720×1280, vertical 9:16. A better-fitting replacement or revised visual is required before acceptance.
+- Do not mark A04 accepted, and do not proceed to A05 until the A04 decision is resolved, unless the owner explicitly changes the sequence.
+- These clip acceptances do not authorize any new generation or credit spending.
