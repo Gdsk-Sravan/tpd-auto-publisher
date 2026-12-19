@@ -401,3 +401,23 @@ This is an optional preferred style, not a mandate for every topic. Compare 3D s
 All existing IRH factual-honesty, meaningful subject-action, visual-panel, approval, quality-control and zero-cost rules remain in force. This workflow note does not approve a specific project, scene, asset, software installation or production execution.
 
 END OF OWNER-PREFERRED OPTIONAL WORKFLOW
+
+============================================================
+OWNER-APPROVED ADDENDUM — 19 DECEMBER 2026
+SCRIPT-ALIGNED BEATS + REFERENCE IMAGE HANDOVER
+============================================================
+
+For every future IRH Flow prompt:
+- Quote the exact approved narration portion covered.
+- Pair every timestamped visual beat with its exact spoken phrase.
+- Allocate beat durations according to natural Telugu delivery, pauses and emphasis. Do not use equal time blocks by default or rush narration to fit a fixed clip length.
+- Mark estimated timings as provisional until checked against a natural read/recording.
+- State raw Flow duration, final-edit duration and final Reel timecode separately.
+- Display relevant authentic reference images in ChatGPT when available. State the exact number to attach and map each image to the beat it supports. Only provide references relevant to the current prompt.
+- Use connected beats only when they can be rendered coherently. Preserve one principal action per Flow generation; split genuine scene changes or overloaded sequences into separate clips or use verified stills/footage/VN inserts.
+- Present a single consolidated copy-ready prompt and perform a phrase-by-phrase coverage check before handover.
+- Highlight these requirements in every prompt handover. Do not wait for the owner to remind the assistant.
+
+The detailed governing rule is in ../CRITICAL_RULES.md under “SCRIPT-ALIGNED FLOW PROMPTS”. This addendum supplements the existing one-action, accuracy, credit and QC rules.
+
+END OF OWNER-APPROVED ADDENDUM
