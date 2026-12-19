@@ -7,6 +7,7 @@ Last updated: 2026-12-19
 - Trigger: Owner explicitly requested “Run Indian Reality Hub Reel job” after confirming the Tirumala Hundi package was already complete and logged.
 - Current stage: TOPIC_SELECTION — exactly one topic recommendation awaiting owner approval.
 - No topic has been approved for this new run. No script, production, cover, metadata or publication work is authorized yet.
+- Duplicate-prevention note (2026-12-19): Owner confirmed the UPI failed-payment reversal / ₹100-per-day compensation topic has already been completed and instructed that it be locked as covered. It is recorded in `state/topic_history.csv` with status `already_covered`; never recommend this topic again as a fresh idea or reopen its production.
 
 
 ## PREVIOUS COMPLETED RUN — Tirumala Hundi: What happens to devotees' offerings?
