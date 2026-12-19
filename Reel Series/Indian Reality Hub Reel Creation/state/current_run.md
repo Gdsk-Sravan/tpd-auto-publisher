@@ -1,32 +1,35 @@
 # CURRENT INDIAN REALITY HUB WORK STATE
 Last updated: 2026-12-19
 
-## ACTIVE WORK — MASTER TOPIC LIBRARY REVIEW
-- Status: PROPOSED 200-TOPIC LIBRARY PREPARED — OWNER FINAL REVIEW PENDING.
-- Original candidate IDs 001–100 are retained without renumbering.
-- New candidate IDs 101–200 have been appended as proposals.
-- An 18-genre taxonomy and a topic-by-topic audience-reach map have been prepared.
-- Audience Interest remains 15% of the total score and is provisionally decomposed into Segment Appeal 5%, Cross-Segment Audience Reach 7%, and Accessibility 3%.
-- Reach labels are editorial hypotheses, not real audience research, demographic statistics or view forecasts.
-- No individual topic is approved or locked by this library exercise.
-- No topic-specific factual research or scriptwriting is authorised by this update.
-- Completed topics remain excluded according to `state/topic_history.csv`; #041, #071 and #073 remain covered examples and are not fresh recommendations.
-- Next required owner decision: review and approve or request revisions to the 200-topic library, 18-genre taxonomy and audience-reach framework.
-- After owner approval, daily topic selection may use the 001–200 library and the v4.0 selection process.
+## ACTIVE WORK — REBUILT MASTER TOPIC LIBRARY V2
+- Status: CREATED AND ACTIVE — 200-topic V2 library and new Stage-1 panel instructions committed to GitHub.
+- Active candidate source: `state/IRH_MASTER_TOPIC_LIBRARY_001-200_V2.md`.
+- Active Stage-1 process and 10-persona panel: `02_TOPIC_SELECTION_AND_10_PERSONA_PANEL.md`.
+- The previous `state/IRH_MASTER_TOPIC_BANK_001-200.md`, its reach map and its eight-persona library review are preserved unchanged as legacy material; they are not the active Stage-1 source.
+- Topic 001, “ఒక సినిమా డబ్బు ఎలా సంపాదిస్తుంది?”, is the owner's first selected topic and is marked SELECTED / daily_eligible FALSE in the new library. Its full journey should cover the film from idea and financing through production, rights, distribution, theatres, OTT/TV/music and final money/profit/loss flows.
+- Topic 001 is active but not logged. Do not add it to topic_history.csv until the owner completes the workflow and says “Log it”.
+- The remaining 199 topics are eligible unless their status is changed by owner selection, completion or explicit rejection.
+- The 10-persona short-form viewer panel applies to Stage 1 topic selection only. The previous eight-persona panel remains in force for later creative stages.
+- Daily selection must recommend exactly ONE high-strength topic from the active V2 library, with a score target of at least 85/100. The owner makes the final selection.
+- Do not treat any unselected topic as rejected. Preserve stable IDs and all library entries.
 
 ---
 
+
 # CURRENT INDIAN REALITY HUB REEL RUN
-Active state: TOPIC_SELECTION — DAILY TOP-FIVE SHORTLIST FROM MASTER TOPIC BANK
+Active state: TOPIC_SELECTED — FIRST TOPIC: INDIAN FILM BUSINESS JOURNEY
 Last updated: 2026-12-19
 
-## ACTIVE RUN — TOPIC SELECTION
-- Run identifier/date: 2026-12-19.
-- Trigger: Owner rejected the IT employment ripple-effect topic after reviewing the sample script, saying it did not have enough weight for IRH.
-- Current stage: TOPIC_SELECTION — present exactly five panel-ranked options from the fixed 100-topic master bank.
-- Rejected topic: IT employment's wider economic ripple effect. Do not continue its script or recommend the same angle again in this run.
-- No topic is currently approved. No script, production, cover, metadata or publication work is authorized.
-- Topic-selection constraints: Use state/IRH_MASTER_TOPIC_BANK_001-100.md as the sole candidate source; read topic_history.csv, 01_TOPIC_SELECTION.md, CRITICAL_RULES.md and latest DAILY_IMPROVEMENTS.md. Exclude completed, rejected, already selected/locked and active topics; avoid exact/near-duplicate angles. Re-score all eligible bank topics using the weighted rubric and eight permanent simulated audience personas. Do not conduct topic-specific research or add new candidates during daily shortlisting. Present exactly five diverse recommendations, normally no more than one per bank category, and wait for the owner to choose and explicitly approve one.
+## ACTIVE RUN — MOVIE BUSINESS: COMPLETE JOURNEY
+- Topic ID: 001 in `state/IRH_MASTER_TOPIC_LIBRARY_001-200_V2.md`.
+- Owner-selected topic: “ఒక సినిమా డబ్బు ఎలా సంపాదిస్తుంది?” / How does a movie make money in India?
+- Required scope: the complete journey from idea/story and financing, production and costs, pre-release rights, theatrical distribution by territory, marketing, cinema ticket collections and revenue sharing, OTT/streaming, satellite/TV, music and other rights, to the final producer/distributor/exhibitor/investor economics and profit/loss.
+- Do not reduce the story to a simple “how producers earn” explainer. Follow the entire journey and explain where money comes from, where it goes, who pays whom, who takes risk and why box-office gross is not producer profit.
+- Current approval status: OWNER-SELECTED; explicit “Topic approved and locked” gate not yet recorded. Do not begin the full script workflow until that approval is given.
+- Daily selection: exclude Topic 001 while this run is active. Do not replace it or recommend a different topic for this run.
+- Topic-history logging: not authorised. Do not append a history row until the owner completes the workflow and says “Log it”.
+- The active Stage-1 topic-selection source is the V2 200-topic library and the new 10-persona panel module. The 10-persona panel applies only to Stage 1; existing eight-persona panel rules remain for later stages.
+
 ## PREVIOUS COMPLETED RUN — Tirumala Hundi: What happens to devotees' offerings?
 - Run identifier/date: 2026-12-16.
 - Topic: మనం హుండీలో వేసిన డబ్బు ఏమవుతుంది?
