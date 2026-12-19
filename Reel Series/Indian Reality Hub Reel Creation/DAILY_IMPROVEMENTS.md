@@ -733,3 +733,22 @@ Use Curiosity + Information Gap across all 13 genres. Seek subjects people are l
 A rare discovery, research paper or unusual fact alone does not qualify. Reject topics that fail the feed-scroll, sustained-curiosity or payoff test, even if they are factually interesting. Reject sensational topics whose information gap cannot be answered with credible evidence. Keep the existing weighted rubric and two-stage interest-aware scoring; the feed-viewer reasoning is mandatory qualitative support for scores and votes. All reactions are simulated editorial hypotheses—not actual audience research, real Instagram behaviour, retention analytics or performance predictions. Preserve dissent and recommend exactly one topic after internal comparison.
 
 This entry records the owner's approved panel instruction. It does not approve any particular topic, script, visual, production asset or publication.
+
+
+## 19 December 2026 — Owner preference: complete traditional-style 3D storytelling workflow
+
+The owner clarified that the desired visual style is not merely isolated 3D animation. The entire explanatory video should unfold inside a coherent, traditional-looking 3D world, with environments, characters, props, interactions, locations and camera storytelling supporting the narration.
+
+### Preferred production direction
+- Treat Blender as a possible end-to-end 3D visual-production environment, not only an animation tool. It can be used to create/model or assemble environments (for example, Indian temple spaces, streets, banks, hospitals and schools), characters, clothing, props, lighting, materials, camera setups, character/object animation, scene transitions and final visual renders.
+- Build a reusable, stylistically consistent Indian 3D asset library (temple architecture, interiors/exteriors, people, furniture, money-related props, roads, vehicles, hospitals, schools and other recurring settings) so future IRH explainers can reuse assets instead of rebuilding every scene.
+- Aim for a connected 3D storytelling experience: narration is explained through actions and events occurring inside the designed world, rather than a sequence of static pictures with zooms or unrelated generic slides.
+- Use meaningful character/object/environment action. Camera movement supports the story but is not the main action. Retain the existing one-clear-principal-action-per-shot principle where generated/animated shots need it.
+- Use a separate editor for Telugu voiceover, subtitles, labels, sound design and final assembly. Kdenlive is the proposed free desktop editor; do not assume CapCut is available or suitable in India. Verify current regional availability and feature/export terms before recommending any editor.
+- The discussed software-cost target is ₹0: Blender ₹0; Kdenlive ₹0; suitable assets only where genuinely free and licensed for the intended use. This assumes existing capable hardware and does not include hardware, optional paid assets or other purchases. No paid subscriptions, credits, upgrades or paid exports are permitted.
+- This is a preferred direction to evaluate for future IRH videos, not a blanket instruction to use 3D for every topic. Compare against genuine footage, maps, diagrams and simpler production methods; choose 3D when it materially improves explanation and is feasible.
+- Blender's learning curve, render time and hardware demands must be assessed before committing to a production plan. Do not promise that every scene or character can be produced quickly on the owner's device.
+- CapCut was discussed but should not be a dependency. Its regional availability and pricing must be checked from reliable/current sources before any future recommendation; do not direct the owner to unofficial APKs.
+
+### Scope and approval
+This records the owner's preferred style and the assistant's proposed zero-cost tool direction. It does not authorize installing software, buying hardware/assets, creating any 3D assets, or changing an active Reel's approved production plan. Check the owner's available device (Windows PC/laptop versus Android-only) before designing a practical workflow.
