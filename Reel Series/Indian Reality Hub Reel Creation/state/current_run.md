@@ -17,22 +17,27 @@ Last updated: 2026-12-19
 
 
 # CURRENT INDIAN REALITY HUB REEL RUN
-Active state: TOPIC_SELECTED — FIRST TOPIC: INDIAN FILM BUSINESS JOURNEY
+Active state: TOPIC_SELECTION — GOOGLE MAPS PARKED; NEW LIBRARY TOPIC RECOMMENDED, OWNER APPROVAL PENDING
 Last updated: 2026-12-19
 
-## ACTIVE RUN — GOOGLE MAPS: HOW IT WORKS
-- Run identifier/date: 2026-12-19.
+## PARKED TOPIC — GOOGLE MAPS: HOW IT WORKS
 - Topic: “Google Maps మనకు దారి ఎలా చూపిస్తుంది?”
-- Exact approved angle: Explain how Google Maps builds and updates its map, locates a phone, uses aggregated navigation/location information and other sources to estimate live traffic, predicts future traffic using historical patterns and machine learning, selects and reroutes journeys, and operates at large scale for many simultaneous users.
-- Owner approval: Explicitly approved and locked by the owner in the conversation on 2026-12-19 (“Topic approved and locked”).
-- Current state: TOPIC_APPROVED — Stage 2 script-only research and development.
-- Active script workspace: `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md`.
-- Permanent panel: Original eight simulated audience personas. The ten-persona panel applies only to Stage 1 topic selection.
-- Scope decision: Use the six panel-selected story elements: map construction/updates; phone location; aggregate live traffic; future traffic prediction; route selection/rerouting; large-scale service. Keep the detailed privacy discussion and Street View process out of the main script except where needed for accuracy.
-- Research caution: Do not claim Google tracks every vehicle or every phone continuously. Google’s current help documentation says navigation data is collected during specified navigation features and includes GPS location, route details and device sensor data; Google describes traffic signals as aggregated/anonymized. Do not claim knowledge of Google's confidential server architecture. Explain only the publicly documented scale and general computing challenge.
-- Script approval: NOT YET APPROVED. Do not begin production planning, visual research, asset sourcing, cover or metadata before “Script approved and locked”.
-- Topic-history logging: NOT AUTHORISED. Do not append a history row until the owner completes the workflow and says “Log it”.
-- Previous selected topic “ఒక సినిమా డబ్బు ఎలా సంపాదిస్తుంది?” is PARKED / NOT PROCEEDING IN THIS RUN. Its library entry and eligibility flag have not been changed.
+- Owner decision: Owner explicitly said they did not like the topic and requested a fresh selection from the active V2 library.
+- Status: PARKED / NOT PROCEEDING. The earlier topic approval is withdrawn for this run.
+- Script V1 and V2 were drafts only; neither was approved or locked.
+- No production, cover, metadata or logging authorised.
+- This was an exploratory topic outside the 200-topic library. No library entry or topic-history row was created.
+
+## ACTIVE STAGE 1 — NEW TOPIC RECOMMENDATION
+- Active candidate source: `state/IRH_MASTER_TOPIC_LIBRARY_001-200_V2.md`.
+- Stage-1 panel: the 10-persona short-form viewer panel in `02_TOPIC_SELECTION_AND_10_PERSONA_PANEL.md`. The original eight-persona panel remains for script and later creative reviews.
+- Panel-recommended candidate: Topic 162 — “రెండు trains ఒకే trackపై ఎదురెదురుగా రాకుండా ఎలా చూస్తారు?”
+- Panel recommendation score: 92.5/100 (simulated editorial judgement; owner approval pending).
+- Recommendation status: NOT YET OWNER-SELECTED. Do not change Topic 162's library status or daily_eligible flag until the owner explicitly selects it.
+- Proposed story promise: Explain how railway signalling, interlocking, block systems, train detection and train-protection arrangements work together to prevent conflicting train movements, with clear distinctions between systems and no claim that risk is zero.
+- Research cautions: Verify the actual Indian Railways operating/signalling rules and the deployment status/capabilities of relevant train-protection systems from official sources. Do not imply every route has identical equipment or that one technology alone prevents all collisions.
+- Do not begin research/scriptwriting until the owner says “Topic approved and locked”.
+- The previously selected movie-business topic remains parked; its library entry is unchanged.
 
 ## PREVIOUS COMPLETED RUN — Tirumala Hundi: What happens to devotees' offerings?
 - Run identifier/date: 2026-12-16.
