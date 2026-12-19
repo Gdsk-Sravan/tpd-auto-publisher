@@ -768,3 +768,10 @@ The owner requires the following to be followed and visibly highlighted for ever
 - These rules apply to all future IRH prompts and must be highlighted in every handover. They supplement existing accuracy, Flow capability, credit, native 9:16, panel-first, owner-approval and post-generation QC rules.
 
 This entry records the owner's production requirements from 19 December 2026. It does not approve any particular generated clip or authorize spending generation credits.
+
+
+## 19 December 2026 — Owner-approved benchmark Flow prompt
+- Owner designated the revised Puri Jagannath Temple flag sequence (Prompt 2) as the benchmark reference for future IRH Flow prompt handovers.
+- Future prompts must match its clarity, script-to-visual timing, exact reference-image handover, consolidated copy-ready prompt, simulated eight-persona review, risks, zero-cost fallback and approval gate.
+- This is a reusable quality benchmark, not a requirement to copy its subject-specific scenes. Canonical critical rules and the 02B checklists remain authoritative.
+- Flow maximum confirmed by owner: 10 seconds per individual clip, not per complete Reel.
