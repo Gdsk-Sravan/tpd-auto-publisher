@@ -16,6 +16,18 @@ Last updated: 2026-12-19
 ---
 
 
+# ACTIVE RUN — HOW A MOVIE MAKES MONEY IN INDIA
+- Run date: 2026-12-19.
+- Topic: “ఒక సినిమా డబ్బు ఎలా సంపాదిస్తుంది?”
+- Owner decision: Owner explicitly stated “Topic is uploaded and locked now” on 2026-12-19; treat topic as approved and locked for Stage 2.
+- Current state: TOPIC_APPROVED — script-relevant research and script development only.
+- Exact story scope: Follow the complete money journey from film financing and production, through theatrical distribution and exhibition, ticket sale and collection reporting, settlement between exhibitor/distributor/producer, other rights (OTT, satellite, music, overseas where relevant), and final profit/loss and next-film financing.
+- Owner's specific requirement: Explain who receives ticket money, how theatre/distributor/producer shares are determined, how collections are reported and reconciled, what transparency controls exist, and whether the system has gaps. Do not assume the theatre simply keeps all ticket money.
+- Duration target: 1 minute 30 seconds to 2 minutes. Prioritise the full money-flow journey; omit secondary detail if required to preserve clarity.
+- Script panel: Use the permanent eight simulated script personas and the full-script checklist. Panel members should identify what they want to understand; panel feedback is simulated editorial judgement, not audience research.
+- Research cautions: Distribution and exhibitor arrangements vary by film, territory, language, release period and contract. Distinguish gross box office, tax, net box office, exhibitor share, distributor share, producer receipts and profit. Do not state a universal percentage split. The Competition Commission of India documented reporting/transparency gaps in its 2022 film-distribution market study and recommended tamper-resistant ticketing logs and independent audits; verify exact scope/date and do not imply the recommendation proves universal adoption.
+- No production visuals/assets or scene plan at Stage 2. No script is locked until the owner explicitly says “Script approved and locked”.
+
 # CURRENT INDIAN REALITY HUB REEL RUN
 Active state: TOPIC_SELECTION — GOOGLE MAPS PARKED; NEW LIBRARY TOPIC RECOMMENDED, OWNER APPROVAL PENDING
 Last updated: 2026-12-19
