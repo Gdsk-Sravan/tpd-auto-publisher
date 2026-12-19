@@ -7,6 +7,7 @@ Select stories with strong curiosity, trustworthy information and the ability to
 ## Candidate source
 - Use `state/IRH_MASTER_TOPIC_BANK_001-200.md` as the combined 001–200 master library. Original IDs 001–100 remain unchanged; new candidate IDs 101–200 are appended.
 - Use `state/IRH_AUDIENCE_REACH_AND_GENRE_MAP_001-200.md` for each topic's provisional reach band, primary genre and audience bridges.
+- Use `state/IRH_PANEL_REVIEW_200_TOPIC_LIBRARY.md` for the eight-persona panel's editorial review of the library design and reach framework.
 - Read `state/topic_history.csv` and `state/current_run.md` to exclude completed, already selected/locked, rejected and active topics.
 - Check exact and near-duplicate angles. A new angle must deliver a genuinely different discovery, not just a new title.
 
