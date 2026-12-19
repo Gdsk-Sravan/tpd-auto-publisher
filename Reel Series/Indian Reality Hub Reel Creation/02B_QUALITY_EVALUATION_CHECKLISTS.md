@@ -115,10 +115,10 @@ Use this checklist to evaluate every proposed visual action against its exact lo
 
 ## 4. AI Prompt Evaluation Checklist
 
-Use this checklist for each individual AI-generation prompt. One prompt requests one coherent clip. Normally it should show one identifiable action. When the narration genuinely requires multiple closely related elements, it may use two or three connected visual beats in the same short clip, provided each is clear, readable and necessary. Do not turn this into a montage of unrelated actions.
+Use this checklist for each individual AI-generation prompt. One prompt requests one coherent clip. It may use a single action or, when the narration genuinely benefits, two or three closely connected visual beats. Multi-beat is optional, not compulsory. Each beat must be necessary, visually understandable, appropriately timed and logically connected. If the selected model cannot reliably execute the sequence, split it into separate clips or use verified footage, stills or VN inserts. Do not turn this into a montage of unrelated actions.
 
 1. **Intended meaning:** Is the prompt clear about what the viewer must understand?
-2. **One visible action:** Does it describe one identifiable action?
+2. **Coherent visual action / multi-beat sequence:** Does the prompt communicate one clear visual purpose through either one identifiable action or, when the narration genuinely benefits, two or three closely connected visual beats? Is every beat necessary, visually distinct and understandable on a phone screen, with clear timing and transitions? Are unrelated actions, unnecessary scene changes and overloaded montages avoided?
 3. **Subject accuracy:** Are the subject's important physical details correct?
 4. **Reference grounding:** Have reliable, relevant visual references been inspected?
 5. **Action clarity:** Is the movement or change described precisely?
