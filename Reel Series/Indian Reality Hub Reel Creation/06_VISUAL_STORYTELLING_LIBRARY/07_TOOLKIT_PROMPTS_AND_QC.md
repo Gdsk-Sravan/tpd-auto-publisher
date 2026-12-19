@@ -205,10 +205,10 @@ Never write a prompt that says "use the supplied reference image" when no image 
 - If exact accuracy is essential and Text to Video cannot reasonably deliver it, do not spend credits. Use genuine licensed footage/stills or an approved explanatory graphic.
 - AI visuals illustrate an explanation; they are not evidence of the event, object or historical claim.
 
-### F. Prompt structure — one coherent shot
-Every prompt must be self-contained and specify only details that matter:
+### F. Prompt structure — one coherent clip
+Every prompt must be self-contained and specify only details that matter. Use one visible action by default; use two or three connected visual beats only when they materially improve narration coverage and the selected model can execute them reliably:
 1. Subject and exact scene.
-2. One principal action and its beginning/end state.
+2. One clear visual purpose, expressed through one principal action or a small, purposeful sequence of connected beats, with its beginning/end state.
 3. Environment and authentic location/period.
 4. Camera framing, angle, movement direction, speed and intended end composition.
 5. Subject placement and vertical-safe composition.
@@ -326,7 +326,7 @@ GOOGLE FLOW: ONE FOCUSED ACTION PER CLIP
 The owner clarified after reviewing the generated chamber clip that Google Flow can create a beautiful, coherent visual when it is asked to perform ONE clear action at a time. Do not overload a short clip by asking it to communicate several separate facts, objects, actions or story beats simultaneously.
 
 MANDATORY METHOD
-- Give each Flow clip one primary visual purpose and one principal action. Keep the subject and composition simple enough for the viewer to understand immediately.
+- Give each Flow clip one primary visual purpose. Use one principal action by default; when the narration genuinely benefits, use a small number of connected visual beats in the same coherent clip. Keep every beat simple enough to understand immediately.
 - Break multi-fact narration into separate visual beats/clips, or use genuine footage, stills, diagrams and VN text overlays for information that does not need generated motion.
 - Do not force a literal count, complex layout or several simultaneous objects into one generated shot merely because the narration mentions them. Choose the clearest truthful visual for that one beat.
 - Preserve the strength of a successful single-action shot: coherent atmosphere, clear focal subject, controlled camera movement and a visually readable beginning-to-end action.
@@ -414,7 +414,7 @@ For every future IRH Flow prompt:
 - Mark estimated timings as provisional until checked against a natural read/recording.
 - State raw Flow duration, final-edit duration and final Reel timecode separately.
 - Display relevant authentic reference images in ChatGPT when available. State the exact number to attach and map each image to the beat it supports. Only provide references relevant to the current prompt.
-- Use connected beats only when they can be rendered coherently. Preserve one principal action per Flow generation; split genuine scene changes or overloaded sequences into separate clips or use verified stills/footage/VN inserts.
+- Use connected beats only when they can be rendered coherently. Preserve one coherent visual purpose per Flow generation; split unrelated or overloaded sequences into separate clips or use verified stills/footage/VN inserts.
 - Present a single consolidated copy-ready prompt and perform a phrase-by-phrase coverage check before handover.
 - Highlight these requirements in every prompt handover. Do not wait for the owner to remind the assistant.
 
@@ -434,7 +434,7 @@ MANDATORY BENCHMARK CHARACTERISTICS
 2. Display relevant reference images in the ChatGPT response when available. State the exact attachment count and map each image to the beat it supports. Never invent or reuse unverified image references.
 3. Provide a narration-to-visual table. Pair every exact narration phrase with an approximate timestamp and a concrete visual action. Timing must follow natural Telugu delivery, not arbitrary equal divisions. Mark unrecorded timing provisional.
 4. Keep raw Flow duration at or below the current UI maximum confirmed by the owner (currently 10 seconds per clip). Never confuse this with final-edit duration or total Reel runtime.
-5. Use only a small number of closely connected, necessary visual beats within one clip. Preserve one principal action and one coherent visual purpose. Do not turn the prompt into an unrelated montage.
+5. Use only a small number of closely connected, necessary visual beats within one clip. Preserve one coherent visual purpose. Use one action or a small number of closely connected, necessary visual beats; do not turn the prompt into an unrelated montage.
 6. Include a detailed, self-contained, copy-ready prompt with vertical 9:16 composition, target resolution qualified by actual UI capability, authentic Indian setting, subject movement, camera direction, continuity, factual safeguards and scene-appropriate audio.
 7. Flow must not generate the Telugu narration or dialogue when narration is being added separately in VN. Specify audio separately and accurately; do not automatically force silence if natural ambience is useful.
 8. Include the eight-persona simulated review, likely failure risks, generation settings, ₹0 fallback and explicit owner approval gate. Do not claim simulated feedback is real audience testing.
