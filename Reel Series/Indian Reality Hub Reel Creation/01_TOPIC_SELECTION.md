@@ -1,65 +1,112 @@
-# INDIAN REALITY HUB — DAILY TOPIC SHORTLISTING
-Version 3.0 | Bank-first workflow | Owner-approved 19 December 2026
+# INDIAN REALITY HUB — TOPIC SELECTION & AUDIENCE REACH
+Version 4.0 | Proposed 200-topic library workflow | 19 December 2026
 
-## Scope — do not cross this boundary
-This stage selects a topic only. It does not conduct full topic research, write a script, prepare scene plans, recommend editing tools, create a cover, write captions, or update the completed-topic log.
+## Purpose
+Select stories with strong curiosity, trustworthy information and the ability to connect with multiple audience groups — not merely topics that appeal to one specialist segment.
 
-## Fixed source of candidates
-- The authoritative candidate pool is `state/IRH_MASTER_TOPIC_BANK_001-100.md`.
-- Use only IDs 001–100 for this round. Do not add new topics or restart broad discovery during a daily shortlist.
-- A future research round may add IDs 101–200 only after the owner explicitly authorizes that round.
-- The bank's daily selection rules, scoring rubric, category balance, exclusions and output format are mandatory.
-- Read `state/topic_history.csv` and `state/current_run.md` to exclude completed, already selected/locked, rejected and currently active topics. Check exact and near-duplicate angles, not just identical titles.
+## Candidate source
+- Use `state/IRH_MASTER_TOPIC_BANK_001-200.md` as the combined 001–200 master library. Original IDs 001–100 remain unchanged; new candidate IDs 101–200 are appended.
+- Use `state/IRH_AUDIENCE_REACH_AND_GENRE_MAP_001-200.md` for each topic's provisional reach band, primary genre and audience bridges.
+- Read `state/topic_history.csv` and `state/current_run.md` to exclude completed, already selected/locked, rejected and active topics.
+- Check exact and near-duplicate angles. A new angle must deliver a genuinely different discovery, not just a new title.
 
-## Daily panel process
-1. Evaluate all eligible topics in the 100-topic bank on every requested daily run. Do not simply reuse yesterday's top five.
-2. Apply the existing weighted rubric: Curiosity 20%, Entertainment 15%, Audience interest 15%, Shareability 15%, Information value 15%, Freshness 10%, Storytelling 10%.
-3. Use the eight permanent simulated audience personas, retaining their distinct ages, interests and mindsets. Do not replace them with generic evaluator roles.
-4. For each topic, the panel should consider: scroll/stop likelihood, hook potential, curiosity/information gap, potential for progressive reveals, satisfying payoff, trust/clickbait risk, likely shareability and broad audience relevance.
-5. All panel scores and reactions are simulated editorial judgements. Never represent them as real surveys, actual Instagram behaviour, retention analytics or predictions.
-6. No topic-specific web research is performed at this stage. Research feasibility remains PENDING VALIDATION. Do not claim that source material has been checked or that a factual claim is verified.
-7. Rank eligible topics by the weighted panel assessment, then present exactly five.
-8. Preserve audience breadth. Normally select no more than one topic from any single bank category in the top five. Prefer a mix of industries and interests so the list does not become dominated by business, movies, cricket, finance or any other one sector. Do not apply rigid quotas that force weak topics into the top five; explain any exception.
-9. Do not permanently reject topics merely because they are not in today's top five. They remain eligible unless the owner rejects them, selects/locks them, or they become completed/covered.
-10. Re-score all currently eligible topics each time. A score change must be justified by panel reasoning or changed eligibility/status, not arbitrary day-to-day fluctuation.
+## Eighteen editorial genres
+1. Hidden Mysteries & Treasures
+2. History & Lost Civilisations
+3. Temples, Heritage & Architecture
+4. Money & Financial Systems
+5. Business Behind Brands
+6. Movies & Entertainment
+7. Sports & Sporting Empires
+8. Everyday Life & Invisible Systems
+9. Consumer Secrets & Pricing
+10. Digital World & Internet
+11. Science Explained
+12. Engineering Wonders
+13. Transport & Logistics
+14. Food, Agriculture & Supply Chains
+15. Nature, Wildlife & Environment
+16. Government & Public Systems
+17. Crime, Investigation & Law
+18. Human Stories & Work Behind India
 
-## What to present
-Present exactly five ranked recommendations. For each include:
-- Topic ID and category.
-- Clear proposed title / central discovery.
-- Composite score out of 10 (editorial estimate).
-- Concise panel verdict and strongest reasons.
-- Audience breadth: who is likely to care and which audiences may be less interested.
+A topic may have one primary genre and up to two secondary genre tags. Do not force a topic into only one subject area when its story naturally crosses genres.
+
+## Eight-persona panel process
+Use the same eight permanent simulated IRH personas and their distinct perspectives. Each sees every eligible candidate. Each provides an independent short view, vote and reason before the assistant synthesises a recommendation. Preserve dissent. Never claim these are real people, surveys or analytics.
+
+The panel must answer:
+1. Would the persona stop scrolling?
+2. What exact question would make them stay?
+3. What new discovery or payoff would they expect?
+4. Can someone outside the topic's natural interest group understand why it matters?
+5. Which other audience groups could connect?
+6. What could make the story feel narrow, boring, confusing or untrustworthy?
+
+## Weighted scoring — unchanged overall weights
+- Curiosity: 20%
+- Entertainment: 15%
+- Audience Interest: 15%
+- Shareability: 15%
+- Information Value: 15%
+- Freshness: 10%
+- Storytelling Potential: 10%
+
+### Audience Interest: mandatory 15% breakdown
+- Segment appeal — 5%: intensity of interest among people naturally drawn to the subject.
+- Cross-segment audience reach — 7%: potential to attract people outside the natural segment; identify at least three plausible audience bridges where appropriate.
+- Accessibility — 3%: how quickly an unfamiliar viewer can understand the subject and its stakes.
+
+Do not use the number of simulated persona votes as an estimate of population size. Do not assume that city users, rural viewers, travellers, sports fans or technology users represent all Indians. If reliable population or usage data has not been researched, describe reach as an editorial potential band only.
+
+## Reach bands
+- VERY BROAD — several distinct groups can connect through everyday relevance, national familiarity, mystery, money, human stakes or an unusually strong story.
+- BROAD — multiple groups can relate, but the hook or explanation must bridge beyond the natural segment.
+- MEDIUM / SEGMENT-LED — strong natural audience, with wider reach dependent on storytelling or a surprising angle.
+- NICHE — specialised natural audience; retain if the story has exceptional novelty, stakes or human interest.
+
+Reach bands are not view predictions or measured audience sizes. A niche subject may beat a broad subject if its storytelling, originality and information value are materially stronger.
+
+## Daily panel procedure
+1. Evaluate all eligible topics in the 001–200 library; do not merely reuse yesterday's shortlist.
+2. Exclude completed, already covered, explicitly rejected, selected/locked and currently active topics. Not selected is not rejected.
+3. Score every eligible topic using the weighted rubric and reach breakdown.
+4. Review primary/secondary genre balance and avoid repetitive angles.
+5. Prefer Very Broad and Broad topics when overall scores are comparable, but never force weak topics into the shortlist.
+6. Normally show exactly five options, spanning different genres. Do not impose rigid quotas.
+7. No topic-specific web research during a routine daily shortlist. Research feasibility remains PENDING VALIDATION.
+8. Full factual research starts only after the owner selects and explicitly approves one topic.
+
+## Required output for a daily shortlist
+For each of exactly five options show:
+- ID, title, primary genre and any useful secondary genre.
+- Overall score /10.
+- Reach band.
+- Segment appeal, cross-segment reach and accessibility.
+- At least three plausible audience bridges where appropriate.
+- Why the topic could stop scrolling and what hidden discovery it promises.
+- Panel verdict and any dissent.
 - Research feasibility: PENDING VALIDATION.
-- Any overlap or trust caveat.
+- Overlap, evidence or trust caveats.
 
-Also include:
-- Confirmation that the shortlist came only from the fixed 100-topic bank.
-- Confirmation that no fresh topic research was conducted.
-- A brief category-diversity check across the five.
-- A clear request for the owner to choose one topic.
+Also state:
+- Candidate library version used.
+- Whether any new topic research was conducted (normally no).
+- Genre diversity check.
+- Which topics are excluded and why, when relevant.
 
-Do not present all 100 scores unless the owner asks. Internally evaluate all eligible topics; show only the top five and concise rationale.
-
-## Selection and approval gates
+## Owner approval gates
 - The owner chooses one of the five.
-- A choice is not yet permission for full research. Confirm the chosen topic and obtain explicit topic approval (normally “Topic approved and locked”).
-- Only after explicit topic approval may the workflow move to TOPIC_APPROVED and begin the full research/script stage.
-- If the owner rejects a topic, remove it from future recommendations only when rejection is clear. Otherwise it remains eligible.
-- A topic not selected today is not automatically rejected.
-- The owner has final authority; panel scores are decision support, not an automatic selection.
+- A choice alone is not permission for full research. Obtain explicit topic approval (normally “Topic approved and locked”).
+- Only after approval move to TOPIC_APPROVED and begin research/script work.
+- The owner has final authority. Panel ratings are decision support only.
 
-## Existing audience panel requirements retained
-- Keep the eight permanent personas and their distinct interests.
-- Apply the Curiosity + Information Gap principle across every category. The aim is to explain the hidden mechanism behind familiar services, businesses, entertainment, sports, money, institutions, infrastructure, products and systems.
-- Avoid generic awareness topics, unsupported mysteries, sensationalism and clickbait.
-- A famous brand or large amount of money does not automatically make a strong topic. It needs a specific, understandable mechanism and a satisfying answer.
-- For financial subjects, distinguish revenue, gross margin, contribution, operating profit, net profit, cash flow, taxes and the actual money received by each participant.
-- Business models vary by company, contract, location and date. Do not generalise one company's model to an entire industry.
-- Any changing or date-sensitive figures must be verified with primary sources during the later full-research stage.
+## New topic discovery rounds
+- Do not add topics during daily selection.
+- A new discovery round must be explicitly requested or authorised by the owner.
+- New topics receive new stable IDs, genre tags, reach band, audience bridges, duplicate checks and provisional scores.
+- Keep older IDs stable. Never renumber or silently overwrite the original bank.
+- Research feasibility must remain PENDING VALIDATION until a selected topic enters full research.
 
-## Handoff
-After the owner selects and explicitly approves a topic, update `state/current_run.md` with the exact topic ID, title, category, angle, approval phrase/date and status TOPIC_APPROVED. Then return to `00_APPROVALS_AND_WORKFLOW_CONTROL.md` and open only `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md`.
-
-## Owner-approved Instagram feed-viewer lens
-The eight permanent personas should imagine each shortlisted Reel appearing naturally in their Instagram feed. Their judgements should address whether they would stop scrolling, what hook would pause them, what question they want answered, whether the story can sustain curiosity, whether the payoff is worth waiting for, whether it feels trustworthy, and whether they would share it. Preserve different audience interests and dissent. These are simulated editorial hypotheses only.
+## Status of this version
+The 200-topic bank, reach map and 18-genre taxonomy are proposed for owner review. Do not treat the library as owner-final until the owner explicitly confirms it. No topic is approved or locked by this library update.
