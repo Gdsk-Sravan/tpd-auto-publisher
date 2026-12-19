@@ -752,3 +752,19 @@ The owner clarified that the desired visual style is not merely isolated 3D anim
 
 ### Scope and approval
 This records the owner's preferred style and the assistant's proposed zero-cost tool direction. It does not authorize installing software, buying hardware/assets, creating any 3D assets, or changing an active Reel's approved production plan. Check the owner's available device (Windows PC/laptop versus Android-only) before designing a practical workflow.
+
+## 19 December 2026 — Owner-approved Flow prompt rules: script alignment, beat timing and references
+
+The owner requires the following to be followed and visibly highlighted for every future IRH Flow prompt. This is a mandatory production rule, not an optional suggestion.
+
+- Quote the exact locked narration portion covered by each prompt. Every meaningful phrase must be represented visually; do not skip any wording or meaning.
+- Build timestamped visual beats in the same order as the Telugu narration. Pair every beat with the exact phrase it illustrates.
+- Time beats according to natural spoken delivery, pauses and emphasis. Do not split a clip into equal blocks automatically. If timings are estimates, verify them with a natural read/recording. Never rush narration to meet a fixed duration; extend the edit or obtain approval for a revised allocation.
+- State raw Flow generation duration, final-edit duration and final Reel timecode separately.
+- Provide relevant reference images directly in the ChatGPT response for the owner to save. State the exact number to attach and map each image to its beat. Include only images relevant to that prompt; do not make the owner ask for images each time. Never invent references or overstate image authenticity.
+- Use multiple timestamped beats where the narration requires them, but preserve the one-principal-action/one-coherent-shot limitation. If a true scene change or several independent actions cannot be rendered reliably in one clip, split into separate clips or use verified footage/stills/VN inserts.
+- Every prompt handover must include: exact script coverage; narration/beat/time mapping; displayed reference images and attachment count; separate raw/final durations and Reel timecode; one complete consolidated copy-ready prompt; likely failure risks; simulated eight-persona review; zero-cost fallback; and owner approval gate.
+- Before delivery, perform a phrase-by-phrase coverage check, confirm beat order and plausible timing, verify reference relevance, and check that no later narration has been misplaced.
+- These rules apply to all future IRH prompts and must be highlighted in every handover. They supplement existing accuracy, Flow capability, credit, native 9:16, panel-first, owner-approval and post-generation QC rules.
+
+This entry records the owner's production requirements from 19 December 2026. It does not approve any particular generated clip or authorize spending generation credits.
