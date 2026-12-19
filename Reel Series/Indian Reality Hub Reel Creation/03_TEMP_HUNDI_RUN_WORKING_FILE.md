@@ -441,3 +441,43 @@ The owner approved and locked the continuing A13 production direction.
 - Full 18-criterion prompt evaluation: NOT COMPLETED.
 - Flow model capability, supported raw duration, current UI settings and exact ₹0 cost: NOT VERIFIED.
 - Prompt approval does not equal generation authorization. No generation or credit spending is authorized.
+
+
+---
+
+## 14. Metadata approval and logging — TTD Hundi Reel (19 December 2026)
+
+The owner explicitly said “Log it” on 2026-12-19 after reviewing the revised two-item metadata package. Both items are approved and logged.
+
+### Locked metadata format
+1. One shared Instagram caption, to be pasted verbatim as the YouTube Shorts description. The first line is a clear 3–4-word hook.
+2. One separate YouTube Shorts title.
+
+No third, separate YouTube description is to be created.
+
+### Approved shared Instagram caption / YouTube Shorts description
+
+> హుండీ డబ్బు ఎక్కడికి వెళ్తుంది?
+>
+> మనం హుండీలో వేసే డబ్బు TTDకి వచ్చే ఆదాయంలో ఒక ముఖ్యమైన భాగం. కానీ TTDకి ఆదాయం హుండీ నుంచే కాదు… దర్శనం, లడ్డూలు, Bank deposits మీద వచ్చే Interest వంటి ఇతర మార్గాల నుంచి కూడా వస్తుంది.
+>
+> TTD 2026–27 Budgetలో, మొత్తం Bank deposits మీద వచ్చే Interestని ₹1,205 కోట్లుగా అంచనా వేసింది. ఇది హుండీ డబ్బు మీద మాత్రమే వచ్చే Interest కాదు.
+>
+> ఈ ఆదాయాలన్నింటినీ కలిపి ప్రతి సంవత్సరం Budget తయారు చేస్తారు. ఆ Budgetలో ఆలయాల నిర్వహణ, hospitals, education, భక్తులకు అవసరమైన facilities కోసం డబ్బు కేటాయిస్తారు.
+>
+> మన ఒక్కరి కానుక చిన్నదే కావచ్చు… లక్షలాది మంది భక్తుల కానుకలు కలిస్తే పెద్ద అండగా మారతాయి! 🙏
+>
+> #TTD #Tirumala #Hundi #IndianRealityHub #Telugu
+>
+> Sources: TTD Official — 2026–27 Budget; Hindustan Times — TTD revenue estimates (1 March 2026).
+
+### Approved YouTube Shorts title
+
+> TTD హుండీ డబ్బు ఏమవుతుంది? | Where Does It Go?
+
+### Approval and status boundaries
+- Exact owner authorization: “Log it” — 2026-12-19.
+- Metadata status: APPROVED AND LOGGED.
+- The ₹1,205 crore amount is explicitly described as a 2026–27 budget estimate on total bank deposits, not Hundi-only interest.
+- This metadata logging does not mark the full Reel package complete. Outstanding production/asset gates and final QC must be resolved separately.
+- Publication/scheduling: not confirmed and not authorized.
