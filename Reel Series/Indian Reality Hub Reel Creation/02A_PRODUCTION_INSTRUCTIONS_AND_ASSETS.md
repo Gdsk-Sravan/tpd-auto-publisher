@@ -278,11 +278,11 @@ This section supersedes any conflicting older wording in this file about preserv
 - One action is one simple visible event or one coherent explanatory visual. Do not create a new action for every sentence. Combine related narration when one visual can carry it clearly.
 - Avoid unnecessary transitions, repeated shots, decorative filler, and text-heavy screens. The voiceover explains; on-screen text is limited to essential keywords, short labels and verified numbers.
 
-### C. Mandatory one-action-per-generation rule (Gemini and any other video model)
-- **One generation prompt must request exactly ONE action and produce one clip.**
-- Never ask Gemini/the selected video model to make a montage, multiple shots, multiple locations, a sequence of separate activities, a scene change, split-screen, or several independent actions in one generation.
-- If the story needs multiple events, give each event its own action ID and its own separate prompt/clip.
-- A prompt must state the single subject/action, setting, composition, camera behaviour, exact intended final-edit duration/timecode when known, native 9:16 requirements, and relevant factual/visual constraints. For AI video, state the raw generation duration separately after verifying the available options in the current UI.
+### C. Mandatory coherent-clip rule (Gemini and any other video model)
+- **One generation prompt must request one coherent clip with one clear visual purpose.** The clip may use one visible action or, when the narration genuinely benefits, two or three closely connected visual beats.
+- Multi-beat is optional, not compulsory. Each beat must be necessary, clearly timed, visually understandable and logically connected. Avoid unrelated locations, independent activities, decorative montage or unnecessary scene changes.
+- If the selected model cannot reliably execute the sequence, split it into separate clips or use verified footage, stills or VN inserts. Do not spend limited credits trying to force an overloaded prompt.
+- A prompt must state the visual purpose, subject/action or connected beats, setting, composition, camera behaviour, exact intended final-edit duration/timecode when known, native 9:16 requirements, and relevant factual/visual constraints. For AI video, state the raw generation duration separately after verifying the available options in the current UI.
 - The complete storyboard can be reviewed together, but generation execution is strictly sequential: show only the current action's complete prompt; obtain explicit prompt approval; confirm the exact current in-product cost and separate generation authorization; generate that one clip; inspect the actual result; then proceed to the next action. No batching, parallel generation, or jumping ahead.
 - If the output fails, stop for that action. No retry or replacement generation without a fresh review and explicit owner authorization. Preserve the zero-cost fallback.
 - The ₹0 rule remains absolute. Do not use Gemini/Flow generation if the available route requires paid credits, payment, a paid plan, or other spend. Never assume that a tool's advertised free tier is available to this account; verify in the owner's current UI.
@@ -314,12 +314,12 @@ This section supersedes the earlier maximum-20 rule and any 12–18 action targe
 ### A. Action cap
 - Maximum **15 visual actions per Reel**. Use fewer whenever the story remains clear. Around three actions per 10 seconds is a loose guide, not a quota.
 - Do not create one action per sentence. One visual action can support a complete thought or several closely related narration lines. Split only when the viewer needs a genuinely new visual idea.
-- The one-action-per-generation rule remains: every Gemini/video-model prompt requests one visible action and one clip only.
+- The coherent-clip rule remains: every Gemini/video-model prompt requests one coherent clip with one clear visual purpose. It may contain one action or a small, purposeful multi-beat sequence when justified and achievable.
 
 ### B. Script-to-video linking method
 Create a Script–Video Sync Map before assembling the Reel. Every action receives a stable ID (A01–A15) and is tied to the exact phrase(s) it supports. Use these columns:
 
-| Action ID | Exact narration anchor | What the viewer sees (one action) | Clip/source filename | Audio in/out or spoken cue | Video in/out | On-screen text | Claim/source note |
+| Action ID | Exact narration anchor | What the viewer sees (one action or connected beats) | Clip/source filename | Audio in/out or spoken cue | Video in/out | On-screen text | Claim/source note |
 |---|---|---|---|---|---|---|---|
 
 Rules:
