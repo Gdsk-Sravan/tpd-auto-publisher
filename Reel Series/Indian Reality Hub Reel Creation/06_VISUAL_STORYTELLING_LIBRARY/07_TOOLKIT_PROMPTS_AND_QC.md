@@ -566,3 +566,62 @@ The three-shot structure and timings are an example, not a fixed template. Adapt
 This standard supplements all existing rules and checklists. It does not cancel the one-principal-action/one-coherent-shot rule where Flow cannot reliably execute a multi-shot sequence; split the work or use a truthful no-credit alternative.
 
 END OF OWNER-APPROVED MASTER MULTI-SHOT FLOW PROMPT BENCHMARK
+
+## OWNER-APPROVED MASTER MULTI-SHOT FLOW PROMPT — PURI TEMPLE SHADOW CLIP (PROMPT 6), 19 DECEMBER 2026
+
+This section records the Prompt 6 handover and the actual generated result reviewed by the owner. It is a reusable learning example, not a requirement to use temple imagery, three shots, hard cuts or this visual style in unrelated topics.
+
+### Narration supported
+The locked Puri script's fifth wonder:
+- “ఐదోది… కనిపించని నీడ!”
+- “పూరీ గుడి గురించి చెప్పుకునే మరో వింత… ఈ గుడి నీడ నేల మీద కనిపించదనే నమ్మకం!”
+- “ఇంత ఎత్తైన గుడి అయినా దాని నీడ కనిపించదని భక్తులు ఆశ్చర్యంగా చెబుతారు. ఈ నమ్మకం కూడా పూరీ గురించి ప్రపంచవ్యాప్తంగా ప్రసిద్ధి చెందిన కథల్లో ఒకటి.”
+
+### Approved visual direction and prompt structure
+- Raw Flow duration: 10 seconds, based on the owner's then-current UI limit. Always re-check the live UI; never assume this duration is universal.
+- Use the two relevant temple reference images (temple tower and courtyard) as visual ingredients only if the selected Flow mode supports them together. Do not attach an unrelated manuscript image.
+- Three distinct, connected compositions:
+  1. **0–2 seconds — establishing view:** low-angle view of the Jagannath Temple tower, with the flag visible and natural movement. This establishes the actual subject and height.
+  2. **2–7 seconds — spatial context:** a clearly different, wider side perspective showing the temple tower, courtyard and ordinary devotees moving naturally. The hard cut must create a genuinely new camera position and composition, not a continuous zoom-out.
+  3. **7–10 seconds — final context:** another distinct, eye-level wide courtyard composition with the temple in the background and natural human movement. The second hard cut must be visible and intentional.
+- Exactly two hard cuts in this particular approved plan. These timings are an example only; choose transitions and shot count from the story, not from a fixed template.
+- Native 9:16 vertical portrait; use the highest true 9:16 resolution available in the current UI.
+- No voiceover, dialogue or music generated in Flow. Add the locked Telugu narration separately in VN. Use only appropriate natural ambience if audio is enabled and useful.
+- Keep the temple recognisably grounded in the supplied references and the real Puri setting. Avoid invented architectural claims, fake symbols, exaggerated structures or misleading documentary detail.
+- Do not digitally erase, suppress or magically remove a physically expected shadow to “prove” the traditional claim. The narration explicitly frames this as a belief. Show the real temple and its scale/context; let the narration communicate the belief without fabricating visual evidence.
+- Do not use an unrelated palm-leaf manuscript or a decorative morph/transition merely to connect scenes. Every shot must support the exact narration being heard.
+
+### What the generated output demonstrated
+The owner supplied a 10-second, 24 fps, 720 × 1280 vertical output for review.
+- It contained three clearly distinct shots and two visible hard cuts, at approximately 2 seconds and 7 seconds.
+- The second shot widened the spatial context and included natural movement from people in the courtyard.
+- The third shot provided a further distinct wide courtyard composition.
+- The clip was more coherent than the earlier continuous pullback attempt and met the intended multi-shot structure.
+- Natural shadows remained visible; this was the correct factual safeguard for a narration framed as a traditional belief.
+- The output still had limitations: some architectural details were simplified/generic, and the final shot did not literally demonstrate an absent shadow. Do not treat AI-generated temple architecture as authoritative documentary evidence.
+- The two hard cuts were accepted as “okay” by the owner for this iteration. This is not a blanket declaration that hard cuts are always smooth; judge transitions in the context of each subject and actual playback.
+
+### Reusable improvements learned from Prompt 6
+1. **Make each shot visibly different.** State the camera position, height, direction, distance, framing and composition for every shot. “Change angle” alone is too vague.
+2. **Name the exact transition.** If a hard cut is intended, specify where it occurs and what visibly changes after it. If a continuous move is intended, describe a physically plausible camera path and preserve spatial continuity.
+3. **Never disguise a failed transition as a cinematic one.** A continuous pullback is not three shots. A morph is not a substitute for a motivated transition. Avoid decorative manuscript/texture transitions unless the narration genuinely concerns that object.
+4. **Keep each shot script-led.** Map every beat to the exact narration phrase. Do not let a visually attractive shot illustrate a later or unrelated line.
+5. **Do not overpromise literal visual proof.** For beliefs, disputed observations or phenomena that cannot honestly be shown, depict the real subject/context and preserve the narration's qualification. Never fake a physical effect to make a claim look proven.
+6. **Use references selectively and map their purpose.** State which reference anchors the subject, architecture, environment or final composition. If the chosen Flow mode cannot accept the desired combination, use only the most important reference or a text-only prompt; do not spend credits fighting the UI.
+7. **Keep the clip within the live model capability.** State raw generation duration separately from final edit duration and final Reel timecode. Do not compress locked narration or claim a 10-second clip can carry a long paragraph without checking the actual natural read.
+8. **Review the whole moving output, not just a still frame.** Check shot changes, action, continuity, reference fidelity, human movement, visual meaning and factual implications at normal playback.
+9. **Protect limited credits.** Make one carefully planned generation by default. After an imperfect result, document what worked and what failed; prefer a no-credit VN/real-footage fallback over repeated prompt attempts unless the owner explicitly authorises another generation.
+10. **Treat multi-shot as an option, not a universal formula.** Use the number of shots, cut type and duration that best serve the narration and the model. A simpler single shot can be better when the action is coherent and understandable.
+
+### Prompt 6 quality review status
+- Actual output review: completed.
+- Three distinct compositions and two hard cuts: observed and passed.
+- Script/context alignment: broadly appropriate, with the shadow belief communicated by narration rather than fabricated visual proof.
+- Architecture fidelity: partial; AI details may be generic.
+- Transition smoothness: owner considered the result acceptable for this iteration.
+- Re-generation: not recommended by default because credits are limited.
+- This record is an example and learning reference. It does not override the mandatory full pre-generation panel, factual, cost and owner-approval gates above.
+
+**Genericisation rule:** After Prompt 7 is completed and reviewed, consolidate the reusable lessons from the Puri flag, kitchen and shadow examples into one topic-neutral master prompt standard. The generic standard must be the first reference checked before drafting every future IRH Flow prompt. Keep topic-specific examples as examples only; do not make any single Reel's shot count, camera style, transition or visual treatment mandatory for all future topics.
+
+END OF OWNER-APPROVED PROMPT 6 LEARNING RECORD
