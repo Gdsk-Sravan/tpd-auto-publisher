@@ -28,14 +28,22 @@ Last updated: 2026-12-19
 - No production, cover, metadata or logging authorised.
 - This was an exploratory topic outside the 200-topic library. No library entry or topic-history row was created.
 
-## ACTIVE STAGE 1 — NEW TOPIC RECOMMENDATION
+## PREVIOUS STAGE-1 RECOMMENDATION — TOPIC 162 DECLINED
+- Topic: “రెండు trains ఒకే trackపై ఎదురెదురుగా రాకుండా ఎలా చూస్తారు?”
+- Owner decision: Explicitly declined on 2026-12-19 (“No”).
+- Status: PARKED / NOT PROCEEDING in this run. This is not a permanent library rejection.
+- No research or scriptwriting was authorised. Topic 162 remains ELIGIBLE / daily_eligible TRUE in the master library.
+
+## ACTIVE STAGE 1 — FRESH TOPIC RECOMMENDATION
 - Active candidate source: `state/IRH_MASTER_TOPIC_LIBRARY_001-200_V2.md`.
 - Stage-1 panel: the 10-persona short-form viewer panel in `02_TOPIC_SELECTION_AND_10_PERSONA_PANEL.md`. The original eight-persona panel remains for script and later creative reviews.
-- Panel-recommended candidate: Topic 162 — “రెండు trains ఒకే trackపై ఎదురెదురుగా రాకుండా ఎలా చూస్తారు?”
-- Panel recommendation score: 92.5/100 (simulated editorial judgement; owner approval pending).
-- Recommendation status: NOT YET OWNER-SELECTED. Do not change Topic 162's library status or daily_eligible flag until the owner explicitly selects it.
-- Proposed story promise: Explain how railway signalling, interlocking, block systems, train detection and train-protection arrangements work together to prevent conflicting train movements, with clear distinctions between systems and no claim that risk is zero.
-- Research cautions: Verify the actual Indian Railways operating/signalling rules and the deployment status/capabilities of relevant train-protection systems from official sources. Do not imply every route has identical equipment or that one technology alone prevents all collisions.
+- Panel-recommended candidate: Topic 096 — “Toll road కట్టిన కంపెనీ పెట్టిన డబ్బు ఎలా తిరిగి సంపాదిస్తుంది?”
+- Panel recommendation score: 90/100 (simulated editorial judgement; not audience research; owner approval pending).
+- Simulated panel votes: 6 STRONG YES, 3 YES, 1 MAYBE, 0 NO.
+- Recommendation status: NOT YET OWNER-SELECTED. Do not change Topic 096's library status or daily_eligible flag until the owner explicitly selects it.
+- Proposed story promise: Follow the money and responsibility behind an Indian toll road: who funds construction, how private developers raise capital, when toll revenue belongs to a concessionaire versus the public authority, how BOT (Toll), BOT (Annuity), HAM, EPC and TOT differ at a high level, who maintains the road, how investment is recovered, and what happens when the concession period ends. Keep models distinct; not every toll road follows the same arrangement.
+- Initial evidence path: NHAI Annual Report 2023-24; NHAI Sustainability Report FY 2023-24; CAG audit reports; MoRTH / PIB releases and project-specific concession agreements.
+- Research cautions: Verify the specific model and concession terms before describing any road as privately financed or privately operated. Distinguish toll collection rights from construction contracts and annuity payments. Avoid implying all toll revenue goes to a private company or that every project is profitable.
 - Do not begin research/scriptwriting until the owner says “Topic approved and locked”.
 - The previously selected movie-business topic remains parked; its library entry is unchanged.
 
