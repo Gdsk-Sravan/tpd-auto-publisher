@@ -1,14 +1,20 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-Active state: TOPIC_SELECTION — NEW RUN
+Active state: TOPIC_APPROVED — SCRIPT DEVELOPMENT
 Last updated: 2026-12-19
 
-## ACTIVE RUN — NEW TOPIC SELECTION
+## ACTIVE RUN — IT EMPLOYMENT'S WIDER ECONOMIC RIPPLE EFFECT
 - Run identifier/date: 2026-12-19.
-- Trigger: Owner explicitly requested “Run Indian Reality Hub Reel job” after confirming the Tirumala Hundi package was already complete and logged.
-- Current stage: TOPIC_SELECTION — exactly one topic recommendation awaiting owner approval.
-- No topic has been approved for this new run. No script, production, cover, metadata or publication work is authorized yet.
-- Duplicate-prevention note (2026-12-19): Owner confirmed the UPI failed-payment reversal / ₹100-per-day compensation topic has already been completed and instructed that it be locked as covered. It is recorded in `state/topic_history.csv` with status `already_covered`; never recommend this topic again as a fresh idea or reopen its production.
-
+- Trigger: Owner explicitly approved and locked the topic on 2026-12-19.
+- Exact owner approval: “topic is approved and locked”.
+- Current stage: TOPIC_APPROVED — Part 1 script development only.
+- Topic: If India's IT employment is significantly affected, how could the effects spread beyond IT into other livelihoods, businesses and the wider economy?
+- Primary genre: Money, Finance & Indian Economy.
+- Secondary genres: Indian Society & Ground Reality; Education & Careers; Indian Business, Brands & Companies.
+- Exact angle: Reveal the often-overlooked economic links between India's technology workforce and the wider ecosystem of indirect employment, household spending and businesses. Explain how a sustained fall in hiring, salaries or employment could transmit pressure beyond IT, while clearly distinguishing plausible ripple effects from proven outcomes. Do not claim that every sector will be affected equally or that IT job losses automatically cause proportional job losses elsewhere.
+- Evidence anchor: Lok Sabha Committee on External Affairs report (September 2026) states that the FY2025 technology sector employed nearly 5.8 million people directly and supported indirect employment for over 10–12 million. RBI's September 18, 2026 survey states software-services exports reached US$221.4 billion in FY2025–26, up 8.2% year-on-year. Preserve scope and date caveats.
+- Mandatory balance: Do not frame India's IT sector as already collapsing. Distinguish hypothetical severe employment shock from current sector conditions; acknowledge that software exports grew in FY2025–26.
+- Script workspace: No locked script artifact yet. Develop and review the complete voiceover in this conversation. Do not create production visuals, scene plans, asset lists, maps, prompts, editing instructions or cover concepts at this stage.
+- Outstanding owner gate: “Script approved and locked.”
 
 ## PREVIOUS COMPLETED RUN — Tirumala Hundi: What happens to devotees' offerings?
 - Run identifier/date: 2026-12-16.
