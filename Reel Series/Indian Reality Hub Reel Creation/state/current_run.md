@@ -20,15 +20,19 @@ Last updated: 2026-12-19
 Active state: TOPIC_SELECTED — FIRST TOPIC: INDIAN FILM BUSINESS JOURNEY
 Last updated: 2026-12-19
 
-## ACTIVE RUN — MOVIE BUSINESS: COMPLETE JOURNEY
-- Topic ID: 001 in `state/IRH_MASTER_TOPIC_LIBRARY_001-200_V2.md`.
-- Owner-selected topic: “ఒక సినిమా డబ్బు ఎలా సంపాదిస్తుంది?” / How does a movie make money in India?
-- Required scope: the complete journey from idea/story and financing, production and costs, pre-release rights, theatrical distribution by territory, marketing, cinema ticket collections and revenue sharing, OTT/streaming, satellite/TV, music and other rights, to the final producer/distributor/exhibitor/investor economics and profit/loss.
-- Do not reduce the story to a simple “how producers earn” explainer. Follow the entire journey and explain where money comes from, where it goes, who pays whom, who takes risk and why box-office gross is not producer profit.
-- Current approval status: OWNER-SELECTED; explicit “Topic approved and locked” gate not yet recorded. Do not begin the full script workflow until that approval is given.
-- Daily selection: exclude Topic 001 while this run is active. Do not replace it or recommend a different topic for this run.
-- Topic-history logging: not authorised. Do not append a history row until the owner completes the workflow and says “Log it”.
-- The active Stage-1 topic-selection source is the V2 200-topic library and the new 10-persona panel module. The 10-persona panel applies only to Stage 1; existing eight-persona panel rules remain for later stages.
+## ACTIVE RUN — GOOGLE MAPS: HOW IT WORKS
+- Run identifier/date: 2026-12-19.
+- Topic: “Google Maps మనకు దారి ఎలా చూపిస్తుంది?”
+- Exact approved angle: Explain how Google Maps builds and updates its map, locates a phone, uses aggregated navigation/location information and other sources to estimate live traffic, predicts future traffic using historical patterns and machine learning, selects and reroutes journeys, and operates at large scale for many simultaneous users.
+- Owner approval: Explicitly approved and locked by the owner in the conversation on 2026-12-19 (“Topic approved and locked”).
+- Current state: TOPIC_APPROVED — Stage 2 script-only research and development.
+- Active script workspace: `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md`.
+- Permanent panel: Original eight simulated audience personas. The ten-persona panel applies only to Stage 1 topic selection.
+- Scope decision: Use the six panel-selected story elements: map construction/updates; phone location; aggregate live traffic; future traffic prediction; route selection/rerouting; large-scale service. Keep the detailed privacy discussion and Street View process out of the main script except where needed for accuracy.
+- Research caution: Do not claim Google tracks every vehicle or every phone continuously. Google’s current help documentation says navigation data is collected during specified navigation features and includes GPS location, route details and device sensor data; Google describes traffic signals as aggregated/anonymized. Do not claim knowledge of Google's confidential server architecture. Explain only the publicly documented scale and general computing challenge.
+- Script approval: NOT YET APPROVED. Do not begin production planning, visual research, asset sourcing, cover or metadata before “Script approved and locked”.
+- Topic-history logging: NOT AUTHORISED. Do not append a history row until the owner completes the workflow and says “Log it”.
+- Previous selected topic “ఒక సినిమా డబ్బు ఎలా సంపాదిస్తుంది?” is PARKED / NOT PROCEEDING IN THIS RUN. Its library entry and eligibility flag have not been changed.
 
 ## PREVIOUS COMPLETED RUN — Tirumala Hundi: What happens to devotees' offerings?
 - Run identifier/date: 2026-12-16.
