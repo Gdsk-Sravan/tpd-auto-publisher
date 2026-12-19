@@ -476,3 +476,27 @@ BENCHMARK USE NOTE
 - This benchmark does not override the canonical checklists or CRITICAL_RULES.md. All existing approval and quality gates remain mandatory.
 
 END OF OWNER-APPROVED BENCHMARK FLOW PROMPT
+
+
+============================================================
+OWNER-APPROVED BENCHMARK FLOW PROMPT STANDARD — 19 DECEMBER 2026
+============================================================
+
+The owner has designated the approved Puri Jagannath Temple flag sequence (Prompt 2) as the benchmark reference for future IRH Google Flow prompt handovers. Use it as a quality and completeness benchmark, adapting the content to each exact locked narration beat rather than copying its subject-specific details.
+
+MANDATORY BENCHMARK CHARACTERISTICS
+- Quote the exact locked script portion covered, verbatim.
+- Display relevant, inspected reference images when available; state the exact attachment count and map each image to its beat. Never invent or reuse unverified image references.
+- Provide a provisional narration-to-visual beat table with approximate timestamps. Each beat must map to the corresponding exact narration phrase and show the matching visual action. Timing must broadly follow natural Telugu delivery; verify against the actual recording before locking.
+- Keep each Flow clip within the currently verified 10-second maximum. This is a per-clip limit, not a maximum for the complete Reel.
+- Use only the number of connected beats genuinely needed. Preserve one principal action and one coherent visual purpose; do not force unrelated scenes into one generation.
+- Include one complete, self-contained, copy-ready Flow prompt. Keep voiceover and dialogue out of Flow when narration is added separately in VN. Specify appropriate scene ambience only when useful.
+- State raw Flow duration, final-edit duration and final Reel timecode separately; mark estimates provisional until the complete edit timeline and recording are checked.
+- Include scene-specific failure risks, factual/visual safeguards, a zero-cost fallback, generation settings and the explicit owner approval gate.
+- Provide the eight simulated persona reviews against the full 18-point AI Prompt Evaluation Checklist. Show individual perspectives, preserve disagreements and clearly state that this is simulated editorial feedback, not real audience research.
+- Do not claim the prompt is approved, generated or verified until the owner explicitly approves and the actual clip is inspected.
+
+QUALITY PRINCIPLE
+Match the benchmark's clarity, specificity, script synchronisation and completeness, but design every prompt around its own subject, factual constraints and model feasibility. A benchmark score or format does not override the canonical CRITICAL_RULES.md, the 02B quality checklists, the one-principal-action rule, the zero-cost rule or owner approval gates.
+
+END OF OWNER-APPROVED BENCHMARK FLOW PROMPT STANDARD
