@@ -315,3 +315,11 @@ END OF OWNER-APPROVED PRODUCTION PRINCIPLE
 - For Action 6 (rare treasure collection), the proposed visual is one ornate gold coconut-shaped object with ruby/emerald decoration being carefully turned by hands to reveal its sides/details. Use one continuous physical action; no static product-style display or camera-only zoom. This remains an illustrative representation, not an authenticated depiction of the actual artefact.
 
 END OF OWNER-APPROVED VISUAL MOTION STANDARD
+
+
+13. STAGE-1 PANEL OVERRIDE — OWNER-APPROVED V2
+- For Stage 1 daily topic selection ONLY, the new 10-persona short-form viewer panel in `02_TOPIC_SELECTION_AND_10_PERSONA_PANEL.md` supersedes the older eight-persona panel definitions and selection process.
+- The active topic source is `state/IRH_MASTER_TOPIC_LIBRARY_001-200_V2.md`; the previous 001–200 bank and its reach map are preserved as legacy and must not be used for daily selection.
+- Recommend exactly ONE topic per daily run. It must have strong story weight and normally score at least 85/100 under the V2 rubric. Do not present five alternatives or inflate scores.
+- The owner makes the final selection. Do not replace an owner-selected topic. Unselected topics remain eligible; selected/completed topics remain in the library with daily_eligible FALSE, not deleted.
+- The original eight-persona panel remains applicable to script and later creative stages. This is a Stage-1-only replacement.
