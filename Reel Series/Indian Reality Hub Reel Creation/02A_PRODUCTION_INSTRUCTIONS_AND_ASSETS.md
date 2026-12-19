@@ -450,3 +450,11 @@ In particular, review the owner-approved Prompt 6 learning record and the existi
 The master file is the authoritative reusable reference for prompt engineering. This section is the workflow pointer; if its instructions and an example appear to conflict, follow the current general rules and the exact narration/model constraints, not the example's topic-specific details.
 
 END OF MANDATORY MASTER FLOW PROMPT REFERENCE
+
+
+## OWNER-SUPPLIED NARRATION — VISUAL-ONLY HANDOVERS
+- The owner supplies, records and adds all narration/voiceover separately in VN. Never reproduce, quote, draft or include narration, dialogue, spoken lines or CTA wording in a visual prompt or production handover unless the owner explicitly requests script work.
+- Use the locked script only as private context to understand the meaning and plan matching visuals. Do not display exact script excerpts or narration-to-visual quote tables.
+- All Flow prompts must contain visual instructions only: objective, shot/beat timing, action, framing, camera, composition, references, continuity, style, ambience, exclusions, risks and fallback.
+- Include only this brief note where needed: “Narration/voiceover is supplied and added separately by the owner in VN.”
+- Do not include voiceover/dialogue in generated audio. Specify natural ambience or sound effects only when useful.
