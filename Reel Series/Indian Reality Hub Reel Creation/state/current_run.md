@@ -1,5 +1,5 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-Active state: METADATA_LOGGED — PRODUCTION / FINAL QC REMAINING
+Active state: LOGGED — COMPLETE PACKAGED REEL
 Last updated: 2026-12-19
 
 ## ACTIVE RUN — Tirumala Hundi: What happens to devotees' offerings?
@@ -7,7 +7,7 @@ Last updated: 2026-12-19
 - Topic: మనం హుండీలో వేసిన డబ్బు ఏమవుతుంది?
 - Locked script: Version 19, owner-approved and locked; retained in `03_TEMP_HUNDI_RUN_WORKING_FILE.md`.
 - Visual action plan: 14 actions; owner-approved. Runtime ceiling 60 seconds; per-action allocations remain subject to the run file and owner timing decisions.
-- Production instructions/assets: Owner explicitly approved and locked on 2026-12-17. A13 temple-backdrop production direction approved and locked on 2026-12-18. Individual A10–A13 prompts/visuals still have outstanding approval or production gates; do not represent the complete Reel as production-finished.
+- Production instructions/assets and remaining visual production: Owner has now explicitly corrected the prior status and confirmed that the remaining work is already completed. Treat the Tirumala Hundi Reel as production-complete; the earlier pending-action notes in the temporary working file are stale and must not be used to reopen or resume production.
 - Cover: Owner explicitly confirmed “Cover approved and locked” on 2026-12-18. Approved cover uses headline “TTD హుండీ డబ్బు ఏమవుతుంది?”, temple/Hundi hero visual, four service panels and IRH branding. Do not alter or regenerate unless owner reopens it. Generated image remains in conversation; repository asset path not verified.
 - Metadata format: Owner approved two deliverables only — one shared Instagram caption / YouTube Shorts description, plus one YouTube Shorts title. No separate YouTube description.
 - Metadata approval: Owner explicitly said “Log it” on 2026-12-19, approving and authorizing logging of both metadata items below.
@@ -29,7 +29,8 @@ Last updated: 2026-12-19
 
 - **Approved YouTube Shorts title:** `TTD హుండీ డబ్బు ఏమవుతుంది? | Where Does It Go?`
 - Metadata status: APPROVED AND LOGGED. The same caption text is to be pasted as the YouTube Shorts description; do not create a third metadata item.
-- Final package status: NOT YET COMPLETE. Production/asset approvals and final package QC remain outstanding. This metadata log does not imply the Reel is ready to publish.
+- Final package status: COMPLETE / LOGGED, based on the owner's explicit correction that the remaining work is already done and the Reel should be marked complete. Do not reopen production.
+- Final QC / completion: Owner confirms the Reel workflow is complete and previously instructed “Log it”. Current run is therefore LOGGED — packaged workflow complete.
 - Publication: NOT CONFIRMED. No publishing or scheduling performed.
 
 ## PREVIOUS COMPLETED RUN — Sree Padmanabhaswamy Temple: Kallara B and the official records
