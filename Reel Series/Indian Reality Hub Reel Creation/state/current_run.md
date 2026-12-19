@@ -1,14 +1,14 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-Active state: TOPIC_SELECTION — NEW TOPIC REQUIRED
+Active state: TOPIC_SELECTION — DAILY TOP-FIVE SHORTLIST FROM MASTER TOPIC BANK
 Last updated: 2026-12-19
 
 ## ACTIVE RUN — TOPIC SELECTION
 - Run identifier/date: 2026-12-19.
 - Trigger: Owner rejected the IT employment ripple-effect topic after reviewing the sample script, saying it did not have enough weight for IRH.
-- Current stage: TOPIC_SELECTION — exactly one fresh topic recommendation required.
+- Current stage: TOPIC_SELECTION — present exactly five panel-ranked options from the fixed 100-topic master bank.
 - Rejected topic: IT employment's wider economic ripple effect. Do not continue its script or recommend the same angle again in this run.
 - No topic is currently approved. No script, production, cover, metadata or publication work is authorized.
-- Topic-selection constraints: Consult topic_history.csv, CURRENT_TOPIC_IDEAS.md, 01_TOPIC_SELECTION.md, CRITICAL_RULES.md, latest DAILY_IMPROVEMENTS.md, and the canonical master. Avoid exact/near-duplicate topics and previously completed subjects. Apply the full 13-genre discovery process, Curiosity + Information Gap, weighted rubric, and the eight permanent simulated Instagram feed-viewer personas. Present exactly one researched, panel-reviewed recommendation; wait for owner approval.
+- Topic-selection constraints: Use state/IRH_MASTER_TOPIC_BANK_001-100.md as the sole candidate source; read topic_history.csv, 01_TOPIC_SELECTION.md, CRITICAL_RULES.md and latest DAILY_IMPROVEMENTS.md. Exclude completed, rejected, already selected/locked and active topics; avoid exact/near-duplicate angles. Re-score all eligible bank topics using the weighted rubric and eight permanent simulated audience personas. Do not conduct topic-specific research or add new candidates during daily shortlisting. Present exactly five diverse recommendations, normally no more than one per bank category, and wait for the owner to choose and explicitly approve one.
 ## PREVIOUS COMPLETED RUN — Tirumala Hundi: What happens to devotees' offerings?
 - Run identifier/date: 2026-12-16.
 - Topic: మనం హుండీలో వేసిన డబ్బు ఏమవుతుంది?
