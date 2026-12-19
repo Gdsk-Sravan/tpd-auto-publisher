@@ -1,8 +1,15 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-Active state: LOGGED — COMPLETE PACKAGED REEL
+Active state: TOPIC_SELECTION — NEW RUN
 Last updated: 2026-12-19
 
-## ACTIVE RUN — Tirumala Hundi: What happens to devotees' offerings?
+## ACTIVE RUN — NEW TOPIC SELECTION
+- Run identifier/date: 2026-12-19.
+- Trigger: Owner explicitly requested “Run Indian Reality Hub Reel job” after confirming the Tirumala Hundi package was already complete and logged.
+- Current stage: TOPIC_SELECTION — exactly one topic recommendation awaiting owner approval.
+- No topic has been approved for this new run. No script, production, cover, metadata or publication work is authorized yet.
+
+
+## PREVIOUS COMPLETED RUN — Tirumala Hundi: What happens to devotees' offerings?
 - Run identifier/date: 2026-12-16.
 - Topic: మనం హుండీలో వేసిన డబ్బు ఏమవుతుంది?
 - Locked script: Version 19, owner-approved and locked; retained in `03_TEMP_HUNDI_RUN_WORKING_FILE.md`.
