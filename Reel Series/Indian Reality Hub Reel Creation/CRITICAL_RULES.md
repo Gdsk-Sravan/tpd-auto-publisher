@@ -398,3 +398,14 @@ For every future Flow prompt, use that stored example as the benchmark for compl
 This benchmark supplements, and does not replace, the canonical 18-point AI Prompt Evaluation Checklist in 02B_QUALITY_EVALUATION_CHECKLISTS.md or any stricter rule in this file. The current owner-confirmed Google Flow raw clip limit is 10 seconds per clip, not 10 seconds for the complete Reel. Verify the current UI before every generation.
 
 END OF OWNER-LOCKED BENCHMARK FLOW PROMPT
+
+
+
+## 26. OWNER-APPROVED MASTER MULTI-SHOT FLOW PROMPT BENCHMARK — 19 DECEMBER 2026
+The Prompt 4 traditional Jagannath Temple kitchen handover is the primary master benchmark for every future IRH Flow prompt. Its mandatory structure and shot-design rules are documented in:
+06_VISUAL_STORYTELLING_LIBRARY/07_TOOLKIT_PROMPTS_AND_QC.md
+under “OWNER-APPROVED MASTER MULTI-SHOT FLOW PROMPT BENCHMARK”.
+
+Use this as the default standard for shot-by-shot timing, distinct compositions, explicit transitions, meaningful movement, reference-image mapping, continuity, authenticity, audio, exclusions, risk review and approval gates. Do not mechanically force three shots or hard cuts into every prompt; adapt the structure to the narration and model capability. Preserve the one-principal-action/one-coherent-shot rule when a multi-shot sequence would overload Flow. Complete the canonical 18-point checklist and eight simulated persona reviews before presenting a prompt as generation-ready. Inspect actual output before moving forward. The earlier Puri flag benchmark remains valid as a historical reference.
+
+END OF MASTER MULTI-SHOT BENCHMARK RULE
