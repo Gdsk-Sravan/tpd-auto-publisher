@@ -1,3 +1,5 @@
+> **ARCHIVED SNAPSHOT:** This file is the original 001–100 bank. The current expanded candidate library is now `state/IRH_MASTER_TOPIC_BANK_001-200.md`, with the topic-by-topic audience-reach map in `state/IRH_AUDIENCE_REACH_AND_GENRE_MAP_001-200.md`. Use the 001–200 file for current selection; IDs 001–100 remain unchanged.
+
 # INDIAN REALITY HUB — MASTER TOPIC BANK 001–100
 Version 1.0 | Owner-approved library baseline | 19 December 2026
 
