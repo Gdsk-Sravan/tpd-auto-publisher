@@ -436,3 +436,17 @@ Google Images may be used to improve visual grounding when genuine, useful refer
 - This optional enhancement applies to every future IRH Reel and every action in a multi-action Reel.
 
 **Practical rule: Use a real visual reference when convenient and useful; otherwise proceed with the best text prompt. Do not let reference gathering block the production.**
+
+## 24. Mandatory master Flow prompt reference — check before every future prompt
+
+Before drafting, evaluating or handing over any Indian Reality Hub Google Flow prompt, first consult the current topic-neutral master prompt standard and its recorded benchmark examples in:
+
+`06_VISUAL_STORYTELLING_LIBRARY/07_TOOLKIT_PROMPTS_AND_QC.md`
+
+In particular, review the owner-approved Prompt 6 learning record and the existing master multi-shot benchmark. Use the examples to learn prompt completeness, distinct shot composition, explicit transitions, narration alignment, selective reference mapping, factual honesty, actual-output inspection and credit protection. Do not mechanically copy any example's subject, shot count, timing, camera style or transition into another topic.
+
+**Mandatory workflow:** read the master file before each prompt; design from the exact locked narration; select only the visual treatment that best explains that narration; complete the full panel and factual/cost checks; then present one self-contained prompt and wait for explicit owner approval. After generation, inspect the actual output and log reusable improvements in the master file. Do not assume previous prompts or model sessions carry these instructions automatically.
+
+The master file is the authoritative reusable reference for prompt engineering. This section is the workflow pointer; if its instructions and an example appear to conflict, follow the current general rules and the exact narration/model constraints, not the example's topic-specific details.
+
+END OF MANDATORY MASTER FLOW PROMPT REFERENCE
