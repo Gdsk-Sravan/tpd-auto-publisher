@@ -323,3 +323,63 @@ END OF OWNER-APPROVED VISUAL MOTION STANDARD
 - Recommend exactly ONE topic per daily run. It must have strong story weight and normally score at least 85/100 under the V2 rubric. Do not present five alternatives or inflate scores.
 - The owner makes the final selection. Do not replace an owner-selected topic. Unselected topics remain eligible; selected/completed topics remain in the library with daily_eligible FALSE, not deleted.
 - The original eight-persona panel remains applicable to script and later creative stages. This is a Stage-1-only replacement.
+
+============================================================
+OWNER-APPROVED CRITICAL RULE — SCRIPT-ALIGNED FLOW PROMPTS
+19 DECEMBER 2026
+============================================================
+
+This rule applies to every future Flow prompt in every Indian Reality Hub Reel. It is mandatory and must be highlighted in each prompt handover.
+
+1. SCRIPT COVERAGE IS THE SOURCE OF TRUTH
+- Before writing a prompt, identify the exact approved/locked narration lines it covers. Quote them verbatim in the handover.
+- Every meaningful phrase in those lines must have a corresponding visual. Do not omit, overlook or silently shorten any part of the narration.
+- Check the visual sequence against the narration line by line. A visual may preview a later detailed section only when it directly matches the opening narration; the later section must still receive its own full coverage.
+- Do not add unrelated visuals simply to make a clip look busy.
+
+2. VOICEOVER-LED BEAT TIMING
+- Divide each prompt into timestamped visual beats that follow the actual order and natural delivery of the Telugu voiceover.
+- Allocate time according to the spoken words, pauses, emphasis and visual comprehension needs. Do not divide the clip into equal time blocks by default.
+- Show the exact narration phrase beside each beat and its start/end time.
+- If narration has not been recorded/measured, label beat timings as provisional estimates and verify them with a natural read or recording before locking the timeline.
+- Never rush, truncate or distort natural Telugu narration to fit a preset clip length. Extend the final edit or revise the shot allocation with owner approval when necessary.
+- Distinguish raw Flow generation duration from the final-edit duration and final Reel timecode. State all three clearly where applicable.
+
+3. REFERENCE IMAGES — PROVIDE THEM WITH EVERY PROMPT
+- For every prompt, provide the actual relevant reference images in the ChatGPT response when available, so the owner can save and attach them to Flow.
+- Recommend the exact number of images to attach. Do not ask the owner to remind the assistant.
+- Each image must be relevant to the exact prompt and mapped to the beat it supports. Do not include unrelated images from later sections.
+- Prefer authentic, subject-specific and location-accurate references. Clearly identify any image that is illustrative or not verified as an exact location/subject reference.
+- Never invent an image, source, URL, provenance or claim of authenticity. If suitable images cannot be verified or displayed, say so and provide grounded source links or ask for the required reference.
+- State explicitly which images to attach and which not to attach.
+
+4. MULTI-BEAT VISUAL COVERAGE WITHOUT OVERLOADING
+- Use as many timestamped beats as the exact narration requires, with different useful angles/compositions where appropriate.
+- Beats within one Flow prompt must remain visually coherent and understandable. Respect the existing one-principal-action/one-coherent-shot guidance: do not cram unrelated scenes or several independent actions into one generation merely to cover more words.
+- If the narration requires a genuine scene change (for example, temple exterior to kitchen), decide whether one generation can render it reliably. If not, recommend separate prompts/clips or a verified still/footage/VN insert rather than overloading Flow.
+- Camera movement must not be the only source of interest; include meaningful subject or environmental movement where truthful and feasible.
+
+5. REQUIRED HANDOVER FORMAT — EVERY PROMPT
+Highlight these mandatory checks in each prompt handover:
+A. Exact locked script portion covered.
+B. Narration-to-visual beat table with exact phrase, start/end time and visual action.
+C. Relevant reference images displayed in-chat, exact attachment count, and image-to-beat mapping.
+D. Raw Flow duration, final-edit duration and final Reel timecode (kept distinct).
+E. One consolidated, copy-ready prompt containing format, scene, camera, movement, accuracy and negative constraints.
+F. Likely failure risks and checks before generation.
+G. Simulated eight-persona review, clearly labelled as simulated; panel input cannot certify factual/visual accuracy.
+H. Zero-cost fallback and explicit owner approval gate.
+
+6. FINAL COVERAGE CHECK
+Before presenting any prompt, verify:
+- Every narration phrase in the assigned portion is represented.
+- Beat order matches narration order.
+- Beat timings are plausible for natural Telugu delivery.
+- Reference images match the actual scenes and are sufficient but not excessive.
+- No later script line has been accidentally assigned to the wrong prompt.
+- No factual, architectural, cultural or documentary detail has been invented.
+- The prompt remains self-contained and ready for the owner to review.
+
+This rule supplements, and does not cancel, the existing rules for factual verification, one focused action per Flow clip, native 9:16, zero-cost production, credit safeguards, panel-first visual design, owner approval and post-generation QC. Where a multi-beat sequence conflicts with Flow's one-principal-action capability, split the sequence into separate clips or use a truthful no-credit visual; do not overload one generation.
+
+END OF OWNER-APPROVED CRITICAL RULE
