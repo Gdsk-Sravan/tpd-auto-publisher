@@ -26,7 +26,7 @@ The six owner checkpoints are: topic approval → script lock → production-han
 
 | State | Only permitted work | Required owner gate | Next file |
 |---|---|---|---|
-| NEW / TOPIC_SELECTION | Discover and propose exactly one topic | Explicit topic approval | `01_TOPIC_SELECTION.md` |
+| NEW / TOPIC_SELECTION | Score the eligible topics in `state/IRH_MASTER_TOPIC_BANK_001-100.md` and present exactly five diverse, panel-ranked choices. Do not conduct fresh topic discovery or topic-specific research during this shortlist. | Owner selects one topic, then explicitly approves it for script research | `01_TOPIC_SELECTION.md` |
 | TOPIC_APPROVED | Part 1 script development only: script-relevant research, hook/story decisions, complete voiceover and eight-persona full-script review. No production planning or assets. | “Script approved and locked” | `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` |
 | SCRIPT_LOCKED | Part 2: prepare the complete scene-by-scene production instructions, visual plan and verified asset handover for owner execution | “Production instructions and assets approved” | `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md` |
 | PRODUCTION_APPROVED | Create actual 9:16 cover using the locked script and approved production plan | “Cover approved and locked” | `03_COVER_AND_BRANDING.md` |
@@ -46,7 +46,9 @@ The six owner checkpoints are: topic approval → script lock → production-han
 - Never mark a Reel published unless the owner separately confirms it. Never publish or schedule automatically.
 
 ## Rejection and revision
-- Topic rejected: remain in TOPIC_SELECTION and repeat the full panel selection process for the next candidate. Do not show an unreviewed runner-up.
+- Topic shortlist: present exactly five ranked choices from the master topic bank, applying cross-sector diversity. If the owner rejects a particular candidate, mark it rejected only if the owner clearly says so; otherwise it remains eligible for future rankings.
+- Topic selected: selection alone is not approval to research. Confirm the selected topic and obtain explicit topic approval before moving to TOPIC_APPROVED.
+- Topic rejected: remain in TOPIC_SELECTION and repeat the panel ranking from the eligible bank. Do not introduce an unreviewed topic outside the bank.
 - Script revisions: remain in APPROVED_TOPIC_WORKSPACE and edit the same working artifact.
 - Production-instruction/asset revisions: remain in PRODUCTION_HANDOVER stage; update the same handover and wait for explicit approval.
 - Cover revisions: remain in COVER stage.
@@ -71,7 +73,7 @@ Before editing any instruction:
 - `06_VISUAL_STORYTELLING_LIBRARY/README.md` is the reusable visual storytelling playbook. Before choosing visuals for any Reel, consult its `00_VISUAL_SELECTION_RULES.md` and only the technique guides relevant to the topic. The library informs choices; it does not replace the run-specific production handover or approval gate.
 
 ## File map
-- `01_TOPIC_SELECTION.md` — topic selection only.
+- `01_TOPIC_SELECTION.md` — daily bank-based topic shortlisting only; the fixed 100-topic source is `state/IRH_MASTER_TOPIC_BANK_001-100.md`.
 - `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` — Part 1 script-only workspace: fact-checking needed for narration, creative decisions, panel reviews and complete voiceover script.
 - `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md` — Part 2 post-script-lock production planning, visual suggestions, verified assets, editing instructions and production approval gate; no cover.
 - `03_COVER_AND_BRANDING.md` — cover only.
