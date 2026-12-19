@@ -500,3 +500,69 @@ QUALITY PRINCIPLE
 Match the benchmark's clarity, specificity, script synchronisation and completeness, but design every prompt around its own subject, factual constraints and model feasibility. A benchmark score or format does not override the canonical CRITICAL_RULES.md, the 02B quality checklists, the one-principal-action rule, the zero-cost rule or owner approval gates.
 
 END OF OWNER-APPROVED BENCHMARK FLOW PROMPT STANDARD
+
+
+
+============================================================
+OWNER-APPROVED MASTER MULTI-SHOT FLOW PROMPT BENCHMARK — 19 DECEMBER 2026
+============================================================
+
+The owner has approved the Prompt 4 handover for the traditional Jagannath Temple kitchen as the PRIMARY MASTER BENCHMARK for the structure and design of every future IRH Google Flow prompt. The earlier Puri Temple Flag prompt remains an approved historical benchmark for clarity and completeness.
+
+MASTER PRINCIPLE
+Direct Flow shot by shot, like a cinematographer. Do not merely say “create multiple beats.” Each shot must have a distinct narrative purpose, exact timing, camera position, framing, subject/environment action and composition. Specify transitions explicitly.
+
+MANDATORY STRUCTURE FOR EVERY FUTURE PROMPT
+1. Overall visual objective: what the complete clip must communicate.
+2. Exact locked narration portion: quote it verbatim; do not omit or rewrite.
+3. Format and duration: native vertical 9:16, target 1080×1920 or highest available true 9:16; verify current UI. Current owner-confirmed maximum is 10 seconds per Flow clip.
+4. Shot-by-shot timeline: exact start/end times, visual purpose, framing, camera position/angle, meaningful action and intended composition.
+5. Explicit transitions: identify hard cuts and their exact points, or specify another intended transition. For hard cuts, prohibit continuous zoom/pullback from substituting for a new shot.
+6. Meaningful subject/environment movement in every shot where appropriate; camera-only movement is not sufficient.
+7. Reference images displayed in-chat, exact attachment count and clear image-to-shot mapping. Use only relevant, inspected references.
+8. Continuity and authenticity requirements: preserve subject, architecture, clothing, object design and other relevant details.
+9. Visual style, camera and lighting instructions.
+10. Audio instructions. Do not include voiceover or narration in Flow; narration is added separately in VN.
+11. Strict exclusions and likely failure modes.
+12. Expected output, risk review, zero-cost fallback and explicit owner approval gate.
+
+SHOT DESIGN RULES
+- Every shot must add a distinct piece of visual information to the story.
+- State framing and camera position explicitly; “another angle” is not sufficient.
+- If distinct shots are required, instruct Flow to finish one composition and cut to a visibly different camera position.
+- Do not force a fixed number of shots. Use the number the narration and clip duration genuinely support.
+- Connected beats must remain coherent. Do not overload a clip with unrelated actions or scene changes.
+- Never make a physically fixed object rotate or change shape merely to simulate a different viewpoint.
+- Reference images must anchor the subject accurately and must not contradict the prompt.
+- If the action is beyond reliable model capability, use verified footage, stills or VN inserts rather than claiming Flow can guarantee it.
+
+TIMING AND SCRIPT RULES
+- Keep narration phrases and visual beats in the same order.
+- Allocate timing according to natural Telugu delivery, pauses and comprehension; do not divide equally by default.
+- Never rush, truncate or delete locked narration to fit a clip.
+- State raw Flow duration, final-edit duration and final Reel timecode separately. Mark estimates provisional until checked against the actual recording and output.
+- Inspect each generated clip before moving to the next prompt.
+
+QUALITY AND SAFETY GATES
+- Complete phrase-by-phrase script coverage check.
+- Complete the canonical 18-point AI Prompt Evaluation Checklist.
+- Obtain all eight simulated persona reviews against all 18 criteria, with individual scores, criterion averages, overall average, suggestions and dissent. Clearly label these as simulated editorial perspectives, not real audience research.
+- Panel review cannot certify factual or visual fidelity; inspect references and actual output.
+- Verify current Flow settings and displayed credit cost in the owner's UI. One output by default; no automatic retries.
+- Owner approval of the prompt and authorization to spend credits are separate gates.
+- Preserve the Flow watermark.
+- Do not call a prompt permanently approved or locked without explicit owner approval.
+
+BENCHMARK EXAMPLE
+Prompt 4 — Traditional Jagannath Temple Kitchen:
+- Shot 1: wide kitchen establishing view with meaningful kitchen activity.
+- Shot 2: medium side-angle view of wood-fired cooking.
+- Shot 3: close, slightly low-angle reveal of vertically stacked earthen pots over a single wood-fired stove.
+- Two explicit hard cuts.
+- Different camera position, framing and composition for each shot.
+- Prompt-specific reference-image mapping, authentic kitchen details, audio guidance and strict exclusions.
+The three-shot structure and timings are an example, not a fixed template. Adapt every prompt to its own subject and exact narration.
+
+This standard supplements all existing rules and checklists. It does not cancel the one-principal-action/one-coherent-shot rule where Flow cannot reliably execute a multi-shot sequence; split the work or use a truthful no-credit alternative.
+
+END OF OWNER-APPROVED MASTER MULTI-SHOT FLOW PROMPT BENCHMARK
