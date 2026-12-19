@@ -221,3 +221,10 @@ For every Reel:
 - No prompt preparation or generation until the full timeline passes this gate.
 
 **Critical fail:** Missing per-action timing, a total above the runtime cap, or narration that cannot naturally fit means the action plan is not ready for prompt production.
+
+
+## OWNER-SUPPLIED NARRATION — PROMPT HANDOVER CHECK
+- The owner supplies and adds all narration separately in VN. Prompt handovers must be visual-only and must not reproduce, quote, draft or suggest narration, dialogue or spoken CTA wording.
+- Evaluate whether the visual concept communicates the intended meaning and whether the visual beats are logically aligned to the approved script, without printing any script text in the handover.
+- A prompt that contains copied narration, an exact script excerpt or invented spoken dialogue fails this requirement, even if its visuals are otherwise strong.
+- Audio review is limited to ambience/sound effects and confirming that no generated voiceover, dialogue or music is requested unless the owner explicitly asks otherwise.
