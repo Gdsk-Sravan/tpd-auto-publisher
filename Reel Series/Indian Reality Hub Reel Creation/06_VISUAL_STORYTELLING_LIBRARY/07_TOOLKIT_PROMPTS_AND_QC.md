@@ -362,3 +362,42 @@ END OF OWNER-APPROVED PRODUCTION PRINCIPLE
 - For Action 6 (rare treasure collection), the proposed visual is one ornate gold coconut-shaped object with ruby/emerald decoration being carefully turned by hands to reveal its sides/details. Use one continuous physical action; no static product-style display or camera-only zoom. This remains an illustrative representation, not an authenticated depiction of the actual artefact.
 
 END OF OWNER-APPROVED VISUAL MOTION STANDARD
+
+
+============================================================
+OWNER-PREFERRED OPTIONAL WORKFLOW — COMPLETE TRADITIONAL-STYLE 3D STORYTELLING (19 DECEMBER 2026)
+============================================================
+
+PURPOSE
+The target is a complete explanatory video taking place inside a coherent, traditional-looking 3D world—not merely isolated animated objects or camera moves over static images. Characters, environments, props, physical actions and scene changes should help explain the narration.
+
+BLENDER VISUAL PIPELINE
+Blender may cover the full 3D visual-production side:
+1. Create or assemble a consistent visual style and reusable Indian-world asset library.
+2. Build environments and sets: temple spaces, streets, homes, banks, hospitals, schools and other topic-relevant locations.
+3. Create/import and adapt characters, clothing, furniture, vehicles and story props.
+4. Set materials, textures, lighting and atmosphere.
+5. Rig and animate characters; animate objects and relevant environmental activity.
+6. Plan cameras, compositions and transitions between connected scenes.
+7. Render the visual sequences for final editing.
+
+REUSABLE ASSET STRATEGY
+Prefer reusable, organised assets and scene templates over creating every environment from zero. Maintain visual continuity across IRH videos. Check each asset's licence and permitted use; free download does not automatically mean unrestricted reuse. Do not fabricate real institutional procedures, documents, signage, architecture or events. Label reconstructions/illustrations appropriately.
+
+FINAL EDITING
+Use a separate editor for Telugu narration/voiceover, subtitles, verified text overlays, sound design and final assembly. Kdenlive is the proposed ₹0 desktop option. CapCut is not a workflow dependency; verify regional availability and current pricing/feature/export conditions before recommending it. Do not use unofficial APKs.
+
+COST AND FEASIBILITY GATE
+- Blender: ₹0.
+- Kdenlive: ₹0.
+- Reusable assets: ₹0 only when suitable assets are genuinely free and licensed for the intended use.
+- Target software spend: ₹0; assumes the owner already has suitable hardware. Hardware, storage, optional paid assets and other purchases are not included.
+- No paid subscriptions, credits, upgrades or paid exports.
+- Before selecting this workflow, establish whether the owner has a capable Windows PC/laptop or only an Android device. Evaluate Blender learning curve, hardware capability, render time and project complexity. Do not promise rapid production or assume mobile suitability.
+
+SELECTION RULE
+This is an optional preferred style, not a mandate for every topic. Compare 3D storytelling against genuine footage, maps, diagrams, stills and simpler animation. Choose it when a coherent 3D world materially improves the explanation and the workload is practical within the ₹0 constraint.
+
+All existing IRH factual-honesty, meaningful subject-action, visual-panel, approval, quality-control and zero-cost rules remain in force. This workflow note does not approve a specific project, scene, asset, software installation or production execution.
+
+END OF OWNER-PREFERRED OPTIONAL WORKFLOW
