@@ -170,8 +170,8 @@ The library is a curated topic inventory, not 200 completed fact-check dossiers.
 - Status: ELIGIBLE
 - daily_eligible: TRUE
 
-#### 026. స్టేడియంలో ఒక మ్యాచ్ జరగడానికి ఎంతమంది పని చేస్తారు?
-- Story promise: Ground staff, security, ticketing, broadcast, medical, catering and logistics.
+#### 026. క్రికెట్ మ్యాచ్‌కు ముందు స్టేడియంలో ఏం జరుగుతుంది?
+- Story promise: Pitch preparation, ground staff, security, ticketing, broadcast setup, medical teams, catering and match-day coordination.
 - Status: ELIGIBLE
 - daily_eligible: TRUE
 
@@ -416,8 +416,8 @@ The library is a curated topic inventory, not 200 completed fact-check dossiers.
 - Status: ELIGIBLE
 - daily_eligible: TRUE
 
-#### 074. ఒక రూపాయి నాణెం తయారీకి ఎంత ఖర్చవుతుంది?
-- Story promise: Minting, materials, security, distribution and denomination economics.
+#### 074. భారతదేశంలో currency notes ఎక్కడ ముద్రిస్తారు?
+- Story promise: Note-printing presses, paper and security features, RBI supply chain, currency chests and distribution.
 - Status: ELIGIBLE
 - daily_eligible: TRUE
 
@@ -1064,8 +1064,8 @@ The library is a curated topic inventory, not 200 completed fact-check dossiers.
 - Status: ELIGIBLE
 - daily_eligible: TRUE
 
-#### 200. ఒక పెద్ద damలో నీటిని ఎప్పుడు విడుదల చేయాలో ఎవరు నిర్ణయిస్తారు?
-- Story promise: Reservoir levels, inflows, forecasts, operating rules and downstream coordination.
+#### 200. రైల్వే track మధ్య రాళ్లు ఎందుకు వేస్తారు?
+- Story promise: Track stability, drainage, vibration control, maintenance and why the stones have a particular shape and size.
 - Status: ELIGIBLE
 - daily_eligible: TRUE
 
