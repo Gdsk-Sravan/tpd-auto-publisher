@@ -1,19 +1,36 @@
 # CURRENT INDIAN REALITY HUB REEL RUN
-Active state: COVER_APPROVED — METADATA STAGE
-Last updated: 2026-12-18
+Active state: METADATA_LOGGED — PRODUCTION / FINAL QC REMAINING
+Last updated: 2026-12-19
 
 ## ACTIVE RUN — Tirumala Hundi: What happens to devotees' offerings?
 - Run identifier/date: 2026-12-16.
 - Topic: మనం హుండీలో వేసిన డబ్బు ఏమవుతుంది?
 - Locked script: Version 19, owner-approved and locked; retained in `03_TEMP_HUNDI_RUN_WORKING_FILE.md`.
 - Visual action plan: 14 actions; owner-approved. Runtime ceiling 60 seconds; per-action allocations remain subject to the run file and owner timing decisions.
-- Production instructions/assets: Owner explicitly approved and locked on 2026-12-17 (“Production instructions approved and locked”). The current A13 temple-backdrop production direction was additionally approved on 2026-12-18 and recorded in the working file.
-- Current stage: COVER_APPROVED — proceed to metadata preparation.
-- Cover: Owner explicitly confirmed “Cover approved and locked” on 2026-12-18. The approved cover is the latest generated A13-style multi-panel design in this conversation: headline “TTD హుండీ డబ్బు ఏమవుతుంది?”, temple/Hundi hero visual, four service panels (temple maintenance, hospitals, education, pilgrim facilities), and IRH branding. Approval is recorded; do not alter or regenerate the cover unless the owner reopens it. The generated image is in the conversation; a separate repository asset upload/path has not been verified.
-- Next gate: Present exactly two metadata deliverables for owner approval: (1) one shared Instagram caption / YouTube Shorts description, beginning with a clear 3–4-word hook; and (2) one YouTube Shorts title. Do not create a separate YouTube description.
-- Metadata format update: Owner requested and approved the workflow change on 2026-12-18. The canonical rules now define two deliverables only. Current caption and title drafts are presented for approval in this conversation.
-- Metadata: NOT YET APPROVED. Do not publish or schedule.
-- Logging/publication: NOT AUTHORIZED; no publication or scheduling claim.
+- Production instructions/assets: Owner explicitly approved and locked on 2026-12-17. A13 temple-backdrop production direction approved and locked on 2026-12-18. Individual A10–A13 prompts/visuals still have outstanding approval or production gates; do not represent the complete Reel as production-finished.
+- Cover: Owner explicitly confirmed “Cover approved and locked” on 2026-12-18. Approved cover uses headline “TTD హుండీ డబ్బు ఏమవుతుంది?”, temple/Hundi hero visual, four service panels and IRH branding. Do not alter or regenerate unless owner reopens it. Generated image remains in conversation; repository asset path not verified.
+- Metadata format: Owner approved two deliverables only — one shared Instagram caption / YouTube Shorts description, plus one YouTube Shorts title. No separate YouTube description.
+- Metadata approval: Owner explicitly said “Log it” on 2026-12-19, approving and authorizing logging of both metadata items below.
+- **Approved shared Instagram caption / YouTube Shorts description:**
+
+  హుండీ డబ్బు ఎక్కడికి వెళ్తుంది?
+
+  మనం హుండీలో వేసే డబ్బு TTDకి వచ్చే ఆదాయంలో ఒక ముఖ్యమైన భాగం. కానీ TTDకి ఆదాయం హుండీ నుంచే కాదు… దర్శనం, లడ్డూలు, Bank deposits మీద వచ్చే Interest వంటి ఇతర మార్గాల నుంచి కూడా వస్తుంది.
+
+  TTD 2026–27 Budgetలో, మొత్తం Bank deposits మీద వచ్చే Interestని ₹1,205 కోట్లుగా అంచనా వేసింది. ఇది హుండీ డబ్బు మీద మాత్రమే వచ్చే Interest కాదు.
+
+  ఈ ఆదాయాలన్నింటినీ కలిపి ప్రతి సంవత్సరం Budget తయారు చేస్తారు. ఆ Budgetలో ఆలయాల నిర్వహణ, hospitals, education, భక్తులకు అవసరమైన facilities కోసం డబ్బు కేటాయిస్తారు.
+
+  మన ఒక్కరి కానుక చిన్నదే కావచ్చు… లక్షలాది మంది భక్తుల కానుకలు కలిస్తే పెద్ద అండగా మారతాయి! 🙏
+
+  #TTD #Tirumala #Hundi #IndianRealityHub #Telugu
+
+  Sources: TTD Official — 2026–27 Budget; Hindustan Times — TTD revenue estimates (1 March 2026).
+
+- **Approved YouTube Shorts title:** `TTD హుండీ డబ్బు ఏమవుతుంది? | Where Does It Go?`
+- Metadata status: APPROVED AND LOGGED. The same caption text is to be pasted as the YouTube Shorts description; do not create a third metadata item.
+- Final package status: NOT YET COMPLETE. Production/asset approvals and final package QC remain outstanding. This metadata log does not imply the Reel is ready to publish.
+- Publication: NOT CONFIRMED. No publishing or scheduling performed.
 
 ## PREVIOUS COMPLETED RUN — Sree Padmanabhaswamy Temple: Kallara B and the official records
 
