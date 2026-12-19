@@ -409,3 +409,14 @@ under “OWNER-APPROVED MASTER MULTI-SHOT FLOW PROMPT BENCHMARK”.
 Use this as the default standard for shot-by-shot timing, distinct compositions, explicit transitions, meaningful movement, reference-image mapping, continuity, authenticity, audio, exclusions, risk review and approval gates. Do not mechanically force three shots or hard cuts into every prompt; adapt the structure to the narration and model capability. Preserve the one-principal-action/one-coherent-shot rule when a multi-shot sequence would overload Flow. Complete the canonical 18-point checklist and eight simulated persona reviews before presenting a prompt as generation-ready. Inspect actual output before moving forward. The earlier Puri flag benchmark remains valid as a historical reference.
 
 END OF MASTER MULTI-SHOT BENCHMARK RULE
+
+## 27. MANDATORY MASTER FLOW PROMPT FILE — CHECK BEFORE EVERY PROMPT
+
+Before preparing any future IRH Google Flow prompt, consult the current master prompt standard in:
+`06_VISUAL_STORYTELLING_LIBRARY/07_TOOLKIT_PROMPTS_AND_QC.md`
+
+This file now includes the owner-reviewed Prompt 6 example and its actual-output learnings. The same file is to become the single topic-neutral master standard after Prompt 7 is completed and reviewed. Until that generic consolidation is made, use the existing master multi-shot benchmark and all recorded prompt examples as learning references, not rigid templates.
+
+The production workflow file `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md` also contains the mandatory pointer and workflow requirement. Check both this rule and the master file before every prompt handover. Never skip the master-file check, never copy topic-specific shot structures mechanically, and never spend Flow credits without the separate owner approvals required by the existing gates.
+
+END OF MANDATORY MASTER FLOW PROMPT REFERENCE RULE
