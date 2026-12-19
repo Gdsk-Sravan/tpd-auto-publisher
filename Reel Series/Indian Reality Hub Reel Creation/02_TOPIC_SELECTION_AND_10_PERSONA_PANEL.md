@@ -1,5 +1,5 @@
 # INDIAN REALITY HUB — TOPIC SELECTION & 10-PERSONA VIEWER PANEL
-Version 1.0 | New Stage-1-only panel | 19 December 2026
+Version 1.1 | Mass-curiosity priority update | 19 December 2026
 
 ## Purpose
 This document governs ONLY daily topic selection for Indian Reality Hub. The 10-persona viewer panel below replaces the previous eight-persona panel for Stage 1 topic selection only. The existing eight-persona panel remains in force for script, hook, wording, production, cover and metadata reviews unless the owner separately changes those stages.
@@ -35,6 +35,22 @@ All ten are frequent short-form video users, with different ages, routines, inte
 ## What the panel is selecting
 The panel selects ONE strong topic from the active 200-topic library each day. It is not asked to invent a new list every day. The permanent library is the candidate pool; the daily panel identifies the strongest available story.
 
+### OWNER-APPROVED PRIORITY — MASS CURIOSITY FIRST
+The owner clarified on 2026-12-19 that broad, natural public curiosity should take priority over maximum educational depth. A topic can be educationally rich and still be a poor Reel choice if most ordinary viewers have little reason to care.
+
+Apply this mandatory first-screen before detailed scoring:
+- Would an ordinary Indian who is not already interested in this subject naturally want the answer?
+- Does the title trigger an immediate, instinctive question or surprise without needing a long explanation?
+- Is the subject familiar, visible, experienced, widely discussed, emotionally resonant, or unusually fascinating to a broad audience?
+- Is there a strong reveal that makes people think “Really? I never knew that”?
+- Does the appeal extend meaningfully beyond specialists, industry insiders or a narrow fan group?
+
+Do not confuse “everyone encounters it” with “everyone is curious about it”. A routine service or business model is not automatically mass-interest. If the topic needs a detailed explanation before it sounds interesting, it is unlikely to pass.
+
+Mass curiosity is the lead selection principle, not permission to use clickbait. The story must still deliver a truthful, satisfying payoff with credible evidence. Educational depth remains important, but should not outweigh a clear lack of broad natural interest. Do not force a weak topic to pass by inventing a sensational hook.
+
+A candidate that fails this first-screen should not be rescued by a high score in technical depth or research feasibility. If none of the library topics pass strongly, say so honestly and ask whether the owner wants to expand the library rather than recommending a low-interest topic.
+
 ## Daily selection procedure
 1. Read `state/IRH_MASTER_TOPIC_LIBRARY_001-200_V2.md` as the sole active topic source.
 2. Read `state/topic_history.csv` and `state/current_run.md`. Exclude topics already completed/covered, currently active, owner-rejected, or already selected and not yet logged/closed. Preserve their IDs and records.
@@ -50,13 +66,13 @@ The panel selects ONE strong topic from the active 200-topic library each day. I
 12. Do not present five weak alternatives. One strong recommendation is the required output.
 
 ## Topic strength score — 100 points
-- **Scroll-stopping curiosity and simple hook — 20:** Can an ordinary viewer understand the title instantly and feel compelled to stop?
-- **Information value and satisfying payoff — 20:** Will the viewer learn something substantial they probably did not know?
-- **Broad Indian relevance / cross-audience appeal — 15:** Can people outside the subject's fan group care?
-- **Story depth and completeness — 15:** Is there a full journey, mechanism, money flow, human chain, cause/effect or meaningful story to uncover?
-- **Entertainment and storytelling potential — 10:** Can the explanation be lively, surprising, visual and enjoyable?
-- **First-listen accessibility — 10:** Can it be explained without specialist knowledge or unexplained jargon?
-- **Evidence and research feasibility — 10:** Are there credible primary sources, records, people or reliable reporting to establish the story?
+- **Mass curiosity and scroll-stopping hook — 25:** Would a broad, ordinary audience instinctively want the answer? Is the question immediately compelling without specialist interest?
+- **Broad Indian relevance / cross-audience appeal — 20:** Does the subject matter to or fascinate people across different backgrounds, not merely a niche audience?
+- **Information value and satisfying payoff — 15:** Will viewers discover something substantial, surprising or useful?
+- **Entertainment and storytelling potential — 12:** Can the story create curiosity, surprise, emotion or visual interest?
+- **Story depth and completeness — 12:** Is there a coherent journey, reveal, mechanism or cause/effect story with a satisfying ending?
+- **First-listen accessibility — 8:** Can an ordinary viewer understand it without specialist knowledge or unexplained jargon?
+- **Evidence and research feasibility — 8:** Can the central discovery be established through credible primary sources, records or reliable reporting?
 
 A strong daily recommendation should normally score **85/100 or higher**. If no eligible topic reaches 85, do not pretend a weak topic is excellent: show the highest candidate, its actual score and the specific gap, then ask whether the owner wants to proceed or authorises a library expansion. Never inflate scores to meet the threshold.
 
