@@ -625,3 +625,22 @@ The owner supplied a 10-second, 24 fps, 720 × 1280 vertical output for review.
 **Genericisation rule:** After Prompt 7 is completed and reviewed, consolidate the reusable lessons from the Puri flag, kitchen and shadow examples into one topic-neutral master prompt standard. The generic standard must be the first reference checked before drafting every future IRH Flow prompt. Keep topic-specific examples as examples only; do not make any single Reel's shot count, camera style, transition or visual treatment mandatory for all future topics.
 
 END OF OWNER-APPROVED PROMPT 6 LEARNING RECORD
+
+
+============================================================
+PERMANENT OWNER INSTRUCTION — VISUAL-ONLY PROMPT HANDOVERS
+============================================================
+
+The owner supplies, records and adds all narration/voiceover separately in VN. The assistant must NEVER reproduce, quote, draft, suggest or include narration, dialogue, spoken lines or CTA wording in any Flow prompt, prompt handover, visual brief, panel-review output or production deliverable unless the owner explicitly asks for script work in a separate script stage.
+
+Use the approved script privately as context to understand the intended meaning and plan matching visuals. Do not print exact script excerpts, narration phrases, copied CTA text or narration-to-visual quote tables in prompt handovers. Replace them with concise visual-purpose descriptions and visual beat timings. The owner already has the narration and will add it separately.
+
+Every Flow prompt and visual handover must be visual-only: objective, shot/beat timeline, action, framing, camera position/movement, composition, references, continuity, style, ambience, exclusions, likely failures, fallback and approval gate. Audio instructions may specify natural ambience/sound effects only; do not request generated voiceover, dialogue or music by default.
+
+If a reminder is useful, write only: “Narration/voiceover is supplied and added separately by the owner in VN.” Never append the narration itself.
+
+This permanent rule overrides older examples and templates in this file that say to quote the exact narration portion, show exact script phrases beside beats, or perform a phrase-by-phrase quoted coverage table. Script alignment remains mandatory internally, but the narration text must never be reproduced in visual prompt handovers.
+
+============================================================
+END OF PERMANENT OWNER INSTRUCTION
+============================================================
