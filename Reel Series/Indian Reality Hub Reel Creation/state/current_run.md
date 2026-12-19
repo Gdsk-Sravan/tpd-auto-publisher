@@ -1,3 +1,21 @@
+# CURRENT INDIAN REALITY HUB WORK STATE
+Last updated: 2026-12-19
+
+## ACTIVE WORK — MASTER TOPIC LIBRARY REVIEW
+- Status: PROPOSED 200-TOPIC LIBRARY PREPARED — OWNER FINAL REVIEW PENDING.
+- Original candidate IDs 001–100 are retained without renumbering.
+- New candidate IDs 101–200 have been appended as proposals.
+- An 18-genre taxonomy and a topic-by-topic audience-reach map have been prepared.
+- Audience Interest remains 15% of the total score and is provisionally decomposed into Segment Appeal 5%, Cross-Segment Audience Reach 7%, and Accessibility 3%.
+- Reach labels are editorial hypotheses, not real audience research, demographic statistics or view forecasts.
+- No individual topic is approved or locked by this library exercise.
+- No topic-specific factual research or scriptwriting is authorised by this update.
+- Completed topics remain excluded according to `state/topic_history.csv`; #041, #071 and #073 remain covered examples and are not fresh recommendations.
+- Next required owner decision: review and approve or request revisions to the 200-topic library, 18-genre taxonomy and audience-reach framework.
+- After owner approval, daily topic selection may use the 001–200 library and the v4.0 selection process.
+
+---
+
 # CURRENT INDIAN REALITY HUB REEL RUN
 Active state: TOPIC_SELECTION — DAILY TOP-FIVE SHORTLIST FROM MASTER TOPIC BANK
 Last updated: 2026-12-19
