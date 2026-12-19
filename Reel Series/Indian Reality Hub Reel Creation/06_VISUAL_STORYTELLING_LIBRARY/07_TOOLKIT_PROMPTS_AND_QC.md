@@ -421,3 +421,58 @@ For every future IRH Flow prompt:
 The detailed governing rule is in ../CRITICAL_RULES.md under “SCRIPT-ALIGNED FLOW PROMPTS”. This addendum supplements the existing one-action, accuracy, credit and QC rules.
 
 END OF OWNER-APPROVED ADDENDUM
+
+
+============================================================
+OWNER-APPROVED BENCHMARK FLOW PROMPT — PURI TEMPLE FLAG (19 DECEMBER 2026)
+============================================================
+
+The owner explicitly approved the revised Puri Jagannath Temple flag prompt as the benchmark reference for future IRH Google Flow prompt handovers. Use it as a quality and presentation benchmark, not as a scene template to copy mechanically.
+
+MANDATORY BENCHMARK CHARACTERISTICS
+1. Start with the exact locked narration portion covered; preserve every meaningful phrase.
+2. Display relevant reference images in the ChatGPT response when available. State the exact attachment count and map each image to the beat it supports. Never invent or reuse unverified image references.
+3. Provide a narration-to-visual table. Pair every exact narration phrase with an approximate timestamp and a concrete visual action. Timing must follow natural Telugu delivery, not arbitrary equal divisions. Mark unrecorded timing provisional.
+4. Keep raw Flow duration at or below the current UI maximum confirmed by the owner (currently 10 seconds per clip). Never confuse this with final-edit duration or total Reel runtime.
+5. Use only a small number of closely connected, necessary visual beats within one clip. Preserve one principal action and one coherent visual purpose. Do not turn the prompt into an unrelated montage.
+6. Include a detailed, self-contained, copy-ready prompt with vertical 9:16 composition, target resolution qualified by actual UI capability, authentic Indian setting, subject movement, camera direction, continuity, factual safeguards and scene-appropriate audio.
+7. Flow must not generate the Telugu narration or dialogue when narration is being added separately in VN. Specify audio separately and accurately; do not automatically force silence if natural ambience is useful.
+8. Include the eight-persona simulated review, likely failure risks, generation settings, ₹0 fallback and explicit owner approval gate. Do not claim simulated feedback is real audience testing.
+9. Perform a phrase-by-phrase coverage check. No meaningful narration phrase may be left without a corresponding visual.
+10. Treat the prompt as a proposal until the owner explicitly approves it. Prompt approval and generated-clip acceptance are separate gates.
+
+BENCHMARK EXAMPLE — OWNER-APPROVED PURI FLAG PROMPT
+The following is retained as the approved example. Its temple-specific content must not be copied into unrelated prompts.
+
+Create a photorealistic documentary-style visual reconstruction of the traditional daily flag-changing ritual at Shree Jagannath Temple in Puri, Odisha, India.
+
+FORMAT: Vertical 9:16 portrait, composed for 1080 × 1920 or the highest true 9:16 resolution available. Keep the temple summit, servitor and flag clearly visible within the central mobile-safe area.
+
+DURATION: 10 seconds maximum.
+
+VISUAL SEQUENCE — THREE CONNECTED BEATS, ONE PRINCIPAL ACTION:
+
+Beat 1 — 0 to 2 seconds: Begin with a clear, slightly low-angle view of the actual temple summit. The Neelachakra and the red temple flag are both recognisable. The flag moves naturally in the breeze. Establish the impressive height of the temple.
+
+Beat 2 — 2 to 6 seconds: Transition to a realistic side perspective of a traditional Chunara servitor carefully climbing the steep exterior structure towards the summit. Show visible, deliberate upward movement. Preserve the same temple architecture, person and clothing throughout the sequence.
+
+Beat 3 — 6 to 10 seconds: Move to a closer but still context-rich view as the same servitor continues the climb and approaches the Neelachakra. End with the temple flag clearly fluttering above the wheel. The flag's fabric should show natural, continuous movement.
+
+VISUAL ACCURACY: Use the attached reference photographs to guide the temple summit, Neelachakra, flag and servitor's appearance. Preserve the recognisable architecture and proportions. Depict the climbing ritual respectfully and plausibly. Treat this as an illustrative reconstruction, not authentic recorded footage.
+
+CAMERA: Ground-based cinematic viewpoints only. Use controlled framing and natural perspective changes. Do not use drone or aerial shots.
+
+STYLE: Realistic Indian documentary cinematography, natural daylight, detailed stone and metal textures, believable human movement, restrained cinematic contrast and authentic Odisha temple atmosphere.
+
+AUDIO: No voiceover, no dialogue and no music. Natural, subtle wind ambience only.
+
+AVOID: Fantasy effects, supernatural glow, exaggerated wind, impossible climbing movements, modern climbing equipment, invented temple structures, distorted Neelachakra geometry, extra flags, generated text, subtitles, logos or unrelated scene changes.
+
+BENCHMARK USE NOTE
+- Preserve the benchmark's completeness, clarity, approximate narration synchronisation, connected visual beats, factual restraint and review discipline.
+- Adapt the number of beats, duration, references, camera plan and sound to each new script segment; do not force three beats or 10 seconds when another structure is more accurate.
+- If the clip's narration cannot fit naturally in the available raw duration, split it into additional clips or use an appropriate VN still/footage insert. Never rush or omit narration to fit.
+- Verify references, current Flow UI settings and displayed cost at the time of each production. The example's historical settings do not guarantee current tool availability or cost.
+- This benchmark does not override the canonical checklists or CRITICAL_RULES.md. All existing approval and quality gates remain mandatory.
+
+END OF OWNER-APPROVED BENCHMARK FLOW PROMPT
