@@ -261,13 +261,13 @@ Keep the overall weighted rubric unchanged. Split Audience Interest (15%) into:
 For every candidate, explicitly name at least three audience bridges where plausible. A high segment-appeal score must not hide a narrow overall reach. A niche topic is not automatically disqualified if the story itself can attract people outside the niche.
 
 ## Provisional totals from the 001–100 bank
-- Very Broad: 22
+- Very Broad: 24
 - Broad: 49
 - Medium / Segment-led: 24
 - Niche: 3
-- Covered but retained for historical reference: 2
-- Broad + Very Broad before completion exclusions: 71
-- Broad + Very Broad currently eligible after excluding completed #071: 70
+- Completed historical topics in this bank: 3 (#041 and #073 are Very Broad but covered; #071 is Broad but covered)
+- Broad + Very Broad before completion exclusions: 73
+- Broad + Very Broad currently eligible after excluding completed #041, #071 and #073: 70
 
 ## Provisional totals from new candidates 101–200
 - Very Broad: 17
@@ -277,12 +277,12 @@ For every candidate, explicitly name at least three audience bridges where plaus
 - Broad + Very Broad: 84
 
 ## Combined proposed library totals (001–200)
-- Very Broad: 39
+- Very Broad: 41
 - Broad: 116
 - Medium / Segment-led: 38
 - Niche: 5
-- Completed historical topics: 3 (#041 and #073 are archive-only; #071 is classified Broad but excluded as completed)
-- Broad + Very Broad: 155
+- Completed historical topics: 3 (#041 and #073 are Very Broad but covered; #071 is Broad but covered)
+- Broad + Very Broad: 157
 - Broad + Very Broad eligible after current completion exclusions: 154
 
 ## Important limitation
