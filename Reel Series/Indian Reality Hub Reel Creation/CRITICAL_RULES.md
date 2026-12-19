@@ -383,3 +383,18 @@ Before presenting any prompt, verify:
 This rule supplements, and does not cancel, the existing rules for factual verification, one focused action per Flow clip, native 9:16, zero-cost production, credit safeguards, panel-first visual design, owner approval and post-generation QC. Where a multi-beat sequence conflicts with Flow's one-principal-action capability, split the sequence into separate clips or use a truthful no-credit visual; do not overload one generation.
 
 END OF OWNER-APPROVED CRITICAL RULE
+
+
+============================================================
+OWNER-LOCKED BENCHMARK FLOW PROMPT — 19 DECEMBER 2026
+============================================================
+
+The owner has explicitly locked the Puri Jagannath Temple flag-changing Flow prompt as the mandatory quality benchmark for all future IRH Flow prompt handovers. The complete benchmark and approved example are stored in:
+06_VISUAL_STORYTELLING_LIBRARY/07_TOOLKIT_PROMPTS_AND_QC.md
+under “OWNER-APPROVED BENCHMARK FLOW PROMPT”.
+
+For every future Flow prompt, use that stored example as the benchmark for completeness, clarity, approximate script synchronisation, reference-image handover, connected visual beats, one-principal-action discipline, factual safeguards, simulated panel review, failure risks, ₹0 fallback and owner approval. Adapt the content to the exact narration and scene; never copy the Puri-specific visuals mechanically.
+
+This benchmark supplements, and does not replace, the canonical 18-point AI Prompt Evaluation Checklist in 02B_QUALITY_EVALUATION_CHECKLISTS.md or any stricter rule in this file. The current owner-confirmed Google Flow raw clip limit is 10 seconds per clip, not 10 seconds for the complete Reel. Verify the current UI before every generation.
+
+END OF OWNER-LOCKED BENCHMARK FLOW PROMPT
