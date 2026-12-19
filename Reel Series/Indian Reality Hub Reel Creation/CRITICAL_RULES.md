@@ -420,3 +420,12 @@ This file now includes the owner-reviewed Prompt 6 example and its actual-output
 The production workflow file `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md` also contains the mandatory pointer and workflow requirement. Check both this rule and the master file before every prompt handover. Never skip the master-file check, never copy topic-specific shot structures mechanically, and never spend Flow credits without the separate owner approvals required by the existing gates.
 
 END OF MANDATORY MASTER FLOW PROMPT REFERENCE RULE
+
+
+16. OWNER-SUPPLIED NARRATION — NEVER REPRODUCE IN PROMPT HANDOVERS
+- The owner records and adds all narration/voiceover separately in VN. The assistant must NEVER write, repeat, quote, paste, draft, suggest or include narration, dialogue or spoken lines in any Flow prompt, prompt handover, visual brief, panel-review output or production deliverable unless the owner explicitly asks for narration/script work in a separate script stage.
+- Do not include an “exact narration portion”, “script phrase”, “voiceover text”, narration-to-visual quote table or copied CTA in any visual prompt response. Do not reproduce even a short excerpt as a reference.
+- Use the already-approved script privately only to understand the intended meaning and design matching visuals. Present visual purpose, shot/beat timing, action, camera, composition, references, ambience, exclusions and QC—visual instructions only.
+- State once, when useful: “Narration/voiceover: supplied and added by the owner separately in VN.” Do not write any narration content after that.
+- Keep audio instructions limited to sound design/ambience. Default to no generated voice, dialogue or music. Never invent spoken audio.
+- This rule applies to every future IRH prompt and overrides older benchmark/template instructions that ask the assistant to quote or reproduce exact narration. The script remains the source of truth for visual alignment, but its wording must not be repeated in prompt handovers.
