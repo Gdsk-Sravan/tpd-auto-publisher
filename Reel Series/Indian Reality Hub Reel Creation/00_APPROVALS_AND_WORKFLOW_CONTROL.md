@@ -17,7 +17,7 @@ Version 2.0 | Mandatory entry point for every run
 2. Read `state/current_run.md`. If absent or empty, treat the run as NEW only when no unfinished owner-approved work is found; never invent prior approval.
 3. Read `CRITICAL_RULES.md` and relevant latest entries in `DAILY_IMPROVEMENTS.md`.
 4. For a NEW run only, read `state/topic_history.csv` and check duplicate topic/angle history.
-5. Open only the file assigned to the current stage below. Consult the canonical master sections that apply; do not reread every stage file or the whole master on every turn.
+5. Open only the file assigned to the current stage below. For script development, also read `02B_QUALITY_EVALUATION_CHECKLISTS.md` in full; its 39-criterion Script Evaluation Checklist and mandatory eight-persona rating format govern every script draft and revision. Consult the canonical master sections that apply; do not reread every stage file or the whole master on every turn.
 6. Before every transition, return to this controller, verify the explicit approval, update current-run state, and only then open the next stage file.
 
 ## Stage routing and permissions
@@ -74,7 +74,8 @@ Before editing any instruction:
 
 ## File map
 - `01_TOPIC_SELECTION.md` — daily bank-based topic shortlisting only; the fixed 100-topic source is `state/IRH_MASTER_TOPIC_BANK_001-100.md`.
-- `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` — Part 1 script-only workspace: fact-checking needed for narration, creative decisions, panel reviews and complete voiceover script.
+- `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` — Part 1 script-only workspace: fact-checking needed for narration, creative decisions, mandatory 39-criterion eight-persona ratings alongside every script, and complete voiceover script.
+- `02B_QUALITY_EVALUATION_CHECKLISTS.md` — mandatory script rubric (39 criteria) and visual/prompt quality checklists; read in full during script development.
 - `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md` — Part 2 post-script-lock production planning, visual suggestions, verified assets, editing instructions and production approval gate; no cover.
 - `03_COVER_AND_BRANDING.md` — cover only.
 - `04_CAPTIONS_AND_METADATA.md` — platform text only.
