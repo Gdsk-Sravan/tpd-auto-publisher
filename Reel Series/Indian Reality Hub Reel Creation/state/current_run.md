@@ -1,4 +1,42 @@
 # CURRENT INDIAN REALITY HUB WORK STATE
+Last updated: 2026-12-20
+
+## LATEST COMPLETED RUN — Puri Jagannath Temple: Five Wonders
+- Run date: 2026-12-20.
+- Topic: Puri Jagannath Temple — five widely shared wonders/traditional observations associated with the temple.
+- Cover: Owner explicitly confirmed “Cover approved and locked”. Final cover headline: “పూరీ జగన్నాథుడి 5 వింతలు”. Preserve the approved cover; do not regenerate or alter it unless the owner reopens it.
+- Metadata: Owner approved the two-item metadata format: one Instagram caption reused as the YouTube description, plus one separate YouTube title. The owner subsequently said “Log it”, authorising this package to be logged.
+- Approved shared Instagram caption / YouTube description:
+  
+  **పూరీ జగన్నాథుడి వింతలు! 🙏**
+  
+  పూరీ శ్రీ జగన్నాథ ఆలయంలో ఎన్నో ఏళ్లుగా ప్రజలను ఆశ్చర్యపరుస్తున్న ఐదు విశేషాలు!
+  
+  🚩 గాలికి వ్యతిరేకంగా ఎగురుతున్నట్లు కనిపించే ఆలయ ధ్వజం…
+  
+  🔵 ఎటు నుంచి చూసినా మనవైపే చూస్తున్నట్లు అనిపించే నీలచక్రం…
+  
+  🍲 ఒకదానిపై ఒకటి పేర్చిన మట్టి కుండల్లో జరిగే వంట…
+  
+  🌊 ఆలయం లోపల సముద్ర అలల శబ్దం వినిపించదనే విశేషం…
+  
+  ☀️ ఆలయానికి నీడ కనిపించదనే నమ్మకం…
+  
+  వీటి వెనుక ఉన్న సంప్రదాయాలు, విశేషాలు తెలుసుకుందాం!
+  
+  జై జగన్నాథ్! 🙏
+  
+  #PuriJagannath #JagannathTemple #PuriTemple #IndianRealityHub #TeluguFacts #TempleMysteries #Odisha
+  
+- Approved YouTube title: “పూరీ జగన్నాథుడి 5 వింతలు! 🚩 | ఈ ఆలయంలోని విశేషాలు తెలుసా?”
+- Metadata status: APPROVED / LOG AUTHORIZED. The Instagram caption is reused as the YouTube description; no separate third metadata item.
+- Production: The owner reviewed the seven generated video clips, retained the accepted clips and identified Prompt 7 as the only item requiring replacement. Prompt 5 was explicitly left unchanged. The six-second reusable IRH outro direction was discussed; do not mark a replacement outro as generated or completed unless the owner separately confirms it.
+- Final package status: LOGGED — approved cover and metadata recorded. Do not claim the Reel has been published or scheduled.
+- Publication: NOT CONFIRMED.
+
+---
+
+# CURRENT INDIAN REALITY HUB WORK STATE
 Last updated: 2026-12-19
 
 ## ACTIVE WORK — REBUILT MASTER TOPIC LIBRARY V2
