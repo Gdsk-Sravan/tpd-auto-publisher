@@ -1179,3 +1179,25 @@ A rare scientific discovery, new research paper or unusual fact is not automatic
 
 ### G. HOW THIS FITS THE EXISTING SCORING AND APPROVAL RULES
 Keep the existing weighted rubric and two-stage interest-aware method. Feed-viewer reactions are mandatory qualitative reasoning behind panel votes and scores, not a replacement scoring system. All eight give their individual initial reactions; interested/potentially interested personas evaluate category-specific appeal, while uninterested personas do not lower that appeal score. They may still identify clarity barriers and broader hooks. Scores, verdicts and votes are simulated editorial hypotheses only. Never describe them as real audience research, actual Instagram viewer behaviour, retention analytics, share-rate data or performance predictions. Mandatory evidence, factual accuracy, safety, legal, licence and ₹0/no-watermark gates remain non-votable. After internal comparison, present exactly ONE winner to the owner and wait for explicit topic approval.
+
+
+============================================================
+OWNER-APPROVED SCRIPT FINALISATION ADDENDUM — 20 DECEMBER 2026
+MANDATORY 39-CRITERION PANEL RATINGS WITH EVERY SCRIPT
+============================================================
+
+For every future Indian Reality Hub script, including first drafts and every material revision, the expanded 39-criterion Script Evaluation Checklist in `02B_QUALITY_EVALUATION_CHECKLISTS.md` is mandatory and supersedes any earlier shorter script-rating rubric. The active execution instructions are in `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md`.
+
+MANDATORY DELIVERY RULES
+1. All eight permanent simulated audience personas independently score every one of the 39 criteria out of 10 against the exact same complete script.
+2. Every script delivery must include a 39-row score matrix showing the eight individual persona scores and the average for each criterion. The complete script and ratings must appear together in the same response.
+3. Also provide each persona's overall score and concise independent feedback, including strengths, weaknesses, reasons, improvements and objections; preserve minority concerns and disagreement.
+4. Provide all eight weighted dimension scores, the weighted overall score and the separate raw mean across all 39 criteria. Follow the exact mapping and weights in `02B_QUALITY_EVALUATION_CHECKLISTS.md`.
+5. After material revisions, repeat the complete panel review. Never attach ratings from an earlier version to a revised script.
+6. Factual accuracy, first-time viewer comprehension and story continuity are mandatory gates; a high average cannot conceal a critical failure.
+7. Ratings are simulated editorial judgments only. Never represent them as real audience research, external reviewers, actual viewer testing or platform-performance predictions.
+8. Ratings are diagnostic, not approval. Only the owner can approve and lock a script.
+
+This requirement applies from 20 December 2026 onward. It does not silently reopen or alter scripts already approved and locked before this addendum.
+
+END OF OWNER-APPROVED SCRIPT FINALISATION ADDENDUM
