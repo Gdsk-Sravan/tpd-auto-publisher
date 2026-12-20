@@ -1,5 +1,5 @@
 # INDIAN REALITY HUB — QUALITY EVALUATION CHECKLISTS
-Version 1.0 | Approved quality-control standard | 18 December 2026
+Version 1.1 | Expanded script quality-control standard | 20 December 2026
 
 ## Purpose and authority
 
@@ -100,7 +100,7 @@ Every future IRH script must be evaluated against **all 39 criteria** below. Thi
 - The eight personas are: Young Explorer; Digital Native; Career Builder; Practical Decision-Maker; Family & Society Viewer; Experienced Viewer; Heritage & Knowledge Explorer; Curious General Viewer. Do not replace or rename them.
 - For every criterion, show all eight individual persona scores and the criterion average. Do not only show a single overall score or a few selected panel comments.
 - Also show each persona's overall score, the eight dimension averages, and the weighted overall score.
-- Weighted dimensions: Hook and curiosity 15%; Language and understanding 15%; Flow and continuity 15%; Accuracy and trust 15%; Storytelling and engagement 15%; Surprise and discovery 10%; Retention and ending 10%; Final production readiness 5%. Map the relevant checklist criteria to each dimension transparently; overlapping criteria may inform more than one dimension, but do not double-count them in the raw 39-criterion mean.
+- Weighted dimensions: Hook and curiosity 15% (criteria 5–9); Language and understanding 15% (10–14); Flow and continuity 15% (15–19); Accuracy and trust 15% (25–29); Storytelling and engagement 15% (20–24); Surprise and discovery 10% (criteria 8, 22–24); Retention and ending 10% (30–34); Final production readiness 5% (35–39). These are editorial lenses and some criteria intentionally inform more than one lens. Calculate each dimension from its listed criteria, then apply the weights; do not double-count criteria in the separate raw 39-criterion mean.
 - Report the raw overall mean across all 39 criteria separately from the weighted editorial score. Explain the calculation and round consistently to one decimal place.
 - Each persona must provide a concise independent overall reaction, strongest element, weakest element, concrete improvement suggestions and any objection. Preserve disagreements and minority concerns.
 - Include specific comments on hook, clarity for a first-time viewer, continuity, topic focus, curiosity, surprise, pacing, payoff and ending.
