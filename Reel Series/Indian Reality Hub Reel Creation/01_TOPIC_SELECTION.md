@@ -26,3 +26,16 @@ The earlier `state/IRH_MASTER_TOPIC_BANK_001-200.md`, the earlier audience-reach
 
 ## Owner authority
 The panel recommends; the owner decides. Never replace the owner's chosen topic. Never mark a topic rejected merely because it was not selected on a given day.
+
+
+## Mandatory handoff after “Topic approved and locked”
+
+Once the owner explicitly says **“Topic approved and locked”**, Stage 1 is complete. Do not open, consult or use any older script/reel-plan module.
+
+The next stage must use exactly these two canonical files:
+1. `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` — the sole active script-development workspace for topic-specific research, claim verification, storytelling, complete voiceover drafting, revisions and script approval.
+2. `02B_QUALITY_EVALUATION_CHECKLISTS.md` — the mandatory quality standard. Its full 39-criterion Script Evaluation Checklist and eight-persona scoring/reporting rules must be applied to every script draft and material revision. The full ratings report must accompany the script in the same delivery.
+
+The active workflow controller `00_APPROVALS_AND_WORKFLOW_CONTROL.md` governs the state transition. Do not use `02_SCRIPT_AND_REEL_PLAN.md` or any earlier script/reel-plan file; the obsolete file has been removed. Do not begin production planning, visuals, assets, cover or metadata in the script stage. Stop and wait for the exact owner approval **“Script approved and locked”** before production planning.
+
+No other script-stage file may be substituted for these two canonical files unless the owner explicitly changes the workflow.
