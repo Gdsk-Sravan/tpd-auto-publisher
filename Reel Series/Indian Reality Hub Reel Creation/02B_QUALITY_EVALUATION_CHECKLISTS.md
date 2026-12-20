@@ -36,45 +36,80 @@ For every panel review:
 
 ---
 
-## 2. Script Evaluation Checklist
+## 2. Script Evaluation Checklist — OWNER-APPROVED EXPANDED STANDARD (20 December 2026)
 
-Every script is evaluated against both standards below. The two standards have equal weight.
+Every future IRH script must be evaluated against **all 39 criteria** below. This expanded checklist supersedes the earlier 19-criterion script rubric in this section. The eight permanent simulated personas remain unchanged.
 
-### Standard A — Content Quality (11 criteria)
+### A. Topic and concept (4)
+1. **One central idea:** Does the entire Reel answer one main question?
+2. **Topic focus:** Does it stay on the approved topic without unnecessary detours?
+3. **Audience relevance:** Will an ordinary Indian viewer care about this subject?
+4. **Clear takeaway:** Can viewers explain the main discovery after watching?
 
-1. **Topic curiosity:** Is the subject inherently interesting and worth explaining?
-2. **Hook clarity:** Does the opening quickly and clearly create curiosity?
-3. **Simple language:** Can a broad audience, including a 10th-class student unfamiliar with the subject, understand it?
-4. **Discovery and information value:** Does the viewer learn something useful, surprising or meaningful?
-5. **Story flow:** Do the ideas progress naturally and logically?
-6. **Money/fact/process clarity (where relevant):** Are figures, money flows, rules, mechanisms and processes explained accurately and clearly?
-7. **Credibility and factual accuracy:** Are claims correct, verifiable and appropriately qualified?
-8. **Emotional connection:** Does the subject connect with viewers without manufactured emotion?
-9. **Ending and takeaway:** Does the script deliver a satisfying, memorable conclusion?
-10. **Overall watchability:** Does the complete script feel worth watching?
-11. **Pacing:** Does each sentence add value without repetition, filler or unnecessary delay?
+### B. Hook and curiosity (5)
+5. **Strong opening:** Does the first line immediately attract attention?
+6. **Curiosity gap:** Does the opening make viewers want the answer?
+7. **Relatability:** Does the hook connect to something people know or experience?
+8. **Surprise or discovery:** Is there at least one genuinely interesting revelation?
+9. **No false promises:** Does the script deliver what the hook promises?
 
-### Standard B — Audience Engagement (8 criteria)
+### C. Language and understanding (5)
+10. **Universal accessibility:** Can someone with no prior knowledge understand it, regardless of education level?
+11. **Simple spoken Telugu:** Is the language natural, conversational and easy to follow?
+12. **Explain unfamiliar terms:** Are technical and English terms explained immediately in everyday language?
+13. **Concrete examples:** Are abstract concepts converted into familiar situations where useful?
+14. **No assumed knowledge:** Does the explanation avoid assuming viewers already know the subject?
 
-1. **Scroll-stopping power:** Does the first 1–3 seconds give viewers a reason to stop?
-2. **Surprise factor:** Does the script offer an unexpected or interesting discovery?
-3. **Curiosity gap:** Does it create a clear reason to continue watching?
-4. **Engagement throughout:** Does interest remain alive through the middle?
-5. **Informative value:** Does the viewer gain worthwhile knowledge?
-6. **Worth watching until the end:** Does the script build toward a meaningful payoff?
-7. **Ending impact and memorability:** Does the ending leave a lasting impression?
-8. **Shareability:** Is there a natural reason someone might share this with another person?
+### D. Flow and continuity (5)
+15. **Logical sequence:** Does each explanation follow naturally from the previous one?
+16. **Smooth transitions:** Do sections connect instead of switching abruptly?
+17. **One continuous journey:** Does the Reel feel like one connected story rather than separate lessons?
+18. **No unnecessary repetition:** Are repeated explanations and facts removed?
+19. **No unrelated topic switching:** Does every section serve the central question?
 
-### Script scoring and review method
+### E. Storytelling and engagement (5)
+20. **Interesting presentation:** Does it sound like a story rather than a classroom lecture?
+21. **Useful questions and answers:** Does it raise meaningful questions and answer them clearly?
+22. **Build-up:** Does the explanation progressively reveal important information?
+23. **Natural emotional engagement:** Does it create curiosity, surprise, concern or wonder where the subject supports it?
+24. **Memorable moments:** Is there at least one line, fact or example viewers may remember?
 
-- All eight personas score all 19 criteria independently, each out of 10.
-- Each persona provides reasons and concrete improvement suggestions, including specific feedback on the hook and ending.
-- Show individual persona scores, criterion-level averages, the Content Quality average, the Audience Engagement average and the combined score.
-- Calculate the combined score with equal weighting: (Content Quality average + Audience Engagement average) / 2.
-- Do not inflate scores to show improvement. Do not manufacture perfect scores.
-- Refine the script and repeat the full 19-criterion review when revisions materially change it.
-- A score is diagnostic, not an approval. The creator explicitly approves and locks the script.
-- Once locked, do not change it unless the creator explicitly reopens it.
+### F. Accuracy and trust (5)
+25. **Fact verification:** Are factual claims supported by reliable sources?
+26. **Correct context:** Are relevant exceptions, limitations and conditions explained?
+27. **Numbers and calculations:** Are examples mathematically and conceptually correct?
+28. **Fact versus illustration:** Are hypothetical examples clearly distinguished from real-world data?
+29. **No exaggeration:** Does it avoid sensational, misleading or overconfident claims?
+
+### G. Retention and ending (5)
+30. **Pacing:** Does every section earn its place and move at a natural pace?
+31. **Sustained interest:** Are there genuine reasons to keep watching throughout?
+32. **Strong payoff:** Does the viewer receive a satisfying answer to the central question?
+33. **Memorable ending:** Does the final takeaway stay in the viewer's mind?
+34. **Natural next-part connection:** If it is a series, does the next part follow naturally without weakening this part's ending?
+
+### H. Final production readiness (5)
+35. **Spoken-language test:** Does it sound natural when read aloud?
+36. **Realistic duration:** Does the duration suit the content rather than forcing an arbitrary word/time limit?
+37. **Visual explainability:** Can the narration be supported by meaningful visuals later, without requiring visuals to rescue unclear writing?
+38. **First-time viewer comprehension test:** Could a person unfamiliar with the subject explain the main idea back correctly?
+39. **No filler:** Can any sentence be removed without losing meaning, clarity, story or value?
+
+### Mandatory eight-persona scoring method
+- All eight permanent simulated personas independently score **every one of the 39 criteria**, each out of 10, against the same complete script draft.
+- The eight personas are: Young Explorer; Digital Native; Career Builder; Practical Decision-Maker; Family & Society Viewer; Experienced Viewer; Heritage & Knowledge Explorer; Curious General Viewer. Do not replace or rename them.
+- For every criterion, show all eight individual persona scores and the criterion average. Do not only show a single overall score or a few selected panel comments.
+- Also show each persona's overall score, the eight dimension averages, and the weighted overall score.
+- Weighted dimensions: Hook and curiosity 15%; Language and understanding 15%; Flow and continuity 15%; Accuracy and trust 15%; Storytelling and engagement 15%; Surprise and discovery 10%; Retention and ending 10%; Final production readiness 5%. Map the relevant checklist criteria to each dimension transparently; overlapping criteria may inform more than one dimension, but do not double-count them in the raw 39-criterion mean.
+- Report the raw overall mean across all 39 criteria separately from the weighted editorial score. Explain the calculation and round consistently to one decimal place.
+- Each persona must provide a concise independent overall reaction, strongest element, weakest element, concrete improvement suggestions and any objection. Preserve disagreements and minority concerns.
+- Include specific comments on hook, clarity for a first-time viewer, continuity, topic focus, curiosity, surprise, pacing, payoff and ending.
+- After valid revisions, re-run the complete 39-criterion review on the revised full script. The ratings shown beside the delivered script must apply to that exact version.
+- Present the complete script and its full panel-rating report together in the same delivery. Ratings are mandatory script deliverables, not optional follow-up material.
+- A score is diagnostic, not approval. The creator explicitly approves and locks the script.
+- Critical failures in factual accuracy, first-time comprehension or continuity cannot be hidden by a high average. Do not inflate ratings or manufacture consensus.
+- The panel consists of simulated editorial perspectives, not real people, surveys, external agents, audience tests or analytics. Never claim the ratings predict actual views, retention or shares.
+
 
 ---
 
@@ -165,7 +200,7 @@ Use this checklist for each individual AI-generation prompt. One prompt requests
 
 ## 6. Mandatory production approval sequence
 
-1. **Script development:** Prepare the script and conduct the full eight-persona, 19-criterion evaluation.
+1. **Script development:** Prepare the script and conduct the full eight-persona, 39-criterion evaluation.
 2. **Script approval and lock:** The creator explicitly approves and locks the script.
 3. **Visual action planning:** Derive proposed actions from the locked script. The panel evaluates each action using the 16-criterion Action Evaluation Checklist, including explicit duration and whole-Reel runtime feasibility.
 4. **Action-plan approval:** Present the reviewed action plan, individual persona feedback, ratings, disagreements and unresolved concerns. Wait for creator approval.
