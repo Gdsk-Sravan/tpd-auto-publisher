@@ -1,5 +1,5 @@
 # INDIAN REALITY HUB — APPROVALS AND WORKFLOW CONTROL
-Version 2.0 | Mandatory entry point for every run
+Version 2.1 | Mandatory entry point for every run
 
 ## Absolute rule
 **Always read this file first whenever the owner asks to run, continue, resume, revise or advance the Reel Creation job.** Then read the current-run state. Do not begin work until the current stage and required approval are verified.
@@ -26,8 +26,8 @@ The six owner checkpoints are: topic approval → script lock → production-han
 
 | State | Only permitted work | Required owner gate | Next file |
 |---|---|---|---|
-| NEW / TOPIC_SELECTION | Score the eligible topics in `state/IRH_MASTER_TOPIC_BANK_001-100.md` and present exactly five diverse, panel-ranked choices. Do not conduct fresh topic discovery or topic-specific research during this shortlist. | Owner selects one topic, then explicitly approves it for script research | `01_TOPIC_SELECTION.md` |
-| TOPIC_APPROVED | Part 1 script development only: script-relevant research, hook/story decisions, complete voiceover and eight-persona full-script review. No production planning or assets. | “Script approved and locked” | `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` |
+| NEW / TOPIC_SELECTION | Run the active 10-persona topic-selection process against `state/IRH_MASTER_TOPIC_LIBRARY_001-200_V2.md`; screen eligible topics and present exactly ONE strongest recommendation with its 100-point score, evidence path and panel result. | Owner explicitly says “Topic approved and locked” | `01_TOPIC_SELECTION.md` |
+| TOPIC_APPROVED | Script development only. Read and use exactly `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` plus `02B_QUALITY_EVALUATION_CHECKLISTS.md`. The latter is mandatory for the full 39-criterion, eight-persona panel rating accompanying every script and material revision. No older script module and no production planning/assets. | “Script approved and locked” | `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` + `02B_QUALITY_EVALUATION_CHECKLISTS.md` |
 | SCRIPT_LOCKED | Part 2: prepare the complete scene-by-scene production instructions, visual plan and verified asset handover for owner execution | “Production instructions and assets approved” | `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md` |
 | PRODUCTION_APPROVED | Create actual 9:16 cover using the locked script and approved production plan | “Cover approved and locked” | `03_COVER_AND_BRANDING.md` |
 | COVER_LOCKED | Instagram caption, YouTube title and description | Approval of all three | `04_CAPTIONS_AND_METADATA.md` |
@@ -46,7 +46,7 @@ The six owner checkpoints are: topic approval → script lock → production-han
 - Never mark a Reel published unless the owner separately confirms it. Never publish or schedule automatically.
 
 ## Rejection and revision
-- Topic shortlist: present exactly five ranked choices from the master topic bank, applying cross-sector diversity. If the owner rejects a particular candidate, mark it rejected only if the owner clearly says so; otherwise it remains eligible for future rankings.
+- Topic selection: use the active V2 topic library and the 10-persona Stage-1 panel in `01_TOPIC_SELECTION.md` and `02_TOPIC_SELECTION_AND_10_PERSONA_PANEL.md`. Present exactly one strongest recommendation. If the owner rejects it, remain in TOPIC_SELECTION and run the panel process again for another eligible candidate.
 - Topic selected: selection alone is not approval to research. Confirm the selected topic and obtain explicit topic approval before moving to TOPIC_APPROVED.
 - Topic rejected: remain in TOPIC_SELECTION and repeat the panel ranking from the eligible bank. Do not introduce an unreviewed topic outside the bank.
 - Script revisions: remain in APPROVED_TOPIC_WORKSPACE and edit the same working artifact.
@@ -73,8 +73,9 @@ Before editing any instruction:
 - `06_VISUAL_STORYTELLING_LIBRARY/README.md` is the reusable visual storytelling playbook. Before choosing visuals for any Reel, consult its `00_VISUAL_SELECTION_RULES.md` and only the technique guides relevant to the topic. The library informs choices; it does not replace the run-specific production handover or approval gate.
 
 ## File map
-- `01_TOPIC_SELECTION.md` — daily bank-based topic shortlisting only; the fixed 100-topic source is `state/IRH_MASTER_TOPIC_BANK_001-100.md`.
-- `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` — Part 1 script-only workspace: fact-checking needed for narration, creative decisions, mandatory 39-criterion eight-persona ratings alongside every script, and complete voiceover script.
+- `01_TOPIC_SELECTION.md` — active topic selection and explicit handoff after “Topic approved and locked”; uses `02_TOPIC_SELECTION_AND_10_PERSONA_PANEL.md` and `state/IRH_MASTER_TOPIC_LIBRARY_001-200_V2.md`.
+- `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` — the sole active Part 1 script-only workspace after topic approval.
+- `02B_QUALITY_EVALUATION_CHECKLISTS.md` — mandatory 39-criterion eight-persona script ratings; must be read with the script workspace for every draft/revision.
 - `02B_QUALITY_EVALUATION_CHECKLISTS.md` — mandatory script rubric (39 criteria) and visual/prompt quality checklists; read in full during script development.
 - `02A_PRODUCTION_INSTRUCTIONS_AND_ASSETS.md` — Part 2 post-script-lock production planning, visual suggestions, verified assets, editing instructions and production approval gate; no cover.
 - `03_COVER_AND_BRANDING.md` — cover only.
@@ -87,4 +88,4 @@ Before editing any instruction:
 - `CRITICAL_RULES.md` and `DAILY_IMPROVEMENTS.md` — cross-stage rules and dated owner feedback.
 
 ## Legacy-file notice
-The former files `00_WORKFLOW_AND_GOVERNANCE.md`, `01_TOPIC_DISCOVERY_AND_RESEARCH.md` and `02_SCRIPT_AND_REEL_PLAN.md` are retained for audit/history and are no longer the active routing files. Do not execute them when the new canonical files above are available. Their detailed requirements are preserved in the master and the new focused files. The cover, metadata and final-QC files remain active stage files, subject to this controller.
+The former files `00_WORKFLOW_AND_GOVERNANCE.md` and `01_TOPIC_DISCOVERY_AND_RESEARCH.md` are retained for audit/history only and are not active routing files. The obsolete `02_SCRIPT_AND_REEL_PLAN.md` has been removed; use only `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` together with `02B_QUALITY_EVALUATION_CHECKLISTS.md` after topic approval. The cover, metadata and final-QC files remain active stage files, subject to this controller.
