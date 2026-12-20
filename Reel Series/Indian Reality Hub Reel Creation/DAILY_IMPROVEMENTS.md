@@ -775,3 +775,12 @@ This entry records the owner's production requirements from 19 December 2026. It
 - Future prompts must match its clarity, script-to-visual timing, exact reference-image handover, consolidated copy-ready prompt, simulated eight-persona review, risks, zero-cost fallback and approval gate.
 - This is a reusable quality benchmark, not a requirement to copy its subject-specific scenes. Canonical critical rules and the 02B checklists remain authoritative.
 - Flow maximum confirmed by owner: 10 seconds per individual clip, not per complete Reel.
+
+
+## 20 December 2026 — Owner instruction: full panel ratings alongside every script
+- Owner requested that every future IRH script be evaluated by the full eight-persona simulated panel against every item in the expanded master script checklist, and that the ratings be delivered together with the script every time.
+- The expanded checklist contains 39 criteria across topic/concept, hook/curiosity, language/understanding, flow/continuity, storytelling/engagement, accuracy/trust, retention/ending and final production readiness.
+- Mandatory score display: all eight persona scores and the average for each of the 39 criteria; each persona's overall score and concise independent feedback; eight weighted dimension averages; weighted overall score; and separate raw 39-criterion mean.
+- Repeat the complete rating after material script revisions. Ratings must correspond to the exact script version delivered.
+- Critical factual accuracy, first-time viewer comprehension and continuity failures cannot be averaged away. Simulated panel scores must never be represented as real audience testing or performance predictions. Owner retains final approval and locking authority.
+- Canonical updates: `02B_QUALITY_EVALUATION_CHECKLISTS.md`, `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md`, `00_APPROVALS_AND_WORKFLOW_CONTROL.md`, `INDIAN_REALITY_HUB_MASTER_REEL_CREATION_JOB_v1.0.txt`, and `README.md`.
