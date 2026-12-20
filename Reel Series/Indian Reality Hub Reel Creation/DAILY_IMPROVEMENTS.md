@@ -784,3 +784,12 @@ This entry records the owner's production requirements from 19 December 2026. It
 - Repeat the complete rating after material script revisions. Ratings must correspond to the exact script version delivered.
 - Critical factual accuracy, first-time viewer comprehension and continuity failures cannot be averaged away. Simulated panel scores must never be represented as real audience testing or performance predictions. Owner retains final approval and locking authority.
 - Canonical updates: `02B_QUALITY_EVALUATION_CHECKLISTS.md`, `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md`, `00_APPROVALS_AND_WORKFLOW_CONTROL.md`, `INDIAN_REALITY_HUB_MASTER_REEL_CREATION_JOB_v1.0.txt`, and `README.md`.
+
+
+## 20 December 2026 — Owner instruction: canonical post-topic-approval file handoff
+- Owner asked that the “Topic approved and locked” transition point directly to the newly established canonical script files, not earlier/competing script instructions.
+- The only active script-stage files are now `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md` (script workspace) and `02B_QUALITY_EVALUATION_CHECKLISTS.md` (mandatory 39-criterion, eight-persona panel ratings).
+- Updated `01_TOPIC_SELECTION.md` with an explicit handoff after the exact “Topic approved and locked” approval.
+- Corrected `00_APPROVALS_AND_WORKFLOW_CONTROL.md` so Stage 1 uses the active 200-topic V2 library and 10-persona selection panel, and TOPIC_APPROVED routes to the two canonical script files.
+- Updated README and master instructions to match the same routing. Removed obsolete `02_SCRIPT_AND_REEL_PLAN.md`; retained unrelated historical legacy files only as audit records.
+- Verified that the removed file returns 404 and that the active controller, topic-selection handoff, README and master instructions point to the canonical script workspace/checklist.
