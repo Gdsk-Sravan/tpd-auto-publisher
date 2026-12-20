@@ -41,17 +41,23 @@ This stage is exclusively for developing and approving the voiceover script. The
 - Use the owner's own Telugu voice by default. Do not make AI voice the default.
 - Keep spoken narration separate from brief script notes. Do not create a visual/scene plan.
 
-## Part D — Mandatory full-script panel review
-Before presenting the script as a reviewed draft:
-1. Complete the script-relevant research and prepare a full internal draft.
-2. Have all eight personas independently review the entire script.
-3. Collect each one's opinion, vote and reason covering hook, clarity, natural Telugu-English, mechanism explanation, information density, pacing, factual comprehension, ending and CTA.
-4. Tally accurately and preserve objections/dissent.
-5. Revise valid weaknesses without compromising evidence or owner instructions.
-6. Recheck every factual line against the claim-to-source record and read the full script aloud for natural flow.
-7. Present the revised, panel-reviewed script and a truthful summary of the simulated panel feedback.
 
-Never present an unreviewed draft as the completed Stage 2 script.
+
+## Part D — Mandatory full-script panel review (expanded 39-criterion requirement, 20 December 2026)
+
+Before presenting any script as a reviewed draft:
+1. Complete script-relevant research and prepare the full draft.
+2. Have all eight permanent simulated personas independently review the exact same complete script.
+3. Score every one of the 39 criteria in `02B_QUALITY_EVALUATION_CHECKLISTS.md`. Each persona scores every criterion out of 10.
+4. Deliver a 39-row rating matrix showing all eight persona scores and the criterion average for every criterion. Do not collapse this into a handful of comments or only an overall score.
+5. Also show each persona's overall score and concise independent feedback: strongest element, weakest element, reasons, specific improvement suggestions and objections. Preserve dissent.
+6. Show all eight dimension averages and the weighted overall score using the weights in the canonical checklist. Also show the separate raw mean across all 39 criteria. Explain the calculation and use one decimal place consistently.
+7. Specifically assess hook, universal first-listen understanding, simple Telugu, unexplained terms, flow, transitions, topic focus, curiosity, surprise, storytelling, factual trust, pacing, payoff, ending and next-part continuity.
+8. Revise valid weaknesses without compromising evidence or owner instructions. Re-run all 39 criteria on the revised complete script; ratings must correspond to the exact script delivered.
+9. Read the complete revised script aloud and verify each material factual line against the claim-to-source record.
+10. Present the complete script and the full panel-rating report together in the same response. The ratings are mandatory and must accompany every script delivery, including revised drafts.
+
+The eight personas remain simulated editorial perspectives, not real people, external agents, surveys, audience testing or analytics. Never invent panel activity, inflate scores, manufacture consensus or claim that scores predict actual platform performance. Critical factual accuracy, first-time comprehension and continuity failures cannot be averaged away. The owner retains final approval and locking authority.
 
 ## Delivery format
 1. Approved topic and exact angle recap.
@@ -60,7 +66,7 @@ Never present an unreviewed draft as the completed Stage 2 script.
 4. Creative choices and eight-persona panel decisions (including hook and ending).
 5. Complete record-ready voiceover script.
 6. Realistic duration estimate.
-7. Full-script panel review: individual perspectives, votes/reasons, tally and revisions made.
+7. Full-script panel review: complete 39-criterion rating matrix with all eight persona scores and criterion averages; individual persona summaries; eight dimension averages; raw 39-criterion mean; weighted overall score; dissent and revisions made.
 8. Script-only quality checklist.
 
 ## Approval gate
