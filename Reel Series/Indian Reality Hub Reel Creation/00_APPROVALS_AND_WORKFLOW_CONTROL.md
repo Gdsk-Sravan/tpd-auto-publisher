@@ -49,7 +49,7 @@ The six owner checkpoints are: topic approval → script lock → production-han
 - Topic selection: use the active V2 topic library and the 10-persona Stage-1 panel in `01_TOPIC_SELECTION.md` and `02_TOPIC_SELECTION_AND_10_PERSONA_PANEL.md`. Present exactly one strongest recommendation. If the owner rejects it, remain in TOPIC_SELECTION and run the panel process again for another eligible candidate.
 - Topic selected: selection alone is not approval to research. Confirm the selected topic and obtain explicit topic approval before moving to TOPIC_APPROVED.
 - Topic rejected: remain in TOPIC_SELECTION and repeat the panel ranking from the eligible bank. Do not introduce an unreviewed topic outside the bank.
-- Script revisions: remain in APPROVED_TOPIC_WORKSPACE and edit the same working artifact.
+- Script revisions: remain in TOPIC_APPROVED and revise the same artifact in `02_APPROVED_TOPIC_RESEARCH_SCRIPT_AND_REEL_PLAN.md`; rerun the full panel ratings from `02B_QUALITY_EVALUATION_CHECKLISTS.md`.
 - Production-instruction/asset revisions: remain in PRODUCTION_HANDOVER stage; update the same handover and wait for explicit approval.
 - Cover revisions: remain in COVER stage.
 - Metadata revisions: remain in metadata stage.
