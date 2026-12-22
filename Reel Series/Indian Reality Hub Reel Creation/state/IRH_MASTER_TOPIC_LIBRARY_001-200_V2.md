@@ -1090,3 +1090,324 @@ A topic should enter a future expansion only if it passes all of these:
 7. Can be explained to an ordinary viewer with no prior expertise.
 8. Has a plausible entertaining story arc and satisfying payoff.
 
+
+
+---
+
+## Owner-provided topic library expansion — Batch 1–3 (Topics 201–260)
+Added 22 December 2026 from the owner's supplied 60-topic collection. These entries are topic candidates, not script-verified or individually owner-locked production topics. Apply the existing daily 10-persona selection and research workflow before scripting. Preserve the original batch number and supplied title/angle. Do not recommend topics already marked covered in the completion history.
+
+### Batch 1 — Topics 201–220
+
+#### 201. The ATM Kept Your Money? The Bank May Owe You More
+- Story promise: Explain failed ATM cash withdrawals, applicable reversal timelines, ₹100-per-day delayed-reversal compensation, distinctions from UPI timelines and escalation to the bank/RBI Ombudsman.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 202. Your Family’s Forgotten Bank Money
+- Story promise: Explain the 10-year unclaimed-deposit transfer to DEA Fund, how account holders/heirs can claim funds, and how UDGAM search differs from filing a claim with the bank.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 203. The Gas Cylinder Insurance You Never Bought
+- Story promise: Explain the public-liability insurance associated with domestic LPG, actual death/injury/property coverage limits, eligibility/claim process and misleading viral coverage claims. Verify current policy limits before scripting.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 204. The Village Where Your Name Is a Tune
+- Story promise: Explore Kongthong in Meghalaya, its whistled tune-based naming tradition, the role of mothers and the relationship between tune names and ordinary/document names.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 205. The Lake Full of Human Skeletons
+- Story promise: Explain Roopkund's human remains and the DNA research identifying three ancestry groups and different deposition periods; distinguish evidence from unresolved explanations.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 206. The Temple Carved From the Top Down
+- Story promise: Show how Ellora's Kailasa Temple was carved from a single rock mass, the Rashtrakuta-period context and the engineering implications of top-down excavation.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 207. Why Police Cannot Say “Not Our Area”
+- Story promise: Explain Zero FIR under BNSS Section 173, its application to cognizable offences, transfer to the appropriate police station and remedies when police refuse to record information.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 208. The Coal Fire Burning for Over 100 Years
+- Story promise: Explore Jharia's underground coal fires, their origin, why they persist, and their effects on land, health and residents.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 209. The Bridges That Are Still Growing
+- Story promise: Explain how Khasi and Jaintia communities train living Ficus roots into bridges over decades and why the tradition is an example of living, intergenerational engineering.
+- Status: ALREADY_COVERED
+- daily_eligible: FALSE
+- Notes: Same core topic as the packaged Meghalaya living-root-bridges Reel logged 2026-12-13. Do not recommend again.
+
+#### 210. Life Insurance for About ₹36 a Month
+- Story promise: Explain PMJJBY and PMSBY premiums, eligibility, death/disability benefits, exclusions/conditions, enrolment and nominee awareness; verify current scheme terms before scripting.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 211. The Road Where Cars Seem to Roll Uphill
+- Story promise: Explain Leh's Magnetic Hill as an optical illusion caused by misleading visual references and apparent slope, not magnetism.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 212. The Town the Sea Took in One Night
+- Story promise: Reconstruct the 1964 cyclone's impact on Dhanushkodi, the railway disaster, the town's aftermath and the lives that continue in the area.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 213. India Reached Mars on the First Try
+- Story promise: Explain the Mars Orbiter Mission's first-attempt success, mission design, cost and engineering choices; avoid relying on a misleading Hollywood-film budget comparison.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 214. Free Lawyer: Who Can Get One
+- Story promise: Explain eligibility for free legal services under Section 12 of the Legal Services Authorities Act, how to approach the District Legal Services Authority and available helplines.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 215. The Iron Pillar That Barely Rusts
+- Story promise: Explain the Delhi Iron Pillar's corrosion resistance, the protective surface layer and the material/environmental factors involved; clarify that it has not remained entirely rust-free.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 216. The Lake That Turned Pink
+- Story promise: Explain Lonar Lake's 2020 pink colour change and the possible roles of salinity, water level and salt-loving microorganisms.
+- Status: ALREADY_COVERED
+- daily_eligible: FALSE
+- Notes: Same core topic as the packaged Lonar Lake Reel logged 2026-12-11. Do not recommend again.
+
+#### 217. The Railway Bridge Taller Than the Eiffel Tower
+- Story promise: Explain the Chenab Bridge's height above the riverbed, arch design, engineering challenges and importance to rail connectivity.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 218. The Village of Twins
+- Story promise: Explore the unusually high twinning rate reported in Kodinhi, Kerala, and distinguish documented observations from unproven genetic, environmental or water-related explanations.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 219. The Post Office Above the Clouds
+- Story promise: Explore Hikkim post office in Spiti, its high-altitude postal service, mail movement and the value of physical post in remote communities.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 220. Why the Last Train Coach Has a Big X
+- Story promise: Explain the X marking, LV board and rear lamp as train-completeness indicators, with the correct distinction between train types and operating rules.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+### Batch 2 — Topics 221–240
+
+#### 221. There Is No Such Thing as “Digital Arrest”
+- Story promise: Explain why digital arrest is not a lawful police procedure, how impersonation scams use fear and isolation, and how victims can report them.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 222. Check Your Gold in Two Minutes
+- Story promise: Explain BIS hallmarking, HUID verification through BIS Care, checking details against the jewellery and complaint options.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 223. The Red Line on Your Medicine Strip
+- Story promise: Explain the red-line warning on prescription medicines, antibiotic misuse and antimicrobial resistance in simple language; verify the current labelling rules and avoid blanket claims.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 224. Do You Have to Pay the Service Charge?
+- Story promise: Explain restaurant service-charge rules, consumer choice, the relevant court proceedings and complaint routes; verify the latest legal position before scripting.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 225. The “Six Sigma” Story of Mumbai’s Dabbawalas
+- Story promise: Explain the dabbawalas' coding, logistics and teamwork while checking the popular Six Sigma certification claim against the original source and subsequent correction.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 226. Seven Women, ₹80, One Famous Papad
+- Story promise: Tell the origin of Lijjat Papad, its founding women, initial capital, cooperative ownership model and growth.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 227. The Hospital Where Many Patients Pay Nothing
+- Story promise: Explain Aravind Eye Care's cross-subsidy model, high-volume operations, outreach camps and affordability mechanisms.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 228. How Angry Milk Farmers Built Amul
+- Story promise: Explain the Kheda milk farmers' cooperative movement, the roles of Tribhuvandas Patel and Verghese Kurien, and farmer ownership.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 229. India’s First Film Heroine Was a Man
+- Story promise: Explain why a male performer, Anna Salunke, played Taramati in Raja Harishchandra and how early Indian silent films were made.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 230. India’s First Talkie Has Disappeared
+- Story promise: Explore Alam Ara, the arrival of Indian sound cinema, the film's disappearance and the challenges of preserving early cinema.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 231. Your Free Credit Report
+- Story promise: Explain the annual free full credit report entitlement, India's credit information companies, checking errors/fraudulent accounts and dispute escalation.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 232. Free Services at the Petrol Pump
+- Story promise: Explain the customer facilities expected at fuel stations, how requirements differ by operator/site and how to raise a complaint.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 233. Charged More Than MRP?
+- Story promise: Explain packaged-commodity MRP rules, evidence to retain and complaint channels, while distinguishing packaged retail sales from restaurant/hotel service contexts.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 234. The PIN Code Is a Map in Six Digits
+- Story promise: Explain India's six-digit PIN structure, postal zones and sorting, with examples and the historical introduction of the system.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 235. The Ink That Will Not Wash Off
+- Story promise: Explain indelible election ink, silver nitrate, how it marks skin/nails and the role of Mysore Paints and Varnish.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 236. A Polling Booth for One Voter
+- Story promise: Tell the story of remote polling arrangements for a single registered voter, verifying the location, dates, travel distance and voter details from election records.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 237. The Masterpiece Hidden Under Mud
+- Story promise: Explain the burial, rediscovery and restoration of Rani ki Vav at Patan and its UNESCO recognition.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 238. The Face on the Back of the Head
+- Story promise: Explore masks worn by some Sundarbans forest workers, the belief behind them, limits of protection and the Bonbibi tradition without presenting the mask as proven tiger protection.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 239. What Milestone Colours Tell You
+- Story promise: Explain the meaning of highway milestone colours and markings using authoritative road/highway references; avoid oversimplifying variations.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 240. Earn While You Learn a Skill
+- Story promise: Explain apprenticeship pathways including NAPS and NATS, eligibility, portals, stipends and why apprenticeship is not a permanent-job guarantee.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+### Batch 3 — Topics 241–260
+
+#### 241. The Pillar That Does Not Quite Touch the Floor
+- Story promise: Explore the hanging-pillar phenomenon at Lepakshi, the temple's Vijayanagara context and what is documented versus folklore.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 242. The Stone Wheel That Tells Time
+- Story promise: Explain the Konark Sun Temple's chariot symbolism and how selected wheel shadows can be used to estimate local solar time; avoid claims of modern clock precision.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 243. A Giant Sundial That Counts in Seconds
+- Story promise: Explain Jaipur's Samrat Yantra, its scale, how it measures local solar time and the distinction from Indian Standard Time.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 244. The 80-Tonne Stone Claim at Thanjavur
+- Story promise: Examine the Brihadisvara Temple's construction and test popular claims about its capstone and shadow against architectural evidence.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 245. A Dussehra With No Ravana
+- Story promise: Explore Bastar Dussehra, its distinctive duration, Danteshwari tradition, community participation and local cultural meaning.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 246. The Laddu With Legal Protection
+- Story promise: Explain the Tirupati Laddu GI tag, the meaning and limits of geographical indication, TTD's kitchen and the documented history of the offering.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 247. The Indian Foot Given Free
+- Story promise: Explain the Jaipur Foot's origin, design, affordability, the people behind it and BMVSS's service model.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 248. 104 Satellites on One Rocket
+- Story promise: Explain PSLV-C37's 2017 multi-satellite launch, deployment sequence, international payloads and the historical record with correct date context.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 249. The Discovery Behind National Science Day
+- Story promise: Explain the Raman Effect, C.V. Raman and K.S. Krishnan's contributions, the discovery date and its scientific applications.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 250. The Airport Powered by the Sun
+- Story promise: Explain Kochi airport's solar-power system, its development, energy generation and what the “solar-powered airport” claim means in practice.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 251. Farming Below Sea Level
+- Story promise: Explain Kuttanad's below-sea-level farming, bunds, pumping, water management, crops and flood risks.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 252. Rice and Fish From the Same Field
+- Story promise: Explain the Apatani community's integrated rice-fish farming system in Ziro, its water channels, ecological interactions and community knowledge.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 253. Why Saffron Costs So Much
+- Story promise: Explain Kashmir saffron cultivation, hand-harvesting, stigma processing, seasonality, GI status and adulteration risks.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 254. The Train With Teeth
+- Story promise: Explain the Nilgiri Mountain Railway rack-and-pinion system, how the toothed rail assists steep climbs and the railway's heritage.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 255. The Sea Bridge That Lifts for Ships
+- Story promise: Explain the new Pamban vertical-lift railway bridge, its operation, engineering challenges and relationship to the older bridge; verify commissioning/opening details.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 256. The Town Behind the Gold
+- Story promise: Explore Kolar Gold Fields, its mining history, electricity connection, labour conditions, closure and the town's present-day legacy.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 257. The Wrestler Villagers Helped Send to the Olympics
+- Story promise: Tell K.D. Jadhav's journey to the 1952 Olympic bronze, the community support behind him and his place in India's Olympic history.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 258. The Game That Travelled From India to the World
+- Story promise: Explain the historical relationship between Chaturanga and the development of chess, distinguishing established evidence from disputed details of its origins.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 259. The World’s Largest Film Studio Is Near Hyderabad
+- Story promise: Explore Ramoji Film City's scale, production infrastructure, reusable sets, tourism business and the scope of the world-record claim.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+#### 260. The Tribal Coffee That Reached Paris
+- Story promise: Explain Araku coffee's tribal-farmer ecosystem, shade-grown cultivation, cooperative/market support, GI status and international recognition.
+- Status: ELIGIBLE
+- daily_eligible: TRUE
+
+## Batch-level editorial notes
+- The owner supplied these 60 topics as Batch 1–3 of a five-batch topic collection on 22 December 2026.
+- Batch 1 topics 203, 210, 213 and 218 were flagged for factual/framing corrections before scripting.
+- Batch 1 topics 209 and 216 are already covered in the production history and are not eligible for a repeat recommendation.
+- Other entries remain topic-library candidates only; they are not automatically approved for production. Apply the controller's one-topic recommendation and explicit owner-approval gates.
+- Related but distinct subject angles (for example, ATM cash-withdrawal failure versus UPI failed-payment reversal) must be compared during duplicate screening rather than assumed identical.
