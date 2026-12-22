@@ -1,25 +1,41 @@
 # TEMPORARY DAILY WORKSPACE — INDIAN REALITY HUB
 Date: 22 December 2026
 Project: How a Movie Makes Money in India — Part 2: Producer vs Distributor
-Status: OWNER SCRIPT LOCKED — SIX-SECTION VISUAL STRUCTURE PREPARED — FLOW PROMPTS NOT YET CREATED
+Status: UPDATED OWNER-APPROVED SCRIPT — SEVEN-SECTION MULTI-ACTION STRUCTURE PREPARED — FLOW PROMPTS NOT CREATED
 Repository: Gdsk-Sravan/tpd-auto-publisher
 Branch: main
 
-## 1. Owner instruction and production state
+## 1. Current owner instructions and production state
 
-The owner explicitly locked the exact Part 2 script supplied on 22 December 2026. This version replaces earlier Part 2 drafts for this run. Do not rewrite, shorten, paraphrase, add to, or remove narration.
+The owner approved the completed revised Part 2 script in this conversation, including the short two-line ending that returns to the ₹200 ticket and the Subscribe joke. This revised script supersedes the earlier six-section script/ending stored below in the previous version of this workspace. Use only the revised script in Section 2 as the current narration source.
 
-The owner requested exactly SIX sections. Each section must contain at least FOUR distinct, meaningful visual actions/beats, with the number and pacing of beats determined by the narration. The six sections are the narrative/production structure; they are not necessarily six equal-duration clips.
+The owner requested the narration be divided into six or seven sections, chosen according to meaningful multi-action visual storytelling. This workspace now uses SEVEN sections because Outright Sale, Minimum Guarantee and Commission Basis need distinct visual explanations, while the final ticket callback deserves its own closing section.
 
-Do not create Flow prompts until the owner explicitly asks. When requested, create one complete, self-contained Flow prompt for each section, one at a time as directed by the owner. Each prompt must follow all current GitHub master prompt instructions, critical rules, benchmark rules, visual storytelling library guidance, production instructions, and quality checklists. It must contain multiple connected visual actions/beats appropriate to that section, not one static image or a single camera move. Do not generate Flow content without the owner's explicit approval.
+Every section must have at least FOUR distinct, meaningful, connected visual actions/beats. Aim for five or more where the narration needs them. A beat means a visible story/action change that communicates information—not merely a camera angle change, zoom, pan, or decorative movement. The section boundaries preserve the exact script order. Sections are not required to have equal duration.
 
-The owner intends to match the six completed visual sections to the recorded narration, which may run approximately 80–90 seconds. Do not assume a fixed 60-second or 70-second total for this project. Do not force equal durations. Match the final edit to the actual audio. Speed adjustment may be used carefully where supported, but do not assume that speeding up or slowing down alone will solve a duration mismatch; preserve natural motion and do not distort the audio.
+Do not rewrite, shorten, paraphrase, reorder, add narration to, or omit any line from the approved script. The beat lists are visual planning guidance only and are not additional voiceover.
 
-## 2. Locked owner script — exact text
+The owner has asked that before creating ANY Flow prompt, the production operator must read the latest versions of all applicable repository instructions, including:
+- Master prompt / master production instructions.
+- `CRITICAL_RULES.md`.
+- Current Flow-specific production instructions and workflow governance.
+- Visual storytelling guidance/library.
+- Benchmark prompt and benchmark requirements.
+- Quality checklist / rejection criteria.
+- Continuity, reference-asset and handoff rules.
+- This current approved script and seven-section plan.
+
+Do not assume a filename, path, or remembered excerpt is a substitute for reading the actual latest file. If a required instruction file cannot be located or accessed, report that limitation instead of pretending it was reviewed. Do not provide a Flow prompt until this prerequisite review is complete.
+
+Create one complete, self-contained, copy-ready Flow prompt for only the section requested by the owner. Include multiple connected visual actions, not a static poster or a single camera move. Keep the visual prompt separate from the locked narration. Do not generate Flow content without explicit owner approval.
+
+The narration may run approximately 80–90 seconds. Do not impose an assumed total duration or equal section durations. Check current Flow constraints/settings when prompt creation is requested, then design timing for the actual section and its number of beats. Match final edit to the recorded narration; do not rely on speed changes alone if they make motion unnatural.
+
+## 2. Current approved Part 2 script — exact text
 
 Part 2: Producer vs Distributor
 
-Part 1లో Theatreకి, Distributorకి మధ్య జరిగే business చూశాం.
+Part 1లో మనం ఒక ₹200 సినిమా టికెట్ డబ్బు Theatreకి, Distributorకి ఎలా వెళ్తుందో చూశాం.
 
 కానీ అసలు Distributorకి సినిమా ఎక్కడి నుంచి వస్తుంది?
 
@@ -63,25 +79,29 @@ Distributor సినిమాని theatresలో release చేయడాన�
 
 ఇక్కడ సినిమా బాగా ఆడినా, ఆడకపోయినా box office performance risk ప్రధానంగా Producer మీదే ఉంటుంది.
 
-అంటే ఒకే సినిమా అయినా, Producer–Distributor మధ్య చేసుకునే dealని బట్టి డబ్బులు ఎవరికెప్పుడు వస్తాయి? నష్టం ఎవరికి వస్తుంది? అనేది మారుతుంది.
+ఇప్పుడు మళ్లీ మన ₹200 సినిమా ticket దగ్గరకు వద్దాం.
 
-సరే, Distributor సినిమా rights కొన్నాడు. సినిమా విడుదలైంది. మంచి Collections వచ్చాయి.
+మీరు theatreలో కొన్న ₹200 ticket డబ్బు నుంచి Theatreకి, Distributorకి వాటాలు వెళ్తాయి.
 
-మరి ఆ సినిమా Successతో Producer, Hero, Director, Technicians… అందరికీ లాభం వస్తుందా? లేక కొంతమందికేనా?
+Distributorకి వచ్చిన share వెనుక కూడా ఒక Producer ఉంటాడు.
 
-అది తర్వాతి Partలో చూద్దాం!
+ఆ Producer సినిమాని ఎలా అమ్మాడు? Distributor ఏ deal చేసుకున్నాడు? అనేదాన్ని బట్టి వాళ్ల మధ్య డబ్బుల లెక్క మారుతుంది.
 
-## 3. Six-section structure and narration boundaries
+అంటే మనం కొన్న ₹200 ticket వెనుక Theatre, Distributor, Producer మధ్య జరిగే మొత్తం business ఇదన్నమాట!
 
-The narration excerpts below are copied verbatim from the locked script. Do not move, rewrite or omit lines when creating prompts. The visual beats are planning guidance, not additional narration.
+ఇంత లెక్కలు చెప్పాం కదా… ఇప్పుడు మీ వంతు. Subscribe కొట్టి మనకు కూడా కొంచెం collections వచ్చేలా చూడండి! 😄
 
-### SECTION 1 — From film production to the Distributor's role
+## 3. Seven-section visual structure — exact narration boundaries
 
-**Narration starts:** “Part 1లో Theatreకి, Distributorకి మధ్య జరిగే business చూశాం.”
-**Narration ends:** “అక్కడే Distributor role మొదలవుతుంది.”
+The narration excerpts below are exact consecutive portions of the approved script. Preserve every line, in order, with no overlap, omission, rewrite or added voiceover. The action beats are visual direction only.
 
-**Narration:**
-Part 1లో Theatreకి, Distributorకి మధ్య జరిగే business చూశాం.
+### SECTION 1 — The Producer creates the film; the Distributor enters
+
+**Starts:** “Part 1లో మనం ఒక ₹200 సినిమా టికెట్ డబ్బు Theatreకి, Distributorకి ఎలా వెళ్తుందో చూశాం.”
+**Ends:** “అక్కడే Distributor role మొదలవుతుంది.”
+
+**Exact narration:**
+Part 1లో మనం ఒక ₹200 సినిమా టికెట్ డబ్బు Theatreకి, Distributorకి ఎలా వెళ్తుందో చూశాం.
 
 కానీ అసలు Distributorకి సినిమా ఎక్కడి నుంచి వస్తుంది?
 
@@ -93,22 +113,22 @@ Part 1లో Theatreకి, Distributorకి మధ్య జరిగే busin
 
 అక్కడే Distributor role మొదలవుతుంది.
 
-**Minimum four visual beats:**
-1. Briefly recall the Part 1 Theatre–Distributor money journey, then visually move one step upstream to the source of the film.
-2. Introduce the Producer as the person initiating/financing the film.
-3. Show story/script development and the assembling of actors and technicians.
-4. Show active shooting with camera, lighting, crew and set/location work.
-5. Show the completed film being prepared to reach audiences.
-6. Introduce the Distributor as the next business participant who takes the film towards theatres.
+**Minimum four meaningful visual actions/beats:**
+1. Open on the ₹200 ticket and briefly show the ticket-money journey from the theatre towards the Distributor, visually recalling Part 1 without re-explaining or inventing ticket splits.
+2. Pull the story one step upstream: reveal that the Distributor receives a film that has already been made by a Producer.
+3. Show the Producer initiating the project through a story/script discussion and planning.
+4. Show casting/actors and technicians being assembled for production.
+5. Show active film production: camera crew, lighting, set construction and location shooting as connected actions.
+6. Show the completed film moving from production into a release/distribution handover, introducing the Distributor's role.
 
-**Section purpose:** Establish the Producer's role and why a Distributor enters the journey. Keep the sequence visually connected rather than presenting unrelated stock shots.
+**Purpose:** Establish where the film comes from and why the Distributor is needed. The visual sequence should feel like one connected production journey.
 
 ### SECTION 2 — Theatrical rights and territory split
 
-**Narration starts:** “Producer తన సినిమాని ఒక Distributorకి ఒక particular areaలో release చేసే theatrical rights ఇవ్వొచ్చు.”
-**Narration ends:** “ఇందులో ముఖ్యంగా రెండు రకాల deals గురించి తెలుసుకుందాం.”
+**Starts:** “Producer తన సినిమాని ఒక Distributorకి ఒక particular areaలో release చేసే theatrical rights ఇవ్వొచ్చు.”
+**Ends:** “ఇందులో ముఖ్యంగా రెండు రకాల deals గురించి తెలుసుకుందాం.”
 
-**Narration:**
+**Exact narration:**
 Producer తన సినిమాని ఒక Distributorకి ఒక particular areaలో release చేసే theatrical rights ఇవ్వొచ్చు.
 
 ఉదాహరణకు, ఒక సినిమాకి Andhra Pradesh theatrical rights ఒక Distributorకి, Telangana rights ఇంకొక Distributorకి ఇవ్వొచ్చు.
@@ -117,22 +137,22 @@ Producer తన సినిమాని ఒక Distributorకి ఒక particu
 
 ఇందులో ముఖ్యంగా రెండు రకాల deals గురించి తెలుసుకుందాం.
 
-**Minimum four visual beats:**
-1. Producer and Distributor discuss the completed film and its theatrical release rights.
-2. Bring a clear India/Andhra Pradesh–Telangana regional map into the scene.
-3. Visually assign Andhra Pradesh territory rights to one Distributor.
-4. Visually assign Telangana territory rights to a second Distributor.
-5. Return to the Producer–Distributor agreement/payment discussion.
-6. Visually introduce two distinct deal pathways, setting up the next sections without prematurely explaining them.
+**Minimum four meaningful visual actions/beats:**
+1. Show the Producer and a Distributor negotiating theatrical release rights for a particular territory.
+2. Transition into a clean, legible regional map that clearly distinguishes Andhra Pradesh and Telangana.
+3. Assign Andhra Pradesh theatrical rights to Distributor A through a visible agreement/territory marker.
+4. Assign Telangana theatrical rights to Distributor B through a separate agreement/territory marker.
+5. Return to the Producer asking/negotiating how the rights payment will be made.
+6. Reveal two clearly separated deal routes as a visual setup for the following sections; do not explain their mechanics prematurely.
 
-**Section purpose:** Make territory-specific theatrical rights understandable at a glance and lead naturally into the payment models.
+**Purpose:** Make territory-based rights easy to understand. Avoid implying one Distributor must always handle an entire state or that these two territories are the only possible arrangement.
 
 ### SECTION 3 — Outright Sale
 
-**Narration starts:** “మొదటిది — Outright Sale లేదా Minimum Guarantee deal.”
-**Narration ends:** “Distributor పెట్టిన డబ్బు తిరిగి రాక నష్టం రావచ్చు.”
+**Starts:** “మొదటిది — Outright Sale లేదా Minimum Guarantee deal.”
+**Ends:** “సినిమా ఆశించినంత ఆడకపోతే, Distributor పెట్టిన డబ్బు తిరిగి రాక నష్టం రావచ్చు.”
 
-**Narration:**
+**Exact narration:**
 మొదటిది — Outright Sale లేదా Minimum Guarantee deal.
 
 ఉదాహరణకు, Producer ఒక సినిమా Andhra Pradesh theatrical rightsని ₹10 కోట్లకు Distributorకి ఇచ్చాడనుకుందాం.
@@ -143,42 +163,42 @@ Outright Saleలో agreement ప్రకారం Distributor ఆ rightsని
 
 సినిమా ఆశించినంత ఆడకపోతే, Distributor పెట్టిన డబ్బు తిరిగి రాక నష్టం రావచ్చు.
 
-**Minimum four visual beats:**
-1. Introduce the first deal pathway with a clear Outright Sale concept.
-2. Show the Andhra Pradesh theatrical rights being negotiated for the illustrative agreed price of ₹10 crore.
-3. Show the Distributor committing/paying the agreed purchase price and receiving the rights under the agreement.
-4. Show the film performing strongly at theatres and the Distributor's potential upside.
-5. Contrast with a weak theatrical run where collections fail to recover the Distributor's investment.
-6. Keep the distinction clear: ₹10 crore is the illustrative rights purchase price, not a guaranteed profit or universal market price.
+**Minimum four meaningful visual actions/beats:**
+1. Introduce the Outright Sale concept as a rights purchase transaction between Producer and Distributor.
+2. Show the illustrative Andhra Pradesh theatrical rights deal with the exact figure ₹10 crore; make it clear this is the example purchase price.
+3. Show the Distributor paying/committing the agreed amount and receiving the territory rights under the agreement.
+4. Show a strong theatrical run with collections building and the Distributor having potential upside after the rights purchase.
+5. Contrast with a weak theatrical run where collections are insufficient to recover the Distributor's committed amount.
+6. Visually distinguish purchase price from profit: ₹10 crore is not profit, not a universal market price, and not a guaranteed recovery.
 
-**Section purpose:** Explain the Outright Sale mechanism and show why the Distributor may carry substantial box-office risk. Do not visually imply every Minimum Guarantee arrangement is identical to an outright purchase; the script's next section/lines distinguish MG settlement.
+**Purpose:** Explain the Outright Sale purchase and the Distributor's upside/downside. This section covers the Outright Sale mechanism only, even though the script's introductory sentence names both Outright Sale and Minimum Guarantee.
 
-### SECTION 4 — Minimum Guarantee and settlement terms
+### SECTION 4 — Minimum Guarantee and agreement-based settlement
 
-**Narration starts:** “Minimum Guarantee dealలో Producerకి ఒక minimum amount guarantee చేస్తారు.”
-**Narration ends:** “box office risk ప్రధానంగా Distributor మీద ఉండే అవకాశం ఉంటుంది.”
+**Starts:** “Minimum Guarantee dealలో Producerకి ఒక minimum amount guarantee చేస్తారు.”
+**Ends:** “అంటే ఈ రకమైన dealsలో box office risk ప్రధానంగా Distributor మీద ఉండే అవకాశం ఉంటుంది.”
 
-**Narration:**
+**Exact narration:**
 Minimum Guarantee dealలో Producerకి ఒక minimum amount guarantee చేస్తారు. కానీ collections, expenses, balance settlement ఎలా ఉంటాయనేది agreement మీద ఆధారపడి ఉంటుంది.
 
 అంటే ఈ రకమైన dealsలో box office risk ప్రధానంగా Distributor మీద ఉండే అవకాశం ఉంటుంది.
 
-**Minimum four visual beats:**
-1. Show a separate Minimum Guarantee agreement being discussed; visually distinguish it from the outright purchase scene.
-2. Show a minimum guaranteed amount being recorded as a contractual commitment to the Producer, without inventing a new amount.
-3. After release, show theatrical collections being counted/reported.
-4. Show permitted expenses and the guarantee being reconciled in a settlement ledger.
-5. Show the final balance/settlement depending on the agreement's terms.
-6. Conclude with the Distributor carrying the principal box-office exposure in this type of arrangement, while retaining the script's “ఉండే అవకాశం” qualification.
+**Minimum four meaningful visual actions/beats:**
+1. Clearly transition to a separate Minimum Guarantee agreement; do not reuse the Outright Sale payment scene as if the mechanisms are identical.
+2. Show a minimum guaranteed amount being contractually promised to the Producer, but do not invent or display a numeric amount.
+3. After theatrical release, show collections being reported and counted.
+4. Show the agreement terms being consulted while permitted expenses and the guarantee are reconciled in a ledger.
+5. Show the balance/settlement being determined according to the particular agreement, without inventing a universal formula.
+6. End by showing the Distributor carrying the principal box-office exposure in this arrangement, retaining the script's qualification “ఉండే అవకాశం ఉంటుంది.”
 
-**Section purpose:** Explain that Minimum Guarantee has its own contract and settlement mechanics. Never present all MG deals as identical or invent a universal formula.
+**Purpose:** Communicate that MG has agreement-specific collection, expense and settlement terms. Never depict every MG contract as identical or as automatically equivalent to an outright purchase.
 
-### SECTION 5 — Commission Basis
+### SECTION 5 — Commission Basis: collection and settlement flow
 
-**Narration starts:** “ఇక రెండోది — Commission Basis.”
-**Narration ends:** “box office performance risk ప్రధానంగా Producer మీదే ఉంటుంది.”
+**Starts:** “ఇక రెండోది — Commission Basis.”
+**Ends:** “వచ్చిన Distributor shareలో agreement ప్రకారం తన commission, అంగీకరించిన expenses తీసుకుని, మిగిలిన డబ్బుని Producerకి ఇస్తాడు.”
 
-**Narration:**
+**Exact narration:**
 ఇక రెండోది — Commission Basis.
 
 ఈసారి Producer తన సినిమా rightsని fixed priceకి అమ్మడు.
@@ -187,67 +207,98 @@ Distributor సినిమాని theatresలో release చేయడాన�
 
 వచ్చిన Distributor shareలో agreement ప్రకారం తన commission, అంగీకరించిన expenses తీసుకుని, మిగిలిన డబ్బుని Producerకి ఇస్తాడు.
 
+**Minimum four meaningful visual actions/beats:**
+1. Introduce Commission Basis as a different pathway; show the Producer retaining the film rights rather than selling them for a fixed purchase price.
+2. Show the Distributor coordinating the theatre release across screens/locations.
+3. Show box-office collections being reported and the Distributor share entering a transparent settlement ledger.
+4. Deduct the agreed Distributor commission as its own clearly labelled line item.
+5. Separately list/deduct the agreed expenses; never merge commission and expenses into one unexplained deduction.
+6. Show the remaining amount being accounted/settled to the Producer.
+
+**Purpose:** Make the money flow tangible and sequential: release support → Distributor share → agreed commission → agreed expenses → remaining amount to Producer. Do not invent commission percentages or expense values.
+
+### SECTION 6 — Who carries the box-office performance risk?
+
+**Starts:** “ఇక్కడ సినిమా బాగా ఆడినా, ఆడకపోయినా box office performance risk ప్రధానంగా Producer మీదే ఉంటుంది.”
+**Ends:** “అనేదాన్ని బట్టి వాళ్ల మధ్య డబ్బుల లెక్క మారుతుంది.”
+
+**Exact narration:**
 ఇక్కడ సినిమా బాగా ఆడినా, ఆడకపోయినా box office performance risk ప్రధానంగా Producer మీదే ఉంటుంది.
 
-**Minimum four visual beats:**
-1. Show the Producer retaining the film's rights rather than selling them for a fixed purchase price.
-2. Show the Distributor coordinating theatre release and managing the film's collection reporting.
-3. Show the Distributor share entering a clear accounting/settlement ledger.
-4. Visually deduct the agreed commission as a distinct line item.
-5. Separately account for agreed/allowed expenses; do not merge them invisibly with commission.
-6. Show the remaining settlement being passed/accounted to the Producer.
-7. Contrast strong and weak box-office outcomes while showing that the principal performance risk remains with the Producer in this model, subject to the agreement.
+ఇప్పుడు మళ్లీ మన ₹200 సినిమా ticket దగ్గరకు వద్దాం.
 
-**Section purpose:** Make Commission Basis visually distinct from outright purchase and MG. Explain the money flow in a simple, readable sequence.
+మీరు theatreలో కొన్న ₹200 ticket డబ్బు నుంచి Theatreకి, Distributorకి వాటాలు వెళ్తాయి.
 
-### SECTION 6 — Deal comparison and Part 3 cliffhanger
+Distributorకి వచ్చిన share వెనుక కూడా ఒక Producer ఉంటాడు.
 
-**Narration starts:** “అంటే ఒకే సినిమా అయినా, Producer–Distributor మధ్య చేసుకునే dealని బట్టి…”
-**Narration ends:** “అది తర్వాతి Partలో చూద్దాం!”
+ఆ Producer సినిమాని ఎలా అమ్మాడు? Distributor ఏ deal చేసుకున్నాడు? అనేదాన్ని బట్టి వాళ్ల మధ్య డబ్బుల లెక్క మారుతుంది.
 
-**Narration:**
-అంటే ఒకే సినిమా అయినా, Producer–Distributor మధ్య చేసుకునే dealని బట్టి డబ్బులు ఎవరికెప్పుడు వస్తాయి? నష్టం ఎవరికి వస్తుంది? అనేది మారుతుంది.
+**Minimum four meaningful visual actions/beats:**
+1. Contrast a strong and weak box-office outcome in the Commission Basis pathway, showing the Producer as the principal performance-risk bearer.
+2. Visually bring the two broad deal structures back together: rights purchase/guarantee arrangements versus Commission Basis; use clear labels and avoid oversimplified universal formulas.
+3. Transition back to the original ₹200 movie ticket as the story's anchor.
+4. Show the ticket's business journey reaching the Theatre and Distributor shares without displaying invented fixed percentages or claiming the entire ticket value is split in a universal ratio.
+5. Trace the Distributor's share one step further back to the Producer who supplied the film.
+6. Show the deal agreement as the reason the Producer–Distributor payment and risk settlement can differ.
 
-సరే, Distributor సినిమా rights కొన్నాడు. సినిమా విడుదలైంది. మంచి Collections వచ్చాయి.
+**Purpose:** Connect the deal mechanics to the original ticket-money question. The ₹200 is the illustrative ticket price; do not calculate or invent tax, exhibitor, distributor or producer percentages.
 
-మరి ఆ సినిమా Successతో Producer, Hero, Director, Technicians… అందరికీ లాభం వస్తుందా? లేక కొంతమందికేనా?
+### SECTION 7 — Complete callback and closing Subscribe line
 
-అది తర్వాతి Partలో చూద్దాం!
+**Starts:** “అంటే మనం కొన్న ₹200 ticket వెనుక Theatre, Distributor, Producer మధ్య జరిగే మొత్తం business ఇదన్నమాట!”
+**Ends:** “ఇంత లెక్కలు చెప్పాం కదా… ఇప్పుడు మీ వంతు. Subscribe కొట్టి మనకు కూడా కొంచెం collections వచ్చేలా చూడండి! 😄”
 
-**Minimum four visual beats:**
-1. Bring the two deal pathways together in a clean side-by-side comparison, showing that timing of payment and risk allocation differ.
-2. Show a film releasing and strong theatrical collections coming in.
-3. Introduce the Producer, Hero, Director and Technicians as distinct participants connected to the same successful film.
-4. Build the question visually: does the success translate into profit for every participant, or do outcomes differ?
-5. Hold on the unresolved question with a strong suspenseful visual transition/tease for Part 3.
-6. End with a clear visual invitation to continue to Part 3; do not add new spoken narration or change the locked ending.
+**Exact narration:**
+అంటే మనం కొన్న ₹200 ticket వెనుక Theatre, Distributor, Producer మధ్య జరిగే మొత్తం business ఇదన్నమాట!
 
-**Section purpose:** Summarise the business-model difference and create a strong, truthful cliffhanger for Part 3. Do not imply that all participants necessarily receive profits or that any one category is always excluded.
+ఇంత లెక్కలు చెప్పాం కదా… ఇప్పుడు మీ వంతు. Subscribe కొట్టి మనకు కూడా కొంచెం collections వచ్చేలా చూడండి! 😄
 
-## 4. Flow prompt creation rules for this run
+**Minimum four meaningful visual actions/beats:**
+1. Bring the full business chain together in one clear, satisfying visual: audience buys ticket → Theatre → Distributor → Producer, while respecting that actual contractual money flows and deductions vary.
+2. Return to the same ₹200 ticket motif from the opening so the ending feels like a deliberate full-circle callback.
+3. Give the viewer a final clean moment to absorb the completed chain; do not add new business claims or another unexplained participant.
+4. On the Subscribe line, use a brief, tasteful visual gag connected to collections/box-office accounting—understated, not childish or cheesy.
+5. Finish with a confident, uncluttered channel/Subscribe end beat that does not compete with the narration or introduce a new Part 3 teaser.
 
-When the owner asks for a prompt:
-- Create a separate prompt for the requested section. Do not combine all six sections into one prompt.
-- Every prompt must be complete, self-contained and copy-ready.
-- Include at least four connected, purposeful visual beats/actions; use more when the narration needs them.
-- Each beat must visibly communicate a piece of the narration. Avoid decorative movement that does not explain the business.
-- Follow all currently active GitHub master instructions, CRITICAL_RULES, production instructions, benchmark rules, visual storytelling library, and the full quality checklist. Read the latest repository versions before prompt creation if needed.
-- Maintain visual continuity across sections: same film/project identity, consistent Producer/Distributor characters where useful, coherent environment, lighting, material language and financial visual grammar.
-- Make financial amounts, territories, agreements, collection flows, commission and expenses unambiguous and legible. Do not invent figures beyond those in the locked script.
-- Keep the narration exact and in sequence. The prompt describes visuals; it must not rewrite the voiceover.
-- Respect the established visual-only Flow prompt handover unless the owner explicitly changes the voice workflow.
-- Specify the intended clip duration/settings only after checking the current Flow constraints and the section's actual narration/beat needs. Do not force every section to the same duration.
-- No VN repair instructions for missing or incorrect generated text. Critical on-screen facts must be correctly generated or the clip is rejected.
-- Do not fabricate reference assets or file paths. Use only verified references actually available in the current conversation/repository.
-- Do not generate until the owner approves the prompt.
-- Evaluate generated outputs against the relevant checklist and reject clips that fail important narration alignment, visual clarity, continuity, text accuracy or action requirements. Do not claim success without inspecting the actual output.
+**Purpose:** Close the two-part cinema-business journey with a concise callback to the ₹200 ticket. There is NO Part 3 tease in this revised ending. The Subscribe gag must be subtle and natural.
 
-## 5. Current status
+## 4. Accuracy and visual communication guardrails
 
-- Part 2 script: OWNER-APPROVED / LOCKED.
-- Six-section division: PREPARED.
-- Minimum four visual beats per section: PREPARED.
+- The ₹200 ticket price is illustrative. Do not invent a universal split or fixed percentages between Theatre, Distributor and Producer.
+- Do not imply the entire ticket face value is directly divided among those three parties without taxes, contractual deductions and other settlement details.
+- The ₹10 crore figure is only the script's illustrative Andhra Pradesh theatrical-rights purchase price in the Outright Sale example. It is not profit, a universal market price, or a guaranteed recovery.
+- Keep Outright Sale and Minimum Guarantee distinct. MG collection, expense and balance settlement terms depend on the agreement.
+- Do not invent a numeric MG amount, commission rate, expense amount, collection amount or profit figure.
+- In Commission Basis, show commission and agreed expenses as separate ledger items.
+- Preserve qualifiers such as “ప్రధానంగా” and “ఉండే అవకాశం ఉంటుంది”; do not turn qualified explanations into absolute rules.
+- Do not imply all Producers, Distributors, Heroes, Directors or Technicians share profits in the same way; this revised script does not discuss their compensation.
+- Keep on-screen text minimal, accurate and legible. Critical numbers/territories/labels must render correctly in the generated clip or the clip should be rejected.
+
+## 5. Prompt creation, continuity and review requirements
+
+When the owner asks for a Flow prompt:
+1. First read the latest actual repository versions of the master prompt, `CRITICAL_RULES.md`, Flow production instructions, workflow governance, visual storytelling guidance, benchmark prompt/requirements, quality checklist, continuity/reference rules, and this updated Part 2 workspace. Do not rely on memory, old snippets or this document's summary.
+2. If search/indexing does not expose a file, use repository browsing/fetch methods to locate it. If it remains inaccessible, clearly state which prerequisite could not be reviewed and do not claim full compliance.
+3. Create only the section prompt requested, unless the owner explicitly asks for a different batch.
+4. Make the prompt self-contained and copy-ready, with at least four meaningful connected actions/beats; add more as required by narration.
+5. Preserve exact narration boundaries and sequence. Do not add or rewrite voiceover.
+6. Maintain consistent film identity, recurring Producer/Distributor character design, locations, visual grammar, lighting, materials and typography across sections where applicable.
+7. Check current Flow capabilities, duration limits and settings at prompt time. Do not assume historic limits or force equal clip durations.
+8. No invented numbers, percentages, deal formulas, financial outcomes or territory arrangements beyond the script.
+9. No VN repair instructions for missing/wrong text. Critical facts must render correctly in Flow or the clip is rejected.
+10. Do not fabricate reference images, asset links or sandbox paths. Use only verified available assets.
+11. Present the prompt for owner review. Do not generate a Flow clip until the owner explicitly approves it.
+12. Inspect generated clips against the current benchmark and checklist. Reject outputs with incorrect facts, weak action density, continuity breaks, unclear money flow, narration mismatch or unreadable critical text. Never claim a clip passed without inspecting it.
+
+## 6. Current status
+
+- Revised Part 2 script: OWNER-APPROVED / CURRENT SOURCE OF TRUTH.
+- Earlier six-section plan: SUPERSEDED by this seven-section plan.
+- Seven-section division: PREPARED.
+- Minimum four meaningful visual actions per section: INCLUDED (each section has 4–6 beats).
+- ₹200 ticket callback ending: INCLUDED.
+- Part 3 teaser: REMOVED from this revised ending.
 - Flow prompts: NOT CREATED.
 - Flow generation: NOT AUTHORISED.
-- Visual assets/reference files for this Part 2 run: NOT YET SELECTED.
-- Part 3 script: separate project stage; not changed by this workspace.
+- Master prompt / critical rules / benchmark / full production checklist: MUST be freshly read from their latest repository files before any Flow prompt is provided.
+- Reference assets for this run: NOT YET SELECTED.
