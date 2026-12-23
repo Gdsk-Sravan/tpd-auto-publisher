@@ -575,53 +575,77 @@ No Vishnu, Garuda, deity, divine glow or supernatural event in the modern shop. 
 
 
 
-## Revised New Clip A — The memory (Final reel position 5, 10 seconds)
+## Revised New Clip A — The memory (FINAL REEL POSITION 5)
 
-**Status:** Prompt prepared for user review; not yet generated or approved. This replaces the old Clip 7 lamp bridge. Follow Claude's revised Structure A in `Nee Thoduga Pilot Story Rebuild (1).pdf`.
+**Status:** Updated prompt for user review. The earlier New A prompt in this file is superseded because it incorrectly omitted the generated Telugu narrator. Not yet approved or generated.
 
-**Reference to attach:** One clean still extracted from the actual existing Clip 8 (Vishnu/Garuda rescuing Gajendra), showing the approved Gajendra and Vishnu appearance. Use this still only as the artwork inside a small calendar picture in Kavya's prayer corner. Do not attach the full mythological video as a scene-continuity reference. The exact still must be supplied/confirmed before generation; do not substitute an invented deity design. If the existing shop footage clearly establishes a bare wall, place the calendar frame on the prayer shelf instead of mounting it on the wall.
+**Source of truth for story and narration:** Claude's `Nee Thoduga Pilot Story Rebuild (1).pdf`, Structure A, New A (10 seconds), and section 6, Full Telugu narration. This clip has NO character dialogue or spoken prayer from Kavya, but it MUST have the same off-screen male Telugu narrator as the other clips. Google Flow must generate the video and the complete synchronised Telugu narration/audio together. No post-production voiceover is planned.
+
+**Required references to attach in Flow:**
+1. The exact final frame of existing Clip 4, to anchor Kavya's face, saree, seated position, shop layout, lighting and emotional state.
+2. One clean still extracted from existing Clip 8 (Vishnu/Garuda rescuing Gajendra), used ONLY as the printed devotional artwork inside the small calendar picture.
+Do not substitute a generated deity image. Do not attach the full Clip 8 as a scene reference. These two actual image assets were not available in the current working context when this prompt was revised; obtain them from the user's original clips before spending a Flow generation credit.
 
 ```text
-Generate ONE continuous 10-second vertical 9:16 cinematic video WITH synchronised audio ambience and music. There is NO spoken dialogue and NO narration in this clip. The scene must communicate through Kavya's restrained expression and purposeful action.
+Generate ONE continuous cinematic video with complete synchronised audio generated WITH the video. The finished clip must be EXACTLY 10 seconds, vertical 9:16. Include the specified off-screen Telugu narration, restrained music and natural ambience. Do NOT omit narration and do NOT leave the clip silent.
 
 CLIP 5 — NEW A: THE MEMORY
 FINAL REEL POSITION: 5
-DURATION: EXACTLY 10 SECONDS (never exceed 10 seconds)
+DURATION: 10.0 seconds maximum. Target exactly 10.0 seconds.
 
-REFERENCE IMAGE — REQUIRED:
-Attach one clean still extracted from the actual existing Clip 8, showing the approved Gajendra Moksham depiction of Gajendra and Lord Vishnu. Reproduce that same artwork faithfully inside a small, ordinary Gajendra Moksham calendar picture in Kavya's prayer corner. Preserve the artwork's deity iconography, colours and character appearance. The reference is for the picture only; it is NOT the live scene and must not cause Vishnu or Gajendra to appear physically in the modern shop.
+ATTACH THESE TWO IMAGE REFERENCES:
+REFERENCE 1 — CLIP 4 FINAL FRAME:
+Attach the actual final frame extracted from existing Clip 4. Use it to preserve Kavya's exact face, hairstyle, saree, seated position, shop geography, props, lighting and emotional continuity. Start from a compatible composition, not a newly invented shop angle.
 
-CHARACTER AND LOCATION CONTINUITY:
-KAVYA is the exact same Indian woman in her early 30s from existing Clips 1–4: oval face, medium-brown complexion, large dark-brown eyes, straight nose, slim average build, black hair in a simple low bun, same dark-green cotton saree and plain matching short-sleeved blouse. Preserve her face, hair, body, costume and natural appearance exactly. No makeover.
-The location is the same modest roadside tiffin centre from Clips 1–4: weathered pale-green walls, terracotta tiled awning, chest-high wooden counter with worn steel top, wooden bench on the LEFT, two-burner stove and iron dosa pan at the back RIGHT, shelves of steel plates and tumblers, steel water drum, pinned bills and the neighbouring tea stall on the RIGHT. Preserve the established shop geography and practical props.
-Kavya begins seated on the same bench, in the exhausted state established at the end of existing Clip 4. The unpaid bills and LPG cylinder remain part of the environment. Do not invent a new accident, new problem or new character.
+REFERENCE 2 — CLIP 8 DEVOTIONAL ARTWORK:
+Attach one clean still extracted from the actual existing Clip 8 showing the already-approved Gajendra, Vishnu and Garuda artwork. Use this image ONLY as the exact printed image visible inside a small Gajendra Moksham calendar picture in Kavya's prayer corner. Preserve the existing artwork and iconography; do not redesign the deity, elephant or Garuda. This is a picture within the modern shop, not a live divine appearance.
+
+STORY PURPOSE:
+Clip 4 has ended with Kavya overwhelmed by the money pressure and the day's work. In this clip she notices a familiar Gajendra Moksham calendar picture and remembers the story she has heard since childhood. This gives the edit a clear reason to enter the traditional Gajendra story. The modern story is fictional; do not imply that Kavya's experience is equal to Gajendra's surrender.
+
+CHARACTER AND SHOP CONTINUITY:
+KAVYA is the exact same Indian woman in her early 30s from Clips 1–4: oval face, medium-brown complexion, large dark-brown eyes, straight nose, slim average build, black hair in a simple low bun, same dark-green cotton saree and plain matching short-sleeved blouse. Preserve her identity, face, hairstyle, body proportions and costume exactly.
+The shop is the same modest open-front roadside tiffin centre: weathered pale-green walls, terracotta tiled awning, chest-high wooden counter with worn steel top, wooden bench on the LEFT, two-burner stove and iron dosa pan at back RIGHT, shelves of steel plates and tumblers, steel water drum, large two-handled steel sambar vessel, pinned unpaid bills and neighbouring tea stall on the RIGHT. Preserve established geography and props. Do not redesign the shop.
+Kavya begins seated exactly where the Clip 4 ending reasonably places her. Keep the unpaid bills visible as part of the same unresolved situation. Do not invent a new crisis.
 
 THE CALENDAR PICTURE:
-A small, modest paper Gajendra Moksham calendar picture in a simple frame, placed naturally in Kavya's existing prayer corner. It must look like an ordinary devotional calendar picture kept by a shop owner, not a large framed painting, shrine installation or newly built temple. Use the supplied Clip 8 still as the exact artwork reference. The picture is already there when the scene begins; do not show it magically appearing.
-If a wall-mounted frame would contradict the established shop footage, place the same small calendar frame on the existing prayer shelf. Do not alter the shop architecture to create a new prayer room.
+A small, ordinary printed devotional calendar picture in a simple modest frame, placed naturally in the already-established prayer corner. If the actual shop footage shows no suitable wall space, place it on the existing prayer shelf; do not create a new shrine, temple room or redesigned wall. The picture must visibly read as a printed calendar image, not a portal or live scene. Use Reference 2 as its exact artwork.
 
-ACTION — ONE COHERENT, QUIET MEMORY:
-0–3 seconds: Start in a medium shot of Kavya sitting on the established bench, head slightly bowed. She is tired and emotionally overwhelmed but not crying dramatically. She gently wipes her face once with the loose end of her saree pallu, then slowly raises her eyes.
-3–7 seconds: Her gaze settles on the small Gajendra Moksham calendar picture in the prayer corner. She recognises the familiar image. She slowly rises from the bench and takes one or two natural steps towards it. Her expression shifts from exhaustion to still, inward attention. She quietly joins her hands in a brief respectful namaskaram. She does not speak, mouth words or perform an elaborate prayer.
-7–10 seconds: The camera makes one slow, continuous push past Kavya's shoulder towards the calendar picture. The picture grows to fill the frame. End with the Gajendra Moksham artwork clearly legible as an image on paper, filling most of the vertical frame. This exact picture composition must provide the visual entry into the existing Gajendra Clip 5.
+ACTION AND TIMING — ONE COHERENT CONTINUOUS SHOT:
+0.0–1.8s: Medium shot continuing Kavya's seated posture from Clip 4. She lowers her gaze briefly, wipes her face once with the end of her saree pallu, then slowly raises her eyes towards the prayer corner. Keep the action small and believable; no dramatic sobbing.
+1.8–3.8s: Her eyes settle on the calendar picture. The camera and her eyeline make the picture's location understandable. She recognises the familiar image; her expression shifts subtly from exhaustion to inward attention.
+3.8–6.8s: She rises naturally from the bench, takes only one or two small steps towards the picture and joins her hands briefly in a quiet respectful namaskaram. She does not speak, whisper, mouth words or perform a long prayer.
+6.8–10.0s: Continue the same shot with a slow, physically plausible push past her shoulder towards the calendar. Let the printed Gajendra Moksham picture fill most of the frame by the final moment. Do not turn the picture into a moving scene or make it morph into the lake.
 
 CAMERA:
-One continuous shot, no cuts or montage. Begin medium-wide enough to establish Kavya seated in her real shop. Follow her gaze naturally towards the prayer corner. Make a gentle, physically plausible push-in past her shoulder. Do not whip-pan, zoom abruptly or create a supernatural camera movement. Finish on a close view of the calendar picture filling the frame.
+One continuous shot, no cuts. Begin with a medium composition that preserves continuity from Clip 4. Follow Kavya's eyeline naturally, then make one gentle push-in towards the calendar. No whip-pan, abrupt zoom, artificial rack-focus effect or impossible camera movement. Keep the calendar legible as a printed devotional picture at the end.
 
-PERFORMANCE:
-Kavya's emotion is restrained: fatigue, recognition, a familiar memory returning, then quiet reverence. No sobbing, exaggerated despair, theatrical crying, dramatic collapse or sudden smile. Her hands join naturally and respectfully. Keep the action physically simple and achievable in ten seconds.
+TELUGU NARRATION — MUST BE GENERATED IN FLOW:
+Use the SAME single male Telugu narrator used in the preceding clips: approximately 50 years old, warm low-medium baritone, intimate and emotionally restrained storytelling voice, clear natural Telugu pronunciation, consistent accent, timbre, pace and loudness. Off-screen narration only. It must sound like the same storyteller continuing the same reel, not a new announcer or a pravachanam.
 
-AUDIO:
-No dialogue. No spoken prayer. No narration. No lip movement suggesting speech.
-Begin with the real, subdued ambience of the same roadside shop and street. As Kavya notices the picture, let the street/shop ambience gently recede. Introduce one soft, sustained veena note. Near the final two seconds, introduce a very subtle lake-water ambience under the veena, preparing the transition into the Gajendra lake scene. Do not use a loud splash or dramatic impact. Keep the sound restrained and devotional.
-The existing narrator's Telugu narration is added in the final edit across this transition, not generated in this clip. The line leading into the picture is: "ఆ రోజు... కావ్య ఇక నిలబడలేకపోయింది." The next existing Clip 5 narration begins: "ఏనుగుల రాజు అతను..." The final edit then introduces the name Gajendra at the picture-to-lake transition: "ఆ ఏనుగు పేరు గజేంద్రుడు." Do not generate any of these words as speech in this video.
+Speak the following exact narration, without changing, omitting, translating or adding words:
+"ఎదురుగా ఒక బొమ్మ. చిన్నప్పటి నుంచి విన్న కథ... ఆపదలో ఉన్న ఏనుగు, కాపాడే విష్ణుమూర్తి. ఆ ఏనుగు పేరు గజేంద్రుడు."
+
+Narration timing guide (fit the complete line naturally inside 10.0 seconds; do not leave a long silent gap):
+0.25–1.45s: "ఎదురుగా ఒక బొమ్మ."
+1.55–3.55s: "చిన్నప్పటి నుంచి విన్న కథ..."
+3.65–6.75s: "ఆపదలో ఉన్న ఏనుగు, కాపాడే విష్ణుమూర్తి."
+6.85–9.75s: "ఆ ఏనుగు పేరు గజేంద్రుడు."
+
+The timings are a guide for phrase placement, not permission to clip syllables. If the voice cannot complete the exact Telugu text clearly within 10 seconds at a natural pace, do not accelerate it unnaturally, drop words or invent a second voice. Preserve the exact line and use a natural storyteller cadence. Keep Kavya's mouth closed throughout; she has no spoken dialogue.
+
+AUDIO AND MIX:
+Generate narration, ambience, music and effects together with the video. Narration is the foreground and must remain clearly intelligible throughout. Music must sit well below the narrator and never compete with consonants. Begin with restrained real roadside-shop ambience. As Kavya notices the picture, gently soften the shop/street ambience. Add a very subtle sustained veena texture beneath the narration; do not create a dramatic devotional crescendo. In the final seconds, introduce faint lake-water ambience to prepare the cut into Gajendra's lake scene. No loud splash, impact or exaggerated whoosh. No additional voices, customer chatter with intelligible words or spoken prayer.
+
+EMOTIONAL PERFORMANCE:
+Kavya is tired and overwhelmed, not theatrically devastated. Her recognition is quiet and familiar, as if a childhood story has come back to her. Her namaskaram is brief and respectful. No sudden smile, collapse, sobbing or melodramatic expression.
 
 LIGHTING AND STYLE:
-Maintain the established warm, earthy, natural lighting and painterly cinematic realism of the existing modern shop clips. Soft practical shop light; natural skin and fabric; believable steel reflections. No divine glow, golden supernatural light, fantasy particles or visual effects in the modern world. Vertical 9:16.
+Continue the established warm, earthy painterly cinematic realism of the modern shop footage. Preserve natural skin tones, fabric texture and believable practical light. No divine glow, fantasy particles, golden aura or supernatural event in the modern shop. Vertical 9:16.
 
-FINAL FRAME AND EDIT HANDOFF:
-End with the calendar picture filling the frame. In editing, place the Telugu bridge "ఆ ఏనుగు పేరు గజేంద్రుడు." over the final push-in, then use a short, gentle 0.5-second dissolve into the opening of the existing Gajendra lake Clip 5. Bring lake-water ambience in just before the dissolve. This is a transition from a picture to the traditional story it depicts; do not make the picture physically transform into a live elephant or imply Kavya is Gajendra.
+ENDING AND HANDOFF TO EXISTING GAJENDRA CLIP 5:
+End with the printed calendar artwork filling most of the frame. The final edit may use a restrained 0.5-second dissolve from the calendar image into the opening lake image of existing Gajendra Clip 5, with lake ambience beginning just before the transition. The narrator has already said "ఆ ఏనుగు పేరు గజేంద్రుడు." in this generated clip; do NOT repeat that line in the next clip. The next existing Clip 5 narration begins exactly as supplied in the approved story narration: "ఏనుగుల రాజు అతను. సరస్సులో మొసలి కాలు పట్టేసింది. తోటి ఏనుగులు కూడా విడిపించలేకపోయాయి." Do not create a picture-to-live-action morph.
 
 AVOID:
-No Vishnu or Gajendra physically appearing in Kavya's shop. No deity statue or live divine figure. No lotus-to-lamp match cut. No spoken prayer, dialogue, narration or lip movement. No invented shrine, temple room or major shop redesign. No new props except the small calendar picture and its modest frame. No changing Kavya's face, age, hairstyle, saree or body. No extra people, extra fingers, malformed hands, duplicate objects, floating picture, picture changing artwork, illegible deity iconography, random ornaments, dramatic crying, frozen posing, dead gaps, repetitive filler, rapid montage, abrupt camera movement, sudden lighting change, supernatural effects, subtitles, captions, title cards, logos or watermarks.
+No omission of the Telugu narration. No post-production-only voiceover instruction. No Kavya dialogue, no spoken prayer, no lip movement from Kavya. No Vishnu, Garuda or Gajendra physically appearing in the modern shop; they appear only as the printed calendar artwork. No invented temple room or large shrine. No changed face, hairstyle, body, saree, blouse or shop geography. No extra people, malformed hands, extra fingers, duplicated props, floating picture, altered deity iconography, illegible artwork, picture animation, morphing, divine glow, fantasy effects, dramatic crying, frozen posing, dead gaps, repetitive filler, rapid montage, abrupt camera movement, subtitles, captions, title cards, logos or watermarks. No extra spoken words beyond the exact narration.
 ```
