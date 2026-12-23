@@ -264,49 +264,70 @@ ENDING: Gajendra remains trapped, visibly tiring but still conscious and struggl
 AVOID: No Vishnu, Garuda or other deity in this clip. No humans, modern objects or buildings. No blood, wounds, gore or horror styling. No extra elephant or crocodile, no duplicate animals, no changing leg grip, no animal speaking, no human-like elephant facial expressions, no distorted anatomy, extra limbs, mismatched tusks, changing forehead band, floating lotus leaves, impossible water physics, frozen poses, dead gaps, repetitive filler, excessive slow motion, rapid montage, abrupt day/night flashes, subtitles, captions, titles, on-screen text, logos or watermarks. No extra spoken words beyond the narration.
 ```
 
-## Clip 6: The lotus (0:50–1:00)
+## Clip 6: The prayer (0:50–1:00)
 
-Attach: the entire generated Clip 5 video as the continuity reference, plus lake, Gajendra and crocodile references.
+Attach **the extracted final frame of Clip 5** as the sole starting-frame reference in Google Flow. The current Flow tier cannot use video clips as continuity references. Do not attach unrelated character sheets or extra lake images; this exact final frame is the continuity anchor.
 
 ```text
-Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (speech, music, ambience and sound effects). Audio must be generated with the video.
-Use the supplied reference images to preserve established faces, costumes, location, lighting and composition style. Continue with fresh movement; do not simply hold or repeat the reference frame.
+Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (Telugu narration, music, ambience and sound effects). Audio must be generated with the video.
+
+Use the supplied exact final frame of Clip 5 as the starting-frame reference. Continue from that precise composition: the SAME slate-grey elephant Gajendra with the same gold forehead band, pink-speckled ears and two curved ivory tusks; the SAME crocodile beside and holding his rear leg; the SAME blue-green lotus lake, forest, distant mountain, daylight, water level and camera geography. Preserve the crocodile's position and grip. Do not restart the attack, change the animals' positions, or introduce a new establishing shot. The raised trunk at the end of Clip 5 must continue naturally from its existing position.
 
 CLIP 6 OF 9 | 0:50–1:00
 
-STORY PURPOSE: The spiritual turning point: strength fails, Gajendra turns inward in prayer and raises a lotus as an offering. The Lord's arrival is only foreshadowed here; the actual rescue belongs to Clip 8.
-Traditional account from the Bhagavata Purana, staged respectfully. Elephants never speak.
+STORY PURPOSE: Continue the same ordeal. Gajendra's physical strength is fading. His frantic struggle gradually gives way to surrender and prayer to the Supreme Lord. He raises a lotus as an offering. Vishnu does NOT appear in this clip; the divine arrival is reserved for Clip 8. This is a respectful cinematic treatment of Gajendra Moksham from Srimad Bhagavatam, Canto 8, chapters 2–4. Do not present the visual staging or narration as a verbatim scriptural quotation.
 
-CHARACTERS AND APPEARANCE
-GAJENDRA: majestic adult male elephant, very large, even slate-grey skin, broad ears with pinkish speckled edges, two medium curved ivory tusks of equal length, long strong trunk, one plain gold forehead band.
-CROCODILE: one very large mugger crocodile, dark olive-brown ridged scales, broad snout, pale yellow eyes.
+CHARACTERS
+GAJENDRA: Same majestic adult male elephant from Clip 5: slate-grey skin, broad ears with pink-speckled edges, two medium curved ivory tusks, long trunk, one plain gold forehead band. Keep identical proportions and markings.
+CROCODILE: Same single large mugger crocodile from Clip 5: dark olive-brown ridged scales, broad snout, pale yellow eyes. It remains attached to the SAME rear leg throughout. No blood, wound or gore.
 
 LOCATION
-LOTUS LAKE (never redesign): forest lake with clear blue-green water, clusters of pink lotuses and round leaves, muddy reed bank on the LEFT, dense tall green trees behind, a distant three-peaked mountain, open sky above.
+Continue in the exact same forest lake: clear blue-green water, pink lotuses and round green leaves, muddy reed bank on the LEFT, dense green trees and distant three-peaked mountain. Same daylight and weather. No change of location or time of day.
 
-STARTING COMPOSITION: Close on Gajendra's weary eye; water at his mouth; crocodile still gripping the rear leg. A pink lotus floats near his trunk.
+STARTING COMPOSITION: Match Clip 5's actual final frame exactly. Gajendra's trunk is raised; the crocodile is still at his rear leg. Begin with the same waterline, camera distance and left/right geography. Do not open on a new wide shot.
 
-ACTION (continuous, keep everyone moving naturally)
-0-2s: His legs buckle; he sinks until water covers his back.
-2-4s: He stops thrashing, closes his eyes and becomes inwardly still in prayer.
-4-6s: He slowly opens his eyes and looks toward the open sky. The light is distant and indistinct; do not show a fully formed Vishnu or Garuda yet.
-6-10s: With trembling effort, he reaches the nearby pink lotus, curls his trunk carefully around its stem and raises it high. His posture changes from frantic struggle to focused prayer. He gives one long, non-verbal pleading elephant call.
+ACTION — A SINGLE CONTINUOUS EMOTIONAL PROGRESSION
+0–2s: Continue Gajendra's raised-trunk posture from Clip 5. His body trembles from exhaustion. The trunk slowly lowers a little as he struggles to keep balance; the crocodile remains attached to the same rear leg. His front legs no longer push with the same force.
+2–4s: Gajendra sinks slightly deeper into the water. His movements become slower and weaker. He stops thrashing, closes his eyes briefly and becomes inwardly still. This is a visible change from physical struggle to prayer, not unconsciousness.
+4–6s: He opens his eyes and turns his gaze upward toward the open sky. A small pink lotus floats within easy reach near his trunk. Keep the sky natural; do not show Vishnu, Garuda, a divine silhouette or a supernatural portal.
+6–9s: With a trembling but deliberate movement, Gajendra curls his trunk around the lotus stem and slowly raises the flower above his head. The crocodile's grip remains visible or clearly implied at the same rear leg. His expression and posture shift from panic to focused devotion.
+9–10s: Hold the lotus upright in the upper-centre of the frame. Gajendra remains trapped; no rescue occurs yet. The lotus is clearly silhouetted against the soft open sky, ready for a precise visual match cut to the small clay lamp in Clip 7.
 
-CAMERA: Water-level close-up as Gajendra sinks; hold steadily on his closed eyes for the prayer; tilt gently toward the indistinct light, then follow the trunk and lotus upward. Keep the lotus centred in the upper third for the final match cut.
+PHYSICAL AND STORY LOGIC
+- This is the SAME continuous struggle as Clip 5, not a fresh encounter.
+- Keep the crocodile attached to the same rear leg; never transfer the grip.
+- Gajendra's strength fades gradually. He does not instantly become peaceful or suddenly sink to an impossible depth.
+- His raised trunk at Clip 5's ending must be continued, then naturally repositioned to reach and lift the nearby lotus.
+- The lotus must be physically within reach; do not make it appear in his trunk or float unnaturally toward him.
+- He remains conscious and alive. No release, no rescue and no appearance of Vishnu yet.
 
-LIGHTING AND STYLE: Muted blue-green, then one controlled shaft of gold on the lotus only. Painterly cinematic realism with mythological grandeur. Blue-green water and natural forest colours. Believable weight and water physics. Vertical 9:16.
+CAMERA AND TRANSITION DESIGN
+Start with the same medium-close water-level composition as Clip 5's final frame. Use a slow, motivated camera drift only as Gajendra's movement weakens. Follow his gaze gently upward, then follow the trunk and lotus. Avoid a sudden angle change.
+FINAL FRAME: lotus centred slightly above the middle of the vertical frame, held by Gajendra's trunk; soft open sky behind it; enough of Gajendra's trunk and head remains visible to identify the action.
+CLIP 6 → CLIP 7 MATCH CUT: Clip 7 must open on a small clay lamp flame at the exact same screen position, size and angle as this lotus. Carry the final sustained devotional musical note from this clip across the cut. The transition is a visual/editorial echo only; do not imply Kavya is literally Gajendra or that the modern and traditional events are the same event. If Flow cannot align the final composition precisely, preserve this lotus ending and make the match cut in the final editor.
 
-AUDIO (generate all of it; speak Telugu lines exactly as written, once)
-Narration (narrator), 1.5-6.5s: "బలం తరిగాక, నారాయణుడిని శరణు వేడాడు."
-NARRATOR VOICE: one mature Telugu-speaking man, about 50, warm low-medium baritone, natural expressive spoken Telugu, clear pronunciation, unhurried intimate storytelling. Not an announcer, not robotic. Off-screen; no one on screen lip-syncs it.
-Music: Percussion stops; a soft devotional drone and solo voice without words swells.
-Ambience: Wind hushes, water laps.
-Sound effects: Heavy breath, water closing, one distant conch, emotional non-verbal elephant call at 8s.
-Mix: every spoken word clearly louder than music and effects.
+LIGHTING AND STYLE
+Same natural daylight and blue-green lake palette as Clip 5. As Gajendra turns to prayer, allow only a subtle softening of natural light around the lotus; no supernatural beam, no golden divine glow and no visible deity. Painterly cinematic realism, respectful devotional grandeur, realistic elephant anatomy and water physics. Vertical 9:16.
 
-ENDING: Final frame: lotus centred in the upper third, held by the raised trunk. Next: match cut to a lamp at the exact same position.
+AUDIO — CONTINUOUS TELUGU NARRATION
+Off-screen narrator, approximately 0.2–9.7 seconds. Speak this complete narration exactly, naturally and clearly, with meaningful emotional progression and no long silent gaps:
+"ఎంత ప్రయత్నించినా గజేంద్రుడి బలం క్రమంగా తగ్గిపోయింది. ఇక తన శక్తి సరిపోదని గ్రహించి, ఆ పరమాత్మనే శరణు వేడుకున్నాడు. తొండంతో ఒక కమలాన్ని పైకెత్తి ప్రార్థించాడు."
 
-AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or costume changes, no duplicate people, no floating or merging objects, no unnatural movement, no frozen characters, no slow motion throughout, no gore or blood, no comedy, no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given.
+NARRATOR VOICE: Same mature Telugu-speaking male narrator used in the earlier clips, about 50, warm low-medium baritone, clear natural Telugu pronunciation, intimate devotional storytelling. Not an announcer, not robotic. Off-screen only. No one lip-syncs the narration. Do not rush or omit words.
+
+ANIMAL VOCALISATION: Only natural non-verbal elephant breathing and one soft, strained trumpet as the lotus is raised. No human speech from animals.
+
+MUSIC: The tense percussion from Clip 5 gradually falls away during the first seconds. Introduce a restrained devotional drone and a soft sustained veena/flute note as Gajendra turns inward. End on one held musical note that can carry across the match cut into Clip 7. Keep music beneath narration.
+
+AMBIENCE: Same lake water and forest birds as Clip 5. Let the ambience soften naturally as the struggle slows; do not abruptly mute the world.
+
+SOUND EFFECTS: Water lapping against Gajendra, tired breathing, slight lotus stem movement and a gentle water ripple. No exaggerated magical effects. Keep effects beneath narration.
+
+MIX: Every Telugu word must be clearly intelligible and louder than music and effects. Narration should occupy most of the clip, with only very short natural pauses.
+
+ENDING: Gajendra remains trapped, the crocodile still holding the same rear leg. He raises the lotus in prayer. No divine arrival yet. The next clip opens with a small clay lamp matched to the lotus's exact position and scale, carrying the devotional musical note across the cut.
+
+AVOID: No Vishnu, Garuda, divine silhouette, portal or rescue in this clip. No humans, modern objects or buildings. No blood, wounds, gore or horror. No extra elephant or crocodile, no duplicate animals, no changing leg grip, no changing forehead band, no altered tusks, no human-like elephant expression, no distorted anatomy, extra limbs, floating lotus, lotus appearing magically in the trunk, impossible water physics, sudden sinking, frozen poses, dead gaps, repetitive filler, excessive slow motion, rapid montage, unrelated establishing shot, sudden day/night change, subtitles, captions, titles, on-screen text, logos or watermarks. No extra spoken words.
 ```
 
 ## Clip 7: The small lamp (1:00–1:10)
