@@ -7,7 +7,7 @@
 
 ## Purpose
 
-నీ తోడుగా is a Telugu cinematic storytelling series in which a deity, in a recognisable divine form, accompanies a person in present-day India. Each episode is inspired by a specific traditional account associated with that deity and creates a meaningful emotional connection between the traditional account and a fictional modern human story.
+నీ తోడుగా is a Telugu cinematic storytelling series in which traditional devotional accounts with fictional modern human stories. A deity's role and visibility are chosen story by story; a deity need not physically appear in the modern world. Each episode is inspired by a specific traditional account associated with that deity and creates a meaningful emotional connection between the traditional account and a fictional modern human story.
 
 The viewer should naturally experience all three:
 1. The feeling of watching a beautiful mythological movie.
@@ -62,11 +62,13 @@ Important correction: In the traditional Gajendra Moksham sequence, Gajendra str
 
 - `00_MASTER_WORKFLOW.md` — operating rules and deliverables.
 - `01_STORY_LIBRARY_AND_SOURCE_REGISTER.md` — all 20 proposed story pairings and source-check requirements.
-- `stories/01_GAJENDRA_MOKSHAM_PILOT.md` — pilot concept, corrections, approval gates and production status.
+- `stories/01_GAJENDRA_MOKSHAM_PILOT.md` — selected story architecture, source boundary, continuity bible, pilot findings and next action.
+- `stories/01_GAJENDRA_MOKSHAM_PRODUCTION_LOG.md` — chronological test results, creative decisions and production changes.
+- `stories/01_GAJENDRA_MOKSHAM_FLOW_PROMPTS.md` — canonical nine-clip Google Flow prompts.
 
 ## Change control
 
-Only the user can lock a creative decision. ChatGPT may recommend changes, explain trade-offs and flag risks, but must not silently overwrite approved creative direction. Keep a clear status: DRAFT / FOR REVIEW / APPROVED / LOCKED / IN PRODUCTION / COMPLETED.
+GitHub is the source of truth. The assistant maintains the canonical files and logs every test, decision and prompt change; the user should not need to request routine updates. Fetch current files before editing, then re-fetch and verify every update. Preserve prior decisions and evidence. Keep a clear status: DRAFT / FOR REVIEW / APPROVED / LOCKED / IN PRODUCTION / COMPLETED.
 
 ## Brand identity and production system
 
