@@ -80,3 +80,14 @@ Clip 1 has already been generated. Preserve it as the available take; do not ask
 - **Visual continuity:** Current Flow tier cannot use video references; use the extracted final frame of Clip 3 as Clip 4's starting-frame image.
 - **Audio review boundary:** Uploaded file includes audio, but narration wording/pronunciation and mix have not been certified. Do not claim audio approval.
 - **Status:** Clip 3 preserved; no regeneration requested. Clip 4 rewritten with an explicit, believable cause-and-effect chain and checked against the approved nine-clip spine.
+
+
+## 2026-12-23 — Production Clip 4 review and Clip 5 transition
+
+- **Asset:** User-uploaded Google Flow MP4; 720×1280, 24 fps, 10.03 seconds.
+- **Visual observations:** Kavya remains recognisable in the dark-green saree and low bun. The clip shows her counting/handling cash near the pinned bills, moving to the stove and turning a knob, then the LPG cylinder becomes visible beside her as she sits on the bench looking distressed. The mid-clip frame still shows a visible blue burner flame, so the exact moment the gas runs out is not visually confirmed; the final emotional beat is clear.
+- **Continuity decision:** Clip 4 is preserved; no regeneration requested. Clip 5 deliberately transitions to the traditional lake world; do not attach Clip 4 or its final frame.
+- **Reference decision:** Generate and supply one visible Gajendra/crocodile/lake keyframe as the sole Flow image reference for Clip 5. It anchors the new traditional world and avoids trying to use a modern-world frame for an unrelated setting.
+- **Clip 5 logic correction:** Replace prior ripple opening and broad time-lapse instruction with a direct, spatially clear cause-and-effect struggle. The crocodile remains attached to the same rear leg; Gajendra pushes toward the left bank while the crocodile pulls him backward. Keep the ordeal's duration implied, not compressed into sudden day/night changes.
+- **Narration:** Revised to carry a complete meaningful Telugu thought across most of the 10-second clip.
+- **Audio review boundary:** Audio track exists, but narration pronunciation, clarity and mix remain unverified. Do not claim audio approval.
