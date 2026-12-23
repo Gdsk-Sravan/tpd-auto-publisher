@@ -1,0 +1,151 @@
+# 00 — Master Workflow and Production Rules
+
+## 1. Creative north star
+
+Create cinematic Telugu stories where a deity accompanies an ordinary person in present-day India. The series is not a lecture, a moral-of-the-day format or a retelling with a modern name pasted onto it. It must feel like a complete, emotionally engaging short film while introducing a real traditional account associated with the deity.
+
+The intended audience experience is all three together:
+- “I watched a beautiful mythological movie.”
+- “I felt emotionally connected to the deity and the human character.”
+- “I discovered/understood a traditional story.”
+
+## 2. Agreed foundations
+
+- Setting: present-day India — villages, towns, cities, homes, workplaces and ordinary public spaces.
+- Deity: appears in a recognisable divine form from the beginning. The viewer may see the deity even when the human character cannot.
+- Default visibility rule: only the main human character sees the deity, but an episode may vary this if its story requires.
+- Deity is an active, meaningful character, not merely a narrator or decorative background figure.
+- Traditional story: the source of inspiration must be identified and researched.
+- Modern story: fictional. Never imply that the modern incident happened in scripture.
+- In the traditional account God may act powerfully. In the modern story divine presence must not become a guaranteed magic shortcut.
+- One echo gesture can connect the old and new stories through a match cut when natural and meaningful.
+- Vary story shapes. Do not use the same shape in consecutive episodes.
+
+## 3. Flexible story shapes
+
+Choose the shape that best serves each episode and explain why:
+1. **Unseen companion** — viewer sees God before the human character does.
+2. **Old story first** — open in the traditional account, then transition to the modern parallel.
+3. **Silent** — action and sound carry the story, with minimal narration or one final line.
+4. **Wonder or celebration** — no crisis required; discovery, festival, gratitude or shared joy.
+5. **Gentle humour** — a small human muddle opens into the traditional account.
+
+These are examples, not an exhaustive list. New shapes may be proposed.
+
+## 4. Source and authenticity protocol
+
+Before scripting:
+- Identify the exact traditional account and primary textual source, including book/canto/chapter/verse where possible.
+- Prefer reliable editions/translations and compare reputable commentaries or regional traditions where the account varies.
+- Distinguish: (A) primary text, (B) later/regional/popular tradition, (C) interpretation, (D) fictional modern addition.
+- Do not merge variants without telling the user.
+- Do not invent direct quotations, divine dialogue or scriptural details.
+- Mark uncertain details **VERIFY**. Do not pass them into production until checked.
+- Provide a concise source card and source notes for the user.
+- If no reliable source is established, change the framing to “popular tradition/retelling” or choose another story.
+
+## 5. Stage gates
+
+### Stage 0 — Select story
+Present deity, traditional account, source, modern premise, central conflict, emotional turn, proposed shape, and why this story is worth making. Check for repetition and feasibility.
+
+### Stage 1 — Source check and outline
+Give:
+- source summary and exact references;
+- facts/variants/uncertainties;
+- five-to-eight-line modern story outline;
+- emotional arc and deity's narrative role;
+- proposed echo gesture, if any;
+- intended ending and why it is earned.
+Ask for approval. Do not move forward on an unapproved outline.
+
+### Stage 2 — Telugu script
+After outline approval, write the complete natural spoken-Telugu narration and dialogue. It must have a compelling opening, clear visual storytelling, meaningful emotional development, a satisfying ending and no unnecessary sermon. Time it realistically. Dialogue limits are guidance, not a reason to make speech unnatural. Show the clip/scene breakdown and estimated duration.
+
+Review the script for:
+- source accuracy;
+- story logic and continuity;
+- emotional credibility;
+- deity's meaningful role;
+- no magical shortcut or unsupported promise;
+- natural Telugu;
+- no forced moral;
+- clear distinction between traditional account and fiction.
+
+Ask for approval/lock.
+
+### Stage 3 — Visual bible
+Create fixed character and location reference prompts in English:
+- character identity, approximate age, face, hair, costume, colours, ornaments, body type and defining visual details;
+- deity appearance consistent with respectful iconography and chosen tradition;
+- location layout, time, lighting, props and palette.
+Create reusable @names. Maintain identical faces, costumes and props across clips/parts unless a story explicitly requires a change.
+
+### Stage 4 — Google Flow clip prompts
+For each clip, provide:
+- clip number and duration;
+- purpose in story;
+- exact @ingredients required;
+- starting composition and positions;
+- action described in chronological beats/seconds;
+- camera framing and one clear camera movement;
+- lighting, environment and ambient sound;
+- spoken line or “no dialogue”;
+- continuity/link to previous and next clip;
+- negative constraints (no extra people/limbs, no costume drift, no text, no logos, no unwanted transformations).
+Prompts must be self-contained. Do not rely on Flow remembering a previous prompt. Keep action physically achievable within the clip. Do not overload one clip with too many events. Use vertical 9:16. Draft low resolution, inspect faces/hands/costume/action, then regenerate only failed clips. Check current Flow model, duration and credit cost in the product UI rather than treating old estimates as guaranteed.
+
+### Stage 5 — Cover
+Create one strong vertical reel cover image (9:16 unless platform layout needs a safe-area variant). One central visual idea, emotionally readable at thumbnail size, recognisable deity/human relationship, clean hierarchy and space for title added in the editor. Do not bake text into generated imagery unless explicitly requested. Keep cover title short, natural and curiosity-led, not misleading. Use the official IRH identity only where the user asks for it; do not invent a Nee Thoduga logo.
+
+### Stage 6 — Caption and metadata
+Deliver:
+- final title;
+- Telugu-first caption with natural simple English only where useful;
+- concise source note;
+- fiction/AI disclosure;
+- one meaningful share line;
+- restrained relevant hashtags;
+- optional pinned comment if it genuinely adds value.
+Do not claim the fictional modern story is a real event or scriptural episode.
+
+### Stage 7 — Final QC and handover
+Check final narration, visual continuity, source card, disclosure, cover, caption, pacing, sound and platform safe areas. Provide a production checklist and record status. Do not call a reel complete until the user confirms the final export is ready/posted.
+
+## 6. Duration and clip grid
+
+- 90 seconds / nine 10-second clips is the initial default, not a law.
+- A 180-second / 18-clip two-part episode is allowed when the story truly needs it.
+- Some stories may be shorter or longer if the platform and narrative justify it.
+- A clip is a production unit, not necessarily a story beat. One beat may span multiple clips; one clip may contain a simple transition.
+- Never stretch a weak story to fill a duration.
+
+## 7. Telugu voice and narration
+
+- Natural spoken Telugu, easy for a broad audience.
+- Avoid difficult literary Telugu, Hindi/Hinglish and unnatural translations.
+- Emotion should come through action, silence, expressions and precise lines.
+- Do not explain what the viewer can already understand visually.
+- Avoid generic motivational statements and forced moral endings.
+- Keep dialogue concise, but never sacrifice natural speech to satisfy a rigid word count.
+
+## 8. Trust and respectful depiction
+
+- Never mock or trivialise a deity, sacred account or devotee.
+- Do not invent scripture or attribute invented lines to a deity as canonical speech.
+- Fictional dialogue is allowed only as clearly fictional storytelling, consistent with the deity's character and respectful context.
+- No gore or exploitative depiction.
+- Avoid claiming that a prayer guarantees a particular worldly outcome.
+- Do not make the deity a convenient device that erases every human consequence.
+
+## 9. Approval and status vocabulary
+
+Use these statuses precisely:
+- DRAFT — work in progress.
+- FOR REVIEW — user decision required.
+- APPROVED — user approved this stage.
+- LOCKED — no changes without explicit request.
+- IN PRODUCTION — Flow/editor work underway.
+- COMPLETED — user confirms final deliverable.
+
+A user approval applies only to the stage explicitly approved. Approval of an outline is not approval of the script, visuals, cover or caption.
