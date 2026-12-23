@@ -132,6 +132,18 @@ Check final narration, visual continuity, source card, disclosure, cover, captio
 - Avoid generic motivational statements and forced moral endings.
 - Keep dialogue concise, but never sacrifice natural speech to satisfy a rigid word count.
 
+
+
+## 7A. Transition design — mandatory for every clip handoff
+
+- Treat transitions as part of the story, not as an editor's afterthought. Every clip must be designed in relation to the clip immediately before and after it.
+- Before drafting a prompt, inspect the actual preceding clip's final seconds and identify its final subject, movement, composition, direction, lighting, emotional state and sound.
+- For a continuous scene, begin the next clip from a visually compatible position/action using the best available preceding final frame. Do not reset the scene, camera axis, character position or prop state without a motivated passage of time.
+- For a change of location, time, character group or story-world (especially modern-to-traditional and traditional-to-modern), design a deliberate bridge. Choose a meaningful visual or audio motif already present in the story: match a shape/gesture/movement, carry a sound or musical note across the cut, use a short shared narration bridge, or combine these. The bridge must make the relationship understandable without implying that the two worlds or characters are literally equivalent.
+- Do not hard-cut from one unrelated wide establishing shot to another unless the story intentionally calls for a shock cut and the user approves it.
+- Specify both the outgoing end image/sound of Clip N and the incoming opening image/sound of Clip N+1. The two should form one editorial transition. If Flow cannot generate both ends reliably, provide a concrete editor instruction (match cut, sound bridge, short dissolve or motivated cut) for final assembly; do not pretend a single still reference guarantees a seamless transition.
+- Check transitions in sequence at normal playback speed, not only by reviewing clips individually. Record whether each handoff is approved, needs editorial repair or remains unverified.
+
 ## 8. Trust and respectful depiction
 
 - Never mock or trivialise a deity, sacred account or devotee.
