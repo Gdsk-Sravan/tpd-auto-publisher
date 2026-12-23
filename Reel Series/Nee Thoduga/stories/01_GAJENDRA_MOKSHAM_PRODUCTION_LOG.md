@@ -1,0 +1,36 @@
+# Story 01 — Production and Test Log
+
+Chronological evidence and decision log. The assistant maintains this file whenever a test is reviewed, a creative or production decision is made, a prompt changes, a continuity issue is discovered or a stage changes status. The user should not need to request routine documentation.
+
+## 2026-12-23 — Technical pilot A: modern tiffin-centre scene
+
+- **Asset:** User-generated 5-second Google Flow MP4 shared in conversation.
+- **Purpose:** Validate Kavya, Ramana, shop design, motion, Telugu dialogue/audio and the proposed seated-Vishnu composition.
+- **Review:** Human characters and shop were visually promising; cinematic treatment was good. Vishnu's seated presence read as decorative/statue-like and the story did not explain why he was there.
+- **Audio:** An audio track was present. Pronunciation, lip-sync and mix were not certified.
+- **Decision:** Keep the modern character/environment direction; remove Vishnu's unexplained physical appearance from modern shop scenes.
+
+## 2026-12-23 — Technical pilot B: Gajendra Moksham divine arrival
+
+- **Asset:** User-generated 5-second Google Flow MP4 shared in conversation.
+- **Purpose:** Validate Gajendra, crocodile, lotus, Vishnu, Garuda, golden divine lighting and mythological cinematic scale.
+- **Review:** Strong devotional visual direction. Gajendra/lotus/crocodile establish the struggle; golden light creates anticipation; Vishnu's traditional four-armed form and Garuda create a strong reveal. The reveal is rapid, so the full rescue clip needs more breathing room. Monitor Garuda's proportions and preserve the crocodile's grip in earlier clips.
+- **Audio:** An audio track was present. Telugu pronunciation, narration, lip-sync and music balance were not certified.
+- **Decision:** Select this visual direction for the traditional sequence. No third pilot is required.
+
+## 2026-12-23 — Story architecture decision
+
+- Separate the modern fictional story and traditional devotional account into distinct visual worlds.
+- Modern world: Kavya and Ramana. Vishnu does not sit in or physically appear inside the tiffin centre.
+- Traditional world: Gajendra, crocodile, Vishnu and Garuda.
+- Keep the lotus/lamp echo as an editorial bridge; do not equate human exhaustion with Gajendra's spiritual surrender.
+- Keep the divine arrival and rescue entirely within Clip 8's traditional sequence.
+- Clip 9 returns to Kavya and Ramana; bills remain visible and there is no magical resolution.
+- Rationale: the divine appearance has a clear narrative purpose, and the two visual tests indicate the mythological arrival is the stronger spectacle.
+
+## 2026-12-23 — GitHub documentation and prompt revision
+
+- Update the series README and master workflow to reflect story-led deity visibility and assistant-owned documentation.
+- Replace the stale pilot outline with the selected architecture, test findings, continuity bible, nine-clip spine and next action.
+- Revise the nine Flow prompts: remove unexplained seated Vishnu from modern scenes; keep Clip 8 entirely within the traditional account.
+- No production clip has yet been generated or approved. Next action is Clip 1 only.
