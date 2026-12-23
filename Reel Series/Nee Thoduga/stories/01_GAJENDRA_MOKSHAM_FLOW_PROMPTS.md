@@ -393,97 +393,154 @@ No Vishnu, Garuda or deity in the modern shop. No decorative divine figure. No c
 
 ## Clip 8: The arrival (1:10–1:20)
 
-Attach: final frame of Clip 6 (lake), plus Vishnu, Garuda and Gajendra/crocodile references. Do not attach Kavya or shop references; this clip remains entirely in the traditional lake setting.
+**Reference:** Attach the exact final frame of Clip 6 (Gajendra holding the lotus in the lake) as the sole image reference. It anchors Gajendra, the lotus lake, daylight and established visual world. Do not attach Clip 7's lamp/shop frame. Vishnu and Garuda must be generated from the detailed identity descriptions below; if previously approved Vishnu/Garuda character reference images are already available in the user's Flow project, they may be added as character ingredients, but do not add unrelated images.
 
 ```text
-Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (speech, music, ambience and sound effects). Audio must be generated with the video.
-Use the supplied reference images to preserve established faces, costumes, location, lighting and composition style. Continue with fresh movement; do not simply hold or repeat the reference frame.
+Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (Telugu narration, devotional music, ambience and sound effects). Audio must be generated with the video.
+
+REFERENCE AND STORY-WORLD:
+Use the supplied final frame of Clip 6 to preserve the exact Gajendra identity, raised lotus, lake, forest, mountain, daylight and natural colour palette. This is a return to the traditional Gajendra Moksham account after Clip 7's modern shop scene. Do NOT attempt to morph the shop lamp into sunlight, lake reflection, lotus or any other object. Do not include the modern shop or Kavya in this clip.
 
 CLIP 8 OF 9 | 1:10–1:20
 
-STORY PURPOSE: Devotional climax: Vishnu arrives on Garuda and releases Gajendra. Keep this entire clip within the traditional account.
-Traditional account from the Bhagavata Purana, staged respectfully. Elephants never speak.
+STORY PURPOSE:
+The devotional climax. Gajendra's prayer is answered: Lord Vishnu arrives on Garuda and releases him from the crocodile. The entire clip remains in the traditional account from Srimad Bhagavatam, Canto 8, chapters 2–4. Treat the account respectfully. Do not invent dialogue or present cinematic staging as a verbatim scriptural quotation.
 
-CHARACTERS AND APPEARANCE
-VISHNU: traditional four-armed Lord Vishnu. Serene oval face, gentle lotus-shaped eyes, soft compassionate half-smile, deep blue complexion, long black hair, tall balanced proportions. Yellow silk dhoti and yellow silk upper cloth, tall golden crown (kirita), golden earrings, necklace, armlets, bangles, long flower garland, U-shaped Vaishnava forehead mark. EXACTLY four arms: upper right hand holds the discus (Sudarshana chakra), upper left holds the conch, lower left holds the mace, lower right holds a pink lotus. Never a normal human.
-GARUDA: immense divine eagle mount, golden-brown feathers, cream-white head and chest, curved golden beak, wide wings with darker tips, small gold collar. A bird form, not a human figure.
-GAJENDRA: majestic adult male elephant, very large, even slate-grey skin, broad ears with pinkish speckled edges, two medium curved ivory tusks of equal length, long strong trunk, one plain gold forehead band.
-CROCODILE: one very large mugger crocodile, dark olive-brown ridged scales, broad snout, pale yellow eyes.
+CHARACTER CONTINUITY
 
+GAJENDRA: The SAME majestic adult male elephant established in Clips 5 and 6: slate-grey skin, broad ears with pink-speckled edges, two medium curved ivory tusks, long strong trunk, plain gold forehead band. He is still in the same blue-green lotus lake, holding the pink lotus raised in his trunk at the start. Preserve his face, proportions, markings and position.
 
-LOCATION
-LOTUS LAKE (never redesign): forest lake with clear blue-green water, clusters of pink lotuses and round leaves, muddy reed bank on the LEFT, dense tall green trees behind, a distant three-peaked mountain, open sky above.
+CROCODILE: The SAME single large mugger crocodile from Clips 5 and 6: dark olive-brown ridged scales, broad snout and pale yellow eyes. It remains attached to the SAME rear leg at the beginning. No blood, wounds or gore.
 
-STARTING COMPOSITION: Low on the lake: Gajendra holding the lotus aloft, crocodile on his rear leg, golden light approaching above.
+LORD VISHNU: Reverential traditional four-armed divine form; deep blue complexion, serene compassionate face, long dark hair, yellow silk garments, golden crown and traditional gold ornaments. EXACTLY four arms throughout. Preserve the established attribute arrangement: upper right holds Sudarshana chakra; upper left holds conch; lower left holds mace; lower right holds pink lotus. During the release, the Sudarshana chakra leaves the upper right hand and returns to that same hand after the action. Never add, remove, duplicate or swap arms or attributes. Vishnu is divine, not a normal human dressed in costume.
 
-ACTION (clear four-beat progression; do not add extra business)
-0-2s: Garuda descends decisively from the open sky with Vishnu seated securely on his back. One powerful wingbeat sends broad rings across the lake.
-2-4s: In one controlled movement, Vishnu releases the Sudarshana chakra from his upper right hand. Show the discus as a clean golden arc, not a violent attack.
-4-6s: The golden arc passes the crocodile; its jaws open and it releases Gajendra. Gajendra rises free in the water. No injury, blood or graphic detail. Do not add a separate fight or extra rescue action.
-6-10s: Hold on Gajendra rising free, breathing and looking toward Vishnu with gratitude. Vishnu remains on Garuda above the lake, serene and compassionate. Let the audience absorb the rescue; do not cut to the modern story.
+GARUDA: Majestic divine eagle mount, golden-brown feathers, cream-white head and chest, curved golden beak, wide powerful wings with darker tips. Clearly a bird with natural eagle anatomy, not a human body with wings. Vishnu is seated securely on Garuda's back.
 
-CAMERA: One low upward angle as Garuda descends; a brief clean follow of the discus; cut to Gajendra visibly free; settle into a steady medium-wide view of Gajendra visibly free and Vishnu above him. Avoid multiple fast camera moves.
+LOCATION:
+The exact same blue-green forest lake from Clips 5 and 6: pink lotuses and round green leaves, muddy reed bank on the LEFT, dense green trees and distant three-peaked mountain, open sky. Same daylight and weather. No location reset or night/day change.
 
-LIGHTING AND STYLE: Controlled golden divine light at the lake, contrasted with blue-green water and natural forest colours. Painterly cinematic realism with mythological grandeur. Blue-green water and natural forest colours. Believable weight and water physics. Vertical 9:16.
+OPENING AND TRANSITION FROM CLIP 7:
+Clip 7 ends on Kavya holding the small practical lamp while Ramana has heard her request. That modern scene ends cleanly. In final editing, use a motivated straight cut back to the established lake world, not a visual morph or forced match cut. Carry a soft sustained note from Clip 7 across the cut for about half a second, then let the lake ambience become audible. The narrator bridges the two story strands with the word "అటు" (on the other side of the story), not "అదే సమయంలో" as a literal claim that the events happen simultaneously.
+Opening image: begin close enough to recognise Gajendra and the raised lotus, with the lake and sky visible. Garuda is already a distant approaching silhouette high in the open sky; do not begin with a new unrelated wide establishing shot or an unexplained flash.
 
-AUDIO (generate all of it; speak Telugu lines exactly as written, once)
-Narration (narrator), 0.8-5.0s: "శరణన్నవాడిని కాపాడటానికి నారాయణుడు వచ్చాడు."
-NARRATOR VOICE: one mature Telugu-speaking man, about 50, warm low-medium baritone, natural expressive spoken Telugu, clear pronunciation, unhurried intimate storytelling. Not an announcer, not robotic. Off-screen; no one on screen lip-syncs it.
-Music: Full but respectful devotional swell with temple drums, falling to one gentle note at 6s.
-Ambience: Rushing wind over the lake; water settling; distant forest birds.
-Sound effects: Great wingbeats, conch, discus hum, water release, one restrained temple bell as Gajendra is freed.
-Mix: every spoken word clearly louder than music and effects.
+ACTION — CLEAR CAUSE AND EFFECT
+0–2s: Continue Gajendra's raised-lotus posture. A distant Garuda approaches from the open sky, growing naturally larger. Gajendra looks upward but remains trapped; crocodile grip stays on the same rear leg.
+2–4s: Garuda descends with one powerful, controlled wingbeat. Vishnu is seated securely on his back, calm and compassionate. The wingbeat sends realistic ripples across the lake and gently moves lotus leaves. No explosive shockwave.
+4–6s: Vishnu releases the Sudarshana chakra from his upper right hand in one clean, controlled golden arc toward the crocodile. The discus reaches the crocodile; its jaws open and it releases Gajendra. Show no cutting, blood, injury detail or violent struggle.
+6–8s: Gajendra's rear leg comes free. His body rises and steadies in the water. The lotus remains in his trunk. The crocodile is released and moves away beneath the water without attacking again. Gajendra is visibly safe.
+8–10s: Settle into a composed devotional tableau: Gajendra free in the foreground, lotus raised in gratitude; Vishnu seated on Garuda above/near the lake, looking compassionately toward him. Keep all figures readable in one coherent composition. End on this calm image, not on a random close-up or abrupt action freeze.
 
-ENDING: End on Gajendra safe in the lake as Vishnu looks upon him compassionately. Next: return to Kavya's shop the following morning.
+PHYSICAL AND ICONOGRAPHIC LOGIC:
+- Gajendra begins trapped; the crocodile releases only after the Sudarshana reaches it.
+- The same rear leg is released. No grip transfer or unexplained disappearance.
+- Gajendra remains the same size and position relative to the lake.
+- Vishnu stays seated on Garuda; no floating unsupported deity.
+- Exactly four arms and the four stated attributes; no extra hands, swapped objects or duplicated discus.
+- No second elephant, crocodile, Vishnu or Garuda.
 
-AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or costume changes, no duplicate people, no floating or merging objects, no unnatural movement, no frozen characters, no slow motion throughout, no gore or blood, no comedy, no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given. Vishnu has exactly four arms with the four stated attributes; never two, six or eight arms, never swapped attributes, never human skin. No severed body parts. No second Vishnu in any frame.
+CAMERA:
+Use a continuous motivated camera move: begin in a medium view of Gajendra and lotus; gently tilt/pan upward to include the approaching Garuda; follow the descent just enough to keep Vishnu readable; return smoothly to Gajendra as the discus releases him; settle into the final medium-wide tableau. No frantic montage, random angle jumps or unnecessary extreme close-ups.
+
+LIGHTING AND STYLE:
+Natural daylight and the same blue-green lake palette as Clips 5 and 6. Add restrained warm divine light around Vishnu and Garuda only as they arrive; it should illuminate the scene naturally, not become a blinding effect. Painterly cinematic realism, devotional grandeur, calm dignity, realistic feathers, elephant anatomy and water physics. Vertical 9:16.
+
+AUDIO — ONE CONTINUOUS TELUGU NARRATION:
+Narrator begins almost immediately, approximately 0.2 seconds, and continues naturally until approximately 9.7 seconds. Use this exact Telugu narration, spoken clearly at a natural pace:
+
+"కావ్య సహాయం అడిగింది. అటు, గజేంద్రుడి మొర విని విష్ణువు గరుడుడిపై చేరుకున్నాడు. సుదర్శనంతో మొసలి పట్టు విడిపించి గజేంద్రుడిని రక్షించాడు."
+
+The word "అటు" is the narrative bridge back to the traditional strand. Do not say "అదే సమయంలో" or imply literal simultaneous chronology. Do not add an extra moral or additional dialogue.
+
+NARRATOR VOICE: Same mature Telugu-speaking male narrator used in previous clips, about 50, warm low-medium baritone, clear natural Telugu pronunciation, intimate devotional storytelling. Keep the same voice identity and approximate loudness as earlier clips. No announcer style, no robotic delivery, no rushed words, no long gaps. Off-screen only.
+
+MUSIC AND AUDIO TRANSITION:
+At the opening, continue the soft sustained note from Clip 7 for a brief moment, then blend into a restrained devotional orchestral swell as Garuda approaches. Do not restart with a loud musical hit. Build only as Vishnu arrives; soften after Gajendra is released. End with a calm sustained veena/flute note that can carry into Clip 9's opening.
+AMBIENCE: Lake water, light forest birds, breeze through trees. The ambience becomes gently present after the opening audio bridge.
+SOUND EFFECTS: One powerful but natural Garuda wingbeat, soft air movement, restrained conch resonance, clear but subtle Sudarshana hum, water ripples as the crocodile releases Gajendra. No exaggerated explosions or horror sounds.
+MIX: Narration must remain clearly intelligible and louder than music and effects. Keep narration continuous across most of the 10 seconds; only very short natural pauses.
+
+ENDING AND HANDOFF TO CLIP 9:
+End on the calm final tableau: Gajendra safe in the lake, lotus still raised, Vishnu seated on Garuda looking compassionately toward him. Hold the composition long enough to read the rescue. The final devotional note and the sound of settling water continue to the end.
+Clip 9 begins the following morning in Kavya's shop. In final editing, use a clean motivated cut from the lake settling to the soft morning kettle/steel-vessel ambience. Carry the final musical note briefly under the first narration phrase, then resolve into the warm modern-world music. Do not match-cut the lotus to the vessel or force any visual transformation.
+
+AVOID:
+No Kavya, Ramana, modern shop, lamp or modern objects. No visual morph between lamp and lake. No literal simultaneity claim. No blood, wounds, gore or severed body parts. No extra arms, hands, fingers, legs, tusks or wings. No changing faces, costumes, attributes or animal identities. No human body for Garuda. No floating or merging objects, no impossible water physics, no duplicate characters, no sudden day/night change, no frantic montage, no frozen poses, no dead gaps, no repetitive filler, no comedy, no subtitles, captions, titles, on-screen text, signage, logos or watermarks. No extra spoken words.
 ```
 
 ## Clip 9: Two handles (1:20–1:30)
 
-Attach: the entire generated Clip 1 video as the continuity reference, plus the Ramana character reference only if Flow requires a separate character ingredient.
+**Reference:** Attach the exact final frame of Clip 7 as the sole image reference for Kavya, Ramana and the tiffin-centre setting. It anchors their faces, costumes and shop geography. Instruct Flow to change the lighting/time to the following morning while retaining the same people and location. Do not attach Clip 8's lake image.
 
 ```text
-Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (speech, music, ambience and sound effects). Audio must be generated with the video.
-Use the supplied reference images to preserve established faces, costumes, location, lighting and composition style. Continue with fresh movement; do not simply hold or repeat the reference frame.
+Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (Ramana's Telugu dialogue, narrator, music, morning ambience and sound effects). Audio must be generated with the video.
+
+REFERENCE AND CONTINUITY:
+Use the supplied final frame of Clip 7 to preserve Kavya, Ramana, their faces, clothing and the same tiffin-centre/tea-stall geography. This is the following morning, not the same night. Recreate the shop in soft morning daylight; do not preserve the night lighting. The lamp is no longer in Kavya's hands. The unpaid bills remain pinned where they were. The LPG cylinder remains beside the stove. The heavy two-handled steel sambar vessel remains in the shop. Do not redesign or magically repair anything.
 
 CLIP 9 OF 9 | 1:20–1:30
 
-STORY PURPOSE: Resolution: the problems remain, but she is no longer carrying them alone.
-This modern story is fiction inspired by a devotional account.
+STORY PURPOSE:
+A grounded modern resolution. Kavya has asked Ramana for help. The following morning, he helps her lift the heavy vessel. Her financial and practical problems have not disappeared; what changes is that she accepts practical support instead of carrying everything alone. This modern story is fiction. Do not imply that Ramana is Vishnu or that his help is a supernatural miracle.
 
-CHARACTERS AND APPEARANCE
-KAVYA: Indian woman, early 30s, oval face, medium-brown complexion, large dark-brown eyes, straight nose, slim average build, about 5 ft 4 in. Black hair tied in a simple low bun. Simple dark green cotton saree with a plain dark green short-sleeved blouse, pallu tucked at the waist. No jewellery, no visible makeup, no changes. Modest, slightly tired, expressive face.
-RAMANA: Indian man, mid 50s, neighbouring tea seller. Round weathered face, warm brown complexion, short salt-and-pepper hair, short grey moustache, clean-shaven chin, medium stocky build, about 5 ft 6 in. Faded blue half-sleeved cotton shirt, plain dark grey trousers, rubber sandals. Kind, grounded, unshowy.
+CHARACTERS
 
-LOCATION
-TIFFIN CENTRE (never redesign): small open-fronted roadside Indian tiffin centre. Weathered pale-green walls, terracotta tiled awning. Front: chest-high wooden counter with a worn steel top. One wooden bench on the LEFT of the frontage. Stove: two-burner gas stove with one iron dosa pan at the back RIGHT. Two wooden shelves of stacked steel plates and tumblers on the back wall. One large steel water drum and one large steel sambar vessel with two handles. One bare warm bulb hanging at centre. A small unlit clay oil lamp on the shelf. A tea stall stands next door on the right. Modest and lived-in.
+KAVYA: Same Indian woman, early 30s, oval face, medium-brown complexion, large dark-brown eyes, straight nose, slim average build. Black hair in a simple low bun. Same dark green cotton saree and plain matching short-sleeved blouse, pallu tucked at waist. Preserve exact face, body, hairstyle and clothing from Clips 1–7. She looks tired but steadier and more open; no sudden makeover.
 
-STARTING COMPOSITION: Next morning. Kavya stands at one handle of the heavy sambar vessel; the other handle is empty. The unpaid bills still hang on the nail. The shop is an ordinary, lived-in place. No deity appears physically in this modern scene.
+RAMANA: Same Indian man, mid-50s, round weathered face, warm brown complexion, short salt-and-pepper hair, short grey moustache, medium stocky build. Same faded blue half-sleeved cotton shirt, dark grey trousers and rubber sandals. Preserve his face, build and clothing from Clips 2, 3 and 7. Kind and practical, not heroic or supernatural.
 
-ACTION (continuous, keep everyone moving naturally)
-0-2s: She begins to pull alone, stops, and looks toward the tea stall.
-2-4s: Ramana is already stepping in; she holds the free handle out toward him.
-4-7s: They lift together on one breath, the vessel rises level, they shuffle to the counter and set it down safely.
-7-10s: They set the vessel down safely. Kavya exhales, then accepts a glass of tea from Ramana and takes one unhurried sip. Keep the unpaid bills visible in the background. Kavya and Ramana share a brief relieved look. The unpaid bills remain visible; their situation is not magically solved.
+LOCATION:
+Same small open-fronted roadside tiffin centre: weathered pale-green walls, terracotta tiled awning, chest-high wooden counter with worn steel top, wooden bench on the LEFT, two-burner stove and iron dosa pan at back RIGHT, shelves of steel plates and tumblers, steel water drum, large two-handled steel sambar vessel, central warm bulb, small clay lamp on the shelf. Ramana's tea stall is immediately to the RIGHT. Same shop geography and props as earlier clips.
 
-CAMERA: Begin on the empty handle, move into a steady medium two-shot for the shared lift, briefly include the unpaid bills in the same composition, then settle into a quiet wide frame with Kavya and Ramana. No rapid montage.
+STARTING COMPOSITION:
+Following morning, soft natural sunlight. Begin in a medium shot of the heavy steel sambar vessel on a low stable surface near the counter. Kavya is at one handle; the opposite handle is empty. The unpaid bills are clearly visible on the wall behind her. Ramana approaches from the RIGHT side, from his neighbouring tea stall. No new accident or extra problem.
 
-LIGHTING AND STYLE: Fresh soft morning sunlight, warm amber and natural green, no divine blaze. Painterly cinematic realism, grounded present-day India. Warm amber, earthy brown and natural green palette. Natural skin and fabric, believable weight and physics. Vertical 9:16.
+ACTION — ONE BELIEVABLE SHARED TASK
+0–2s: Kavya places both hands on her handle and tests the weight. She pauses, looks toward Ramana, then leaves the other handle clearly available. Do not show her struggling theatrically or dropping the vessel.
+2–4s: Ramana steps beside the opposite handle, meets her eyes briefly and says naturally: "పదమ్మా, ఇద్దరం చేద్దాం." He grips the opposite handle only after speaking.
+4–7s: They coordinate with one small shared effort, lift the vessel level together, take one or two careful steps and set it down securely on the counter. The vessel must move as one heavy object; no sliding, floating, bending or impossible weight.
+7–8.5s: They release the handles. Kavya exhales, looks at Ramana with quiet gratitude and gives a small genuine smile. Ramana responds with a modest reassuring nod. Do not add a hug or melodramatic reaction.
+8.5–10s: Hold a stable medium-wide composition with both standing beside the vessel, ready to continue the day's work. Keep the unpaid bills visible in the background. No tea hand-off; no extra business. End on shared work and quiet human connection.
 
-AUDIO (generate all of it; speak Telugu lines exactly as written, once)
-Ramana (on screen), 2.2-4.2s: "పద అమ్మా, ఇద్దరం చేద్దాం."
-Narration (narrator), 7.2-9.6s: "సాయం అందుకోవడం ఓటమి కాదు."
-NARRATOR VOICE: one mature Telugu-speaking man, about 50, warm low-medium baritone, natural expressive spoken Telugu, clear pronunciation, unhurried intimate storytelling. Not an announcer, not robotic. Off-screen; no one on screen lip-syncs it.
-RAMANA VOICE: mature Telugu-speaking man, mid 50s, warm, slightly husky, unhurried, accurate lip sync.
-Music: Gentle resolved veena and flute, final soft bell at 9.6s.
-Ambience: Morning birds, light traffic, simmering kettle.
-Sound effects: Both handles clink, shared effort breath, vessel landing, tea glass.
-Mix: every spoken word clearly louder than music and effects.
+CAMERA:
+One continuous motivated camera move. Begin with both handles and Kavya's hands visible; widen naturally as Ramana enters from the RIGHT; track the shared lift at waist height; settle into a stable two-shot showing both people, the vessel and unpaid bills. Do not cut away during the lift. Avoid random close-ups, fast montage or unnecessary angle changes.
 
-ENDING: Final frame: Kavya holding her tea beside Ramana, both facing the day's work with the unpaid bills still visible. Film ends.
+LIGHTING AND STYLE:
+Soft fresh morning daylight, natural warm/earthy palette, warm amber and muted greens. Grounded contemporary Indian roadside shop. Painterly cinematic realism, believable skin, fabric, steel reflections and weight. No divine glow or mythological visual effects. Vertical 9:16.
 
-AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or costume changes, no duplicate people, no floating or merging objects, no unnatural movement, no frozen characters, no slow motion throughout, no gore or blood, no comedy, no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given.
+AUDIO — CONTINUOUS NARRATION AND ONE NATURAL DIALOGUE LINE:
+Narrator begins at approximately 0.2 seconds and carries the thought forward from Clip 8. Speak the following Telugu narration naturally, with no long silence:
+
+"సమస్యలు మాత్రం అలాగే ఉన్నాయి. కానీ ఈసారి, ఆ బరువును కావ్య ఒంటరిగా మోయలేదు."
+
+RAMANA, on screen, approximately 2.2–4.2 seconds, speaks once with natural accurate Telugu lip-sync:
+"పదమ్మా, ఇద్దరం చేద్దాం."
+
+After Ramana's line, narrator continues at approximately 7.2–9.7 seconds:
+"సాయం అడగడం ఓటమి కాదు. కలిసి నిలబడటమే తోడు."
+
+NARRATOR VOICE: Same mature Telugu-speaking male narrator from Clips 1–8, about 50, warm low-medium baritone, natural expressive Telugu, clear pronunciation, intimate storytelling. Keep voice identity, tone and loudness consistent. Do not rush. Do not sound like an announcer or robotic TTS.
+RAMANA VOICE: Same mature Telugu-speaking man from earlier clips, mid-50s, warm slightly husky conversational Telugu, unhurried and kind. Accurate lip-sync. No extra dialogue.
+
+AUDIO HANDOFF FROM CLIP 8:
+Clip 8 ends with a sustained devotional veena/flute note and settling lake water. For final assembly, carry the note for roughly half a second across the cut, then let it resolve naturally into a soft warm modern instrumental bed. The lake water sound should crossfade into a gentle kettle simmer and morning street ambience. Do not use a loud music reset or abrupt silence. This is an audio bridge only; do not attempt to transform water visually into steam or the vessel.
+
+MUSIC:
+Gentle resolved veena and flute with restrained warm strings. Keep music under narration and Ramana's dialogue. No sudden dramatic swell. Resolve naturally at the end; no loud bell or artificial sting.
+
+AMBIENCE:
+Morning birds, light traffic, distant tea-stall sounds and a soft simmering kettle. Natural, low-level and continuous.
+
+SOUND EFFECTS:
+Two steel handles touched, coordinated effort breath, soft saree movement, vessel gently set down on the counter. No exaggerated metallic clang. Keep effects below dialogue and narration.
+
+MIX:
+Narration and Ramana's dialogue must be clearly intelligible and consistently louder than music and effects. Avoid competing voices. Keep the narrator's thought flowing across the dialogue with natural timing; no long silent gaps.
+
+FINAL FRAME AND ENDING:
+End on a composed medium-wide shot of Kavya and Ramana standing side by side after setting the vessel down. Both are ready to continue the day's work. The unpaid bills remain plainly visible in the background. The last image should communicate shared responsibility, not a magically solved life. Hold this final composition steadily for the final 0.8–1.0 seconds so the reel has a deliberate, complete ending.
+
+AVOID:
+No Vishnu, Garuda, deity, divine glow or supernatural event in the modern shop. No implication Ramana is Vishnu. No unpaid bills disappearing, no money appearing, no cylinder magically refilled, no new accident, no dropped vessel, no tea hand-off, no hug, no extra characters, no face/body/costume changes, no duplicate people, no malformed hands or extra fingers, no floating vessel, no impossible weight or physics, no frozen characters, no dead gaps, no repetitive filler, no slow motion throughout, no rapid montage, no sudden lighting change, no subtitles, captions, titles, on-screen text, signage, logos or watermarks. No extra spoken words beyond the narration and Ramana's single line.
 ```
 
 ## One-shot prompt release gate — mandatory
