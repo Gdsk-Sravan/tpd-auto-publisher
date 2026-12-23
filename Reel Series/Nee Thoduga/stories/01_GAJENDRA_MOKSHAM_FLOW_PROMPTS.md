@@ -2,6 +2,13 @@
 
 **Revision:** Post-pilot-test creative direction. See `01_GAJENDRA_MOKSHAM_PILOT.md` and `01_GAJENDRA_MOKSHAM_PRODUCTION_LOG.md` for decisions and test records.
 
+## Global audio and action standard — mandatory for every clip
+
+- Every 10-second clip must have a meaningful, naturally flowing Telugu narration/dialogue track across most of its duration. Do not use one brief sentence and leave the rest of the clip silent. Begin near the opening and carry the thought through near the ending, allowing only short intentional pauses for emotional beats or key sound effects. If a clip is deliberately silent, it must be an explicit approved creative choice, not an accidental omission.
+- Narration must be complete, story-relevant and emotionally useful. It should add context, tension, curiosity or feeling without merely describing what is already visible. Keep natural Telugu pacing; the brand-kit word guide is flexible, not a hard cap. Never rush speech to fit.
+- Visual action must progress continuously and purposefully from the first seconds to the last. Each beat must lead naturally into the next. No long static holds, dead air, repetitive filler actions or unrelated gestures. A brief still moment is acceptable only when it has a deliberate emotional purpose.
+- The prompt preflight must check narration coverage and action coverage separately. Do not release a prompt if either feels thin for its full 10-second duration.
+
 ## Set up before Clip 1
 
 - In Flow choose **Omni 1.2 Flash, 9:16, 10 seconds**, with sound.
@@ -14,7 +21,7 @@
 
 ## Clip 1: Every plate but no pause (0:00–0:10)
 
-Attach: Kavya and shop reference images.
+Attach: NONE. Clip 1 is text-to-video only. Do not attach reference images, screenshots or videos.
 
 ```text
 Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (speech, music, ambience and sound effects). Audio must be generated with the video.
@@ -42,13 +49,14 @@ CAMERA: Start wide to establish shop and bench; follow her in one fluid medium t
 
 LIGHTING AND STYLE: Clear warm morning sunlight, the bulb lit, natural greens outside. No supernatural glow or unexplained divine figure in the modern setting. Painterly cinematic realism, grounded present-day India. Warm amber, earthy brown and natural green palette. Natural skin and fabric, believable weight and physics. Vertical 9:16.
 
-AUDIO (generate all of it; speak Telugu lines exactly as written, once)
-Narration (narrator), 1.0-5.0s: "అందరి ఆకలి తీర్చే కావ్యకు, తీరికే లేదు."
-NARRATOR VOICE: one mature Telugu-speaking man, about 50, warm low-medium baritone, natural expressive spoken Telugu, clear pronunciation, unhurried intimate storytelling. Not an announcer, not robotic. Off-screen; no one on screen lip-syncs it.
-Music: Restrained warm veena and light flute, gentle pulse, low under voice.
-Ambience: Light street traffic, distant morning birds, customers murmuring without words.
-Sound effects: Dosa sizzle, steel plates, boiling bubble, flame knob click, vessel scraping at 9s.
-Mix: every spoken word clearly louder than music and effects.
+AUDIO (generate all audio with the video; narration must flow through most of the clip)
+Narration (off-screen narrator), approximately 0.5-9.5s. Speak this complete Telugu narration naturally, with expressive pacing and no long gaps:
+"ఉదయం మొదలైన దగ్గర నుంచి... అందరి అవసరాలూ చూసుకుంటూ కావ్య చేతులు ఒక్క క్షణం కూడా ఆగలేదు. అందరి ఆకలి తీరుస్తోంది... కానీ తన అలసటను మాత్రం పట్టించుకునే సమయం ఆమెకు లేదు."
+NARRATOR VOICE: one mature Telugu-speaking man, about 50, warm low-medium baritone, natural expressive spoken Telugu, clear pronunciation, intimate storytelling. Not an announcer, not robotic. Off-screen; no one on screen lip-syncs it. Deliver the full narration clearly within the clip without rushing or omitting words.
+Music: Restrained warm veena and light flute, gentle pulse, very low beneath the narration.
+Ambience: Light street traffic, distant morning birds, customers murmuring without intelligible words.
+Sound effects: Dosa sizzle, steel plates, boiling bubbles, flame knob click and vessel scraping near 9s. Keep effects present but never mask narration.
+Mix: Narration must remain clearly intelligible throughout. Balance music and effects below the voice.
 
 ENDING: End on Kavya straining at the handle. Next: Ramana reaches for the other handle.
 
