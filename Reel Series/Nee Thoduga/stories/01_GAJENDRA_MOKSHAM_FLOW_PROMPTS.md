@@ -453,3 +453,8 @@ AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or cos
 The nine prompts are governed by a strict 90-credit budget: one generation per clip. Before sending each prompt, complete a production preflight covering story/source accuracy, action feasibility within 10 seconds, character and prop continuity, camera plan, exact Telugu audio content and timing, music/ambience/SFX balance, reference-image availability and attachment instructions, negative constraints, and the next-clip handoff. Keep each clip's action count realistic. Do not send a prompt while a required reference or key decision is missing.
 
 After generation, review the take for diagnosis and continuity planning. Do not default to asking for a regeneration or imply that spare credits exist. Preserve the take and improve only clips that have not yet been generated, unless the user explicitly changes the credit budget.
+
+
+## Transition standard added after Clip 5 review
+
+Every future prompt must explicitly design its transition with the actual preceding clip. For same-world continuity, use the preceding clip's final frame and preserve exact positions, action, props, light and camera geography. For cross-world/topic changes, use a meaningful match image/gesture, sound/music carry-over and/or narration bridge; never jump between unrelated shots without a story reason. Specify outgoing and incoming images/sounds and provide an editor repair instruction if Flow cannot render the transition. Review handoffs as a sequence. Do not imply spiritual equivalence between modern characters and scriptural figures.
