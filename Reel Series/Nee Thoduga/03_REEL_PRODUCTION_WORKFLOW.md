@@ -39,7 +39,7 @@ Use this workflow whenever the user says “Create a Nee Thoduga reel” or equi
 ## 5. Production bible and continuity
 Prepare story-specific references:
 - Character sheets: face, age range, build, hair, costume, accessories, front/side/three-quarter/full-body views and emotional range.
-- Deity sheet: exact form/tradition, arms, attributes/weapons, ornaments, clothing, vehicle, companions, posture, iconographic and regional conventions. Distinguish textual description from later artistic convention.
+- Deity sheet: exact form/tradition, arms, attributes/weapons, ornaments, clothing, vehicle, companions, posture, iconographic and regional conventions. Distinguish textual description from later artistic convention. Decide whether the deity belongs in the modern world at all; never insert a deity as a decorative background figure.
 - Location sheets: architecture, geography, time, weather, layout and recurring details.
 - Prop sheet: appearance, size, material, colour and hand/side placement.
 - Voice bible: fixed identity, timbre, accent, pace, emotional range and pronunciation for each speaker.
