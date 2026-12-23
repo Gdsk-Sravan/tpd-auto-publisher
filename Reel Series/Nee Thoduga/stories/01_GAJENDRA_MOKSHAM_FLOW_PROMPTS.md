@@ -51,7 +51,7 @@ LIGHTING AND STYLE: Clear warm morning sunlight, the bulb lit, natural greens ou
 
 AUDIO (generate all audio with the video; narration must flow through most of the clip)
 Narration (off-screen narrator), approximately 0.5-9.5s. Speak this complete Telugu narration naturally, with expressive pacing and no long gaps:
-"ఉదయం మొదలైన దగ్గర నుంచి... అందరి అవసరాలూ చూసుకుంటూ కావ్య చేతులు ఒక్క క్షణం కూడా ఆగలేదు. అందరి ఆకలి తీరుస్తోంది... కానీ తన అలసటను మాత్రం పట్టించుకునే సమయం ఆమెకు లేదు."
+"ఉదయం మొదలైనప్పటి నుంచి కావ్య చేతులు ఆగలేదు. అందరి ఆకలి తీరుస్తూ, తన అలసటను మాత్రం మౌనంగా భరిస్తోంది."
 NARRATOR VOICE: one mature Telugu-speaking man, about 50, warm low-medium baritone, natural expressive spoken Telugu, clear pronunciation, intimate storytelling. Not an announcer, not robotic. Off-screen; no one on screen lip-syncs it. Deliver the full narration clearly within the clip without rushing or omitting words.
 Music: Restrained warm veena and light flute, gentle pulse, very low beneath the narration.
 Ambience: Light street traffic, distant morning birds, customers murmuring without intelligible words.
