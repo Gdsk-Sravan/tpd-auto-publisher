@@ -67,3 +67,7 @@ Important correction: In the traditional Gajendra Moksham sequence, Gajendra str
 ## Change control
 
 Only the user can lock a creative decision. ChatGPT may recommend changes, explain trade-offs and flag risks, but must not silently overwrite approved creative direction. Keep a clear status: DRAFT / FOR REVIEW / APPROVED / LOCKED / IN PRODUCTION / COMPLETED.
+
+## Brand identity and production system
+
+- [`NEE_THODUGA_BRAND_KIT_V1.0.md`](./NEE_THODUGA_BRAND_KIT_V1.0.md) — approved working foundation for the series' permanent brand identity, story-specific direction and reusable production templates.
