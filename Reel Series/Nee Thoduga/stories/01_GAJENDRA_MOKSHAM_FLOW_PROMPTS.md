@@ -16,7 +16,7 @@
 - Each clip lists what to attach. A final frame alone won't hold a character who wasn't in it.
 - Paste only the prompt for the current clip into Flow, one generation at a time.
 - Production order is strictly sequential: generate and review Clip 1, then request Clip 2, and so on. Do not generate or send all nine prompts together.
-- Use the final frame of the previous clip as a continuity reference where specified, but preserve the full written character and location descriptions because each clip may be generated in a different account.
+- From Clip 2 onward, attach the entire previously generated video as the continuity reference in Google Flow (not just its final frame). Ask Flow to use the full video to preserve established character identity, costume, location, lighting, movement and audio continuity while creating fresh action. Do not substitute screenshots or still images unless Flow cannot accept or analyse the full video; only then extract and visibly provide the necessary screenshots. Clip 1 is text-to-video only and has no attachments. Preserve the full written character and location descriptions because clips may be generated in different accounts.
 - Keep the story and character bible fixed. The two five-second visual pilots have been reviewed. The selected direction removes Vishnu's unexplained seated appearance from modern scenes and keeps his divine arrival in the traditional Gajendra sequence. See the pilot and production log for rationale. The assistant must log production discoveries and update canonical files; the user should not need to request routine documentation.
 
 ## Clip 1: Every plate but no pause (0:00–0:10)
@@ -65,7 +65,7 @@ AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or cos
 
 ## Clip 2: The offered hand (0:10–0:20)
 
-Attach: final frame of Clip 1, plus Ramana reference.
+Attach: the entire generated Clip 1 video as the continuity reference, plus Ramana reference.
 
 ```text
 Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (speech, music, ambience and sound effects). Audio must be generated with the video.
@@ -200,7 +200,7 @@ AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or cos
 
 ## Clip 5: The grip (0:40–0:50)
 
-Attach: final frame of Clip 4 for the first ripple only; then Gajendra, crocodile and lake references.
+Attach: the entire generated Clip 4 video as the continuity reference for the opening transition, then Gajendra, crocodile and lake references.
 
 ```text
 Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (speech, music, ambience and sound effects). Audio must be generated with the video.
@@ -245,7 +245,7 @@ AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or cos
 
 ## Clip 6: The lotus (0:50–1:00)
 
-Attach: final frame of Clip 5, plus lake, Gajendra and crocodile references.
+Attach: the entire generated Clip 5 video as the continuity reference, plus lake, Gajendra and crocodile references.
 
 ```text
 Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (speech, music, ambience and sound effects). Audio must be generated with the video.
@@ -290,7 +290,7 @@ AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or cos
 
 ## Clip 7: The small lamp (1:00–1:10)
 
-Attach: final frame of Clip 6 as a COMPOSITION guide only (lotus position), plus Kavya and shop references.
+Attach: the entire generated Clip 6 video as the continuity reference for the lotus-to-lamp composition transition, plus Kavya and shop references.
 
 ```text
 Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (speech, music, ambience and sound effects). Audio must be generated with the video.
@@ -382,7 +382,7 @@ AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or cos
 
 ## Clip 9: Two handles (1:20–1:30)
 
-Attach: final frame of Clip 1 (morning shop layout), plus Ramana reference.
+Attach: the entire generated Clip 1 video as the continuity reference, plus the Ramana character reference only if Flow requires a separate character ingredient.
 
 ```text
 Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (speech, music, ambience and sound effects). Audio must be generated with the video.
