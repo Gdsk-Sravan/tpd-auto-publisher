@@ -1,45 +1,46 @@
-# Gajendra Moksham: 9 Google Flow prompts
+# Gajendra Moksham — Google Flow production prompts
+
+**Revision:** Post-pilot-test creative direction. See `01_GAJENDRA_MOKSHAM_PILOT.md` and `01_GAJENDRA_MOKSHAM_PRODUCTION_LOG.md` for decisions and test records.
 
 ## Set up before Clip 1
 
 - In Flow choose **Omni 1.2 Flash, 9:16, 10 seconds**, with sound.
-- Make one reference image each for Kavya, Ramana, Vishnu, Gajendra with the crocodile, Garuda, the shop and the lake, using the descriptions in these prompts. Reuse the same files in every account.
+- Make reference images for Kavya, Ramana, Gajendra with the crocodile, Vishnu and Garuda, the shop and the lake. Vishnu and Garuda references are used only for the traditional lake sequence, not modern tiffin-centre scenes. Reuse the same files in every account.
 - Each clip lists what to attach. A final frame alone won't hold a character who wasn't in it.
 - Paste only the prompt for the current clip into Flow, one generation at a time.
 - Production order is strictly sequential: generate and review Clip 1, then request Clip 2, and so on. Do not generate or send all nine prompts together.
 - Use the final frame of the previous clip as a continuity reference where specified, but preserve the full written character and location descriptions because each clip may be generated in a different account.
-- Keep the story and character bible fixed. Any improvements discovered during generation should be logged before changing later clips; do not silently alter already approved story beats.
+- Keep the story and character bible fixed. The two five-second visual pilots have been reviewed. The selected direction removes Vishnu's unexplained seated appearance from modern scenes and keeps his divine arrival in the traditional Gajendra sequence. See the pilot and production log for rationale. The assistant must log production discoveries and update canonical files; the user should not need to request routine documentation.
 
 ## Clip 1: Every plate but no pause (0:00–0:10)
 
-Attach: Kavya, Vishnu and shop reference images.
+Attach: Kavya and shop reference images.
 
 ```text
 Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (speech, music, ambience and sound effects). Audio must be generated with the video.
 
 CLIP 1 OF 9 | 0:00–0:10
 
-STORY PURPOSE: Establish Kavya's workload and Vishnu's quiet, unnoticed presence.
+STORY PURPOSE: Establish Kavya's workload and the pressure she places on herself.
 This modern story is fiction inspired by a devotional account.
 
 CHARACTERS AND APPEARANCE
 KAVYA: Indian woman, early 30s, oval face, medium-brown complexion, large dark-brown eyes, straight nose, slim average build, about 5 ft 4 in. Black hair tied in a simple low bun. Simple dark green cotton saree with a plain dark green short-sleeved blouse, pallu tucked at the waist. No jewellery, no visible makeup, no changes. Modest, slightly tired, expressive face.
-VISHNU: traditional four-armed Lord Vishnu. Serene oval face, gentle lotus-shaped eyes, soft compassionate half-smile, deep blue complexion, long black hair, tall balanced proportions. Yellow silk dhoti and yellow silk upper cloth, tall golden crown (kirita), golden earrings, necklace, armlets, bangles, long flower garland, U-shaped Vaishnava forehead mark. EXACTLY four arms: upper right hand holds the discus (Sudarshana chakra), upper left holds the conch, lower left holds the mace, lower right holds a pink lotus. Never a normal human.
 
 LOCATION
 TIFFIN CENTRE (never redesign): small open-fronted roadside Indian tiffin centre. Weathered pale-green walls, terracotta tiled awning. Front: chest-high wooden counter with a worn steel top. One wooden bench on the LEFT of the frontage. Stove: two-burner gas stove with one iron dosa pan at the back RIGHT. Two wooden shelves of stacked steel plates and tumblers on the back wall. One large steel water drum and one large steel sambar vessel with two handles. One bare warm bulb hanging at centre. A small unlit clay oil lamp on the shelf. A tea stall stands next door on the right. Modest and lived-in.
 
-STARTING COMPOSITION: Early busy morning. Kavya at the back right stove. Vishnu seated on the wooden bench at left, clearly visible. Three ordinary customers (different people from all named characters) wait at the counter.
+STARTING COMPOSITION: Early busy morning. Kavya at the back right stove. The wooden bench at left is empty. Three ordinary customers (different people from all named characters) wait at the counter.
 
 ACTION (one continuous, purposeful chain; no repetitive plate handling)
 0-2s: A dosa sizzles on the pan. Kavya flips it cleanly, slides it onto a plate and immediately turns as two customers reach the counter.
 2-4s: She serves the plate, takes payment with the other hand and notices the sambar vessel beginning to boil over.
 4-7s: She quickly lowers the flame and catches the vessel lid before it rattles off. A customer takes the plate and leaves; the queue behind barely moves.
-7-10s: Kavya grips both handles and tries to shift the heavy vessel toward the counter. It barely moves. She exhales, resets her grip and tries again. Vishnu, seated on the left bench, follows her with a compassionate gaze; she passes him without noticing.
+7-10s: Kavya grips both handles and tries to shift the heavy vessel toward the counter. It barely moves. She exhales, resets her grip and tries again. Stay with her effort; no deity or unexplained divine figure appears in the shop.
 
-CAMERA: Start wide to establish shop and bench; follow her in one fluid medium tracking move; brief rack focus to Vishnu's eyes; end on her hands on one vessel handle.
+CAMERA: Start wide to establish shop and bench; follow her in one fluid medium tracking move;  end on her hands on one vessel handle.
 
-LIGHTING AND STYLE: Clear warm morning sunlight, the bulb lit, natural greens outside. No divine glow beyond a very soft rim light on Vishnu. Painterly cinematic realism, grounded present-day India. Warm amber, earthy brown and natural green palette. Natural skin and fabric, believable weight and physics. Vertical 9:16.
+LIGHTING AND STYLE: Clear warm morning sunlight, the bulb lit, natural greens outside. No supernatural glow or unexplained divine figure in the modern setting. Painterly cinematic realism, grounded present-day India. Warm amber, earthy brown and natural green palette. Natural skin and fabric, believable weight and physics. Vertical 9:16.
 
 AUDIO (generate all of it; speak Telugu lines exactly as written, once)
 Narration (narrator), 1.0-5.0s: "అందరి ఆకలి తీర్చే కావ్యకు, తీరికే లేదు."
@@ -51,7 +52,7 @@ Mix: every spoken word clearly louder than music and effects.
 
 ENDING: End on Kavya straining at the handle. Next: Ramana reaches for the other handle.
 
-AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or costume changes, no duplicate people, no floating or merging objects, no unnatural movement, no frozen characters, no slow motion throughout, no gore or blood, no comedy, no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given. Vishnu has exactly four arms with the four stated attributes; never two, six or eight arms, never swapped attributes, never human skin.
+AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or costume changes, no duplicate people, no floating or merging objects, no unnatural movement, no frozen characters, no slow motion throughout, no gore or blood, no comedy, no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given.
 ```
 
 ## Clip 2: The offered hand (0:10–0:20)
@@ -70,18 +71,17 @@ This modern story is fiction inspired by a devotional account.
 CHARACTERS AND APPEARANCE
 KAVYA: Indian woman, early 30s, oval face, medium-brown complexion, large dark-brown eyes, straight nose, slim average build, about 5 ft 4 in. Black hair tied in a simple low bun. Simple dark green cotton saree with a plain dark green short-sleeved blouse, pallu tucked at the waist. No jewellery, no visible makeup, no changes. Modest, slightly tired, expressive face.
 RAMANA: Indian man, mid 50s, neighbouring tea seller. Round weathered face, warm brown complexion, short salt-and-pepper hair, short grey moustache, clean-shaven chin, medium stocky build, about 5 ft 6 in. Faded blue half-sleeved cotton shirt, plain dark grey trousers, rubber sandals. Kind, grounded, unshowy.
-VISHNU: traditional four-armed Lord Vishnu. Serene oval face, gentle lotus-shaped eyes, soft compassionate half-smile, deep blue complexion, long black hair, tall balanced proportions. Yellow silk dhoti and yellow silk upper cloth, tall golden crown (kirita), golden earrings, necklace, armlets, bangles, long flower garland, U-shaped Vaishnava forehead mark. EXACTLY four arms: upper right hand holds the discus (Sudarshana chakra), upper left holds the conch, lower left holds the mace, lower right holds a pink lotus. Never a normal human.
 
 LOCATION
 TIFFIN CENTRE (never redesign): small open-fronted roadside Indian tiffin centre. Weathered pale-green walls, terracotta tiled awning. Front: chest-high wooden counter with a worn steel top. One wooden bench on the LEFT of the frontage. Stove: two-burner gas stove with one iron dosa pan at the back RIGHT. Two wooden shelves of stacked steel plates and tumblers on the back wall. One large steel water drum and one large steel sambar vessel with two handles. One bare warm bulb hanging at centre. A small unlit clay oil lamp on the shelf. A tea stall stands next door on the right. Modest and lived-in.
 
-STARTING COMPOSITION: Kavya gripping one handle of the heavy sambar vessel near the counter. Vishnu seated on the bench at left. Ramana is at his tea stall just right of the shop.
+STARTING COMPOSITION: Kavya gripping one handle of the heavy sambar vessel near the counter. The wooden bench at left is empty. Ramana is at his tea stall just right of the shop.
 
 ACTION (continuous, keep everyone moving naturally)
 0-2s: Kavya pulls; the vessel tilts and hot sambar sloshes to the rim.
 2-4s: Ramana sets down a tea glass, steps in quickly and grips the other handle, steadying it.
 4-7s: She looks at his hand, hesitates, gives a tired polite smile, shakes her head and gently draws the vessel to herself.
-7-10s: Ramana lifts both palms and steps back, still watching. She staggers alone with the weight; Vishnu's gaze moves from her to the released handle.
+7-10s: Ramana lifts both palms and steps back, still watching. She staggers alone with the weight. Ramana watches with concern but does not force his help.
 
 CAMERA: Close-up of the tilting rim, pull to a medium two-shot, insert of the two hands on the two handles, end on the empty released handle with Kavya moving away.
 
@@ -99,7 +99,7 @@ Mix: every spoken word clearly louder than music and effects.
 
 ENDING: End with the free handle swinging slightly and Kavya carrying the weight alone. Next: the same day, dusk.
 
-AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or costume changes, no duplicate people, no floating or merging objects, no unnatural movement, no frozen characters, no slow motion throughout, no gore or blood, no comedy, no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given. Vishnu has exactly four arms with the four stated attributes; never two, six or eight arms, never swapped attributes, never human skin.
+AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or costume changes, no duplicate people, no floating or merging objects, no unnatural movement, no frozen characters, no slow motion throughout, no gore or blood, no comedy, no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given.
 ```
 
 ## Clip 3: Alone till dusk (0:20–0:30)
@@ -117,12 +117,11 @@ This modern story is fiction inspired by a devotional account.
 
 CHARACTERS AND APPEARANCE
 KAVYA: Indian woman, early 30s, oval face, medium-brown complexion, large dark-brown eyes, straight nose, slim average build, about 5 ft 4 in. Black hair tied in a simple low bun. Simple dark green cotton saree with a plain dark green short-sleeved blouse, pallu tucked at the waist. No jewellery, no visible makeup, no changes. Modest, slightly tired, expressive face.
-VISHNU: traditional four-armed Lord Vishnu. Serene oval face, gentle lotus-shaped eyes, soft compassionate half-smile, deep blue complexion, long black hair, tall balanced proportions. Yellow silk dhoti and yellow silk upper cloth, tall golden crown (kirita), golden earrings, necklace, armlets, bangles, long flower garland, U-shaped Vaishnava forehead mark. EXACTLY four arms: upper right hand holds the discus (Sudarshana chakra), upper left holds the conch, lower left holds the mace, lower right holds a pink lotus. Never a normal human.
 
 LOCATION
 TIFFIN CENTRE (never redesign): small open-fronted roadside Indian tiffin centre. Weathered pale-green walls, terracotta tiled awning. Front: chest-high wooden counter with a worn steel top. One wooden bench on the LEFT of the frontage. Stove: two-burner gas stove with one iron dosa pan at the back RIGHT. Two wooden shelves of stacked steel plates and tumblers on the back wall. One large steel water drum and one large steel sambar vessel with two handles. One bare warm bulb hanging at centre. A small unlit clay oil lamp on the shelf. A tea stall stands next door on the right. Modest and lived-in.
 
-STARTING COMPOSITION: Dusk. Kavya, hair bun unchanged with a few damp strands, is hauling the large steel water drum across the shop floor. Vishnu on the bench at left. No customers.
+STARTING COMPOSITION: Dusk. Kavya, hair bun unchanged with a few damp strands, is hauling the large steel water drum across the shop floor. The bench at left remains empty. No customers.
 
 ACTION (keep the heavy drum as the central action)
 0-3s: Kavya grips the rim of the heavy steel water drum and drags it across the rough floor. It catches; she stops, changes her footing and pulls again.
@@ -144,7 +143,7 @@ Mix: every spoken word clearly louder than music and effects.
 
 ENDING: End with her hands on the vessel lid, shoulders shaking. Next: night, the vessel slips.
 
-AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or costume changes, no duplicate people, no floating or merging objects, no unnatural movement, no frozen characters, no slow motion throughout, no gore or blood, no comedy, no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given. Vishnu has exactly four arms with the four stated attributes; never two, six or eight arms, never swapped attributes, never human skin.
+AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or costume changes, no duplicate people, no floating or merging objects, no unnatural movement, no frozen characters, no slow motion throughout, no gore or blood, no comedy, no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given.
 ```
 
 ## Clip 4: The flame goes out (0:30–0:40)
@@ -162,7 +161,6 @@ This modern story is fiction inspired by a devotional account.
 
 CHARACTERS AND APPEARANCE
 KAVYA: Indian woman, early 30s, oval face, medium-brown complexion, large dark-brown eyes, straight nose, slim average build, about 5 ft 4 in. Black hair tied in a simple low bun. Simple dark green cotton saree with a plain dark green short-sleeved blouse, pallu tucked at the waist. No jewellery, no visible makeup, no changes. Modest, slightly tired, expressive face.
-VISHNU: traditional four-armed Lord Vishnu. Serene oval face, gentle lotus-shaped eyes, soft compassionate half-smile, deep blue complexion, long black hair, tall balanced proportions. Yellow silk dhoti and yellow silk upper cloth, tall golden crown (kirita), golden earrings, necklace, armlets, bangles, long flower garland, U-shaped Vaishnava forehead mark. EXACTLY four arms: upper right hand holds the discus (Sudarshana chakra), upper left holds the conch, lower left holds the mace, lower right holds a pink lotus. Never a normal human.
 
 LOCATION
 TIFFIN CENTRE (never redesign): small open-fronted roadside Indian tiffin centre. Weathered pale-green walls, terracotta tiled awning. Front: chest-high wooden counter with a worn steel top. One wooden bench on the LEFT of the frontage. Stove: two-burner gas stove with one iron dosa pan at the back RIGHT. Two wooden shelves of stacked steel plates and tumblers on the back wall. One large steel water drum and one large steel sambar vessel with two handles. One bare warm bulb hanging at centre. A small unlit clay oil lamp on the shelf. A tea stall stands next door on the right. Modest and lived-in.
@@ -189,7 +187,7 @@ Mix: every spoken word clearly louder than music and effects.
 
 ENDING: End on a ripple in the spilled water at her feet. Next: the ripple becomes a forest lake.
 
-AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or costume changes, no duplicate people, no floating or merging objects, no unnatural movement, no frozen characters, no slow motion throughout, no gore or blood, no comedy, no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given. Vishnu has exactly four arms with the four stated attributes; never two, six or eight arms, never swapped attributes, never human skin.
+AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or costume changes, no duplicate people, no floating or merging objects, no unnatural movement, no frozen characters, no slow motion throughout, no gore or blood, no comedy, no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given.
 ```
 
 ## Clip 5: The grip (0:40–0:50)
@@ -297,7 +295,6 @@ This modern story is fiction inspired by a devotional account.
 
 CHARACTERS AND APPEARANCE
 KAVYA: Indian woman, early 30s, oval face, medium-brown complexion, large dark-brown eyes, straight nose, slim average build, about 5 ft 4 in. Black hair tied in a simple low bun. Simple dark green cotton saree with a plain dark green short-sleeved blouse, pallu tucked at the waist. No jewellery, no visible makeup, no changes. Modest, slightly tired, expressive face.
-VISHNU: traditional four-armed Lord Vishnu. Serene oval face, gentle lotus-shaped eyes, soft compassionate half-smile, deep blue complexion, long black hair, tall balanced proportions. Yellow silk dhoti and yellow silk upper cloth, tall golden crown (kirita), golden earrings, necklace, armlets, bangles, long flower garland, U-shaped Vaishnava forehead mark. EXACTLY four arms: upper right hand holds the discus (Sudarshana chakra), upper left holds the conch, lower left holds the mace, lower right holds a pink lotus. Never a normal human.
 
 LOCATION
 TIFFIN CENTRE (never redesign): small open-fronted roadside Indian tiffin centre. Weathered pale-green walls, terracotta tiled awning. Front: chest-high wooden counter with a worn steel top. One wooden bench on the LEFT of the frontage. Stove: two-burner gas stove with one iron dosa pan at the back RIGHT. Two wooden shelves of stacked steel plates and tumblers on the back wall. One large steel water drum and one large steel sambar vessel with two handles. One bare warm bulb hanging at centre. A small unlit clay oil lamp on the shelf. A tea stall stands next door on the right. Modest and lived-in.
@@ -312,7 +309,7 @@ ACTION (continuous, keep everyone moving naturally)
 
 CAMERA: Exact match-cut framing on the flame, pull back to reveal her, over-shoulder toward the neighbouring light, end on her face.
 
-LIGHTING AND STYLE: Single warm lamp against cool night. Vishnu remains seated on the floor a short distance beside Kavya, exactly where he sat at the end of Clip 4; he is visible to viewers but unnoticed by her. He does not move back to the bench. Painterly cinematic realism with mythological grandeur. Cool night interior with warm lamp light. Believable weight and water physics. Vertical 9:16.
+LIGHTING AND STYLE: Single warm lamp against cool night. No deity appears in the modern shop. Painterly cinematic realism with mythological grandeur. Cool night interior with warm lamp light. Believable weight and water physics. Vertical 9:16.
 
 AUDIO (generate all of it; speak Telugu lines exactly as written, once)
 Kavya (on screen), 7.0-9.0s: "రమణన్నా… కొంచెం సాయం చేస్తావా?"
@@ -324,7 +321,7 @@ Mix: every spoken word clearly louder than music and effects.
 
 ENDING: End on her face in two lights, lamp raised. Next: we return to the lake for the answer.
 
-AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or costume changes, no duplicate people, no floating or merging objects, no unnatural movement, no frozen characters, no slow motion throughout, no gore or blood, no comedy, no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given. Vishnu has exactly four arms with the four stated attributes; never two, six or eight arms, never swapped attributes, never human skin.
+AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or costume changes, no duplicate people, no floating or merging objects, no unnatural movement, no frozen characters, no slow motion throughout, no gore or blood, no comedy, no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given. 
 ```
 
 ## Clip 8: The arrival (1:10–1:20)
@@ -337,7 +334,7 @@ Use the supplied reference images to preserve established faces, costumes, locat
 
 CLIP 8 OF 9 | 1:10–1:20
 
-STORY PURPOSE: Vishnu delivers Gajendra; then Kavya sees Vishnu for the first time.
+STORY PURPOSE: Devotional climax: Vishnu arrives on Garuda and releases Gajendra. Keep this entire clip within the traditional account.
 Traditional account from the Bhagavata Purana, staged respectfully. Elephants never speak.
 
 CHARACTERS AND APPEARANCE
@@ -345,10 +342,10 @@ VISHNU: traditional four-armed Lord Vishnu. Serene oval face, gentle lotus-shape
 GARUDA: immense divine eagle mount, golden-brown feathers, cream-white head and chest, curved golden beak, wide wings with darker tips, small gold collar. A bird form, not a human figure.
 GAJENDRA: majestic adult male elephant, very large, even slate-grey skin, broad ears with pinkish speckled edges, two medium curved ivory tusks of equal length, long strong trunk, one plain gold forehead band.
 CROCODILE: one very large mugger crocodile, dark olive-brown ridged scales, broad snout, pale yellow eyes.
-KAVYA: Indian woman, early 30s, oval face, medium-brown complexion, large dark-brown eyes, straight nose, slim average build, about 5 ft 4 in. Black hair tied in a simple low bun. Simple dark green cotton saree with a plain dark green short-sleeved blouse, pallu tucked at the waist. No jewellery, no visible makeup, no changes. Modest, slightly tired, expressive face.
+
 
 LOCATION
-FIRST SETTING: LOTUS LAKE (never redesign): forest lake with clear blue-green water, clusters of pink lotuses and round leaves, muddy reed bank on the LEFT, dense tall green trees behind, a distant three-peaked mountain, open sky above. SECOND SETTING: TIFFIN CENTRE (never redesign): small open-fronted roadside Indian tiffin centre. Weathered pale-green walls, terracotta tiled awning. Front: chest-high wooden counter with a worn steel top. One wooden bench on the LEFT of the frontage. Stove: two-burner gas stove with one iron dosa pan at the back RIGHT. Two wooden shelves of stacked steel plates and tumblers on the back wall. One large steel water drum and one large steel sambar vessel with two handles. One bare warm bulb hanging at centre. A small unlit clay oil lamp on the shelf. A tea stall stands next door on the right. Modest and lived-in.
+LOTUS LAKE (never redesign): forest lake with clear blue-green water, clusters of pink lotuses and round leaves, muddy reed bank on the LEFT, dense tall green trees behind, a distant three-peaked mountain, open sky above.
 
 STARTING COMPOSITION: Low on the lake: Gajendra holding the lotus aloft, crocodile on his rear leg, golden light approaching above.
 
@@ -356,21 +353,21 @@ ACTION (clear four-beat progression; do not add extra business)
 0-2s: Garuda descends decisively from the open sky with Vishnu seated securely on his back. One powerful wingbeat sends broad rings across the lake.
 2-4s: In one controlled movement, Vishnu releases the Sudarshana chakra from his upper right hand. Show the discus as a clean golden arc, not a violent attack.
 4-6s: The golden arc passes the crocodile; its jaws open and it releases Gajendra. Gajendra rises free in the water. No injury, blood or graphic detail. Do not add a separate fight or extra rescue action.
-6-10s: Match the discus's circular golden light to the small lamp flame in the night shop. In the same continuous visual dissolve, reveal Kavya seated on the floor. She turns and sees Vishnu already seated beside her in the exact position established in Clip 4. Hold on her first recognition and his gentle, compassionate gaze.
+6-10s: Hold on Gajendra rising free, breathing and looking toward Vishnu with gratitude. Vishnu remains on Garuda above the lake, serene and compassionate. Let the audience absorb the rescue; do not cut to the modern story.
 
-CAMERA: One low upward angle as Garuda descends; a brief clean follow of the discus; cut to Gajendra visibly free; use a single circular golden-light match dissolve to the lamp flame, then a quiet, steady push-in on Kavya recognising Vishnu. Avoid multiple fast camera moves.
+CAMERA: One low upward angle as Garuda descends; a brief clean follow of the discus; cut to Gajendra visibly free; settle into a steady medium-wide view of Gajendra visibly free and Vishnu above him. Avoid multiple fast camera moves.
 
-LIGHTING AND STYLE: Controlled golden divine light at the lake; returns to soft lamp light in the shop. Painterly cinematic realism with mythological grandeur. Blue-green water and natural forest colours. Believable weight and water physics. Vertical 9:16.
+LIGHTING AND STYLE: Controlled golden divine light at the lake, contrasted with blue-green water and natural forest colours. Painterly cinematic realism with mythological grandeur. Blue-green water and natural forest colours. Believable weight and water physics. Vertical 9:16.
 
 AUDIO (generate all of it; speak Telugu lines exactly as written, once)
 Narration (narrator), 0.8-5.0s: "శరణన్నవాడిని కాపాడటానికి నారాయణుడు వచ్చాడు."
 NARRATOR VOICE: one mature Telugu-speaking man, about 50, warm low-medium baritone, natural expressive spoken Telugu, clear pronunciation, unhurried intimate storytelling. Not an announcer, not robotic. Off-screen; no one on screen lip-syncs it.
 Music: Full but respectful devotional swell with temple drums, falling to one gentle note at 6s.
-Ambience: Rushing wind at the lake; hushed night in the shop.
-Sound effects: Great wingbeats, conch, discus hum, water release, one temple bell at 6s, her soft gasp.
+Ambience: Rushing wind over the lake; water settling; distant forest birds.
+Sound effects: Great wingbeats, conch, discus hum, water release, one restrained temple bell as Gajendra is freed.
 Mix: every spoken word clearly louder than music and effects.
 
-ENDING: End on Kavya and Vishnu looking at each other. She does not touch him and nothing in the shop changes. Next: morning.
+ENDING: End on Gajendra safe in the lake as Vishnu looks upon him compassionately. Next: return to Kavya's shop the following morning.
 
 AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or costume changes, no duplicate people, no floating or merging objects, no unnatural movement, no frozen characters, no slow motion throughout, no gore or blood, no comedy, no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given. Vishnu has exactly four arms with the four stated attributes; never two, six or eight arms, never swapped attributes, never human skin. No severed body parts. No second Vishnu in any frame.
 ```
@@ -391,20 +388,19 @@ This modern story is fiction inspired by a devotional account.
 CHARACTERS AND APPEARANCE
 KAVYA: Indian woman, early 30s, oval face, medium-brown complexion, large dark-brown eyes, straight nose, slim average build, about 5 ft 4 in. Black hair tied in a simple low bun. Simple dark green cotton saree with a plain dark green short-sleeved blouse, pallu tucked at the waist. No jewellery, no visible makeup, no changes. Modest, slightly tired, expressive face.
 RAMANA: Indian man, mid 50s, neighbouring tea seller. Round weathered face, warm brown complexion, short salt-and-pepper hair, short grey moustache, clean-shaven chin, medium stocky build, about 5 ft 6 in. Faded blue half-sleeved cotton shirt, plain dark grey trousers, rubber sandals. Kind, grounded, unshowy.
-VISHNU: traditional four-armed Lord Vishnu. Serene oval face, gentle lotus-shaped eyes, soft compassionate half-smile, deep blue complexion, long black hair, tall balanced proportions. Yellow silk dhoti and yellow silk upper cloth, tall golden crown (kirita), golden earrings, necklace, armlets, bangles, long flower garland, U-shaped Vaishnava forehead mark. EXACTLY four arms: upper right hand holds the discus (Sudarshana chakra), upper left holds the conch, lower left holds the mace, lower right holds a pink lotus. Never a normal human.
 
 LOCATION
 TIFFIN CENTRE (never redesign): small open-fronted roadside Indian tiffin centre. Weathered pale-green walls, terracotta tiled awning. Front: chest-high wooden counter with a worn steel top. One wooden bench on the LEFT of the frontage. Stove: two-burner gas stove with one iron dosa pan at the back RIGHT. Two wooden shelves of stacked steel plates and tumblers on the back wall. One large steel water drum and one large steel sambar vessel with two handles. One bare warm bulb hanging at centre. A small unlit clay oil lamp on the shelf. A tea stall stands next door on the right. Modest and lived-in.
 
-STARTING COMPOSITION: Next morning. Kavya stands at one handle of the heavy sambar vessel; the other handle is empty. The unpaid bills still hang on the nail. Vishnu is seated on the shop floor beside the counter, in the same place where he sat with Kavya the previous night. Do not place him on the bench or move him across the shop.
+STARTING COMPOSITION: Next morning. Kavya stands at one handle of the heavy sambar vessel; the other handle is empty. The unpaid bills still hang on the nail. The shop is an ordinary, lived-in place. No deity appears physically in this modern scene.
 
 ACTION (continuous, keep everyone moving naturally)
 0-2s: She begins to pull alone, stops, and looks toward the tea stall.
 2-4s: Ramana is already stepping in; she holds the free handle out toward him.
 4-7s: They lift together on one breath, the vessel rises level, they shuffle to the counter and set it down safely.
-7-10s: They set the vessel down safely. Kavya exhales, then accepts a glass of tea from Ramana and takes one unhurried sip. Keep the unpaid bills visible in the background. Vishnu remains seated on the floor beside the counter, watching with a gentle smile; Kavya briefly glances toward him.
+7-10s: They set the vessel down safely. Kavya exhales, then accepts a glass of tea from Ramana and takes one unhurried sip. Keep the unpaid bills visible in the background. Kavya and Ramana share a brief relieved look. The unpaid bills remain visible; their situation is not magically solved.
 
-CAMERA: Begin on the empty handle, move into a steady medium two-shot for the shared lift, briefly include the unpaid bills in the same composition, then settle into a quiet wide frame with Kavya, Ramana and Vishnu. No rapid montage.
+CAMERA: Begin on the empty handle, move into a steady medium two-shot for the shared lift, briefly include the unpaid bills in the same composition, then settle into a quiet wide frame with Kavya and Ramana. No rapid montage.
 
 LIGHTING AND STYLE: Fresh soft morning sunlight, warm amber and natural green, no divine blaze. Painterly cinematic realism, grounded present-day India. Warm amber, earthy brown and natural green palette. Natural skin and fabric, believable weight and physics. Vertical 9:16.
 
@@ -418,7 +414,7 @@ Ambience: Morning birds, light traffic, simmering kettle.
 Sound effects: Both handles clink, shared effort breath, vessel landing, tea glass.
 Mix: every spoken word clearly louder than music and effects.
 
-ENDING: Final frame: Kavya holding her tea beside Ramana, Vishnu seated on the floor beside the counter, bills still visible on the nail. Film ends.
+ENDING: Final frame: Kavya holding her tea beside Ramana, both facing the day's work with the unpaid bills still visible. Film ends.
 
-AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or costume changes, no duplicate people, no floating or merging objects, no unnatural movement, no frozen characters, no slow motion throughout, no gore or blood, no comedy, no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given. Vishnu has exactly four arms with the four stated attributes; never two, six or eight arms, never swapped attributes, never human skin.
+AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or costume changes, no duplicate people, no floating or merging objects, no unnatural movement, no frozen characters, no slow motion throughout, no gore or blood, no comedy, no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given.
 ```
