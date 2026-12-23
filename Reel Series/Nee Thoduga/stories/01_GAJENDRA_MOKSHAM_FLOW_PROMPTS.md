@@ -332,46 +332,63 @@ AVOID: No Vishnu, Garuda, divine silhouette, portal or rescue in this clip. No h
 
 ## Clip 7: The small lamp (1:00–1:10)
 
-Attach: the entire generated Clip 6 video as the continuity reference for the lotus-to-lamp composition transition, plus Kavya and shop references.
+Attach **the extracted exact final frame of Clip 6** as the sole image reference in Google Flow. The current Flow tier cannot use a video as a continuity reference. This image is used for the lotus-to-lamp match cut only. Do not attach Clip 4's final frame or unrelated images. Kavya and the shop must be recreated from the continuity description below.
 
 ```text
-Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (speech, music, ambience and sound effects). Audio must be generated with the video.
-Use the supplied reference images to preserve established faces, costumes, location, lighting and composition style. Continue with fresh movement; do not simply hold or repeat the reference frame.
+Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (Kavya's Telugu dialogue, music, ambience and sound effects). Audio must be generated with the video.
+
+REFERENCE AND MATCH CUT:
+The supplied image is the exact final frame of Clip 6. Recreate its pink lotus as a small clay oil lamp flame in the EXACT same screen position, approximate size, angle and focus. Match the flame to the lotus centre and petals' silhouette as closely as possible. This is the opening image of Clip 7. The traditional lake must not remain visible after the match cut. The transition is an editorial visual echo only; Kavya is not literally Gajendra, and her request for practical help is not spiritually equivalent to Gajendra's prayer.
 
 CLIP 7 OF 9 | 1:00–1:10
 
-STORY PURPOSE: Visual echo: Kavya raises a lamp and at last asks for help. It is not presented as equal to Gajendra's surrender.
-This modern story is fiction inspired by a devotional account.
+STORY PURPOSE:
+Return from the traditional Gajendra account to Kavya's modern fictional story. This is the emotional turning point: after refusing help and reaching the limits of what she can manage alone, Kavya makes a deliberate, difficult choice to ask Ramana for practical help. The scene must make that decision believable and earned.
 
-CHARACTERS AND APPEARANCE
-KAVYA: Indian woman, early 30s, oval face, medium-brown complexion, large dark-brown eyes, straight nose, slim average build, about 5 ft 4 in. Black hair tied in a simple low bun. Simple dark green cotton saree with a plain dark green short-sleeved blouse, pallu tucked at the waist. No jewellery, no visible makeup, no changes. Modest, slightly tired, expressive face.
+CHARACTER — KAVYA:
+Indian woman, early 30s, oval face, medium-brown complexion, large dark-brown eyes, straight nose, slim average build. Black hair tied in a simple low bun, now slightly loosened with a few strands near her temples. Same dark green cotton saree and plain matching short-sleeved blouse, pallu tucked at the waist. No jewellery, no visible makeup. Tired, emotionally restrained, not melodramatic. Preserve the same face, body, hairstyle and clothing as earlier Kavya clips.
 
-LOCATION
-TIFFIN CENTRE (never redesign): small open-fronted roadside Indian tiffin centre. Weathered pale-green walls, terracotta tiled awning. Front: chest-high wooden counter with a worn steel top. One wooden bench on the LEFT of the frontage. Stove: two-burner gas stove with one iron dosa pan at the back RIGHT. Two wooden shelves of stacked steel plates and tumblers on the back wall. One large steel water drum and one large steel sambar vessel with two handles. One bare warm bulb hanging at centre. A small unlit clay oil lamp on the shelf. A tea stall stands next door on the right. Modest and lived-in.
+LOCATION AND CONTINUITY:
+Same small open-fronted roadside tiffin centre: weathered pale-green walls, terracotta tiled awning, chest-high wooden counter with worn steel top, wooden bench on the LEFT, two-burner gas stove and iron dosa pan at back RIGHT, shelves of steel plates and tumblers, large steel water drum, large two-handled steel sambar vessel, central warm bulb and small clay lamp. Ramana's tea stall is immediately to the RIGHT.
+Continue the modern story from Clip 4's established situation: Kavya had counted the small amount of cash, seen the unpaid bills, discovered the LPG problem and sat exhausted on the wooden bench. Do NOT invent a floor collapse, spilled water, fallen lid, broken shop, power failure or any new accident. The bills remain unpaid. The cylinder remains beside the stove. The shop is quiet at night. The small clay lamp is a practical lamp she has just lit and is holding near the counter; it is not a supernatural object.
 
-STARTING COMPOSITION: Dark shop, gas and bulb out. Open on a tight shot of a small clay lamp flame centred in the upper third, exactly where the lotus was, held by Kavya's hand.
+STARTING COMPOSITION:
+Open on the lamp flame in the exact matched composition from the Clip 6 lotus. Slowly pull back to reveal Kavya seated on the same wooden bench, holding the lit clay lamp near the counter. The pinned bills and the LPG cylinder are visible in the background, grounding the scene in the actual earlier problem. She is tired and quiet, gathering the courage to speak.
 
-ACTION (continuous, keep everyone moving naturally)
-0-2s: The flame nearly blows out; her other hand quickly shields it.
-2-4s: Reveal Kavya rising from the floor to her knees, tear-wet eyes, spilled water and fallen lid around her.
-4-7s: She looks at the heavy vessel, then toward the tea stall next door; her lips tremble and she hesitates.
-7-10s: She stands, raises the lamp toward the stall and calls out. A warm light switches on next door and falls across her face.
+ACTION — ONE CLEAR EMOTIONAL DECISION:
+0–1.5s: Exact lotus-to-lamp match cut. The pink lotus image becomes a real small golden lamp flame, same position and scale. The final sustained veena note from Clip 6 carries seamlessly into this opening.
+1.5–3.5s: Camera slowly pulls back. Reveal Kavya seated on the bench, holding the small lamp carefully. Her eyes move from the flame to the unpaid bills and then to the heavy steel sambar vessel. She understands that tomorrow's work will still be waiting.
+3.5–5.5s: She looks toward the neighbouring tea stall on the RIGHT. She hesitates, lowers her eyes, takes a quiet breath, then makes up her mind. Her expression changes from shame and exhaustion to a small, vulnerable resolve.
+5.5–8.5s: Kavya rises from the bench while keeping the lamp steady, turns toward the open side of the shop and calls naturally, with accurate Telugu lip-sync:
+"రమణన్నా… కొంచెం సాయం చేస్తావా?"
+8.5–10s: From the neighbouring tea stall, Ramana responds to the call by appearing at its doorway or turning toward her; do not have him enter the shop or begin lifting anything yet. He looks concerned and attentive. Kavya holds his gaze. End with both in the same frame if possible, establishing that he has heard her. The next clip returns to the traditional world for Vishnu's arrival; the final modern resolution comes in Clip 9.
 
-CAMERA: Exact match-cut framing on the flame, pull back to reveal her, over-shoulder toward the neighbouring light, end on her face.
+CAMERA AND TRANSITION DESIGN:
+The first frame must match the lotus composition precisely. Pull back slowly from flame to Kavya without a hard internal cut. Keep the lamp in the foreground while the bills and cylinder become visible behind her. Pan gently toward the right only when Kavya looks toward Ramana's stall. End with Kavya in the near foreground and Ramana visible at the neighbouring stall doorway. No random angle changes.
+Clip 7 → Clip 8 transition: end on the small lamp flame still visible in the foreground, with Ramana having heard Kavya. Carry one restrained sustained devotional note into Clip 8. Clip 8 must return to the same lake world and open with a meaningful visual bridge from this flame to a controlled golden reflection on the lake before Vishnu's arrival. Do not use an unrelated establishing shot. This is an editorial bridge between two distinct story worlds, not a literal equivalence.
 
-LIGHTING AND STYLE: Single warm lamp against cool night. No deity appears in the modern shop. Painterly cinematic realism with mythological grandeur. Cool night interior with warm lamp light. Believable weight and water physics. Vertical 9:16.
+LIGHTING AND STYLE:
+Night outside, warm practical lamp light on Kavya's face, with a modest ambient warm bulb inside the shop if still functioning. Do not make the whole shop suddenly dark; no power failure was established. Cool night tones outside and restrained warm amber around the lamp. Painterly cinematic realism, grounded contemporary India. Natural skin, believable lamp flame and shadows. Vertical 9:16.
 
-AUDIO (generate all of it; speak Telugu lines exactly as written, once)
-Kavya (on screen), 7.0-9.0s: "రమణన్నా… కొంచెం సాయం చేస్తావా?"
-KAVYA VOICE: natural Telugu-speaking woman, early 30s, soft medium pitch, slightly tired, conversational, accurate lip sync.
-Music: Devotional drone softens into a single veena.
-Ambience: Crickets, light night wind.
-Sound effects: Match flare, flame flutter, saree rustle, a stall latch and switch click at 9.5s.
-Mix: every spoken word clearly louder than music and effects.
+AUDIO — ONE SPOKEN LINE:
+KAVYA, on screen, approximately 5.5–8.5 seconds:
+"రమణన్నా… కొంచెం సాయం చేస్తావా?"
 
-ENDING: End on her face in two lights, lamp raised. Next: we return to the lake for the answer.
+KAVYA VOICE: Natural Telugu-speaking woman in her early 30s, soft medium pitch, slightly tired, sincere and hesitant. Conversational Telugu, not theatrical. Accurate lip-sync. Speak the line once, clearly, with a small emotional pause after "రమణన్నా". No narrator voice over this dialogue.
 
-AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or costume changes, no duplicate people, no floating or merging objects, no unnatural movement, no frozen characters, no slow motion throughout, no gore or blood, no comedy, no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given. 
+MUSIC: Continue the held devotional veena note from Clip 6 across the opening match cut, then gently blend into restrained warm strings. Keep it subtle and below Kavya's voice. No dramatic impact or sudden music change.
+
+AMBIENCE: Quiet night street, distant traffic, a few insects and soft night breeze. Faint tea-stall ambience from Ramana's side.
+
+SOUND EFFECTS: Gentle lamp flame flutter, slight saree rustle as Kavya rises, soft wooden bench movement, distant tea-stall utensil sound. Keep effects natural and below dialogue.
+
+MIX: Kavya's Telugu line must be clear and intelligible above music and effects. No additional narration or invented dialogue.
+
+ENDING:
+Ramana has heard Kavya and turns toward her. Kavya has genuinely asked for help. Keep the bills and LPG cylinder visible enough to remind viewers that her practical problems remain. The next clip returns to Gajendra's lake for Vishnu's divine arrival; Clip 9 will show Ramana's practical help the following morning.
+
+AVOID:
+No Vishnu, Garuda or deity in the modern shop. No decorative divine figure. No claim that Kavya is Gajendra or Ramana is Vishnu. No floor collapse, spilled water, fallen lid, broken shop, power outage or new accident. No unpaid bills magically disappearing, no money appearing, no gas cylinder magically refilled. No one lifting the vessel in this clip. No extra characters crowding the shop. No face, body, hairstyle or costume changes; no duplicate people; no malformed hands or extra fingers; no floating lamp; no impossible flame behaviour; no fire hazard; no unnatural movement; no frozen characters; no dead gaps; no repetitive filler; no slow motion throughout; no melodramatic crying; no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond Kavya's one line.
 ```
 
 ## Clip 8: The arrival (1:10–1:20)
