@@ -71,3 +71,15 @@ Only the user can lock a creative decision. ChatGPT may recommend changes, expla
 ## Brand identity and production system
 
 - [`NEE_THODUGA_BRAND_KIT_V1.0.md`](./NEE_THODUGA_BRAND_KIT_V1.0.md) — approved working foundation for the series' permanent brand identity, story-specific direction and reusable production templates.
+
+
+## Current research and production workflow
+
+- [Brand Identity Kit V1.0](NEE_THODUGA_BRAND_KIT_V1.0.md) — permanent brand standards and reusable templates.
+- [Story Research — Batch 01, Revised](02_STORY_RESEARCH_BATCH_01_REVISED.md) — Stories 1–10, editorial review, source-verification gates and pilot recommendation.
+- [Reel Production Workflow](03_REEL_PRODUCTION_WORKFLOW.md) — stage-by-stage operating procedure for every reel.
+- [Gajendra Moksham Pilot](stories/01_GAJENDRA_MOKSHAM_PILOT.md) — pilot outline; remains a draft until separately approved.
+
+### Research checkpoint
+
+Batch 01 is the current working research foundation. Do not commission Batch 02 (Stories 11–20) until the five-day production-learning checkpoint has been reviewed and used to improve the Claude research brief. This is a checkpoint, not an automatic scheduled task.
