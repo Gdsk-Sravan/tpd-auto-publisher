@@ -65,49 +65,54 @@ AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or cos
 
 ## Clip 2: The offered hand (0:10–0:20)
 
-Attach: the entire generated Clip 1 video as the continuity reference, plus Ramana reference.
+Attach: **the entire generated Clip 1 video only** as the continuity reference in Google Flow. Do not attach screenshots or still images. Do not treat the background man in Clip 1 as Ramana; introduce Ramana distinctly from the neighbouring tea stall. Keep the complete written character descriptions below even though the full video is attached.
 
 ```text
 Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (speech, music, ambience and sound effects). Audio must be generated with the video.
-Use the supplied reference images to preserve established faces, costumes, location, lighting and composition style. Continue with fresh movement; do not simply hold or repeat the reference frame.
+Use the entire supplied Clip 1 video as the continuity reference. Preserve Kavya's exact face, body, hairstyle, dark green saree, shop layout, props, warm morning light, painterly cinematic realism and screen direction. Continue from the final action with fresh movement; do not replay or freeze the reference.
 
 CLIP 2 OF 9 | 0:10–0:20
 
-STORY PURPOSE: Ramana offers help; Kavya politely refuses.
+STORY PURPOSE: Ramana notices Kavya struggling and offers practical help. Kavya politely refuses, choosing to carry the burden alone.
 This modern story is fiction inspired by a devotional account.
 
 CHARACTERS AND APPEARANCE
-KAVYA: Indian woman, early 30s, oval face, medium-brown complexion, large dark-brown eyes, straight nose, slim average build, about 5 ft 4 in. Black hair tied in a simple low bun. Simple dark green cotton saree with a plain dark green short-sleeved blouse, pallu tucked at the waist. No jewellery, no visible makeup, no changes. Modest, slightly tired, expressive face.
-RAMANA: Indian man, mid 50s, neighbouring tea seller. Round weathered face, warm brown complexion, short salt-and-pepper hair, short grey moustache, clean-shaven chin, medium stocky build, about 5 ft 6 in. Faded blue half-sleeved cotton shirt, plain dark grey trousers, rubber sandals. Kind, grounded, unshowy.
+KAVYA: Indian woman, early 30s, oval face, medium-brown complexion, large dark-brown eyes, straight nose, slim average build, about 5 ft 4 in. Black hair tied in a simple low bun. Simple dark green cotton saree with a plain dark green short-sleeved blouse, pallu tucked at the waist. No jewellery, no visible makeup. Preserve the exact face, body, hairstyle and costume from Clip 1. Modest, slightly tired, expressive face.
+RAMANA: Indian man, mid-50s, neighbouring tea seller. Round weathered face, warm brown complexion, short salt-and-pepper hair, short grey moustache, clean-shaven chin, medium stocky build, about 5 ft 6 in. Faded blue half-sleeved cotton shirt, plain dark grey trousers, rubber sandals. Kind, grounded, unshowy. He is a distinct new character, not the pink-shirted background man visible in Clip 1.
 
 LOCATION
-TIFFIN CENTRE (never redesign): small open-fronted roadside Indian tiffin centre. Weathered pale-green walls, terracotta tiled awning. Front: chest-high wooden counter with a worn steel top. One wooden bench on the LEFT of the frontage. Stove: two-burner gas stove with one iron dosa pan at the back RIGHT. Two wooden shelves of stacked steel plates and tumblers on the back wall. One large steel water drum and one large steel sambar vessel with two handles. One bare warm bulb hanging at centre. A small unlit clay oil lamp on the shelf. A tea stall stands next door on the right. Modest and lived-in.
+The exact same small open-fronted roadside tiffin centre from Clip 1: weathered pale-green walls, terracotta tiled awning, chest-high wooden counter with worn steel top, wooden bench on the LEFT, two-burner gas stove and iron dosa pan at back RIGHT, shelves of steel plates and tumblers, steel water drum, large two-handled steel sambar vessel, central warm bulb, small clay lamp on shelf. Ramana's neighbouring tea stall is immediately to the RIGHT. Keep the shop's layout and props unchanged.
 
-STARTING COMPOSITION: Kavya gripping one handle of the heavy sambar vessel near the counter. The wooden bench at left is empty. Ramana is at his tea stall just right of the shop.
+STARTING COMPOSITION: Continue from Clip 1's final moment. Kavya is still straining to move the heavy two-handled steel sambar vessel near the stove/counter. She has a secure hold on the near handle. Ramana is at his tea stall to the RIGHT, visible in his faded blue shirt. The morning remains warm and busy but not crowded.
 
-ACTION (continuous, keep everyone moving naturally)
-0-2s: Kavya pulls; the vessel tilts and hot sambar sloshes to the rim.
-2-4s: Ramana sets down a tea glass, steps in quickly and grips the other handle, steadying it.
-4-7s: She looks at his hand, hesitates, gives a tired polite smile, shakes her head and gently draws the vessel to herself.
-7-10s: Ramana lifts both palms and steps back, still watching. She staggers alone with the weight. Ramana watches with concern but does not force his help.
+ACTION (one continuous, physically believable chain)
+0-2s: Kavya makes another effort to shift the vessel; it barely moves. Ramana notices, sets down the tea glass he is holding and steps toward her.
+2-4s: Ramana reaches the opposite handle and steadies it without jerking or lifting the hot vessel. He looks at Kavya and offers help.
+4-7s: Kavya turns toward him, gives a tired but polite small smile, gently shakes her head and says no. She takes control of the handle again. Ramana releases it immediately and respectfully.
+7-10s: Ramana steps back toward his stall, concerned but not offended. Kavya braces her feet and resumes moving the vessel alone; it shifts only a little. End with the empty handle visible between them, showing the help she declined.
 
-CAMERA: Close-up of the tilting rim, pull to a medium two-shot, insert of the two hands on the two handles, end on the empty released handle with Kavya moving away.
+CAMERA: Begin in a medium continuation of Kavya's effort; make one smooth pan right as Ramana approaches; settle into a medium two-shot that clearly shows both hands and the vessel handles; finish on Kavya's renewed solo effort. No rapid montage or unexplained camera jump.
 
-LIGHTING AND STYLE: Same morning warm sunlight, slightly higher sun. Painterly cinematic realism, grounded present-day India. Warm amber, earthy brown and natural green palette. Natural skin and fabric, believable weight and physics. Vertical 9:16.
+LIGHTING AND STYLE: Same warm morning sunlight and warm bulb as Clip 1, with natural green outside. Painterly cinematic realism, grounded present-day India. Warm amber, earthy brown and natural green palette. Natural skin and fabric, believable weight and physics. Vertical 9:16.
 
-AUDIO (generate all of it; speak Telugu lines exactly as written, once)
-Ramana (on screen), 2.2-4.0s: "ఇటివ్వమ్మా, నేను పట్టుకుంటా."
-Kavya (on screen), 4.8-6.6s: "పర్లేదన్నా, నేనే చూసుకుంటా."
-KAVYA VOICE: natural Telugu-speaking woman, early 30s, soft medium pitch, slightly tired, conversational, accurate lip sync.
-RAMANA VOICE: mature Telugu-speaking man, mid 50s, warm, slightly husky, unhurried, accurate lip sync.
-Music: Same warm veena motif, thinning, one hesitant note at the refusal.
-Ambience: Street traffic, kettle simmering next door.
-Sound effects: Vessel scrape, liquid slosh, tea glass set down, sandals, her strained breath.
-Mix: every spoken word clearly louder than music and effects.
+AUDIO (generate all audio with the video; speak each Telugu line exactly once)
+Narration (off-screen narrator), 0.3-2.0s: "ఆమె కష్టం పక్కనే ఉన్న రమణకు కనిపించింది."
+Ramana (on screen), 2.1-4.0s: "ఇటివ్వమ్మా, నేను పట్టుకుంటా."
+Kavya (on screen), 4.1-6.3s: "పర్లేదన్నా, నేనే చూసుకుంటా."
+Narration (off-screen narrator), 6.5-9.7s: "కానీ సాయం తీసుకోవడానికి మాత్రం ఆమె మనసు ఒప్పుకోలేదు."
 
-ENDING: End with the free handle swinging slightly and Kavya carrying the weight alone. Next: the same day, dusk.
+NARRATOR VOICE: one mature Telugu-speaking man, about 50, warm low-medium baritone, natural expressive spoken Telugu, clear pronunciation, intimate storytelling. Not an announcer, not robotic. Off-screen; no one on screen lip-syncs narrator lines.
+RAMANA VOICE: mature Telugu-speaking man, mid-50s, warm, slightly husky, conversational Telugu, accurate lip sync.
+KAVYA VOICE: natural Telugu-speaking woman, early 30s, soft medium pitch, slightly tired but polite, conversational Telugu, accurate lip sync.
+Deliver all four lines exactly as written, without rushing, overlap or extra speech. Keep only very short natural gaps between speakers.
+Music: Continue the restrained warm veena motif from Clip 1, thinning under dialogue; one hesitant note as Kavya refuses. Keep it very low beneath all voices.
+Ambience: Same light street traffic and morning birds; faint tea kettle simmer from the neighbouring stall.
+Sound effects: Vessel scrape, light steel handle contact, tea glass set down, sandals on floor, Kavya's strained breath. No dangerous spill or crash.
+Mix: Every spoken word must remain clearly intelligible and louder than music and effects.
 
-AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or costume changes, no duplicate people, no floating or merging objects, no unnatural movement, no frozen characters, no slow motion throughout, no gore or blood, no comedy, no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given.
+ENDING: Kavya continues alone as Ramana steps back. The empty handle remains visible. Next: the same day progresses toward dusk and the physical cost of doing everything alone becomes clearer.
+
+AVOID: No Vishnu or any deity in the modern shop. No extra named character. Do not turn the pink-shirted background man from Clip 1 into Ramana. No distorted anatomy, malformed hands or extra fingers, face/body/hair/costume changes, duplicate people, floating or merging objects, impossible weight, sudden vessel teleportation, dangerous hot-liquid spill, unnatural movement, frozen characters, dead gaps, repetitive filler, slow motion throughout, gore, comedy, subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given.
 ```
 
 ## Clip 3: Alone till dusk (0:20–0:30)
