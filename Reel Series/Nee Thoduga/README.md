@@ -1,87 +1,77 @@
 # నీ తోడుగా — Divine Stories in Bhuloka
 
-**Series status:** Pilot development  
-**Version:** 1.0 — 23 December 2026  
+**Project status:** Pilot production preparation  
 **Repository:** Gdsk-Sravan/tpd-auto-publisher  
 **Branch:** main
 
 ## Purpose
 
-నీ తోడుగా is a Telugu cinematic storytelling series in which traditional devotional accounts with fictional modern human stories. A deity's role and visibility are chosen story by story; a deity need not physically appear in the modern world. Each episode is inspired by a specific traditional account associated with that deity and creates a meaningful emotional connection between the traditional account and a fictional modern human story.
+నీ తోడుగా is a Telugu cinematic storytelling series connecting traditional devotional accounts with fictional modern human stories. The deity's role and visibility are chosen story by story. A deity may appear in the traditional account only, in the modern world, as an unseen companion, or through another structure. Never insert a divine figure as decoration; every appearance must have a clear narrative purpose and respectful iconography.
 
-The viewer should naturally experience all three:
-1. The feeling of watching a beautiful mythological movie.
-2. An emotional connection with the deity and human characters.
-3. The discovery and understanding of a traditional story associated with that deity.
+The audience should experience:
+1. A compelling cinematic story.
+2. An emotional connection with the characters and devotional account.
+3. A clear understanding of a traditional story associated with the deity.
 
-## Production handover
+## Current pilot — Story 01: Vishnu and Gajendra Moksham
 
-ChatGPT is responsible for the creative and production package, delivered stage by stage:
-1. Topic/story selection and source verification.
-2. Story concept and outline.
-3. Telugu narration/dialogue script.
-4. Character, deity and location reference prompts.
-5. Self-contained Google Flow prompts for every clip.
-6. Reel cover concept and cover image.
-7. Instagram caption, title, share line, hashtags and source/disclosure card.
-8. Final quality review and production handover.
+- **Traditional account:** Gajendra Moksham, Srimad Bhagavatam, Canto 8. Exact verse references must be checked against the chosen edition before publication.
+- **Modern fiction:** Kavya, a tiffin-centre owner, refuses practical help from her neighbour Ramana until she finally asks for it.
+- **Selected architecture:** Two distinct visual worlds — Kavya/Ramana in the modern story; Gajendra/crocodile/Vishnu/Garuda in the traditional account.
+- **Visual bridge:** Lotus-to-lamp echo. It connects the stories visually but does not equate Kavya's exhaustion with Gajendra's spiritual surrender.
+- **Pilot tests:** Two 5-second visual tests reviewed. The seated-Vishnu-in-shop treatment was rejected as unexplained/decorative. The Gajendra/Vishnu/Garuda arrival visual direction was selected. Audio quality remains unverified.
+- **Next action:** Generate Clip 1 only, then review the actual video and audio before Clip 2.
 
-The user records the Telugu narration and assembles the video in the editor/Google Flow workflow.
+Canonical Story 01 files:
+- [Pilot decision, source boundary and continuity bible](stories/01_GAJENDRA_MOKSHAM_PILOT.md)
+- [Chronological production and test log](stories/01_GAJENDRA_MOKSHAM_PRODUCTION_LOG.md)
+- [Nine standalone Google Flow prompts](stories/01_GAJENDRA_MOKSHAM_FLOW_PROMPTS.md)
 
-## Workflow rules
+## Canonical project structure
 
-- Do not skip stages or silently treat a draft as approved.
-- Present each stage for user review; proceed after approval or requested edits.
-- Do not generate Flow prompts before the story outline and script are approved.
-- Do not generate the cover before the story's visual identity and title are settled.
-- Do not invent scripture, quotations, verses, incidents or divine statements.
-- Clearly distinguish primary source, later/regional/popular tradition, interpretation and fictional modern additions.
-- If a detail is uncertain, mark it **VERIFY** and resolve it before production.
-- A deity's appearance must be recognisable and respectful; the viewer may see the deity before the human character does.
-- The deity must be narratively meaningful, not decorative.
-- Modern help is not a magical shortcut. Do not promise cures, money, success or guaranteed outcomes.
-- Each episode should have its own conflict, emotional arc and story shape. Avoid formulaic repetition.
-- The old and modern stories may be connected through one echo gesture/match cut when it genuinely serves the story; it is not compulsory if it feels forced.
-- Nine 10-second clips are a flexible production grid for a 90-second episode, not fixed story beats. Two-part episodes may use 18 clips/180 seconds when justified. Length must serve the story.
-- Natural spoken Telugu; simple, emotionally clear, non-literary language. Dialogue should sound human, not like a sermon.
-- Generated video should contain no baked-in captions, titles, logos or text. Add these in editing.
-- Every episode must carry: “Fictional modern story inspired by a traditional account. AI-generated visuals.” Translate/localise this label appropriately if needed without changing its meaning.
+```
+Reel Series/
+└── Nee Thoduga/
+    ├── README.md
+    ├── 00_MASTER_WORKFLOW.md
+    ├── 01_STORY_LIBRARY_AND_SOURCE_REGISTER.md
+    ├── 02_STORY_RESEARCH_BATCH_01_REVISED.md
+    ├── 03_REEL_PRODUCTION_WORKFLOW.md
+    ├── NEE_THODUGA_BRAND_KIT_V1.0.md
+    └── stories/
+        ├── 01_GAJENDRA_MOKSHAM_PILOT.md
+        ├── 01_GAJENDRA_MOKSHAM_PRODUCTION_LOG.md
+        └── 01_GAJENDRA_MOKSHAM_FLOW_PROMPTS.md
+```
 
-## Current pilot
+## Operating rules
 
-**Story 01 — Vishnu and Gajendra Moksham**  
-Modern parallel: a woman running a small tiffin centre is exhausted by carrying every responsibility alone.  
-Story shape: Unseen companion.  
-Mood: Tender, emotional and devotional.  
-Target: 90 seconds / nine flexible 10-second clips.  
-Status: Outline draft — awaiting user approval.
+- GitHub is the source of truth. The assistant maintains canonical files and logs tests, decisions, prompt changes and production status; the user should not need to request routine updates.
+- One canonical file per purpose. The README links to canonical assets.
+- Fetch before editing, use the current blob SHA, then re-fetch and verify every update.
+- Preserve evidence and history. Record what changed, why and which assets were affected.
+- Distinguish primary scripture, recognised retelling, regional/popular tradition, interpretation and modern fiction.
+- Never invent verses, quotations or divine statements. Verify exact source references before public release.
+- The modern story is explicitly fictional; never imply it happened in scripture.
+- The deity must be meaningful, not decorative. Do not force the same story shape across episodes.
+- Google Flow prompts are generated one clip at a time. Each prompt is standalone, with complete character, location, action, continuity and audio instructions.
+- For this pilot, Flow generates video and audio together. Review actual generated audio; prompt text alone does not prove pronunciation, lip-sync or mix quality.
+- Do not insert a fixed series/channel name into generation prompts.
+- A reel is not marked COMPLETED until the user confirms the final export.
 
-Important correction: In the traditional Gajendra Moksham sequence, Gajendra struggles and prays; Vishnu arrives on Garuda; Gajendra offers the lotus in the encounter. The modern echo gesture must be timed to respect the source sequence, not rearrange it for convenience. Confirm exact verse details against the chosen edition before final script/source card.
+## Core references
 
-## Files
+- [Master Workflow](00_MASTER_WORKFLOW.md)
+- [Story Library and Source Register](01_STORY_LIBRARY_AND_SOURCE_REGISTER.md)
+- [Research Batch 01](02_STORY_RESEARCH_BATCH_01_REVISED.md)
+- [Reel Production Workflow](03_REEL_PRODUCTION_WORKFLOW.md)
+- [Brand Kit V1.0](NEE_THODUGA_BRAND_KIT_V1.0.md)
 
-- `00_MASTER_WORKFLOW.md` — operating rules and deliverables.
-- `01_STORY_LIBRARY_AND_SOURCE_REGISTER.md` — all 20 proposed story pairings and source-check requirements.
-- `stories/01_GAJENDRA_MOKSHAM_PILOT.md` — selected story architecture, source boundary, continuity bible, pilot findings and next action.
-- `stories/01_GAJENDRA_MOKSHAM_PRODUCTION_LOG.md` — chronological test results, creative decisions and production changes.
-- `stories/01_GAJENDRA_MOKSHAM_FLOW_PROMPTS.md` — canonical nine-clip Google Flow prompts.
+## Status vocabulary
 
-## Change control
-
-GitHub is the source of truth. The assistant maintains the canonical files and logs every test, decision and prompt change; the user should not need to request routine updates. Fetch current files before editing, then re-fetch and verify every update. Preserve prior decisions and evidence. Keep a clear status: DRAFT / FOR REVIEW / APPROVED / LOCKED / IN PRODUCTION / COMPLETED.
-
-## Brand identity and production system
-
-- [`NEE_THODUGA_BRAND_KIT_V1.0.md`](./NEE_THODUGA_BRAND_KIT_V1.0.md) — approved working foundation for the series' permanent brand identity, story-specific direction and reusable production templates.
-
-
-## Current research and production workflow
-
-- [Brand Identity Kit V1.0](NEE_THODUGA_BRAND_KIT_V1.0.md) — permanent brand standards and reusable templates.
-- [Story Research — Batch 01, Revised](02_STORY_RESEARCH_BATCH_01_REVISED.md) — Stories 1–10, editorial review, source-verification gates and pilot recommendation.
-- [Reel Production Workflow](03_REEL_PRODUCTION_WORKFLOW.md) — stage-by-stage operating procedure for every reel.
-- [Gajendra Moksham Pilot](stories/01_GAJENDRA_MOKSHAM_PILOT.md) — pilot outline; remains a draft until separately approved.
-
-### Research checkpoint
-
-Batch 01 is the current working research foundation. Do not commission Batch 02 (Stories 11–20) until the five-day production-learning checkpoint has been reviewed and used to improve the Claude research brief. This is a checkpoint, not an automatic scheduled task.
+- **DRAFT:** being developed.
+- **FOR REVIEW:** user decision needed.
+- **APPROVED:** user approved that specific stage.
+- **LOCKED:** no changes without explicit request or necessary correction.
+- **IN PRODUCTION:** generation/editing is underway.
+- **COMPLETED:** user confirms the final deliverable.
