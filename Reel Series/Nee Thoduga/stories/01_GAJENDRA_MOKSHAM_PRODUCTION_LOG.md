@@ -34,3 +34,10 @@ Chronological evidence and decision log. The assistant maintains this file whene
 - Replace the stale pilot outline with the selected architecture, test findings, continuity bible, nine-clip spine and next action.
 - Revise the nine Flow prompts: remove unexplained seated Vishnu from modern scenes; keep Clip 8 entirely within the traditional account.
 - No production clip has yet been generated or approved. Next action is Clip 1 only.
+
+
+## 2026-12-23 — One-shot credit constraint and Clip 1 review
+
+The user confirmed a strict budget of exactly 90 credits for nine clips (one generation per clip). The previous review approach was inappropriate because it treated regeneration as an acceptable correction path. From this point, all prompts must pass a one-shot preflight before being sent. No routine regeneration requests; diagnose generated clips and adapt only future clips where possible.
+
+Clip 1 has already been generated. Preserve it as the available take; do not ask the user to spend another credit on it. The assistant's initial review identified promising overall setting/character direction and possible shortcomings in customer activity, clarity of the heavy-vessel action, and camera transitions. Audio track presence was observed, but Telugu pronunciation, narration quality, and mix were not reliably certified. These are observations/uncertainties, not grounds for automatic regeneration.
