@@ -59,3 +59,13 @@ Clip 1 has already been generated. Preserve it as the available take; do not ask
 - **Continuity decision:** Clip 2 begins from Kavya's final heavy-vessel effort. Ramana is introduced distinctly from the neighbouring tea stall in his faded-blue shirt. Preserve the full Clip 1 video as the continuity reference; do not use screenshots or separate stills.
 - **Audio review boundary:** The uploaded video contains an audio track, but Telugu wording/pronunciation, dialogue intelligibility and music/effects balance have not been certified. This remains unverified; do not claim audio approval.
 - **Status:** Clip 1 take preserved; no regeneration requested. Clip 2 prompt revised to account for the actual ending and to distinguish Ramana from the background extra.
+
+
+## 2026-12-23 — Production Clip 2 review (user-uploaded 10-second take)
+
+- **Asset:** User-uploaded Google Flow MP4; 720×1280, 24 fps, approximately 10.03 seconds.
+- **Visual observations from available frames:** Kavya remains recognisable in the dark-green saree and low bun; Ramana is clearly distinct in his faded blue shirt and grey moustache. The same modest shop setting is retained. The final frame shows Kavya continuing to handle the large steel sambar vessel while Ramana stands nearby; the vessel is held with cloths and appears grounded in the shop environment.
+- **Continuity choice:** Use the extracted final frame of Clip 2 as Clip 3's starting-frame anchor because the current Flow tier does not accept video continuity references. It anchors both characters and the shop; Clip 3 moves into late afternoon/dusk and gives Ramana a natural return to his tea stall.
+- **Story correction:** The prior stored Clip 3 draft incorrectly placed Vishnu physically in the modern shop and used only a very short narration line. Both issues are corrected in the revised prompt: no deity in the modern scene, and one meaningful narration passage spanning most of the clip.
+- **Audio review boundary:** Audio wording, Telugu pronunciation, dialogue/narration intelligibility and mix remain unverified from the available visual review. Do not claim audio approval.
+- **Status:** Clip 2 take preserved; no regeneration requested. Clip 3 prompt revised for the actual ending, continuity and approved story architecture.
