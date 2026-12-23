@@ -326,7 +326,7 @@ AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or cos
 
 ## Clip 8: The arrival (1:10–1:20)
 
-Attach: final frame of Clip 6 (lake), plus Vishnu, Garuda and Kavya references. Add final frame of Clip 7 if a second image slot is free.
+Attach: final frame of Clip 6 (lake), plus Vishnu, Garuda and Gajendra/crocodile references. Do not attach Kavya or shop references; this clip remains entirely in the traditional lake setting.
 
 ```text
 Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (speech, music, ambience and sound effects). Audio must be generated with the video.
