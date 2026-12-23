@@ -213,47 +213,55 @@ AVOID: No Vishnu or any deity in the modern shop. No decorative divine figure. N
 
 ## Clip 5: The grip (0:40–0:50)
 
-Attach: the entire generated Clip 4 video as the continuity reference for the opening transition, then Gajendra, crocodile and lake references.
+Attach **the generated Gajendra-and-crocodile lake reference image shown with this prompt** as the sole visual reference in Google Flow. Do not attach Clip 4 or its final frame: this is a deliberate transition into a separate traditional world. Use the image to anchor Gajendra's identity, crocodile design and lake environment, while generating fresh movement.
 
 ```text
-Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (speech, music, ambience and sound effects). Audio must be generated with the video.
-Use the supplied reference images to preserve established faces, costumes, location, lighting and composition style. Continue with fresh movement; do not simply hold or repeat the reference frame.
+Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (Telugu narration, music, ambience and sound effects). Audio must be generated with the video.
+
+Use the supplied Gajendra-and-crocodile reference image as the visual anchor for the elephant's appearance, crocodile appearance, lake, forest and overall cinematic realism. Create fresh continuous action; do not hold or merely animate the still image. Preserve the character designs and location throughout the clip.
 
 CLIP 5 OF 9 | 0:40–0:50
+TITLE FOR PRODUCTION ONLY: THE GRIP
 
-STORY PURPOSE: Enter the traditional account: Gajendra's long struggle.
-Traditional account from the Bhagavata Purana, staged respectfully. Elephants never speak.
+STORY PURPOSE: Enter the traditional account of Gajendra Moksham. Show the instant Gajendra is seized and his desperate physical struggle to reach the shore. This is a traditional devotional account from Srimad Bhagavatam, Canto 8, chapters 2–4. Do not add invented dialogue or claim cinematic staging is a verbatim scriptural quotation.
 
-CHARACTERS AND APPEARANCE
-GAJENDRA: majestic adult male elephant, very large, even slate-grey skin, broad ears with pinkish speckled edges, two medium curved ivory tusks of equal length, long strong trunk, one plain gold forehead band.
-CROCODILE: one very large mugger crocodile, dark olive-brown ridged scales, broad snout, pale yellow eyes.
+CHARACTERS
+GAJENDRA: A majestic adult male elephant, very large and powerful, slate-grey skin, broad ears with pink-speckled edges, two medium curved ivory tusks, long strong trunk, one plain gold forehead band. Maintain the same elephant identity, proportions, tusks and forehead band throughout.
+CROCODILE: One large mugger crocodile, dark olive-brown ridged scales, broad powerful snout and pale yellow eyes. Maintain one crocodile only. Its jaws hold Gajendra's rear leg underwater; no blood, open wound or gore.
 
 LOCATION
-LOTUS LAKE (never redesign): forest lake with clear blue-green water, clusters of pink lotuses and round leaves, muddy reed bank on the LEFT, dense tall green trees behind, a distant three-peaked mountain, open sky above.
+A forest lake with clear blue-green water, clusters of pink lotuses and round green leaves, muddy reed bank on the LEFT, dense tall green trees behind, a distant three-peaked mountain and open sky. Preserve the reference image's overall lake geography, forest density and mountain silhouette. Mythic ancient natural setting; no modern objects, people, buildings or clothing.
 
-STARTING COMPOSITION: Begin on an extreme close-up of a circular ripple in dark water, which opens into the lotus lake with Gajendra standing chest-deep.
+STARTING COMPOSITION: Open on Gajendra already standing chest-deep in the lotus lake, as in the reference image. The crocodile is partly submerged near his rear leg. The scene is daylight. Establish the danger clearly and spatially; do not begin with an unrelated ripple or a location-establishing detour.
 
-ACTION (one continuous struggle with a cinematic passage of time; no abrupt day-night flashes)
-0-2s: The ripple breaks open into the lake. The crocodile surges from below and clamps onto Gajendra's rear leg underwater. No blood or visible wound.
-2-4s: Gajendra rears with a powerful trumpet, throwing up water as he tries to pull free.
-4-7s: He drives toward the reed bank. His forefeet press into the mud, but the crocodile's pull drags him back. Lotuses and leaves scatter across the water.
-7-10s: Hold the struggle in a continuous wide composition while the light subtly travels across the trees and water, suggesting a long passage of time rather than rapid cuts. Gajendra's movements become visibly slower; his trunk begins to droop.
+ACTION — CONTINUOUS CAUSE AND EFFECT
+0–2s: The crocodile lunges from underwater and clamps its jaws around Gajendra's rear leg. Show the grip clearly for a brief moment, without injury detail or blood.
+2–4s: Gajendra reacts with a powerful trumpet, raises his trunk and heaves his body forward. Water surges around his shoulders.
+4–7s: He strains toward the muddy reed bank on the LEFT. His front feet find the lakebed and push; the crocodile's underwater pull drags his rear body back. Lotuses and leaves are displaced by the struggle.
+7–10s: Gajendra makes one final powerful pull but cannot break free. His movement slows slightly from exertion; he remains trapped with the crocodile still gripping his rear leg. End with Gajendra's tired but alert eye and the crocodile's grip both readable in the composition.
 
-CAMERA: Match from the ripple, underwater view of the clamp without injury, low water-level shot as he rears, wide shot showing the tug toward the bank, close on his tired eye.
+PHYSICAL LOGIC: The crocodile must remain attached to the same rear leg for the entire clip. Gajendra's front legs push toward the bank while the crocodile pulls him backward from the water. Maintain consistent left/right geography and water depth. No instant escape, no unexplained change of grip, no teleporting animals, no sudden day/night time-lapse. This clip depicts the beginning of the struggle, not the entire long ordeal.
 
-LIGHTING AND STYLE: Begin in clear daylight. Suggest the passage of many hours through a gradual, continuous change in sunlight angle, lengthening shadows and then a soft pre-dawn coolness in the final moments. Do not flash between different times of day or cut rapidly between lighting states. Painterly cinematic realism with mythological grandeur. Blue-green water and natural forest colours. Believable weight and water physics. Vertical 9:16.
+CAMERA: Start at water level in a medium-wide composition showing both animals and the lotus lake. Briefly move closer to the crocodile's underwater clamp, then track laterally with Gajendra as he pushes toward the left bank. Finish with a controlled close-up of Gajendra's strained eye while enough of the waterline remains visible to understand he is still trapped. Smooth camera movement, no rapid montage or random angle jumps.
 
-AUDIO (generate all of it; speak Telugu lines exactly as written, once)
-Narration (narrator), 2.0-6.5s: "అడవిలో ఒక గజరాజు... మొసలితో పోరాడుతున్నాడు."
-NARRATOR VOICE: one mature Telugu-speaking man, about 50, warm low-medium baritone, natural expressive spoken Telugu, clear pronunciation, unhurried intimate storytelling. Not an announcer, not robotic. Off-screen; no one on screen lip-syncs it.
-Music: Driving low percussion and deep strings, powerful not horror-like.
-Ambience: Forest birds taking flight, wind in trees.
-Sound effects: Water explosion, heavy splashes, elephant trumpet and grunts (non-verbal only), mud suction.
-Mix: every spoken word clearly louder than music and effects.
+LIGHTING AND STYLE: Clear natural daylight, blue-green water, lush forest greens, soft sunlight on wet skin and scales. Painterly cinematic realism with devotional mythological grandeur, not horror. Natural anatomy, believable elephant mass and water physics. Vertical 9:16.
 
-ENDING: End close on Gajendra's eye, weary, reflecting the sky. Next: his strength fails.
+AUDIO — CONTINUOUS NARRATION
+Off-screen narrator, approximately 0.2–9.7 seconds. Speak this Telugu narration exactly, with natural spoken pacing and emotional tension:
+"ప్రశాంతంగా కనిపించిన ఆ సరస్సులో గజేంద్రుడి కాలు మొసలి పట్టుకుంది. ఒడ్డుకు చేరాలని గజరాజు శక్తినంతా పెట్టి పోరాడాడు. కానీ దాని పట్టు వదల్లేదు."
 
-AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or costume changes, no duplicate people, no floating or merging objects, no unnatural movement, no frozen characters, no slow motion throughout, no gore or blood, no comedy, no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given.
+NARRATOR VOICE: Same mature Telugu-speaking male narrator used in the modern clips, about 50, warm low-medium baritone, clear natural Telugu pronunciation, intimate and serious storytelling. Not an announcer, not robotic. Off-screen only. Deliver every word clearly without rushing, long gaps or extra dialogue.
+
+ANIMAL VOCALISATION: Gajendra makes only natural non-verbal elephant trumpets, rumbles and strained breaths. No human words, no subtitles, no talking animals. Crocodile makes only subtle water movement; no monster growls.
+
+MUSIC: Deep restrained percussion and low strings that build tension, devotional and epic rather than horror. Keep the music below the narration.
+AMBIENCE: Forest birds suddenly take flight at the attack, leaves moving in a light breeze, natural lake ambience.
+SOUND EFFECTS: Sudden underwater surge, heavy splash, elephant trumpet, water churn, mud suction as Gajendra's feet push against the lakebed. Keep effects realistic and below narration.
+MIX: Every Telugu word must be clearly intelligible and louder than music and effects.
+
+ENDING: Gajendra remains trapped, visibly tiring but still conscious and struggling. The crocodile has not released him. Next clip continues the same ordeal and shows his strength gradually fading before he turns to prayer.
+
+AVOID: No Vishnu, Garuda or other deity in this clip. No humans, modern objects or buildings. No blood, wounds, gore or horror styling. No extra elephant or crocodile, no duplicate animals, no changing leg grip, no animal speaking, no human-like elephant facial expressions, no distorted anatomy, extra limbs, mismatched tusks, changing forehead band, floating lotus leaves, impossible water physics, frozen poses, dead gaps, repetitive filler, excessive slow motion, rapid montage, abrupt day/night flashes, subtitles, captions, titles, on-screen text, logos or watermarks. No extra spoken words beyond the narration.
 ```
 
 ## Clip 6: The lotus (0:50–1:00)
