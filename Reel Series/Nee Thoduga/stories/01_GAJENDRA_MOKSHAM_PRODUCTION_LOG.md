@@ -155,3 +155,16 @@ Clip 1 has already been generated. Preserve it as the available take; do not ask
 - **Clip-count clarification pending:** Claude's revised proposal calls for three new generations (New A, New B, New C), while the user is considering four new videos. Confirm whether the user means four new generations or four clips in the final edited reel before fixing the revised clip map and durations.
 - **Preflight:** Before issuing Clip 5's prompt, reconcile the revised story with the actual preserved footage, the canonical continuity bible, the one-shot credit constraint, the exact reference image to attach, and the approved narration/action standards. Do not assume a new prayer-corner picture already exists in the footage; its placement must be visually plausible and consistent.
 - **Status:** Duration cap and one-at-a-time prompt delivery recorded. Revised structure and total new-clip count remain FOR REVIEW.
+
+
+## 2026-12-23 — Revised New Clip A prompt prepared
+
+- **Final reel position:** Clip 5 (New A — The memory).
+- **Duration:** Exactly 10 seconds; respects the user's maximum 10-second limit.
+- **Story source:** Claude's revised `Nee Thoduga Pilot Story Rebuild (1).pdf`, Structure A and New A section. Kavya silently remembers the familiar Gajendra Moksham story; no spoken prayer or dialogue.
+- **Action:** Seated and head bowed; wipes face with saree end; notices the small Gajendra Moksham calendar picture; rises and joins hands; camera pushes towards the picture until it fills frame.
+- **Audio:** No generated narration/dialogue. Restrained shop ambience, one soft veena note, subtle lake-water ambience entering at the end. Telugu narration is to be laid in during editing.
+- **Transition:** Picture fills frame; edit carries "ఆ ఏనుగు పేరు గజేంద్రుడు." and uses a short dissolve into existing Gajendra Clip 5. No literal transformation or forced object morph.
+- **Reference dependency:** A clean still from the actual existing Clip 8 must be attached to Flow to reproduce the approved Gajendra/Vishnu artwork inside the calendar picture. This exact still has not yet been supplied/confirmed in the current turn. If the established shop footage shows a bare wall, place the calendar on the existing prayer shelf instead.
+- **Status:** Prompt added to `01_GAJENDRA_MOKSHAM_FLOW_PROMPTS.md` and verified in GitHub. Prompt is prepared, not yet generated or approved. Await the correct Clip 8 still before spending a generation credit.
+- **Next prompts:** Continue one at a time only after the user reviews the generated Clip 5 and its transition. Remaining revised new scenes are New B and New C; do not issue a batch.
