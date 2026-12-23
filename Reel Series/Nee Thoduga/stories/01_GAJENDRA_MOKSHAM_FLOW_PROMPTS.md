@@ -65,11 +65,11 @@ AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or cos
 
 ## Clip 2: The offered hand (0:10–0:20)
 
-Attach: **the entire generated Clip 1 video only** as the continuity reference in Google Flow. Do not attach screenshots or still images. Do not treat the background man in Clip 1 as Ramana; introduce Ramana distinctly from the neighbouring tea stall. Keep the complete written character descriptions below even though the full video is attached.
+Attach: **the extracted final frame of Clip 1 (`clip1_final_frame.png`) as the starting-frame image** in Google Flow. Flow has confirmed that video clips cannot be used as continuity references on the current tier. Do not attach the full video. Do not treat the background man in Clip 1 as Ramana; introduce Ramana distinctly from the neighbouring tea stall. Keep the complete written character descriptions below; the still frame anchors Kavya, costume, vessel and shop continuity.
 
 ```text
 Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (speech, music, ambience and sound effects). Audio must be generated with the video.
-Use the entire supplied Clip 1 video as the continuity reference. Preserve Kavya's exact face, body, hairstyle, dark green saree, shop layout, props, warm morning light, painterly cinematic realism and screen direction. Continue from the final action with fresh movement; do not replay or freeze the reference.
+Use the supplied final-frame image from Clip 1 as the exact opening composition and visual anchor. Preserve Kavya's face, body, hairstyle, dark green saree, vessel, shop layout, props, warm morning light and painterly cinematic realism. Begin from this moment and animate fresh action forward; do not merely hold the still image. Keep the established screen direction.
 
 CLIP 2 OF 9 | 0:10–0:20
 
