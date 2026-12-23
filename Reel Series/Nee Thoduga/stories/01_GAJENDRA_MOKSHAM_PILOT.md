@@ -1,67 +1,93 @@
 # Story 01 — Vishnu and Gajendra Moksham
 
-**Status:** Outline DRAFT — awaiting user approval  
-**Target length:** 90 seconds, nine 10-second production clips as a flexible grid  
-**Story shape:** Unseen companion  
-**Mood:** Tender, emotional, devotional  
-**Modern setting:** Small night-time tiffin centre in present-day India  
-**Human protagonist:** Working name “Lakshmi” is temporary and must be changed to avoid confusion with Goddess Lakshmi. Choose a distinct name before locking character references.
+**Status:** Visual direction selected after two technical pilots; nine-clip prompt set revised. Full reel is not yet complete.  
+**Target:** 90 seconds, nine 10-second Flow clips.  
+**Modern protagonist:** Kavya, early-30s tiffin-centre owner.  
+**Modern supporting character:** Ramana, mid-50s neighbouring tea seller.
 
-## 1. Traditional account and source
+## Traditional account and source boundary
 
-**Account:** Gajendra Moksham  
-**Source named in supplied kit:** Srimad Bhagavatam, Canto 8.  
-**Source-check requirement:** Confirm the exact sequence and verse references against the selected reliable edition/translation before the script and source card are locked.
+**Account:** Gajendra Moksham.  
+**Source for verification:** Srimad Bhagavatam, Canto 8, chapters 2–4. Exact verse references, translation and sequence must be checked against the chosen reliable edition before publishing a source card. Do not invent quotations or present cinematic staging as verbatim scripture.
 
-### Source sequence correction
+Preserve the recognisable traditional sequence: Gajendra is seized by the crocodile and struggles; his strength fails; he turns to the Supreme Lord in prayer; Vishnu arrives on Garuda; the lotus offering and rescue are staged in source-faithful order.
 
-The first pilot draft in the supplied kit has Gajendra raise the lotus before Vishnu arrives. The sequence must be corrected to respect the traditional account: Gajendra is seized and struggles; he turns to the Supreme Lord in prayer; Vishnu arrives on Garuda; Gajendra offers the lotus in the encounter. Verify exact verse details before final production. Do not rearrange the sacred sequence merely to fit a match cut.
+## Modern fictional premise
 
-## 2. Modern fictional premise
+Kavya runs a small roadside tiffin centre. She believes she must carry every responsibility alone. Ramana offers practical help, but she refuses. Her workload and exhaustion intensify until she finally asks him for help. The following morning he helps her lift a heavy vessel. The unpaid bills remain visible; the practical situation is not magically fixed.
 
-A woman runs a small tiffin centre. She feeds others and keeps the business running, but is exhausted by bills, phone calls, physical work and the belief that she must handle everything alone. Vishnu is present in recognisable divine form from the first shot. The viewer sees Him; she does not initially see Him.
+This modern storyline is fiction. It is not an episode from scripture and is not a literal equivalent of Gajendra's spiritual surrender.
 
-The modern story is fictional and is not presented as an episode from scripture.
+## Selected story architecture
 
-## 3. Proposed five-line outline — revised draft
+Two distinct visual worlds:
+- **Modern:** Kavya and Ramana in the tiffin centre. Vishnu does not physically appear in the shop.
+- **Traditional:** Gajendra, crocodile, Vishnu and Garuda, staged with respectful devotional grandeur.
+- **Visual bridge:** Gajendra raises the lotus; match composition to Kavya raising a small lamp and asking Ramana for help. This is an editorial echo only, not spiritual equivalence.
+- **Devotional climax:** Vishnu's arrival on Garuda and Gajendra's release. This is the central spectacle and must have breathing room.
+- **Resolution:** Kavya accepts practical help; debts and responsibilities remain.
 
-1. A woman running a small tiffin centre in a town is struggling with mounting bills, long working hours and the responsibility of managing everything alone. Vishnu is already present in the shop, but she cannot see Him.
-2. Throughout the night, she refuses small offers of help, insisting that she can manage everything herself.
-3. As exhaustion finally overwhelms her, the story transitions to Gajendra's long struggle with the crocodile. His strength is failing, and he turns to the Supreme Lord.
-4. We connect Gajendra's surrender and lotus offering with the woman's own moment of surrender, using a carefully timed visual match cut. Vishnu arrives on Garuda in the traditional sequence.
-5. The next morning, her debts remain, but she accepts help from someone nearby. Vishnu remains beside her. The ending is about not having to carry every burden alone.
+### Why this direction was selected
 
-## 4. Key creative corrections before script
+In Pilot A, Vishnu appeared seated inside the tiffin centre. The image read as a decorative or statue-like presence, and the story had not explained why he was sitting there or what his physical presence meant. It distracted from the modern action.
 
-1. **Rename the protagonist.** Avoid “Lakshmi” because the deity Lakshmi appears elsewhere in the story library and could confuse the audience and visual asset naming.
-2. **Correct the Gajendra sequence.** Place the lotus offering in a source-faithful position relative to Vishnu's arrival.
-3. **Strengthen the modern resolution.** Debts do not magically disappear. Show a believable change beyond merely seeing Vishnu: she accepts help, shares responsibility or takes one concrete next step.
-4. **Make Vishnu narratively necessary.** He must not feel like a decorative figure sitting in the shop. His presence and the Gajendra account should illuminate the protagonist's emotional turning point.
-5. **Do not equate the two situations literally.** Gajendra's devotional surrender and the woman's exhaustion are a thematic/visual parallel, not identical events or equivalent spiritual claims.
-6. **No guarantee or shortcut.** Do not imply that seeing/praying to Vishnu automatically clears debts, solves the business problem or promises worldly success.
+Pilot B tested Gajendra, crocodile, lotus, golden divine light, Vishnu and Garuda. The visual direction was substantially stronger and immediately legible as a devotional cinematic moment. Therefore, Vishnu's divine appearance is concentrated in the traditional account, where his presence and action have a clear narrative purpose.
 
-## 5. Proposed production parameters
+This is an editorial decision based on the two tests, not a claim that every unseen-companion story shape would fail.
 
-- Nine 10-second clips as a flexible 90-second grid.
-- Vertical 9:16.
-- Painterly cinematic realism, warm natural light.
-- Fixed @ingredients for the human protagonist, Vishnu, Garuda (if shown), tiffin centre and recurring props.
-- Narration recorded by the user in natural spoken Telugu.
-- No text, subtitles or logos inside generated clips; add titles/source card/share line in editing.
-- Disclosure: “Fictional modern story inspired by a traditional account. AI-generated visuals.”
+## Five-second visual pilot records
 
-## 6. Approval gates
+### Pilot A — Modern tiffin-centre test
+- **Tested:** Kavya, Ramana, shop environment, painterly cinematic realism, dialogue/audio and seated-Vishnu composition.
+- **Observed:** Kavya and Ramana looked reasonably consistent; the shop felt believable; cinematic treatment was promising. Vishnu's seated placement read as decorative/statue-like and lacked a clear story reason.
+- **Audio:** An audio track was present. Telugu pronunciation, lip-sync and mix were not conclusively certified.
+- **Decision:** Retain the modern character/environment direction; remove Vishnu's unexplained physical appearance from the shop.
 
-- [ ] User approves the revised outline.
-- [ ] Exact Bhagavata source sequence and references checked.
-- [ ] Protagonist name chosen.
-- [ ] Telugu script submitted and approved.
-- [ ] Character/location visual bible approved.
-- [ ] Google Flow prompts approved.
-- [ ] Cover concept/image approved.
-- [ ] Caption, source card and disclosure approved.
-- [ ] Final QC and export confirmed.
+### Pilot B — Gajendra Moksham divine arrival
+- **Tested:** Gajendra, crocodile, lotus, Vishnu, Garuda, golden light and mythological cinematic scale.
+- **Observed:** Gajendra/lotus/crocodile establish danger and prayer; golden light creates anticipation; Vishnu's traditional four-armed form and Garuda create a strong reveal; lake, forest and clouds support the mythological atmosphere.
+- **Improvements for production:** Give the rescue more breathing room; monitor Garuda's proportions; preserve the crocodile's grip on Gajendra throughout the earlier struggle.
+- **Audio:** An audio track was present. Telugu pronunciation, narration, lip-sync and music balance were not reliably certified.
+- **Decision:** Select this visual direction for the traditional sequence. No third pilot is required.
 
-## 7. Next deliverable
+## Fixed continuity bible
 
-After user approves this outline, prepare the full Telugu narration/dialogue script with scene/clip breakdown and realistic duration. Do not create the final Flow prompts until the script is approved.
+- **Kavya:** Indian woman, early 30s; oval face; medium-brown complexion; large dark-brown eyes; straight nose; slim average build; black hair in a simple low bun; dark green cotton saree and plain matching short-sleeved blouse; modest, tired but expressive. Keep face, body, hair and clothing identical.
+- **Ramana:** Indian man, mid-50s; round weathered face; warm brown complexion; short salt-and-pepper hair; short grey moustache; medium stocky build; faded blue half-sleeved cotton shirt, dark grey trousers and rubber sandals; kind and grounded.
+- **Vishnu:** Traditional four-armed form; deep blue complexion; serene compassionate face; yellow silk garments; golden crown and traditional ornaments; conch, Sudarshana chakra, mace and lotus. Preserve the exact approved arm/attribute arrangement. Never humanise him.
+- **Garuda:** Majestic divine eagle; golden-brown feathers, cream-white head/chest, curved golden beak, wide wings with darker tips; consistent bird anatomy.
+- **Gajendra:** Majestic adult male elephant; slate-grey skin; broad ears with pink-speckled edges; two medium curved ivory tusks; long strong trunk; plain gold forehead band.
+- **Crocodile:** Large mugger crocodile; dark olive-brown ridged scales, broad snout and pale yellow eyes; maintain its grip on Gajendra until the rescue.
+- **Shop:** Small open-fronted roadside tiffin centre; weathered pale-green walls, terracotta tiled awning, chest-high wooden counter with worn steel top, left-side wooden bench, two-burner stove and iron dosa pan at back right, shelves of steel plates/tumblers, steel water drum, two-handled sambar vessel, central warm bulb, small clay lamp, neighbouring tea stall on right.
+- **Lake:** Blue-green forest lake, pink lotuses and round leaves, muddy reed bank on left, dense green trees, distant three-peaked mountain and open sky.
+
+## Approved nine-clip story spine
+
+1. **Every plate but no pause:** Establish Kavya's workload and the shop. No Vishnu in the modern shop.
+2. **The offered hand:** Ramana offers help with the heavy vessel; Kavya refuses.
+3. **Alone till dusk:** Kavya's physical workload grows; show believable fatigue and consequences.
+4. **The breaking point:** A practical setback leads to exhaustion. No deity appears physically in the shop.
+5. **The struggle:** Gajendra is caught by the crocodile and struggles; show passage of time gradually, not rapid day/night flashes.
+6. **The prayer:** Gajendra's strength fades; he turns inward in prayer and raises the lotus in source-faithful sequence. Actual arrival reserved for Clip 8.
+7. **The small lamp:** Match the lotus composition to Kavya raising a lamp and finally asking Ramana for help. This is a visual echo, not spiritual equivalence.
+8. **The divine arrival:** Vishnu descends on Garuda and releases Gajendra. Keep the entire clip in the traditional world.
+9. **Two handles:** Next morning, Ramana helps Kavya lift the vessel. Bills remain visible. End with shared responsibility, not a magical solution.
+
+## Production constraints
+
+- Nine separate 10-second clips, vertical 9:16.
+- Google Flow generates video and audio together for every clip.
+- Generate one clip at a time; review actual video and audio before proceeding.
+- Every prompt is standalone because clips may be generated in different Flow accounts.
+- Mature male Telugu narrator; natural spoken Telugu, warm and clear. Kavya: natural Telugu-speaking woman. Ramana: mature Telugu-speaking man. Gajendra uses non-verbal elephant sounds only.
+- Audio instructions are not proof of audio quality. Review actual pronunciation, lip-sync and mix.
+- No subtitles, captions, logos, watermarks, gore, distorted anatomy, extra limbs, incorrect iconography or disrespectful depiction.
+- Modern palette: warm amber, earthy brown and natural green. Lake: blue-green and forest colours. Divine arrival: controlled golden light.
+- Do not insert a fixed series/channel name into generation prompts.
+
+## Status and next action
+
+**Decision:** Visual direction selected; no further pilot needed.  
+**Canonical prompts:** `01_GAJENDRA_MOKSHAM_FLOW_PROMPTS.md`.  
+**Next action:** Generate Clip 1 only, then review its actual video and audio before Clip 2.  
+**Before public release:** Complete source/verse verification, Telugu narration review, cover, caption, source note, fiction/AI disclosure and final QC.
