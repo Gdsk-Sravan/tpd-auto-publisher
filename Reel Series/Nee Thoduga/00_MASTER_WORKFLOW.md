@@ -2,7 +2,7 @@
 
 ## 1. Creative north star
 
-Create cinematic Telugu stories where a deity accompanies an ordinary person in present-day India. The series is not a lecture, a moral-of-the-day format or a retelling with a modern name pasted onto it. It must feel like a complete, emotionally engaging short film while introducing a real traditional account associated with the deity.
+Create cinematic Telugu stories that connect a real traditional account associated with a deity to an emotionally engaging fictional or contemporary human story. The deity's role and visibility must be chosen to serve the strongest, clearest story; a deity need not physically accompany the modern character. The series is not a lecture, a moral-of-the-day format or a retelling with a modern name pasted onto it.
 
 The intended audience experience is all three together:
 - “I watched a beautiful mythological movie.”
@@ -12,9 +12,9 @@ The intended audience experience is all three together:
 ## 2. Agreed foundations
 
 - Setting: present-day India — villages, towns, cities, homes, workplaces and ordinary public spaces.
-- Deity: appears in a recognisable divine form from the beginning. The viewer may see the deity even when the human character cannot.
-- Default visibility rule: only the main human character sees the deity, but an episode may vary this if its story requires.
-- Deity is an active, meaningful character, not merely a narrator or decorative background figure.
+- Deity visibility is a story decision, not a fixed formula. The deity may appear in the traditional account only, in the modern world, as an unseen companion, or through another story-appropriate structure.
+- Never place a deity in a modern scene merely for decoration or because a template expects it. Every divine appearance must have a clear narrative reason and meaningful action.
+- A recognisable, respectful divine form is required whenever the deity appears.
 - Traditional story: the source of inspiration must be identified and researched.
 - Modern story: fictional. Never imply that the modern incident happened in scripture.
 - In the traditional account God may act powerfully. In the modern story divine presence must not become a guaranteed magic shortcut.
@@ -138,7 +138,16 @@ Check final narration, visual continuity, source card, disclosure, cover, captio
 - Avoid claiming that a prayer guarantees a particular worldly outcome.
 - Do not make the deity a convenient device that erases every human consequence.
 
-## 9. Approval and status vocabulary
+## 9. Repository ownership and change logging
+
+- GitHub is the canonical source of truth for story decisions, scripts, visual bibles, prompts, test results, production status and reusable workflow rules.
+- The assistant owns routine documentation. Whenever a test is reviewed, a creative/production decision is made, a prompt changes, a continuity issue is discovered or a stage changes status, update the appropriate canonical file and production log in the same working session.
+- Do not ask the user to remind the assistant to log routine decisions or to manually copy information into GitHub.
+- Keep one canonical file per purpose and link it from the series README. Avoid duplicate competing versions; use Git history and the production log to record changes.
+- Before writing, fetch the current GitHub file and blob SHA. After writing, re-fetch changed files and verify the content. Never claim an update succeeded without verification.
+- Distinguish observed test results from assumptions. If audio, continuity or another feature was not directly verified, record it as unverified.
+
+## 10. Approval and status vocabulary
 
 Use these statuses precisely:
 - DRAFT — work in progress.
@@ -148,4 +157,4 @@ Use these statuses precisely:
 - IN PRODUCTION — Flow/editor work underway.
 - COMPLETED — user confirms final deliverable.
 
-A user approval applies only to the stage explicitly approved. Approval of an outline is not approval of the script, visuals, cover or caption.
+A user approval applies only to the stage explicitly approved. Approval of an outline is not approval of the script, visuals, cover or caption. The assistant may make and log routine production/editorial corrections that clearly follow the user's stated goal, but must not silently alter a locked creative decision or claim user approval that was not given.
