@@ -94,7 +94,16 @@ Avoid generic “make it cinematic” prompts. Specify what characters and camer
 ## 10. Learning loop
 Review early signals after 48–72 hours as an initial diagnostic, not a final verdict. Record average watch time, completion/retention, drop-off, shares, saves, comments, follower conversion and qualitative feedback where available. Do not judge views alone or overreact to one reel. Use production failures and audience response to improve future work.
 
-## 11. Current operating rules
+## 11. GitHub documentation ownership
+
+- GitHub is the canonical source of truth for story decisions, scripts, visual bibles, prompts, test results, production status and reusable workflow rules.
+- The assistant maintains the repository. Whenever a test is reviewed, a creative/production decision is made, a prompt changes, a continuity issue is discovered or a stage changes status, update the appropriate canonical file and the story production log in the same working session.
+- The user should not need to request routine logging, prompt-file updates, README link maintenance or status synchronization.
+- Keep one canonical file per purpose; link it from the README. Preserve previous decisions in Git history and the production log rather than creating competing duplicate versions.
+- Fetch current files and blob SHAs before editing. Re-fetch changed files after writing and verify content. Never report a write as complete without verification.
+- Record observed results separately from assumptions. If audio, lip-sync or continuity was not directly verified, mark it unverified.
+
+## 12. Current operating rules
 - Baseline: up to 90 seconds, nine clips of up to 10 seconds each.
 - Section count is story-dependent; clip count is the production grid.
 - Gajendra Moksham remains planned pilot, pending three-shot visual test; Kuchela is fallback if it fails.
