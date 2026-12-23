@@ -69,3 +69,14 @@ Clip 1 has already been generated. Preserve it as the available take; do not ask
 - **Story correction:** The prior stored Clip 3 draft incorrectly placed Vishnu physically in the modern shop and used only a very short narration line. Both issues are corrected in the revised prompt: no deity in the modern scene, and one meaningful narration passage spanning most of the clip.
 - **Audio review boundary:** Audio wording, Telugu pronunciation, dialogue/narration intelligibility and mix remain unverified from the available visual review. Do not claim audio approval.
 - **Status:** Clip 2 take preserved; no regeneration requested. Clip 3 prompt revised for the actual ending, continuity and approved story architecture.
+
+
+## 2026-12-23 — Production Clip 3 review and logic correction
+
+- **Asset:** User-uploaded Google Flow MP4; 720×1280, 24 fps, 10.03 seconds.
+- **Visual review:** Kavya's dark-green saree, low bun and shop interior remain recognisable. She handles a large steel vessel/water drum, water spills/pours onto the floor, and the final composition shows her beside the pinned currency/bills board. The visual action is active, but the previous prompt's instruction to drag a water drum and then spill water was not sufficiently motivated by the story; user correctly flagged the logic as weak.
+- **Correction going forward:** Do not continue or rationalise the unexplained floor-water action. Treat it as a one-off visual event and make the next cause-and-effect chain clear and ordinary. No sudden night jump, no random props or symbolic action without motivation. Each action must arise from the prior beat, advance the character's practical problem, and lead visibly into the next beat.
+- **Clip 4 story logic:** Continue from the actual final frame of Kavya looking at the pinned bills/cash. At late evening, she counts insufficient cash, discovers the LPG cylinder has run out while finishing a small task, safely turns the knob off, and sits overwhelmed. She does not yet ask Ramana for help; that decision remains for the later lotus-to-lamp bridge.
+- **Visual continuity:** Current Flow tier cannot use video references; use the extracted final frame of Clip 3 as Clip 4's starting-frame image.
+- **Audio review boundary:** Uploaded file includes audio, but narration wording/pronunciation and mix have not been certified. Do not claim audio approval.
+- **Status:** Clip 3 preserved; no regeneration requested. Clip 4 rewritten with an explicit, believable cause-and-effect chain and checked against the approved nine-clip spine.
