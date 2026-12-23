@@ -111,3 +111,13 @@ Clip 1 has already been generated. Preserve it as the available take; do not ask
 - **Transition plan:** Clip 6 ends with the lotus held in the upper-centre against open sky. Clip 7 must open with a clay lamp flame at the same position, size and angle, with the final devotional music note carried across the cut. This is an editorial visual echo only, not a literal equivalence of Kavya and Gajendra.
 - **Audio:** Expanded narration to a complete Telugu passage intended to flow across most of the 10 seconds. Actual pronunciation and mix must be checked after user generates the clip.
 - **Status:** Clip 5 preserved. Clip 6 prompt updated for exact outgoing-frame continuity and an intentional Clip 6→7 match cut.
+
+
+## 2026-12-23 — Clip 6 review and Clip 7 transition correction
+
+- **Asset:** User-uploaded Google Flow MP4; 720×1280, 24 fps, 10.03 seconds; audio stream present. Audio wording/pronunciation/mix not certified in this visual review.
+- **Visual observations:** Gajendra's identity is consistent (slate-grey elephant, gold forehead band, pink-speckled ear, curved tusks). His trunk reaches a nearby pink lotus and raises it overhead. The final frame gives a clean, centred lotus against open sky, suitable for the planned match cut. The crocodile is visible near the rear-leg area in early frames but the exact continuing jaw grip is not clearly legible in all sampled frames; do not claim this detail is fully validated.
+- **Clip 6→7 transition:** Use the exact Clip 6 final frame as the sole Flow image reference for Clip 7. Open on a clay lamp flame matched to the lotus's position, size and angle; carry the sustained veena note across the cut. Then pull back to reveal Kavya in the actual established shop situation.
+- **Logic correction to prior Clip 7 draft:** Remove unsupported floor collapse, spilled water, fallen lid, power outage and dark-shop assumptions. Clip 4 established Kavya seated on the bench after counting cash, with unpaid bills and the LPG cylinder visible. Clip 7 must continue from that established emotional/practical state, not invent another accident.
+- **Story action:** Kavya looks at the unpaid bills and heavy vessel, gathers courage, rises with the lamp and asks Ramana for help. Ramana only hears and turns/appears at his tea-stall doorway; the actual lifting/help is reserved for Clip 9.
+- **Next transition:** Clip 7 ends with lamp in foreground and Ramana having heard her. Clip 8 returns to the lake using the lamp flame to a controlled golden lake reflection as an editorial visual/audio bridge; preserve distinction between the modern and traditional worlds.
