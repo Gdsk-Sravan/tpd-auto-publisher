@@ -144,3 +144,14 @@ Clip 1 has already been generated. Preserve it as the available take; do not ask
 - **Clip 7 actual final frame:** Extracted from the user's uploaded Clip 7 file. Kavya is in the foreground holding the lamp; Ramana is already visible behind the neighbouring stall counter. Clip 9 must respect these actual positions: next morning, Kavya in the shop, Ramana moving naturally from the neighbouring stall side. Do not have him enter from an invented direction.
 - **Clip 9 prompt correction:** Updated to use the exact Clip 7 final frame; retain faces, costumes and geography; move to morning naturally; place lamp back on shelf; continue with the established heavy vessel, unpaid bills and LPG cylinder. Narration distinguishes divine rescue from practical human support and explicitly carries the thought from Clip 8.
 - **Status:** Clip 8 generated and preserved; Clip 9 is the final planned generation. Do not ask user to regenerate Clip 8 or spend another credit.
+
+
+## 2026-12-23 — Revised story rebuild: clip-duration and prompt-delivery instruction
+
+- **User instruction:** Every newly generated Google Flow clip must be no longer than 10 seconds. Plan an exact duration for each new clip; do not exceed the per-clip limit.
+- **Prompt delivery:** Provide production prompts one at a time, in playback order. Do not send a batch of multiple prompts unless the user later asks for a batch.
+- **First prompt requested:** The user asked for the prompt for Clip 5, immediately after the existing Clips 1–4. No prompt has been issued yet.
+- **Story direction under review:** The latest user-shared Claude rebuild replaces the forced lotus-to-lamp transition with Kavya silently remembering a familiar Gajendra Moksham story through a picture in her prayer space; after the traditional account, she finds the courage to ask Ramana for practical help. Clip 7 (the lamp scene) is removed from the proposed edit. This rebuild is not yet marked LOCKED.
+- **Clip-count clarification pending:** Claude's revised proposal calls for three new generations (New A, New B, New C), while the user is considering four new videos. Confirm whether the user means four new generations or four clips in the final edited reel before fixing the revised clip map and durations.
+- **Preflight:** Before issuing Clip 5's prompt, reconcile the revised story with the actual preserved footage, the canonical continuity bible, the one-shot credit constraint, the exact reference image to attach, and the approved narration/action standards. Do not assume a new prayer-corner picture already exists in the footage; its placement must be visually plausible and consistent.
+- **Status:** Duration cap and one-at-a-time prompt delivery recorded. Revised structure and total new-clip count remain FOR REVIEW.
