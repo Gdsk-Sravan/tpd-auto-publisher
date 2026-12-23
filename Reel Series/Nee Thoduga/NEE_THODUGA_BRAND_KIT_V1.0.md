@@ -128,10 +128,11 @@ Views needed: wide, medium, key detail
 
 - One narrator: calm, warm, intimate. Never a pravachanam tone.
 - Natural spoken Telugu. No Hindi or Hinglish; avoid unnecessary English.
-- **Guide:** about 12 spoken words or fewer per 10-second clip. Go longer if natural Telugu needs it and it fits without rushing.
-- **Guide:** look for one or two silent moments per video.
-- Allow emotional pauses. Do not fill every second.
-- Narration complements the picture. It does not explain what the viewer can already see.
+- **Pacing guide:** about 12 spoken words per 10-second clip, but this is not a rigid limit. Use enough natural Telugu to complete the thought clearly and meaningfully without rushing.
+- **Continuous narration standard:** each clip should normally have meaningful narration and/or character dialogue flowing across most of its duration, beginning near the opening and finishing near the end. A single short line followed by several seconds of silence is not acceptable unless the user explicitly approves a deliberate silent clip. Brief pauses are allowed for emotional emphasis or a key sound/action.
+- Narration must add story, emotion, context or curiosity; it must not merely describe the visible action. Do not pad with generic or repetitive words.
+- **Continuous action standard:** the visual action must also progress purposefully throughout the clip. No long dead gaps, static posing or repetitive filler. Keep actions physically plausible and connected as one coherent progression.
+- Allow brief emotional pauses, but do not leave the clip feeling empty. Narration complements the picture and adds meaning; it does not simply explain what the viewer can already see.
 - Divine speech is rare. Quoted scripture needs a verified source; invented lines are labelled fiction.
 
 ```
