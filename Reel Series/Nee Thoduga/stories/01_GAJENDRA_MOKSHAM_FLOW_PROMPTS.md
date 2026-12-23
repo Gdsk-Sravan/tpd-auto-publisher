@@ -162,48 +162,53 @@ ENDING: End on Kavya looking at the unpaid bills, then turning back toward the u
 AVOID: No Vishnu or any deity in the modern shop. No decorative divine figure. No sudden day-to-night flash. No rapid montage. No distorted anatomy, malformed hands or extra fingers, face/body/hair/costume changes, duplicate people, floating or merging objects, impossible weight, sudden object teleportation, dangerous hot-liquid spill, unnatural movement, frozen characters, dead gaps, repetitive filler, slow motion throughout, gore, comedy, subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the narration given.
 ```
 
-## Clip 4: The flame goes out (0:30–0:40)
+## Clip 4: The last flame (0:30–0:40)
 
-Attach: final frame of Clip 3.
+Attach: **the extracted final frame of the user's actual Clip 3 video** as the starting-frame image in Google Flow. The current Flow tier cannot use video clips as continuity references. This frame anchors Kavya, her dark-green saree, the money/bills board and the shop. Do not add Ramana to this clip unless he is only faintly visible outside; the focus is Kavya alone. Do not include Vishnu or any deity in the modern shop.
 
 ```text
 Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (speech, music, ambience and sound effects). Audio must be generated with the video.
-Use the supplied reference images to preserve established faces, costumes, location, lighting and composition style. Continue with fresh movement; do not simply hold or repeat the reference frame.
+
+Use the supplied final-frame image from Clip 3 as the exact visual continuity anchor. Preserve Kavya's established face, body, low bun, dark green cotton saree and blouse; preserve the same modest roadside tiffin-centre interior, pale-green walls, steel utensils, counter, stove, water drum, money/bills pinned on the board and warm practical bulb. Keep the same painterly cinematic realism. The reference image anchors identity and location, not a frozen pose. Create fresh, physically believable movement.
 
 CLIP 4 OF 9 | 0:30–0:40
 
-STORY PURPOSE: A believable setback breaks her resolve.
+STORY PURPOSE: A small but consequential business setback makes Kavya confront how difficult it has become to run the shop alone. She reaches an emotional breaking point, but she does not yet ask Ramana for help; that decision belongs to the later modern-world bridge.
 This modern story is fiction inspired by a devotional account.
 
-CHARACTERS AND APPEARANCE
-KAVYA: Indian woman, early 30s, oval face, medium-brown complexion, large dark-brown eyes, straight nose, slim average build, about 5 ft 4 in. Black hair tied in a simple low bun. Simple dark green cotton saree with a plain dark green short-sleeved blouse, pallu tucked at the waist. No jewellery, no visible makeup, no changes. Modest, slightly tired, expressive face.
+CHARACTER
+KAVYA: Indian woman, early 30s, oval face, medium-brown complexion, large dark-brown eyes, straight nose, slim average build. Black hair in a simple low bun, a few loose strands from the long day. Same dark green cotton saree and plain matching short-sleeved blouse, pallu tucked at the waist. No jewellery, no visible makeup. Preserve the same identity and costume exactly.
 
-LOCATION
-TIFFIN CENTRE (never redesign): small open-fronted roadside Indian tiffin centre. Weathered pale-green walls, terracotta tiled awning. Front: chest-high wooden counter with a worn steel top. One wooden bench on the LEFT of the frontage. Stove: two-burner gas stove with one iron dosa pan at the back RIGHT. Two wooden shelves of stacked steel plates and tumblers on the back wall. One large steel water drum and one large steel sambar vessel with two handles. One bare warm bulb hanging at centre. A small unlit clay oil lamp on the shelf. A tea stall stands next door on the right. Modest and lived-in.
+LOCATION AND TIME
+Same small open-fronted roadside tiffin centre. Weathered pale-green walls, terracotta tiled awning, chest-high wooden counter with worn steel top, two-burner gas stove and iron dosa pan at back RIGHT, shelves of steel plates and tumblers, large steel water drum, large two-handled steel sambar vessel, central warm bulb and the small board with bills/currency pinned beside the counter. Neighbouring tea stall is just outside on the right. The scene continues from late evening into night naturally; the warm bulb is already on. No sudden time jump or redesign.
 
-STARTING COMPOSITION: Night. Kavya lifting the lid and the sambar vessel near the counter. Vishnu on the bench at left. Gas flame burning at back right.
+STARTING COMPOSITION: Match the supplied final frame: Kavya stands beside the counter and the pinned bills/cash board, with the large steel water drum in the foreground. She is looking at the money and bills. The shop is nearly closed and empty of customers.
 
-ACTION (continuous, keep everyone moving naturally)
-0-2s: Her wet hand slips; the steel lid falls and crashes against the floor.
-2-4s: She catches the vessel before it overturns, but hot sambar spills onto the stove-side floor. The burner flame is briefly smothered by the spill and goes out; the hanging bulb stays on.
-4-7s: Kavya stares at the extinguished burner, then at the mess she must clean. Her shoulders sink. She tries to lift the vessel lid but cannot steady her hands.
-7-10s: Her knees give way and she sits against the counter, head lowered. Vishnu quietly rises from the bench, walks across the shop and sits on the floor a short distance beside her. Keep this new position for every later shop scene; do not return him to the bench.
+ACTION (one continuous cause-and-effect chain)
+0-2s: Kavya finishes counting the few notes in her hand, compares them with the bills pinned to the board and realises the money is not enough. She places the notes carefully on the counter.
+2-4s: She turns toward the stove to finish one small pot of hot water before closing. She turns the burner knob; the gas flame sputters weakly twice and goes out because the cylinder is empty. No explosion, no flare-up.
+4-6s: She checks the knob and turns it fully OFF. She looks down at the nearly empty LPG cylinder beside the stove, then at the unpaid bills. The problem is clear: she cannot finish even this small task without arranging another cylinder, and she has little cash left.
+6-8s: She tries to lift the empty cylinder slightly to reposition it, but her tired arms falter. She sets it down safely, exhales and leans one hand against the counter.
+8-10s: Her shoulders sink. She sits on the low wooden bench, looking from the empty cylinder to the unpaid bills. Her eyes fill with tired frustration; she quietly admits she cannot keep carrying everything alone. She does not call Ramana or ask him for help yet.
 
-CAMERA: Sharp close-up of slipping fingers, follow the lid to the floor, medium on her face as light dies, slow lowering camera to floor level ending on the spilled water.
+CAMERA: Start in a medium over-shoulder view of the notes and bills; follow her turn to the stove; show a clear close-up of the weak flame sputtering out and her hand turning the knob OFF; finish at seated eye level with Kavya, the cylinder and bills all readable in the same composition. Smooth, deliberate camera movement, no rapid montage.
 
-LIGHTING AND STYLE: Warm bulb, then cool moonlight and streetlight spill; faces remain clearly readable. Painterly cinematic realism, grounded present-day India. Warm amber, earthy brown and natural green palette. Natural skin and fabric, believable weight and physics. Vertical 9:16.
+LIGHTING AND STYLE: Natural late-evening darkness outside, warm bulb illuminating the shop interior. Keep faces and key props clearly visible. Warm amber, earthy brown and natural green palette. Painterly cinematic realism, grounded present-day India. Natural skin and fabric, believable physics. Vertical 9:16.
 
-AUDIO (generate all of it; speak Telugu lines exactly as written, once)
-Kavya (on screen), 7.2-9.0s, barely above a whisper: "ఇక నా వల్ల కావడం లేదు."
-KAVYA VOICE: natural Telugu-speaking woman, early 30s, soft medium pitch, slightly tired, conversational, accurate lip sync.
-Music: Tension builds, then cuts to near silence when the light dies.
-Ambience: Quiet night, distant dog, soft crickets.
-Sound effects: Lid clang, liquid splash, flame sputter, bulb tick, her breathing, one water drop.
-Mix: every spoken word clearly louder than music and effects.
+AUDIO (generate all audio with the video; narration flows through most of the clip)
+Off-screen narrator, approximately 0.3–9.7s. Speak this complete Telugu narration naturally, with emotional progression and no long silent gap:
+"రోజంతా కష్టపడి సంపాదించిన డబ్బు, బిల్లులకే సరిపోలేదు. చివరికి వంట గ్యాస్ కూడా అయిపోయింది. కావ్యకు తన ఒంటరి పోరాటం ఎంత భారంగా మారిందో అర్థమైంది."
 
-ENDING: End on a ripple in the spilled water at her feet. Next: the ripple becomes a forest lake.
+NARRATOR VOICE: Same mature Telugu-speaking man, about 50, warm low-medium baritone, clear natural Telugu pronunciation, intimate storytelling, emotionally restrained. Not an announcer or robotic. Off-screen. Deliver every word clearly at a natural pace; do not rush or omit words.
 
-AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or costume changes, no duplicate people, no floating or merging objects, no unnatural movement, no frozen characters, no slow motion throughout, no gore or blood, no comedy, no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given.
+MUSIC: Restrained low strings with a soft veena note, slowly building emotional weight; no melodramatic hit. Keep very low under narration.
+AMBIENCE: Quiet late-evening street, distant traffic fading, a few insects outside, faint metal utensil settling.
+SOUND EFFECTS: Currency notes softly placed on counter, gas knob click, weak burner sputter fading out, safe knob shut-off, light cylinder movement against floor, Kavya's tired breath. No loud crash.
+MIX: Narration clearly intelligible throughout; music and effects remain beneath the voice.
+
+ENDING: Hold on Kavya seated beside the counter, with the bills and switched-off stove in view. She is overwhelmed but has not yet asked for help. The next sequence moves to Gajendra's struggle at the lake; later, the lotus-to-lamp bridge will bring Kavya to the moment when she finally asks Ramana for practical help.
+
+AVOID: No Vishnu or any deity in the modern shop. No decorative divine figure. No sudden day-to-night flash. No dangerous gas leak, flame burst, explosion, fire, injury or hot-liquid spill. Do not show her attempting to light the burner repeatedly. No distorted anatomy, malformed hands or extra fingers, face/body/hair/costume changes, duplicate people, floating or merging objects, impossible weight, object teleportation, unnatural movement, frozen characters, dead gaps, repetitive filler, slow motion throughout, gore, comedy, subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the narration.
 ```
 
 ## Clip 5: The grip (0:40–0:50)
