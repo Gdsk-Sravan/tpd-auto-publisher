@@ -469,87 +469,107 @@ No Kavya, Ramana, modern shop, lamp or modern objects. No visual morph between l
 
 ## Clip 9: Two handles (1:20–1:30)
 
-**Reference:** Attach the exact final frame of Clip 7 as the sole image reference for Kavya, Ramana and the tiffin-centre setting. It anchors their faces, costumes and shop geography. Instruct Flow to change the lighting/time to the following morning while retaining the same people and location. Do not attach Clip 8's lake image.
+**Reference:** Attach the exact final frame extracted from the actual generated Clip 7 (Kavya holding the small lamp in the foreground; Ramana already visible behind the neighbouring stall counter) as the sole image reference. This is a character/location continuity anchor, not an instruction to retain the lamp or night lighting. Instruct Flow to continue the same shop and people the following morning. Do not attach Clip 8's lake image.
 
 ```text
-Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (Ramana's Telugu dialogue, narrator, music, morning ambience and sound effects). Audio must be generated with the video.
-
-REFERENCE AND CONTINUITY:
-Use the supplied final frame of Clip 7 to preserve Kavya, Ramana, their faces, clothing and the same tiffin-centre/tea-stall geography. This is the following morning, not the same night. Recreate the shop in soft morning daylight; do not preserve the night lighting. The lamp is no longer in Kavya's hands. The unpaid bills remain pinned where they were. The LPG cylinder remains beside the stove. The heavy two-handled steel sambar vessel remains in the shop. Do not redesign or magically repair anything.
+Generate ONE continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio: Telugu narration, Ramana's Telugu dialogue, music, morning ambience and sound effects. Audio must be generated with the video.
 
 CLIP 9 OF 9 | 1:20–1:30
+TITLE: TWO HANDLES
+
+REFERENCE AND DIRECT CONTINUITY FROM CLIP 7:
+
+Use the supplied exact final frame of Clip 7. It shows Kavya in the foreground holding a small clay lamp, with Ramana already visible behind the counter of the neighbouring tea stall. Preserve both exact character identities, faces, body proportions, costumes and the established shop/tea-stall geography.
+
+This is the following morning. Change the lighting naturally from night to soft morning daylight. The lamp is no longer in Kavya's hands; it is safely back on its shelf and is not a story focus. Do not begin with a new unrelated establishing shot. Do not make Ramana enter from an invented direction: he is already present in the reference frame, so continue from his established position and have him move naturally from the tea-stall side towards Kavya's shop.
 
 STORY PURPOSE:
-A grounded modern resolution. Kavya has asked Ramana for help. The following morning, he helps her lift the heavy vessel. Her financial and practical problems have not disappeared; what changes is that she accepts practical support instead of carrying everything alone. This modern story is fiction. Do not imply that Ramana is Vishnu or that his help is a supernatural miracle.
 
-CHARACTERS
+A grounded, practical resolution to Kavya's modern fictional story. She has finally asked Ramana for help. The following morning he responds by helping her lift the heavy two-handled steel sambar vessel. Her financial problems are not magically solved. The unpaid bills remain visible, and the LPG cylinder remains beside the stove. The change is that she accepts practical support rather than trying to carry every responsibility alone.
 
-KAVYA: Same Indian woman, early 30s, oval face, medium-brown complexion, large dark-brown eyes, straight nose, slim average build. Black hair in a simple low bun. Same dark green cotton saree and plain matching short-sleeved blouse, pallu tucked at waist. Preserve exact face, body, hairstyle and clothing from Clips 1–7. She looks tired but steadier and more open; no sudden makeover.
+This modern story is not a literal equivalent of Gajendra Moksham. Ramana is not Vishnu and his help is not a supernatural miracle.
 
-RAMANA: Same Indian man, mid-50s, round weathered face, warm brown complexion, short salt-and-pepper hair, short grey moustache, medium stocky build. Same faded blue half-sleeved cotton shirt, dark grey trousers and rubber sandals. Preserve his face, build and clothing from Clips 2, 3 and 7. Kind and practical, not heroic or supernatural.
+CHARACTER CONTINUITY:
 
-LOCATION:
-Same small open-fronted roadside tiffin centre: weathered pale-green walls, terracotta tiled awning, chest-high wooden counter with worn steel top, wooden bench on the LEFT, two-burner stove and iron dosa pan at back RIGHT, shelves of steel plates and tumblers, steel water drum, large two-handled steel sambar vessel, central warm bulb, small clay lamp on the shelf. Ramana's tea stall is immediately to the RIGHT. Same shop geography and props as earlier clips.
+KAVYA: Same Indian woman in her early 30s, oval face, medium-brown complexion, large dark-brown eyes, straight nose, slim average build, black hair in a simple low bun. Same dark green cotton saree and plain matching short-sleeved blouse, pallu tucked at the waist. Preserve the face and clothing from Clips 1–7. Tired but a little more open and relieved; no makeover.
 
-STARTING COMPOSITION:
-Following morning, soft natural sunlight. Begin in a medium shot of the heavy steel sambar vessel on a low stable surface near the counter. Kavya is at one handle; the opposite handle is empty. The unpaid bills are clearly visible on the wall behind her. Ramana approaches from the RIGHT side, from his neighbouring tea stall. No new accident or extra problem.
+RAMANA: Same Indian man in his mid-50s, round weathered face, warm brown complexion, short salt-and-pepper hair, short grey moustache, medium stocky build. Same faded blue half-sleeved cotton shirt, dark grey trousers and rubber sandals. Preserve the face and clothing from Clips 2, 3 and 7. Kind, practical and understated.
 
-ACTION — ONE BELIEVABLE SHARED TASK
-0–2s: Kavya places both hands on her handle and tests the weight. She pauses, looks toward Ramana, then leaves the other handle clearly available. Do not show her struggling theatrically or dropping the vessel.
-2–4s: Ramana steps beside the opposite handle, meets her eyes briefly and says naturally: "పదమ్మా, ఇద్దరం చేద్దాం." He grips the opposite handle only after speaking.
-4–7s: They coordinate with one small shared effort, lift the vessel level together, take one or two careful steps and set it down securely on the counter. The vessel must move as one heavy object; no sliding, floating, bending or impossible weight.
-7–8.5s: They release the handles. Kavya exhales, looks at Ramana with quiet gratitude and gives a small genuine smile. Ramana responds with a modest reassuring nod. Do not add a hug or melodramatic reaction.
-8.5–10s: Hold a stable medium-wide composition with both standing beside the vessel, ready to continue the day's work. Keep the unpaid bills visible in the background. No tea hand-off; no extra business. End on shared work and quiet human connection.
+LOCATION AND PROPS:
 
-CAMERA:
-One continuous motivated camera move. Begin with both handles and Kavya's hands visible; widen naturally as Ramana enters from the RIGHT; track the shared lift at waist height; settle into a stable two-shot showing both people, the vessel and unpaid bills. Do not cut away during the lift. Avoid random close-ups, fast montage or unnecessary angle changes.
+Same small open-fronted roadside tiffin centre: weathered pale-green walls, terracotta tiled awning, chest-high wooden counter with worn steel top, wooden bench on the LEFT, two-burner stove and iron dosa pan at back RIGHT, shelves of steel plates and tumblers, steel water drum, large two-handled steel sambar vessel. Ramana's tea stall remains immediately to the RIGHT. Preserve the geography visible in the reference frame.
 
-LIGHTING AND STYLE:
-Soft fresh morning daylight, natural warm/earthy palette, warm amber and muted greens. Grounded contemporary Indian roadside shop. Painterly cinematic realism, believable skin, fabric, steel reflections and weight. No divine glow or mythological visual effects. Vertical 9:16.
+The unpaid bills remain pinned in the shop. The red LPG cylinder remains beside the stove. The large steel vessel is still present. No prop vanishes or changes identity.
 
-AUDIO — CONTINUOUS NARRATION AND ONE NATURAL DIALOGUE LINE:
-Narrator begins at approximately 0.2 seconds and carries the thought forward from Clip 8. Speak the following Telugu narration naturally, with no long silence:
+OPENING COMPOSITION:
 
-"సమస్యలు మాత్రం అలాగే ఉన్నాయి. కానీ ఈసారి, ఆ బరువును కావ్య ఒంటరిగా మోయలేదు."
+Open from the same spatial arrangement as Clip 7's final frame, but in soft morning light. Kavya is near the shop counter. Ramana is still at the neighbouring tea-stall side, visible in the same background/right-side area. The small lamp is back on its shelf, not held by Kavya.
 
-RAMANA, on screen, approximately 2.2–4.2 seconds, speaks once with natural accurate Telugu lip-sync:
+The heavy two-handled steel vessel rests securely on a low stable surface near the shop counter. The unpaid bills and LPG cylinder remain visible in the background. Do not make the vessel appear out of nowhere; it is the same vessel already established in the shop.
+
+ACTION — ONE COHERENT SHARED TASK:
+
+0–2s: Begin with Kavya and Ramana in their established positions. Kavya looks at the heavy vessel, then towards Ramana. She gives him a small acknowledging look. Ramana understands and starts moving from his tea-stall side towards the opposite handle. No new request or extra dialogue is needed; her request happened in Clip 7.
+
+2–4s: Ramana reaches the opposite handle and says naturally, with accurate Telugu lip-sync:
 "పదమ్మా, ఇద్దరం చేద్దాం."
 
-After Ramana's line, narrator continues at approximately 7.2–9.7 seconds:
-"సాయం అడగడం ఓటమి కాదు. కలిసి నిలబడటమే తోడు."
+4–7s: Kavya and Ramana each grip one handle. They coordinate with one small shared effort, lift the vessel level together, take only one or two careful steps and set it securely on the counter. The vessel behaves like one heavy object. Show both people actually sharing the weight.
 
-NARRATOR VOICE: Same mature Telugu-speaking male narrator from Clips 1–8, about 50, warm low-medium baritone, natural expressive Telugu, clear pronunciation, intimate storytelling. Keep voice identity, tone and loudness consistent. Do not rush. Do not sound like an announcer or robotic TTS.
-RAMANA VOICE: Same mature Telugu-speaking man from earlier clips, mid-50s, warm slightly husky conversational Telugu, unhurried and kind. Accurate lip-sync. No extra dialogue.
+7–8.5s: They release the handles. Kavya exhales and looks at Ramana with quiet gratitude. She gives a small genuine smile. Ramana responds with a modest reassuring nod. No hug, no melodrama.
+
+8.5–10s: Settle into a stable medium-wide composition showing both standing beside the vessel, ready to continue the day's work. Keep the unpaid bills visible in the background. End on a clear, calm final image of shared work and human support.
+
+CAMERA:
+
+Begin with the established Clip 7 geography, then gently widen as Ramana moves from his tea-stall side towards Kavya. Keep both handles visible before and during the lift. Track the shared lift at waist height without cutting away. Settle into a stable two-shot showing Kavya, Ramana, the vessel and the unpaid bills. No random angle changes, no unrelated close-ups and no frantic montage.
+
+LIGHTING AND STYLE:
+
+Soft natural morning daylight entering the same shop. Preserve the warm earthy palette, muted greens and natural skin tones. Grounded contemporary Indian roadside setting. Painterly cinematic realism, believable fabric, steel reflections and physical weight. No divine glow or mythological effects. Vertical 9:16.
+
+TELUGU NARRATION — A CONTINUOUS THOUGHT FROM CLIP 8:
+
+Use the SAME mature male Telugu narrator from Clips 1–8, approximately 50, warm low-medium baritone, natural spoken Telugu, clear pronunciation and consistent voice identity/loudness.
+
+Narration begins around 0.2 seconds:
+
+"గజేంద్రుడికి దైవం తోడైంది. మరుసటి ఉదయం, కావ్యకు రమణ రూపంలో ఒక మనిషి తోడుగా నిలిచాడు."
+
+Ramana's dialogue, on screen, around 2.3–4.2 seconds:
+"పదమ్మా, ఇద్దరం చేద్దాం."
+
+Narrator resumes after Ramana's line, around 7.1–9.7 seconds:
+"సమస్యలు ఇంకా ఉన్నాయి. కానీ ఇప్పుడు, ఆ బరువు ఒక్కరిదే కాదు."
+
+The narrator must sound like one storyteller completing a thought, not a moral lecture or a promotional voice-over. Do not imply that divine intervention and ordinary human help are identical. The line deliberately distinguishes them.
+
+RAMANA VOICE:
+
+Natural Telugu-speaking man in his mid-50s, warm slightly husky conversational voice, kind and unhurried. Accurate lip-sync. Speak the line once only. No extra dialogue.
 
 AUDIO HANDOFF FROM CLIP 8:
-Clip 8 ends with a sustained devotional veena/flute note and settling lake water. For final assembly, carry the note for roughly half a second across the cut, then let it resolve naturally into a soft warm modern instrumental bed. The lake water sound should crossfade into a gentle kettle simmer and morning street ambience. Do not use a loud music reset or abrupt silence. This is an audio bridge only; do not attempt to transform water visually into steam or the vessel.
+
+Clip 8 ends on the rescued Gajendra, with a sustained devotional note and settling lake water. In final editing, carry the final musical note very briefly across the cut into Clip 9, then resolve it naturally into restrained warm veena/flute and strings. Crossfade the lake water ambience into soft morning birds, distant traffic and a gentle kettle simmer. This is an audio transition only. Do not visually morph water into steam or a vessel.
 
 MUSIC:
-Gentle resolved veena and flute with restrained warm strings. Keep music under narration and Ramana's dialogue. No sudden dramatic swell. Resolve naturally at the end; no loud bell or artificial sting.
 
-AMBIENCE:
-Morning birds, light traffic, distant tea-stall sounds and a soft simmering kettle. Natural, low-level and continuous.
+Gentle resolved veena and flute with restrained warm strings. Keep music below both narration and dialogue. No sudden restart, loud impact or sentimental crescendo. Resolve naturally at the end.
 
-SOUND EFFECTS:
-Two steel handles touched, coordinated effort breath, soft saree movement, vessel gently set down on the counter. No exaggerated metallic clang. Keep effects below dialogue and narration.
+AMBIENCE AND EFFECTS:
+
+Soft morning birds, light traffic, distant tea-stall ambience and a gentle kettle simmer. Natural low-level sounds. Include subtle steel-handle contact, coordinated effort, soft saree movement and the vessel being set down securely. No exaggerated metallic clang.
 
 MIX:
-Narration and Ramana's dialogue must be clearly intelligible and consistently louder than music and effects. Avoid competing voices. Keep the narrator's thought flowing across the dialogue with natural timing; no long silent gaps.
 
-FINAL FRAME AND ENDING:
-End on a composed medium-wide shot of Kavya and Ramana standing side by side after setting the vessel down. Both are ready to continue the day's work. The unpaid bills remain plainly visible in the background. The last image should communicate shared responsibility, not a magically solved life. Hold this final composition steadily for the final 0.8–1.0 seconds so the reel has a deliberate, complete ending.
+Narration and Ramana's dialogue must be clear and intelligible above music and effects. Preserve the same narrator identity and approximate loudness as previous clips. The narration should flow around Ramana's one dialogue line without long silent gaps. Do not rush Telugu words unnaturally to fit the duration.
+
+FINAL FRAME:
+
+Hold a stable medium-wide final composition for the last second: Kavya and Ramana stand side by side after setting the vessel down, ready to continue the day's work. The unpaid bills remain clearly visible behind them. The image communicates shared responsibility, not a magically solved life. No new action after this final composition.
 
 AVOID:
-No Vishnu, Garuda, deity, divine glow or supernatural event in the modern shop. No implication Ramana is Vishnu. No unpaid bills disappearing, no money appearing, no cylinder magically refilled, no new accident, no dropped vessel, no tea hand-off, no hug, no extra characters, no face/body/costume changes, no duplicate people, no malformed hands or extra fingers, no floating vessel, no impossible weight or physics, no frozen characters, no dead gaps, no repetitive filler, no slow motion throughout, no rapid montage, no sudden lighting change, no subtitles, captions, titles, on-screen text, signage, logos or watermarks. No extra spoken words beyond the narration and Ramana's single line.
+
+No Vishnu, Garuda, deity, divine glow or supernatural event in the modern shop. No implication Ramana is Vishnu. No unpaid bills disappearing, no money appearing, no LPG cylinder magically refilled, no new accident, no dropped vessel, no tea hand-off, no hug, no extra characters. No changing faces, bodies, costumes or shop geography. No duplicate people, malformed hands or extra fingers, floating vessel or impossible weight. No frozen characters, dead gaps, repetitive filler, slow motion throughout, rapid montage or sudden lighting changes. No subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the specified narration and Ramana's one dialogue line.
 ```
 
-## One-shot prompt release gate — mandatory
-
-The nine prompts are governed by a strict 90-credit budget: one generation per clip. Before sending each prompt, complete a production preflight covering story/source accuracy, action feasibility within 10 seconds, character and prop continuity, camera plan, exact Telugu audio content and timing, music/ambience/SFX balance, reference-image availability and attachment instructions, negative constraints, and the next-clip handoff. Keep each clip's action count realistic. Do not send a prompt while a required reference or key decision is missing.
-
-After generation, review the take for diagnosis and continuity planning. Do not default to asking for a regeneration or imply that spare credits exist. Preserve the take and improve only clips that have not yet been generated, unless the user explicitly changes the credit budget.
-
-
-## Transition standard added after Clip 5 review
-
-Every future prompt must explicitly design its transition with the actual preceding clip. For same-world continuity, use the preceding clip's final frame and preserve exact positions, action, props, light and camera geography. For cross-world/topic changes, use a meaningful match image/gesture, sound/music carry-over and/or narration bridge; never jump between unrelated shots without a story reason. Specify outgoing and incoming images/sounds and provide an editor repair instruction if Flow cannot render the transition. Review handoffs as a sequence. Do not imply spiritual equivalence between modern characters and scriptural figures.
