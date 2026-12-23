@@ -117,46 +117,49 @@ AVOID: No Vishnu or any deity in the modern shop. No extra named character. Do n
 
 ## Clip 3: Alone till dusk (0:20–0:30)
 
-Attach: final frame of Clip 2 (use for faces, costume and shop only; time is now dusk).
+Attach: **the extracted final frame of Clip 2** as the starting-frame image in Google Flow. The current Flow tier cannot use video clips as continuity references. Use this still to anchor Kavya, Ramana, their costumes and the shop, but create fresh movement. Ramana may return to his neighbouring tea stall as the scene moves to the end of the day. **Do not include Vishnu or any deity in this modern scene.**
 
 ```text
 Generate one continuous cinematic 10-second vertical 9:16 video WITH complete synchronised audio (speech, music, ambience and sound effects). Audio must be generated with the video.
-Use the supplied reference images to preserve established faces, costumes, location, lighting and composition style. Continue with fresh movement; do not simply hold or repeat the reference frame.
+
+Use the supplied final-frame image from Clip 2 as the visual continuity anchor. Preserve Kavya's exact face, body, hairstyle, dark green saree and blouse; preserve Ramana's face, salt-and-pepper hair, grey moustache, faded blue shirt and dark trousers; preserve the same roadside tiffin-centre layout, props and painterly cinematic realism. The image is a character/location anchor, not an instruction to hold the same pose. Create fresh, purposeful movement.
 
 CLIP 3 OF 9 | 0:20–0:30
 
-STORY PURPOSE: Show the growing physical cost of doing everything alone.
-This modern story is fiction inspired by a devotional account.
+STORY PURPOSE: Show that Kavya's refusal to accept help has a growing physical cost. The day has moved toward dusk. Ramana does not force his help; he returns to his tea stall. This modern story is fiction inspired by a devotional account.
 
 CHARACTERS AND APPEARANCE
-KAVYA: Indian woman, early 30s, oval face, medium-brown complexion, large dark-brown eyes, straight nose, slim average build, about 5 ft 4 in. Black hair tied in a simple low bun. Simple dark green cotton saree with a plain dark green short-sleeved blouse, pallu tucked at the waist. No jewellery, no visible makeup, no changes. Modest, slightly tired, expressive face.
+KAVYA: Indian woman, early 30s, oval face, medium-brown complexion, large dark-brown eyes, straight nose, slim average build, about 5 ft 4 in. Black hair in a simple low bun, now slightly loosened with a few damp strands near her temples. Same simple dark green cotton saree and plain matching short-sleeved blouse, pallu tucked at the waist. No jewellery, no visible makeup. Preserve her established identity and costume.
+RAMANA: Indian man, mid-50s, round weathered face, warm brown complexion, short salt-and-pepper hair, short grey moustache, clean-shaven chin, medium stocky build. Same faded blue half-sleeved cotton shirt, dark grey trousers and rubber sandals. Kind, grounded, unshowy. He is present only briefly at the neighbouring tea stall, not interfering.
 
 LOCATION
-TIFFIN CENTRE (never redesign): small open-fronted roadside Indian tiffin centre. Weathered pale-green walls, terracotta tiled awning. Front: chest-high wooden counter with a worn steel top. One wooden bench on the LEFT of the frontage. Stove: two-burner gas stove with one iron dosa pan at the back RIGHT. Two wooden shelves of stacked steel plates and tumblers on the back wall. One large steel water drum and one large steel sambar vessel with two handles. One bare warm bulb hanging at centre. A small unlit clay oil lamp on the shelf. A tea stall stands next door on the right. Modest and lived-in.
+The same small open-fronted roadside tiffin centre: weathered pale-green walls, terracotta tiled awning, chest-high wooden counter with worn steel top, wooden bench on the LEFT, two-burner gas stove and iron dosa pan at back RIGHT, shelves of steel plates and tumblers, large steel water drum, large two-handled steel sambar vessel, central warm bulb and small clay lamp on shelf. Ramana's tea stall is immediately to the RIGHT. Keep all positions and proportions believable.
 
-STARTING COMPOSITION: Dusk. Kavya, hair bun unchanged with a few damp strands, is hauling the large steel water drum across the shop floor. The bench at left remains empty. No customers.
+STARTING COMPOSITION: The heavy sambar vessel is now safely set down near the counter after the previous clip. Kavya is beside it, catching her breath. Ramana is a few steps away, returning toward his tea stall. It is late afternoon moving into dusk; no customers remain.
 
-ACTION (keep the heavy drum as the central action)
-0-3s: Kavya grips the rim of the heavy steel water drum and drags it across the rough floor. It catches; she stops, changes her footing and pulls again.
-3-6s: The drum shifts suddenly. Water sloshes over the rim onto her feet. She catches the drum before it tips, breathing hard.
-6-8s: She leans against it for a moment, pressing her aching lower back.
-8-10s: Her eyes move to the unpaid bills pinned beside the counter. She wipes sweat with her wrist and turns back to the work. Vishnu watches from the bench, concerned but not intervening.
+ACTION (continuous and physically believable; keep the effort central)
+0-2s: Ramana gives Kavya one last concerned glance, then turns back toward his tea stall. Kavya wipes her forehead with her wrist and turns toward the large steel water drum.
+2-5s: She grips the drum's upper rim and drags it across the rough floor to refill the working area. It catches against the uneven floor; she changes her footing and pulls again.
+5-7s: The drum shifts suddenly. Water sloshes over the rim onto the floor. Kavya catches it before it tips, then steadies it with both hands.
+7-10s: She leans briefly against the drum, breathing hard. Her eyes move to the unpaid bills pinned beside the counter. She wipes her face and forces herself upright to continue working. The bills remain unpaid and clearly visible; no miraculous solution.
 
-CAMERA: Low floor-level tracking with the drum, quick close-up of the wobbling plates, tight shot of her eyes, slow push-in as she bends again.
+CAMERA: Begin in a medium two-shot as Ramana withdraws and Kavya turns back to work. Follow Kavya in one low, smooth tracking move with the heavy water drum. Finish with a close view of her tired face and the unpaid bills visible behind her. No rapid montage, no unexplained camera jump.
 
-LIGHTING AND STYLE: Orange dusk outside fading to blue; warm bulb inside; longer shadows. Painterly cinematic realism, grounded present-day India. Warm amber, earthy brown and natural green palette. Natural skin and fabric, believable weight and physics. Vertical 9:16.
+LIGHTING AND STYLE: Late-afternoon amber light outside gradually deepening toward dusk; the central warm bulb glows inside. Natural shadows, no supernatural lighting. Painterly cinematic realism, grounded present-day India. Warm amber, earthy brown and natural green palette. Natural skin and fabric, believable weight and physics. Vertical 9:16.
 
-AUDIO (generate all of it; speak Telugu lines exactly as written, once)
-Narration (narrator), 2.5-5.5s: "అన్నీ ఒక్కతే మోయాలనుకుంది."
-NARRATOR VOICE: one mature Telugu-speaking man, about 50, warm low-medium baritone, natural expressive spoken Telugu, clear pronunciation, unhurried intimate storytelling. Not an announcer, not robotic. Off-screen; no one on screen lip-syncs it.
-Music: Low strings and a slow hand-drum pulse with rising tension.
-Ambience: Evening traffic thinning, crows settling, faint bulb hum.
-Sound effects: Drum grinding on floor, water splash, plates rattling, heavy breaths, paper flutter.
-Mix: every spoken word clearly louder than music and effects.
+AUDIO (generate all audio with the video; narration must flow naturally through most of the clip)
+Narration (off-screen narrator), approximately 0.3–9.7s. Speak this complete Telugu narration with natural pacing, no long gaps and no rushed delivery:
+"సాయం చేయడానికి రమణ ముందుకొచ్చినా, కావ్య మనసు ఒప్పుకోలేదు. ఉదయం నుంచి మోస్తున్న పనులన్నీ ఇప్పుడు ఆమెకు మరింత భారంగా అనిపించాయి."
 
-ENDING: End with her hands on the vessel lid, shoulders shaking. Next: night, the vessel slips.
+NARRATOR VOICE: One mature Telugu-speaking man, about 50, warm low-medium baritone, natural expressive spoken Telugu, clear pronunciation, intimate storytelling. Not an announcer, not robotic. Off-screen; no one on screen lip-syncs narration. Deliver the full line clearly and naturally.
+Music: Restrained low strings with a gentle, slow hand-drum pulse; gradually add tension without overpowering the voice. Keep music very low beneath narration.
+Ambience: Evening traffic thinning, a few distant birds settling, faint tea kettle simmer from Ramana's stall, central bulb hum.
+Sound effects: Steel drum grinding against the floor, water sloshing, a small splash, Kavya's strained breathing, distant utensil sounds. Keep effects below the narration.
+Mix: Narration must remain clearly intelligible throughout, with music and effects balanced beneath it.
 
-AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or costume changes, no duplicate people, no floating or merging objects, no unnatural movement, no frozen characters, no slow motion throughout, no gore or blood, no comedy, no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given.
+ENDING: End on Kavya looking at the unpaid bills, then turning back toward the unfinished work. Next: night brings a practical setback that finally breaks her resolve.
+
+AVOID: No Vishnu or any deity in the modern shop. No decorative divine figure. No sudden day-to-night flash. No rapid montage. No distorted anatomy, malformed hands or extra fingers, face/body/hair/costume changes, duplicate people, floating or merging objects, impossible weight, sudden object teleportation, dangerous hot-liquid spill, unnatural movement, frozen characters, dead gaps, repetitive filler, slow motion throughout, gore, comedy, subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the narration given.
 ```
 
 ## Clip 4: The flame goes out (0:30–0:40)
