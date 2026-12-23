@@ -110,3 +110,20 @@ Review early signals after 48–72 hours as an initial diagnostic, not a final v
 - Batch 01 (Stories 1–10) is the working research foundation.
 - Wait for the five-day learning checkpoint before commissioning Batch 02 (Stories 11–20).
 - Brand Identity Kit V1.0 is the foundation; refine from production evidence rather than treating optional choices as immutable.
+
+
+## One-shot generation policy (90-credit constraint)
+
+This production has a hard budget of 90 credits for nine 10-second clips: one generation per clip. Treat every prompt as a final production prompt, not an experiment.
+
+Before releasing any clip prompt, the assistant must complete and internally check all of the following:
+- Story beat and source-faithfulness; no contradictions with the approved nine-clip architecture.
+- Exact 10-second action plan with a small number of physically achievable actions; no overloaded choreography.
+- Character, costume, prop, location and visual continuity.
+- Explicit camera framing/movement and a clear final composition that hands off to the next clip.
+- Exact Telugu narration/dialogue, speaker, timing, pronunciation guidance, and a coherent audio bed (music, ambience, SFX); avoid competing audio instructions.
+- Required reference images identified and available before generation; state exactly what to attach and what not to attach.
+- Negative constraints for likely failure modes, without burying essential actions in excessive prompt text.
+- Standalone prompt completeness for use in a separate Flow account.
+
+The assistant must not ask the user to regenerate a clip as the default response to imperfections. Review is for evidence-based diagnosis, editorial salvage, and adjustments to later not-yet-generated clips. Never imply that a regeneration is available within this budget. If an essential reference or production decision is missing, stop before the user spends a credit and resolve it first.
