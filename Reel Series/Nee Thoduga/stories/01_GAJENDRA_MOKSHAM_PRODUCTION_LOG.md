@@ -50,3 +50,12 @@ Clip 1 has already been generated. Preserve it as the available take; do not ask
 - Updated the Flow prompt guide with a mandatory audio/action preflight and corrected Clip 1 to text-to-video only (no attachments).
 - Clip 1 narration now reads: “ఉదయం మొదలైనప్పటి నుంచి కావ్య చేతులు ఆగలేదు. అందరి ఆకలి తీరుస్తూ, తన అలసటను మాత్రం మౌనంగా భరిస్తోంది.” It is designed to carry the opening clip without merely describing each visible movement.
 - Future prompts must be checked for narration coverage and action coverage separately before being released. One generation per clip remains the credit constraint; do not rely on regeneration as the fix.
+
+
+## 2026-12-23 — Production Clip 1 review (user-uploaded 10-second take)
+
+- **Asset:** User-uploaded Google Flow MP4 reviewed in this conversation; duration 10.0 seconds at 24 fps.
+- **Visual observations:** Kavya's dark-green saree, low bun, appearance and the roadside tiffin-centre layout are established clearly. Dosa preparation, serving/counter interaction and stove work create visible activity. The heavy-vessel effort is concentrated near the end of the clip. A pink-shirted man is visible in the background; he is not treated as Ramana.
+- **Continuity decision:** Clip 2 begins from Kavya's final heavy-vessel effort. Ramana is introduced distinctly from the neighbouring tea stall in his faded-blue shirt. Preserve the full Clip 1 video as the continuity reference; do not use screenshots or separate stills.
+- **Audio review boundary:** The uploaded video contains an audio track, but Telugu wording/pronunciation, dialogue intelligibility and music/effects balance have not been certified. This remains unverified; do not claim audio approval.
+- **Status:** Clip 1 take preserved; no regeneration requested. Clip 2 prompt revised to account for the actual ending and to distinguish Ramana from the background extra.
