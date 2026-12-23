@@ -41,3 +41,12 @@ Chronological evidence and decision log. The assistant maintains this file whene
 The user confirmed a strict budget of exactly 90 credits for nine clips (one generation per clip). The previous review approach was inappropriate because it treated regeneration as an acceptable correction path. From this point, all prompts must pass a one-shot preflight before being sent. No routine regeneration requests; diagnose generated clips and adapt only future clips where possible.
 
 Clip 1 has already been generated. Preserve it as the available take; do not ask the user to spend another credit on it. The assistant's initial review identified promising overall setting/character direction and possible shortcomings in customer activity, clarity of the heavy-vessel action, and camera transitions. Audio track presence was observed, but Telugu pronunciation, narration quality, and mix were not reliably certified. These are observations/uncertainties, not grounds for automatic regeneration.
+
+
+## 2026-12-23 — Continuous narration and action standard
+
+- User clarified that clips must have proper narration flowing continuously and meaningful visual action progressing continuously; a single short line followed by a long silent remainder is not acceptable.
+- Updated the master workflow and brand kit: each 10-second clip should carry a complete, meaningful Telugu narration/dialogue thought across most of its duration, with only brief intentional pauses. The visual action must also progress purposefully throughout; no dead gaps, static posing or filler.
+- Updated the Flow prompt guide with a mandatory audio/action preflight and corrected Clip 1 to text-to-video only (no attachments).
+- Clip 1 narration now reads: “ఉదయం మొదలైనప్పటి నుంచి కావ్య చేతులు ఆగలేదు. అందరి ఆకలి తీరుస్తూ, తన అలసటను మాత్రం మౌనంగా భరిస్తోంది.” It is designed to carry the opening clip without merely describing each visible movement.
+- Future prompts must be checked for narration coverage and action coverage separately before being released. One generation per clip remains the credit constraint; do not rely on regeneration as the fix.
