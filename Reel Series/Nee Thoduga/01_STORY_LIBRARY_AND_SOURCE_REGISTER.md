@@ -5,7 +5,7 @@
 
 | No. | Deity and traditional account | Source named in supplied kit | Modern story premise | Turn / mood |
 |---:|---|---|---|---|
-| 1 | Vishnu — Gajendra Moksham | Bhagavata 8 | Tiffin-centre woman insists on managing alone | She surrenders, then sees him · tender |
+| 1 | Vishnu — Gajendra Moksham | Bhagavata 8 | Tiffin-centre owner Kavya refuses practical help from neighbour Ramana; interwoven with Gajendra's struggle and prayer | Lotus/lamp visual echo; Vishnu's arrival and Gajendra's rescue form the devotional climax · tender to grand |
 | 2 | Krishna — Kuchela | Bhagavata 10 | Father visits a rich friend and cannot ask | Friend notices unasked · tender |
 | 3 | Krishna — Govardhana | Bhagavata 10 | Anganwadi teacher shelters children in a flood | Her raised arm echoes the hill · wonder |
 | 4 | Krishna — Gita | Mahabharata, Bhishma Parva | Daughter must testify about a relative's fraud | Counsel, then her own choice · serious · 2 parts |
@@ -25,6 +25,10 @@
 | 18 | Vishnu — Dhruva | Bhagavata 4 | Girl told she does not belong | Wins her place and drops the bitterness · hopeful |
 | 19 | Durga — Mahishasura | Devi Mahatmya | Woman faces a harasser at work | Colleagues pool strength and report him · fierce |
 | 20 | Lakshmi — Kanakadhara † | Later/popular tradition; account includes shower of golden amla | Woman with little still gives | Echo is generosity, not a money reward · grace |
+
+## Current Story 1 editorial note
+
+Story 1's selected visual architecture uses two distinct worlds: Kavya/Ramana in a fictional modern tiffin centre, and Gajendra/crocodile/Vishnu/Garuda in the traditional devotional account. Vishnu does not physically sit in the modern shop. See the Story 01 pilot and production log for the two visual tests and the rationale. This is a production decision; exact Bhagavata verse references still require verification before publication.
 
 ## Source-check register
 
