@@ -418,3 +418,9 @@ ENDING: Final frame: Kavya holding her tea beside Ramana, both facing the day's 
 
 AVOID: No distorted anatomy, no malformed hands or extra fingers, no face or costume changes, no duplicate people, no floating or merging objects, no unnatural movement, no frozen characters, no slow motion throughout, no gore or blood, no comedy, no subtitles, captions, titles, on-screen text, signage lettering, logos or watermarks. No extra spoken words beyond the lines given.
 ```
+
+## One-shot prompt release gate — mandatory
+
+The nine prompts are governed by a strict 90-credit budget: one generation per clip. Before sending each prompt, complete a production preflight covering story/source accuracy, action feasibility within 10 seconds, character and prop continuity, camera plan, exact Telugu audio content and timing, music/ambience/SFX balance, reference-image availability and attachment instructions, negative constraints, and the next-clip handoff. Keep each clip's action count realistic. Do not send a prompt while a required reference or key decision is missing.
+
+After generation, review the take for diagnosis and continuity planning. Do not default to asking for a regeneration or imply that spare credits exist. Preserve the take and improve only clips that have not yet been generated, unless the user explicitly changes the credit budget.
