@@ -124,7 +124,10 @@ Check final narration, visual continuity, source card, disclosure, cover, captio
 
 - Natural spoken Telugu, easy for a broad audience.
 - Avoid difficult literary Telugu, Hindi/Hinglish and unnatural translations.
-- Emotion should come through action, silence, expressions and precise lines.
+- For every clip, plan a complete, meaningful narration/dialogue track across the clip's usable duration. Do not treat one short sentence as automatically sufficient for a 10-second clip. The narration should flow naturally from near the beginning to near the end, with only intentional brief pauses for emotional emphasis or important sound/action moments. Do not leave large unexplained silent gaps.
+- Narration must add story, emotion, context or curiosity; it must not merely describe the visible action. Keep it natural and comfortably paced. The brand-kit guide of about 12 spoken words per 10 seconds is a pacing guide, not a hard cap; write enough to make the thought complete without rushing.
+- Every clip must also contain purposeful, physically continuous visual action from its opening to its ending. Avoid static holds, dead time, repetitive filler actions or a disconnected sequence of unrelated gestures. Action should progress the story and hand off clearly to the next clip.
+- Emotion should come through action, expressions, sound and precise narration/dialogue.
 - Do not explain what the viewer can already understand visually.
 - Avoid generic motivational statements and forced moral endings.
 - Keep dialogue concise, but never sacrifice natural speech to satisfy a rigid word count.
